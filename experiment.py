@@ -7,6 +7,7 @@ every "bet" is a simulated $100 stake recorded in a local SQLite file.
 Run modes:
   experiment.py run      # one scan: detect signals, record paper bets, settle finished games
   experiment.py report   # print the scoreboard (also written to report.md)
+  experiment.py export   # write positions.csv (full trader log) and bets.csv for analysis
 """
 import json, re, sqlite3, statistics, sys, time, urllib.request, urllib.parse
 from datetime import datetime, timezone, timedelta
@@ -74,6 +75,11 @@ def db():
         placed_at TEXT, status TEXT DEFAULT 'open', pnl REAL,
         PRIMARY KEY(strategy, condition_id));
     CREATE TABLE IF NOT EXISTS markets(condition_id TEXT PRIMARY KEY, game_start TEXT, json TEXT);
+    CREATE TABLE IF NOT EXISTS positions(
+        trader TEXT, wallet TEXT, condition_id TEXT, outcome_index INT, outcome TEXT, title TEXT, event_slug TEXT,
+        game_start TEXT, first_seen TEXT, last_seen TEXT, cost_first REAL, cost_last REAL, cost_max REAL,
+        avg_price_first REAL, avg_price_last REAL, mkt_price_first REAL, mkt_price_last REAL, n_scans INT,
+        result REAL, PRIMARY KEY(trader, condition_id, outcome_index));
     """)
     if not c.execute("SELECT v FROM meta WHERE k='start'").fetchone():
         c.execute("INSERT INTO meta VALUES('start', ?)", (datetime.now(timezone.utc).isoformat(),))
@@ -163,7 +169,7 @@ def scan(c):
         c.execute("INSERT OR IGNORE INTO wallets VALUES(?,?)", (a, n))
     c.commit()
     print(f"  watching {len(wl)} traders")
-    book, label, median = {}, {}, {}
+    book, label, median, raw = {}, {}, {}, []
     for addr, name in wl.items():
         try:
             pos = open_positions(addr)
@@ -176,6 +182,7 @@ def scan(c):
             if cost < MIN_POSITION:
                 continue
             sizes.append(cost)
+            raw.append((name, addr, p, cost))
             cid, oi = p["condition_id"], p["outcome_index"]
             book.setdefault(cid, {}).setdefault(oi, {})
             book[cid][oi][name] = book[cid][oi].get(name, 0) + cost
@@ -186,6 +193,19 @@ def scan(c):
         return 0
     starts = market_info(c, list(book))
     new, alerts = 0, []
+    # full log: every watched trader's pre-game sports position (gross, not netted), first + latest snapshot
+    ts = now().isoformat()
+    for name, addr, p, cost in raw:
+        gs = parse_ts(starts.get(p["condition_id"]))
+        if not gs or gs <= now():
+            continue
+        c.execute("""INSERT INTO positions VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,NULL)
+            ON CONFLICT(trader, condition_id, outcome_index) DO UPDATE SET last_seen=excluded.last_seen,
+            cost_last=excluded.cost_last, cost_max=MAX(cost_max, excluded.cost_last),
+            avg_price_last=excluded.avg_price_last, mkt_price_last=excluded.mkt_price_last, n_scans=n_scans+1""",
+                  (name, addr, p["condition_id"], p["outcome_index"], p["outcome"], p["title"],
+                   p.get("event_slug") or p["condition_id"], gs.isoformat(), ts, ts, cost, cost, cost,
+                   p.get("avg_price"), p.get("avg_price"), p.get("current_price"), p.get("current_price")))
     for cid, sides in book.items():
         gs = parse_ts(starts.get(cid))
         if not gs or gs <= now():  # sports games only (have a start time), not yet started
@@ -260,8 +280,10 @@ def notify(lines):
 
 
 def settle(c):
-    cids = [r[0] for r in c.execute("SELECT DISTINCT condition_id FROM bets WHERE status='open' AND game_start < ?",
-                                    (now().isoformat(),))]
+    t = now().isoformat()
+    cids = [r[0] for r in c.execute("SELECT DISTINCT condition_id FROM bets WHERE status='open' AND game_start < ? "
+                                    "UNION SELECT DISTINCT condition_id FROM positions WHERE result IS NULL "
+                                    "AND game_start < ?", (t, t))]
     for i in range(0, len(cids), 40):
         chunk = cids[i:i + 40]
         q = "&".join("condition_ids=" + x for x in chunk)
@@ -271,6 +293,9 @@ def settle(c):
             prices = [float(x) for x in json.loads(m.get("outcomePrices") or "[]")]
             if len(prices) != 2:
                 continue
+            for oi in (0, 1):
+                c.execute("UPDATE positions SET result=? WHERE condition_id=? AND outcome_index=?",
+                          (prices[oi], m["conditionId"], oi))
             for strat, oi, price in c.execute("SELECT strategy, outcome_index, price FROM bets WHERE condition_id=? "
                                               "AND status='open'", (m["conditionId"],)).fetchall():
                 payout = STAKE / price * prices[oi]  # 1.0 win, 0.0 loss, 0.5 split/void
@@ -342,6 +367,14 @@ def report(c):
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "run"
     c = db()
+    if mode == "export":  # CSVs for end-of-month analysis
+        import csv
+        for table in ("positions", "bets"):
+            cur = c.execute(f"SELECT * FROM {table}")
+            with open(HERE / f"{table}.csv", "w", newline="") as f:
+                w = csv.writer(f); w.writerow([d[0] for d in cur.description]); w.writerows(cur)
+            print(f"wrote {table}.csv")
+        return
     if mode == "report":
         print(report(c)); return
     start = parse_ts(c.execute("SELECT v FROM meta WHERE k='start'").fetchone()[0])
