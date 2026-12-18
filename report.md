@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 19:15
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 19:31
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 2 | 0 | 0-0 | 0% | 81¢ | $+0 | +0.0% |
 | unanimous_2 | 47 | 23 | 11-12 | 48% | 57¢ | $-116 | -3.9% |
 | whale_100k | 6 | 3 | 3-0 | 100% | 59¢ | $+296 | +98.7% |
-| conviction | 50 | 26 | 10-16 | 38% | 59¢ | $-778 | -23.6% |
+| conviction | 51 | 26 | 10-16 | 38% | 60¢ | $-778 | -23.6% |
 | follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | fade_money | 5 | 2 | 0-2 | 0% | 33¢ | $-200 | -100.0% |
 
@@ -36,7 +36,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | cigarettes | 23 | 7 | 7-0 | $+1,286 | +128.6% |
 | keeptheblueflag | 37 | 25 | 16-9 | $+367 | +12.6% |
 | AnonymousUsername | 32 | 16 | 11-5 | $+314 | +12.6% |
-| nigiri99 | 86 | 37 | 24-13 | $+222 | +4.0% |
+| nigiri99 | 88 | 37 | 24-13 | $+222 | +4.0% |
 | totoro3miyazaki | 3 | 2 | 2-0 | $+141 | +70.4% |
 | Robloxlegend2008 | 4 | 2 | 1-1 | $+130 | +43.4% |
 | sinasinner | 2 | 1 | 1-0 | $+90 | +90.5% |
@@ -46,7 +46,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | CUTJALENHURTS | 10 | 4 | 1-3 | $-254 | -63.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 33 | 9 | 6-3 | $-289 | -16.0% |
 | 0x2c33 | 42 | 22 | 10-12 | $-364 | -13.0% |
-| Flaznorp | 268 | 76 | 31-45 | $-1,483 | -9.5% |
+| Flaznorp | 272 | 76 | 31-45 | $-1,483 | -9.5% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -61,6 +61,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will US Lecce win on 2026-12-18? → No @ 92¢ [Flaznorp] — open
 - fade_money: Will FC Bayern München win on 2026-12-18? → No @ 22¢ — open
 - money_and_crowd: Will FC Bayern München win on 2026-12-18? → Yes @ 78¢ — open
 - money_100k: Will FC Bayern München win on 2026-12-18? → Yes @ 78¢ — open
@@ -85,6 +86,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Will FC Bayern München win on 2026-12-18? → Yes @ 74¢ [nigiri99] — open
 - unanimous_2: Clippers vs. Heat → Heat @ 80¢ — open
 - unanimous_2: Will FC CFR 1907 Cluj vs. FC Corvinul 1921 Hunedoara end in a draw? → No @ 66¢ — open
-- unanimous_2: Will FC CFR 1907 Cluj win on 2026-12-18? → No @ 72¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
