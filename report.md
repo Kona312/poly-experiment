@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 18:07
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 18:13
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -7,10 +7,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 3 | 2 | 2-0 | 100% | 58¢ | $+206 | +102.8% |
 | crowd_3 | 4 | 4 | 1-3 | 25% | 67¢ | $-252 | -63.0% |
+| money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | money_and_crowd | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | unanimous_2 | 44 | 23 | 11-12 | 48% | 57¢ | $-116 | -3.9% |
 | whale_100k | 5 | 3 | 3-0 | 100% | 55¢ | $+296 | +98.7% |
-| conviction | 44 | 26 | 10-16 | 38% | 59¢ | $-778 | -23.6% |
+| conviction | 46 | 26 | 10-16 | 38% | 58¢ | $-778 | -23.6% |
 | follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | fade_money | 3 | 2 | 0-2 | 0% | 42¢ | $-200 | -100.0% |
 
@@ -20,6 +21,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|
 | money_100k | — | 2-0 (+103%) | — | — |
 | crowd_3 | — | 1-2 (-51%) | 0-1 (-100%) | — |
+| money_250k | — | — | — | — |
 | money_and_crowd | — | — | — | — |
 | unanimous_2 | 1-3 (-35%) | 9-9 (-1%) | 4-1 (+7%) | — |
 | whale_100k | — | 3-0 (+99%) | — | — |
@@ -42,14 +44,15 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 2 | 2 | 0-2 | $-200 | -100.0% |
 | CUTJALENHURTS | 10 | 4 | 1-3 | $-254 | -63.5% |
-| 0xBc43c8bfBC4d77c2FC9011 | 28 | 9 | 6-3 | $-289 | -16.0% |
+| 0xBc43c8bfBC4d77c2FC9011 | 29 | 9 | 6-3 | $-289 | -16.0% |
 | 0x2c33 | 36 | 22 | 10-12 | $-364 | -13.0% |
 | Flaznorp | 254 | 76 | 31-45 | $-1,483 | -9.5% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
 - `crowd_3`: 3+ watched traders on a side, and more traders than the other side
-- `money_and_crowd`: Both of the above at once
+- `money_250k`: Side has >= $250K more watched-trader money than the other side
+- `money_and_crowd`: money_100k and crowd_3 at once
 - `unanimous_2`: 2+ watched traders on a side and nobody on the other side
 - `whale_100k`: Any single watched trader has >= $100K on the side
 - `conviction`: A trader's bet is >= 3x their own median position (and >= $5K)
@@ -58,6 +61,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Seahawks vs. Eagles → Eagles @ 16¢ [0xBc43c8bfBC4d77c2FC9011] — open
+- conviction: Knicks vs. Wizards: O/U 219.5 → Over @ 50¢ [keeptheblueflag] — open
 - unanimous_2: Will FC Bayern München vs. SV Werder Bremen end in a draw? → No @ 86¢ — open
 - unanimous_2: Will SV Werder Bremen win on 2026-12-18? → No @ 90¢ — open
 - conviction: Spread: Alabama (-14.5) → Alabama @ 46¢ [nigiri99] — open
@@ -81,7 +86,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Heat (-10.5) → Heat @ 55¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Heat (-10.5) → Heat @ 55¢ — open
 - unanimous_2: Will Leeds United FC win on 2026-12-19? → No @ 46¢ — open
-- unanimous_2: Will Manchester City FC win on 2026-12-19? → Yes @ 78¢ — open
-- conviction: Spread: Grizzlies (-5.5) → Rockets @ 72¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
