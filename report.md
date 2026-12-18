@@ -1,19 +1,19 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 23:24
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 23:40
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 5 | 4 | 3-1 | 75% | 67¢ | $+133 | +33.2% |
+| money_100k | 7 | 4 | 3-1 | 75% | 61¢ | $+133 | +33.2% |
 | crowd_3 | 6 | 5 | 2-3 | 40% | 71¢ | $-221 | -44.2% |
 | money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | money_and_crowd | 2 | 1 | 1-0 | 100% | 81¢ | $+27 | +27.4% |
-| unanimous_2 | 52 | 30 | 14-16 | 47% | 56¢ | $-149 | -3.7% |
-| whale_100k | 6 | 5 | 4-1 | 80% | 59¢ | $+316 | +63.2% |
-| conviction | 58 | 31 | 14-17 | 45% | 59¢ | $-760 | -20.0% |
+| unanimous_2 | 54 | 30 | 14-16 | 47% | 56¢ | $-149 | -3.7% |
+| whale_100k | 9 | 5 | 4-1 | 80% | 56¢ | $+316 | +63.2% |
+| conviction | 62 | 31 | 14-17 | 45% | 59¢ | $-760 | -20.0% |
 | follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
-| fade_money | 5 | 4 | 1-3 | 25% | 33¢ | $+8 | +2.0% |
+| fade_money | 7 | 4 | 1-3 | 25% | 39¢ | $+8 | +2.0% |
 
 **By price paid** (game W-L, ROI)
 
@@ -34,21 +34,21 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 26 | 10 | 8-2 | $+1,154 | +77.0% |
-| keeptheblueflag | 43 | 28 | 18-10 | $+600 | +18.2% |
-| nigiri99 | 109 | 42 | 28-14 | $+301 | +4.9% |
-| totoro3miyazaki | 3 | 3 | 3-0 | $+175 | +58.4% |
+| keeptheblueflag | 44 | 28 | 18-10 | $+600 | +18.2% |
+| nigiri99 | 113 | 42 | 28-14 | $+301 | +4.9% |
+| totoro3miyazaki | 4 | 3 | 3-0 | $+175 | +58.4% |
 | Sassy-Bucket | 1 | 1 | 1-0 | $+120 | +119.8% |
-| AnonymousUsername | 32 | 18 | 11-7 | $+114 | +4.2% |
-| Robloxlegend2008 | 4 | 3 | 1-2 | $+30 | +7.6% |
+| AnonymousUsername | 33 | 18 | 11-7 | $+114 | +4.2% |
+| Robloxlegend2008 | 6 | 3 | 1-2 | $+30 | +7.6% |
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 2 | 2 | 1-1 | $-10 | -4.8% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 4 | 2 | 0-2 | $-200 | -100.0% |
-| 0x2c33 | 42 | 28 | 13-15 | $-227 | -6.5% |
+| 0x2c33 | 43 | 28 | 13-15 | $-227 | -6.5% |
 | CUTJALENHURTS | 11 | 4 | 1-3 | $-254 | -63.5% |
-| 0xBc43c8bfBC4d77c2FC9011 | 33 | 11 | 6-5 | $-489 | -24.4% |
-| Flaznorp | 289 | 91 | 39-52 | $-1,665 | -8.1% |
+| 0xBc43c8bfBC4d77c2FC9011 | 34 | 11 | 6-5 | $-489 | -24.4% |
+| Flaznorp | 290 | 91 | 39-52 | $-1,665 | -8.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -63,6 +63,19 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Manchester City FC (-1.5) → Hull City AFC @ 40¢ — open
+- conviction: High Point Panthers vs. LSU Tigers → LSU Tigers @ 74¢ [nigiri99] — open
+- fade_money: Warriors vs. Raptors → Warriors @ 60¢ — open
+- whale_100k: Warriors vs. Raptors → Raptors @ 40¢ [VirIntrepidus] — open
+- money_100k: Warriors vs. Raptors → Raptors @ 40¢ — open
+- conviction: Warriors vs. Raptors → Warriors @ 60¢ [nigiri99] — open
+- whale_100k: Indiana vs. BYU → BYU @ 52¢ [surfandturf] — open
+- unanimous_2: Knicks vs. Wizards: O/U 218.5 → Over @ 55¢ — open
+- fade_money: Knicks vs. Wizards: O/U 219.5 → Under @ 48¢ — open
+- whale_100k: Knicks vs. Wizards: O/U 219.5 → Over @ 52¢ [Robloxlegend2008] — open
+- money_100k: Knicks vs. Wizards: O/U 219.5 → Over @ 52¢ — open
+- conviction: Spread: Davidson Wildcats (-3.5) → Drake Bulldogs @ 52¢ [keeptheblueflag] — open
+- conviction: Jazz vs. Celtics: O/U 225.5 → Under @ 48¢ [keeptheblueflag] — open
 - conviction: Red Wings vs. Flyers → Red Wings @ 42¢ [nigiri99] — open
 - unanimous_2: Spread: Knicks (-8.5) → Wizards @ 46¢ — open
 - conviction: Spread: Magic (-4.5) → Nets @ 55¢ [keeptheblueflag] — open
@@ -75,18 +88,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Islanders vs. Golden Knights → Islanders @ 38¢ [nigiri99] — open
 - unanimous_2: Lakers vs. Timberwolves → Lakers @ 48¢ — open
 - unanimous_2: Lakers vs. Timberwolves: O/U 225.5 → Over @ 48¢ — open
-- conviction: Will US Lecce win on 2026-12-18? → No @ 92¢ [Flaznorp] — won (+8)
-- fade_money: Will FC Bayern München win on 2026-12-18? → No @ 22¢ — lost (-100)
-- money_and_crowd: Will FC Bayern München win on 2026-12-18? → Yes @ 78¢ — won (+27)
-- money_100k: Will FC Bayern München win on 2026-12-18? → Yes @ 78¢ — won (+27)
-- conviction: Exact Score: FC Bayern München 0 - 0 SV Werder Bremen? → No @ 99¢ [Flaznorp] — won (+1)
-- unanimous_2: FC Bayern München vs. SV Werder Bremen: O/U 3.5 → Over @ 64¢ — lost (-100)
-- conviction: Cincinnati vs. Alabama: O/U 54.5 → Over @ 56¢ [0x2c33] — open
-- unanimous_2: Cincinnati vs. Alabama: O/U 54.5 → Over @ 56¢ — open
-- fade_money: Cincinnati vs. Alabama → Cincinnati @ 16¢ — open
-- conviction: Cincinnati vs. Alabama → Alabama @ 84¢ [0x2c33] — open
-- whale_100k: Cincinnati vs. Alabama → Alabama @ 84¢ [0x2c33] — open
-- money_and_crowd: Cincinnati vs. Alabama → Alabama @ 84¢ — open
-- crowd_3: Cincinnati vs. Alabama → Alabama @ 84¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
