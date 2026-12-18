@@ -51,7 +51,7 @@ STRATEGIES = {
 
 
 # Phone alerts (ntfy) only for the rarer, bigger signals; every strategy still runs in the experiment.
-ALERT_STRATEGIES = {"money_100k", "money_250k", "whale_100k", "crowd_3", "money_and_crowd", "follow:BreakTheBank"}
+ALERT_STRATEGIES = {"money_250k", "money_and_crowd", "follow:BreakTheBank"}
 
 
 def get(url, tries=3):
