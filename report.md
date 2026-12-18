@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 23:08
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 23:24
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 2 | 1 | 1-0 | 100% | 81¢ | $+27 | +27.4% |
 | unanimous_2 | 52 | 30 | 14-16 | 47% | 56¢ | $-149 | -3.7% |
 | whale_100k | 6 | 5 | 4-1 | 80% | 59¢ | $+316 | +63.2% |
-| conviction | 57 | 31 | 14-17 | 45% | 60¢ | $-760 | -20.0% |
+| conviction | 58 | 31 | 14-17 | 45% | 59¢ | $-760 | -20.0% |
 | follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | fade_money | 5 | 4 | 1-3 | 25% | 33¢ | $+8 | +2.0% |
 
@@ -35,7 +35,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|
 | cigarettes | 26 | 10 | 8-2 | $+1,154 | +77.0% |
 | keeptheblueflag | 43 | 28 | 18-10 | $+600 | +18.2% |
-| nigiri99 | 104 | 42 | 28-14 | $+301 | +4.9% |
+| nigiri99 | 109 | 42 | 28-14 | $+301 | +4.9% |
 | totoro3miyazaki | 3 | 3 | 3-0 | $+175 | +58.4% |
 | Sassy-Bucket | 1 | 1 | 1-0 | $+120 | +119.8% |
 | AnonymousUsername | 32 | 18 | 11-7 | $+114 | +4.2% |
@@ -48,7 +48,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0x2c33 | 42 | 28 | 13-15 | $-227 | -6.5% |
 | CUTJALENHURTS | 11 | 4 | 1-3 | $-254 | -63.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 33 | 11 | 6-5 | $-489 | -24.4% |
-| Flaznorp | 286 | 91 | 39-52 | $-1,665 | -8.1% |
+| Flaznorp | 289 | 91 | 39-52 | $-1,665 | -8.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -63,6 +63,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Red Wings vs. Flyers → Red Wings @ 42¢ [nigiri99] — open
 - unanimous_2: Spread: Knicks (-8.5) → Wizards @ 46¢ — open
 - conviction: Spread: Magic (-4.5) → Nets @ 55¢ [keeptheblueflag] — open
 - conviction: Knicks vs. Wizards → Knicks @ 74¢ [nigiri99] — open
@@ -87,6 +88,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - whale_100k: Cincinnati vs. Alabama → Alabama @ 84¢ [0x2c33] — open
 - money_and_crowd: Cincinnati vs. Alabama → Alabama @ 84¢ — open
 - crowd_3: Cincinnati vs. Alabama → Alabama @ 84¢ — open
-- money_100k: Cincinnati vs. Alabama → Alabama @ 84¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
