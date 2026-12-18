@@ -50,6 +50,10 @@ STRATEGIES = {
 }
 
 
+# Phone alerts (ntfy) only for the rarer, bigger signals; every strategy still runs in the experiment.
+ALERT_STRATEGIES = {"money_100k", "money_250k", "whale_100k", "crowd_3", "money_and_crowd", "follow:BreakTheBank"}
+
+
 def get(url, tries=3):
     for i in range(tries):
         try:
@@ -259,7 +263,7 @@ def scan(c):
                     new += 1
                     if not strat.startswith("follow:") or strat in STRATEGIES:
                         print(f"  + {strat:20s} {title} -> {outcome} @ {price:.3f}")
-                        if strat not in ("fade_money",):
+                        if strat in ALERT_STRATEGIES:
                             alerts.append(f"{strat}: {title} -> {outcome} @ {price * 100:.0f}c")
     c.commit()
     notify(alerts)
