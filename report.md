@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 09:21
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 15:55
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,9 +8,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_100k | 2 | 2 | 2-0 | 100% | 50¢ | $+206 | +102.8% |
 | crowd_3 | 4 | 4 | 1-3 | 25% | 67¢ | $-252 | -63.0% |
 | money_and_crowd | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
-| unanimous_2 | 32 | 23 | 11-12 | 48% | 55¢ | $-116 | -3.9% |
-| whale_100k | 3 | 3 | 3-0 | 100% | 50¢ | $+296 | +98.7% |
-| conviction | 38 | 26 | 10-16 | 38% | 60¢ | $-778 | -23.6% |
+| unanimous_2 | 38 | 23 | 11-12 | 48% | 55¢ | $-116 | -3.9% |
+| whale_100k | 4 | 3 | 3-0 | 100% | 49¢ | $+296 | +98.7% |
+| conviction | 41 | 26 | 10-16 | 38% | 59¢ | $-778 | -23.6% |
 | follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | fade_money | 2 | 2 | 0-2 | 0% | 50¢ | $-200 | -100.0% |
 
@@ -31,20 +31,20 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| cigarettes | 16 | 7 | 7-0 | $+1,286 | +128.6% |
-| keeptheblueflag | 30 | 25 | 16-9 | $+367 | +12.6% |
-| AnonymousUsername | 30 | 16 | 11-5 | $+314 | +12.6% |
+| cigarettes | 19 | 7 | 7-0 | $+1,286 | +128.6% |
+| keeptheblueflag | 33 | 25 | 16-9 | $+367 | +12.6% |
+| AnonymousUsername | 32 | 16 | 11-5 | $+314 | +12.6% |
 | nigiri99 | 65 | 37 | 24-13 | $+222 | +4.0% |
 | totoro3miyazaki | 2 | 2 | 2-0 | $+141 | +70.4% |
 | Robloxlegend2008 | 3 | 2 | 1-1 | $+130 | +43.4% |
-| sinasinner | 1 | 1 | 1-0 | $+90 | +90.5% |
+| sinasinner | 2 | 1 | 1-0 | $+90 | +90.5% |
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 2 | 2 | 0-2 | $-200 | -100.0% |
 | CUTJALENHURTS | 10 | 4 | 1-3 | $-254 | -63.5% |
-| 0x2c33 | 32 | 22 | 10-12 | $-364 | -13.0% |
-| 0xBc43c8bfBC4d77c2FC9011 | 22 | 8 | 5-3 | $-366 | -21.5% |
-| Flaznorp | 216 | 76 | 31-45 | $-1,483 | -9.5% |
+| 0xBc43c8bfBC4d77c2FC9011 | 24 | 9 | 6-3 | $-289 | -16.0% |
+| 0x2c33 | 36 | 22 | 10-12 | $-364 | -13.0% |
+| Flaznorp | 230 | 76 | 31-45 | $-1,483 | -9.5% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -58,6 +58,16 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Cincinnati vs. Alabama → Alabama @ 86¢ — open
+- unanimous_2: Will SS Lazio win on 2026-12-18? → No @ 54¢ — open
+- unanimous_2: FC Dordrecht vs. FC Den Bosch: O/U 3.5 → Over @ 38¢ — open
+- unanimous_2: RKC Waalwijk vs. Jong Ajax Amsterdam: O/U 4.5 → Over @ 30¢ — open
+- conviction: Indiana vs. BYU → Indiana @ 52¢ [0x2c33] — open
+- whale_100k: UConn vs. Florida Atlantic: O/U 67.5 → Under @ 46¢ [Sassy-Bucket] — open
+- conviction: UConn vs. Florida Atlantic: O/U 67.5 → Over @ 55¢ [0x2c33] — open
+- unanimous_2: US Lecce vs. FC Internazionale Milano: O/U 3.5 → Under @ 56¢ — open
+- conviction: Spread: Heat (-10.5) → Heat @ 55¢ [keeptheblueflag] — open
+- unanimous_2: Spread: Heat (-10.5) → Heat @ 55¢ — open
 - unanimous_2: Will Leeds United FC win on 2026-12-19? → No @ 46¢ — open
 - unanimous_2: Will Manchester City FC win on 2026-12-19? → Yes @ 78¢ — open
 - conviction: Spread: Grizzlies (-5.5) → Rockets @ 72¢ [Flaznorp] — open
@@ -73,15 +83,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - whale_100k: 49ers vs. Chargers: O/U 50.5 → Over @ 52¢ [sinasinner] — won (+90)
 - unanimous_2: Spread: Trail Blazers (-2.5) → Trail Blazers @ 48¢ — won (+111)
 - conviction: Stars vs. Oilers → Oilers @ 52¢ [keeptheblueflag] — won (+94)
-- conviction: Hapoel Tel Aviv vs. Zalgiris Kaunas → Hapoel Tel Aviv @ 56¢ [0xBc43c8bfBC4d77c2FC9011] — lost (-100)
-- conviction: Hawks vs. Nuggets → Hawks @ 38¢ [0xBc43c8bfBC4d77c2FC9011] — won (+160)
-- unanimous_2: FK Jablonec vs. SK Iberia 1999: O/U 3.5 → Over @ 34¢ — lost (-100)
-- unanimous_2: KAA Gent vs. SK Brann: O/U 3.5 → Over @ 38¢ — lost (-100)
-- conviction: Real Ávila CF vs. Real Madrid CF: O/U 4.5 → Over @ 50¢ [Flaznorp] — lost (-100)
-- unanimous_2: Lakers vs. Timberwolves: O/U 225.5 → Over @ 46¢ — won (+120)
-- conviction: Sharks vs. Golden Knights → Golden Knights @ 68¢ [CUTJALENHURTS] — lost (-100)
-- unanimous_2: Sharks vs. Golden Knights → Golden Knights @ 68¢ — lost (-100)
-- crowd_3: Sharks vs. Golden Knights → Golden Knights @ 68¢ — lost (-100)
-- conviction: Lakers vs. Timberwolves → Timberwolves @ 50¢ [Flaznorp] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
