@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 21:51
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 22:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 6 | 5 | 2-3 | 40% | 71¢ | $-221 | -44.2% |
 | money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | money_and_crowd | 2 | 1 | 1-0 | 100% | 81¢ | $+27 | +27.4% |
-| unanimous_2 | 49 | 29 | 14-15 | 48% | 57¢ | $-49 | -1.3% |
+| unanimous_2 | 50 | 30 | 14-16 | 47% | 57¢ | $-149 | -3.7% |
 | whale_100k | 6 | 5 | 4-1 | 80% | 59¢ | $+316 | +63.2% |
-| conviction | 53 | 30 | 13-17 | 43% | 60¢ | $-768 | -20.8% |
+| conviction | 54 | 31 | 14-17 | 45% | 60¢ | $-760 | -20.0% |
 | follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | fade_money | 5 | 4 | 1-3 | 25% | 33¢ | $+8 | +2.0% |
 
@@ -23,9 +23,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | — | 1-2 (-51%) | 1-1 (-35%) | — |
 | money_250k | — | — | — | — |
 | money_and_crowd | — | — | 1-0 (+27%) | — |
-| unanimous_2 | 3-3 (+43%) | 9-12 (-17%) | 6-1 (+13%) | — |
+| unanimous_2 | 3-3 (+43%) | 9-13 (-20%) | 6-1 (+13%) | — |
 | whale_100k | — | 4-0 (+104%) | 0-1 (-100%) | — |
-| conviction | 1-0 (+160%) | 8-17 (-38%) | 6-1 (+14%) | 2-0 (+4%) |
+| conviction | 1-0 (+160%) | 8-17 (-38%) | 6-1 (+14%) | 3-0 (+5%) |
 | follow:BreakTheBank | — | — | — | — |
 | fade_money | 1-1 (+104%) | 0-2 (-100%) | — | — |
 
@@ -34,8 +34,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 25 | 9 | 8-1 | $+1,254 | +89.6% |
-| keeptheblueflag | 40 | 27 | 18-9 | $+616 | +19.9% |
-| nigiri99 | 97 | 41 | 27-14 | $+221 | +3.6% |
+| keeptheblueflag | 40 | 28 | 18-10 | $+600 | +18.2% |
+| nigiri99 | 98 | 41 | 27-14 | $+221 | +3.6% |
 | totoro3miyazaki | 3 | 3 | 3-0 | $+175 | +58.4% |
 | Sassy-Bucket | 1 | 1 | 1-0 | $+120 | +119.8% |
 | AnonymousUsername | 32 | 18 | 11-7 | $+114 | +4.2% |
@@ -48,7 +48,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0x2c33 | 42 | 28 | 13-15 | $-227 | -6.5% |
 | CUTJALENHURTS | 10 | 4 | 1-3 | $-254 | -63.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 33 | 10 | 6-4 | $-389 | -20.5% |
-| Flaznorp | 277 | 86 | 36-50 | $-1,645 | -8.6% |
+| Flaznorp | 278 | 90 | 38-52 | $-1,671 | -8.2% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -63,11 +63,13 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Predators vs. Rangers → Rangers @ 48¢ [nigiri99] — open
+- unanimous_2: Predators vs. Rangers → Rangers @ 48¢ — open
 - conviction: Jazz vs. Celtics → Celtics @ 82¢ [nigiri99] — open
 - conviction: Islanders vs. Golden Knights → Islanders @ 38¢ [nigiri99] — open
 - unanimous_2: Lakers vs. Timberwolves → Lakers @ 48¢ — open
 - unanimous_2: Lakers vs. Timberwolves: O/U 225.5 → Over @ 48¢ — open
-- conviction: Will US Lecce win on 2026-12-18? → No @ 92¢ [Flaznorp] — open
+- conviction: Will US Lecce win on 2026-12-18? → No @ 92¢ [Flaznorp] — won (+8)
 - fade_money: Will FC Bayern München win on 2026-12-18? → No @ 22¢ — lost (-100)
 - money_and_crowd: Will FC Bayern München win on 2026-12-18? → Yes @ 78¢ — won (+27)
 - money_100k: Will FC Bayern München win on 2026-12-18? → Yes @ 78¢ — won (+27)
@@ -86,7 +88,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: FC Bayern München (-1.5) → FC Bayern München @ 57¢ [nigiri99] — won (+74)
 - conviction: Seahawks vs. Eagles → Eagles @ 16¢ [0xBc43c8bfBC4d77c2FC9011] — open
 - conviction: Knicks vs. Wizards: O/U 219.5 → Over @ 50¢ [keeptheblueflag] — open
-- unanimous_2: Will FC Bayern München vs. SV Werder Bremen end in a draw? → No @ 86¢ — won (+17)
-- unanimous_2: Will SV Werder Bremen win on 2026-12-18? → No @ 90¢ — won (+12)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
