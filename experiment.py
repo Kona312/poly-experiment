@@ -40,7 +40,8 @@ SEED_WALLETS = {
 STRATEGIES = {
     "money_100k":      "Side has >= $100K more watched-trader money than the other side",
     "crowd_3":         "3+ watched traders on a side, and more traders than the other side",
-    "money_and_crowd": "Both of the above at once",
+    "money_250k":      "Side has >= $250K more watched-trader money than the other side",
+    "money_and_crowd": "money_100k and crowd_3 at once",
     "unanimous_2":     "2+ watched traders on a side and nobody on the other side",
     "whale_100k":      "Any single watched trader has >= $100K on the side",
     "conviction":      f"A trader's bet is >= {CONVICTION_MULT:.0f}x their own median position (and >= ${CONVICTION_MIN/1000:.0f}K)",
@@ -229,6 +230,7 @@ def scan(c):
             money = usd_me - usd_ot >= 100_000
             crowd = n_me >= 3 and n_me > n_ot
             if money: fired.append(("money_100k", oi, None))
+            if usd_me - usd_ot >= 250_000: fired.append(("money_250k", oi, None))
             if crowd: fired.append(("crowd_3", oi, None))
             if money and crowd: fired.append(("money_and_crowd", oi, None))
             if n_me >= 2 and n_ot == 0: fired.append(("unanimous_2", oi, None))
