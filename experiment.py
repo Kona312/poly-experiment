@@ -174,7 +174,7 @@ def scan(c):
         c.execute("INSERT OR IGNORE INTO wallets VALUES(?,?)", (a, n))
     c.commit()
     print(f"  watching {len(wl)} traders")
-    book, label, median, raw = {}, {}, {}, []
+    book, label, median, raw, avgp = {}, {}, {}, [], {}
     for addr, name in wl.items():
         try:
             pos = open_positions(addr)
@@ -188,6 +188,7 @@ def scan(c):
                 continue
             sizes.append(cost)
             raw.append((name, addr, p, cost))
+            avgp[(p["condition_id"], p["outcome_index"], name)] = p.get("avg_price")
             cid, oi = p["condition_id"], p["outcome_index"]
             book.setdefault(cid, {}).setdefault(oi, {})
             book[cid][oi][name] = book[cid][oi].get(name, 0) + cost
@@ -264,22 +265,54 @@ def scan(c):
                     if not strat.startswith("follow:") or strat in STRATEGIES:
                         print(f"  + {strat:20s} {title} -> {outcome} @ {price:.3f}")
                         if strat in ALERT_STRATEGIES:
-                            alerts.append(f"{strat}: {title} -> {outcome} @ {price * 100:.0f}c")
+                            mine, theirs = (me, other) if same else (other, me)
+                            alerts.append(alert_text(strat, title, outcome, price, gs, slug, cid, side,
+                                                     mine, theirs, avgp, label))
     c.commit()
     notify(alerts)
     return new
 
 
-def notify(lines):
+def usd(x):
+    return f"${x / 1e6:.2f}M" if x >= 1e6 else f"${x / 1e3:.0f}K" if x >= 10e3 else f"${x / 1e3:.1f}K"
+
+
+def alert_text(strat, title, outcome, price, gs, slug, cid, side, mine, theirs, avgp, label):
+    """Multi-line alert block: pick, price, kickoff (ET), who is on each side and their entry prices, link."""
+    from zoneinfo import ZoneInfo
+    et = gs.astimezone(ZoneInfo("America/New_York"))
+    start = et.strftime("%a %b %d, %I:%M %p ET").replace(" 0", " ")
+    other_outcome = label.get((cid, 1 - side), (None,))[0] or "other side"
+    def who(d, s):
+        top = sorted(d.items(), key=lambda kv: -kv[1])[:4]
+        parts = []
+        for t, v in top:
+            a = avgp.get((cid, s, t))
+            parts.append(f"{t} {usd(v)}" + (f" (avg {a * 100:.0f}¢)" if a else ""))
+        more = f" +{len(d) - 4} more" if len(d) > 4 else ""
+        return ", ".join(parts) + more
+    lines = [f"[{strat}] {title}",
+             f"Pick: {outcome} @ {price * 100:.0f}¢ · kickoff {start}",
+             f"On {outcome}: {len(mine)} trader(s), {usd(sum(mine.values()))} — {who(mine, side)}"]
+    lines.append(f"On {other_outcome}: " + (f"{len(theirs)} trader(s), {usd(sum(theirs.values()))} — "
+                                            f"{who(theirs, 1 - side)}" if theirs else "nobody"))
+    if slug:
+        lines.append(f"https://polymarket.com/event/{slug}")
+    return "\n".join(lines)
+
+
+def notify(blocks):
     """Optional phone push via ntfy.sh when NTFY_TOPIC is set (paper signals only, not advice)."""
     import os
     topic = os.environ.get("NTFY_TOPIC")
-    if not topic or not lines:
+    if not topic or not blocks:
         return
-    body = "\n".join(lines[:15]) + (f"\n...and {len(lines) - 15} more" if len(lines) > 15 else "")
+    body = "\n\n".join(blocks[:8]) + (f"\n\n...and {len(blocks) - 8} more" if len(blocks) > 8 else "")
+    first = blocks[0].split("\n")[0]
+    title = first if len(blocks) == 1 else f"{len(blocks)} new signals — {first}"
     try:
-        req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode(),
-                                     headers={"Title": f"Poly experiment: {len(lines)} new signal(s)", **UA})
+        req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body[:3900].encode(),
+                                     headers={"Title": title.encode("ascii", "ignore").decode()[:200], **UA})
         urllib.request.urlopen(req, timeout=15).read()
     except Exception as e:
         print(f"  ! notify failed: {e}")
