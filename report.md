@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 21:20
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 21:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 6 | 4 | 1-3 | 25% | 71¢ | $-252 | -63.0% |
 | money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | money_and_crowd | 2 | 0 | 0-0 | 0% | 81¢ | $+0 | +0.0% |
-| unanimous_2 | 49 | 25 | 11-14 | 44% | 57¢ | $-277 | -8.4% |
+| unanimous_2 | 49 | 27 | 13-14 | 48% | 57¢ | $+122 | +3.5% |
 | whale_100k | 6 | 4 | 3-1 | 75% | 59¢ | $+196 | +49.0% |
-| conviction | 52 | 26 | 10-16 | 38% | 59¢ | $-778 | -23.6% |
+| conviction | 53 | 26 | 10-16 | 38% | 60¢ | $-778 | -23.6% |
 | follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | fade_money | 5 | 3 | 1-2 | 33% | 33¢ | $+108 | +36.1% |
 
@@ -23,7 +23,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | — | 1-2 (-51%) | 0-1 (-100%) | — |
 | money_250k | — | — | — | — |
 | money_and_crowd | — | — | — | — |
-| unanimous_2 | 1-3 (-35%) | 9-11 (-9%) | 5-1 (+13%) | — |
+| unanimous_2 | 3-3 (+43%) | 9-11 (-9%) | 5-1 (+13%) | — |
 | whale_100k | — | 3-0 (+99%) | 0-1 (-100%) | — |
 | conviction | 1-0 (+160%) | 7-16 (-40%) | 5-1 (+11%) | 1-0 (+6%) |
 | follow:BreakTheBank | — | — | — | — |
@@ -34,7 +34,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 25 | 8 | 7-1 | $+1,226 | +102.1% |
-| keeptheblueflag | 39 | 26 | 17-9 | $+491 | +16.4% |
+| keeptheblueflag | 40 | 27 | 18-9 | $+616 | +19.9% |
 | nigiri99 | 97 | 38 | 25-13 | $+239 | +4.3% |
 | AnonymousUsername | 32 | 17 | 11-6 | $+214 | +8.2% |
 | totoro3miyazaki | 3 | 2 | 2-0 | $+141 | +70.4% |
@@ -42,12 +42,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Robloxlegend2008 | 4 | 3 | 1-2 | $+30 | +7.6% |
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
+| 0x2c33 | 42 | 25 | 12-13 | $-65 | -2.1% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 3 | 2 | 0-2 | $-200 | -100.0% |
 | CUTJALENHURTS | 10 | 4 | 1-3 | $-254 | -63.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 33 | 10 | 6-4 | $-389 | -20.5% |
-| 0x2c33 | 42 | 23 | 10-13 | $-464 | -16.0% |
-| Flaznorp | 277 | 80 | 33-47 | $-1,531 | -9.1% |
+| Flaznorp | 277 | 83 | 35-48 | $-1,230 | -7.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -62,6 +62,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Jazz vs. Celtics → Celtics @ 82¢ [nigiri99] — open
 - conviction: Islanders vs. Golden Knights → Islanders @ 38¢ [nigiri99] — open
 - unanimous_2: Lakers vs. Timberwolves → Lakers @ 48¢ — open
 - unanimous_2: Lakers vs. Timberwolves: O/U 225.5 → Over @ 48¢ — open
@@ -86,6 +87,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Knicks vs. Wizards: O/U 219.5 → Over @ 50¢ [keeptheblueflag] — open
 - unanimous_2: Will FC Bayern München vs. SV Werder Bremen end in a draw? → No @ 86¢ — open
 - unanimous_2: Will SV Werder Bremen win on 2026-12-18? → No @ 90¢ — open
-- conviction: Spread: Alabama (-14.5) → Alabama @ 46¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
