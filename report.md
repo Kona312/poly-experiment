@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 20:33
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 18 20:48
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 6 | 4 | 1-3 | 25% | 71¢ | $-252 | -63.0% |
 | money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | money_and_crowd | 2 | 0 | 0-0 | 0% | 81¢ | $+0 | +0.0% |
-| unanimous_2 | 47 | 24 | 11-13 | 46% | 57¢ | $-216 | -7.0% |
+| unanimous_2 | 49 | 25 | 11-14 | 44% | 57¢ | $-277 | -8.4% |
 | whale_100k | 6 | 3 | 3-0 | 100% | 59¢ | $+296 | +98.7% |
 | conviction | 51 | 26 | 10-16 | 38% | 60¢ | $-778 | -23.6% |
 | follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
@@ -23,7 +23,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | — | 1-2 (-51%) | 0-1 (-100%) | — |
 | money_250k | — | — | — | — |
 | money_and_crowd | — | — | — | — |
-| unanimous_2 | 1-3 (-35%) | 9-10 (-5%) | 4-1 (+7%) | — |
+| unanimous_2 | 1-3 (-35%) | 9-11 (-9%) | 5-1 (+13%) | — |
 | whale_100k | — | 3-0 (+99%) | — | — |
 | conviction | 1-0 (+160%) | 7-16 (-40%) | 5-1 (+11%) | 1-0 (+6%) |
 | follow:BreakTheBank | — | — | — | — |
@@ -33,20 +33,21 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| cigarettes | 23 | 7 | 7-0 | $+1,286 | +128.6% |
-| keeptheblueflag | 38 | 25 | 16-9 | $+367 | +12.6% |
-| nigiri99 | 90 | 37 | 24-13 | $+222 | +4.0% |
+| cigarettes | 23 | 8 | 7-1 | $+1,226 | +102.1% |
+| keeptheblueflag | 39 | 25 | 16-9 | $+367 | +12.6% |
+| nigiri99 | 92 | 37 | 24-13 | $+222 | +4.0% |
 | AnonymousUsername | 32 | 17 | 11-6 | $+214 | +8.2% |
 | totoro3miyazaki | 3 | 2 | 2-0 | $+141 | +70.4% |
 | Robloxlegend2008 | 4 | 2 | 1-1 | $+130 | +43.4% |
 | sinasinner | 2 | 1 | 1-0 | $+90 | +90.5% |
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
+| xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 3 | 2 | 0-2 | $-200 | -100.0% |
 | CUTJALENHURTS | 10 | 4 | 1-3 | $-254 | -63.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 33 | 9 | 6-3 | $-289 | -16.0% |
 | 0x2c33 | 42 | 23 | 10-13 | $-464 | -16.0% |
-| Flaznorp | 273 | 80 | 33-47 | $-1,531 | -9.1% |
+| Flaznorp | 275 | 80 | 33-47 | $-1,531 | -9.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -61,6 +62,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Lakers vs. Timberwolves → Lakers @ 48¢ — open
+- unanimous_2: Lakers vs. Timberwolves: O/U 225.5 → Over @ 48¢ — open
 - conviction: Will US Lecce win on 2026-12-18? → No @ 92¢ [Flaznorp] — open
 - fade_money: Will FC Bayern München win on 2026-12-18? → No @ 22¢ — open
 - money_and_crowd: Will FC Bayern München win on 2026-12-18? → Yes @ 78¢ — open
@@ -84,7 +87,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Will SV Werder Bremen win on 2026-12-18? → No @ 90¢ — open
 - conviction: Spread: Alabama (-14.5) → Alabama @ 46¢ [nigiri99] — open
 - conviction: Will FC Bayern München win on 2026-12-18? → Yes @ 74¢ [nigiri99] — open
-- unanimous_2: Clippers vs. Heat → Heat @ 80¢ — open
-- unanimous_2: Will FC CFR 1907 Cluj vs. FC Corvinul 1921 Hunedoara end in a draw? → No @ 66¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
