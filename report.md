@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 96 traders watched · updated Dec 19 07:28
+Started Dec 14, 2026 · day 6 of 30 · 96 traders watched · updated Dec 19 07:43
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 13 | 11 | 7-4 | 64% | 64¢ | $+113 | +9.4% |
 | money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
-| unanimous_2 | 72 | 44 | 20-24 | 45% | 54¢ | $-244 | -3.8% |
+| unanimous_2 | 73 | 44 | 20-24 | 45% | 55¢ | $-244 | -3.8% |
 | whale_100k | 14 | 13 | 10-3 | 77% | 57¢ | $+634 | +45.3% |
 | conviction | 90 | 49 | 18-31 | 37% | 57¢ | $-1,896 | -26.0% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
@@ -33,8 +33,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 141 | 67 | 46-21 | $+1,623 | +13.2% |
-| cigarettes | 34 | 12 | 9-3 | $+1,098 | +57.8% |
+| nigiri99 | 143 | 67 | 46-21 | $+1,623 | +13.2% |
+| cigarettes | 35 | 12 | 9-3 | $+1,098 | +57.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | keeptheblueflag | 63 | 43 | 25-18 | $+437 | +7.4% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
@@ -50,8 +50,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0xBc43c8bfBC4d77c2FC9011 | 35 | 19 | 10-9 | $-310 | -10.0% |
 | Robloxlegend2008 | 34 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
-| Flaznorp | 330 | 104 | 48-56 | $-680 | -2.9% |
-| 0x2c33 | 61 | 36 | 14-22 | $-953 | -18.3% |
+| Flaznorp | 335 | 104 | 48-56 | $-680 | -2.9% |
+| 0x2c33 | 63 | 36 | 14-22 | $-953 | -18.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -66,6 +66,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Boise State vs. Texas → Texas @ 88¢ — open
 - conviction: Will AC Milan win on 2026-12-19? → No @ 64¢ [Flaznorp] — open
 - conviction: Will FC Augsburg win on 2026-12-19? → No @ 36¢ [Flaznorp] — open
 - conviction: RB Leipzig vs. BV Borussia 09 Dortmund: O/U 3.5 → Under @ 42¢ [Flaznorp] — open
@@ -90,6 +91,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Bears (-3.5) → Bills @ 73¢ [CUTJALENHURTS] — open
 - unanimous_2: Kings vs. Pelicans: O/U 228.5 → Over @ 56¢ — won (+77)
 - unanimous_2: Lakers vs. Timberwolves: O/U 226.5 → Under @ 54¢ — lost (-100)
-- conviction: Spread: Indiana (-3.5) → BYU @ 64¢ [nigiri99] — won (+55)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
