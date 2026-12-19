@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 05:38
+Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 05:53
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|
 | cigarettes | 31 | 12 | 9-3 | $+1,098 | +57.8% |
 | nigiri99 | 139 | 63 | 42-21 | $+1,035 | +9.2% |
-| keeptheblueflag | 62 | 42 | 25-17 | $+639 | +11.6% |
+| keeptheblueflag | 63 | 42 | 25-17 | $+639 | +11.6% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 9 | 4 | 2-2 | $+255 | +28.3% |
@@ -47,7 +47,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | sinasinner | 2 | 2 | 1-1 | $-10 | -4.8% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 4 | 3 | 1-2 | $-120 | -39.9% |
-| 0xBc43c8bfBC4d77c2FC9011 | 34 | 19 | 10-9 | $-310 | -10.0% |
+| 0xBc43c8bfBC4d77c2FC9011 | 35 | 19 | 10-9 | $-310 | -10.0% |
 | Robloxlegend2008 | 34 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
 | 0x2c33 | 56 | 35 | 14-21 | $-753 | -15.1% |
