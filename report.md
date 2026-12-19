@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 18:43
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 18:59
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 17 | 12 | 8-4 | 67% | 65¢ | $+136 | +10.4% |
 | money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
 | money_and_crowd | 5 | 4 | 4-0 | 100% | 77¢ | $+99 | +24.7% |
-| unanimous_2 | 96 | 56 | 27-29 | 48% | 55¢ | $-97 | -1.2% |
-| whale_100k | 18 | 14 | 11-3 | 79% | 58¢ | $+657 | +43.8% |
-| conviction | 126 | 62 | 22-40 | 35% | 59¢ | $-2,323 | -24.5% |
+| unanimous_2 | 97 | 56 | 27-29 | 48% | 56¢ | $-97 | -1.2% |
+| whale_100k | 19 | 14 | 11-3 | 79% | 59¢ | $+657 | +43.8% |
+| conviction | 128 | 62 | 22-40 | 35% | 59¢ | $-2,323 | -24.5% |
 | follow:BreakTheBank | 10 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 16 | 13 | 4-9 | 31% | 41¢ | $-262 | -18.7% |
 
@@ -33,9 +33,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 178 | 73 | 49-24 | $+1,675 | +12.9% |
+| nigiri99 | 179 | 73 | 49-24 | $+1,675 | +12.9% |
 | cigarettes | 39 | 19 | 12-7 | $+944 | +27.8% |
-| keeptheblueflag | 86 | 54 | 32-22 | $+730 | +10.4% |
+| keeptheblueflag | 87 | 54 | 32-22 | $+730 | +10.4% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 6 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 10 | 4 | 2-2 | $+255 | +28.3% |
@@ -47,12 +47,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | surfandturf | 6 | 5 | 3-2 | $-7 | -1.3% |
 | sinasinner | 3 | 2 | 1-1 | $-10 | -4.8% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
-| fantasy7788 | 1 | 1 | 0-1 | $-100 | -100.0% |
-| 0xBc43c8bfBC4d77c2FC9011 | 41 | 20 | 11-9 | $-150 | -4.7% |
+| fantasy7788 | 2 | 1 | 0-1 | $-100 | -100.0% |
+| 0xBc43c8bfBC4d77c2FC9011 | 43 | 20 | 11-9 | $-150 | -4.7% |
 | Robloxlegend2008 | 35 | 16 | 5-11 | $-384 | -11.3% |
-| CUTJALENHURTS | 17 | 8 | 2-6 | $-548 | -60.9% |
-| 0x2c33 | 86 | 53 | 24-29 | $-815 | -11.5% |
-| Flaznorp | 464 | 177 | 78-99 | $-1,688 | -4.7% |
+| CUTJALENHURTS | 19 | 8 | 2-6 | $-548 | -60.9% |
+| 0x2c33 | 87 | 53 | 24-29 | $-815 | -11.5% |
+| Flaznorp | 467 | 177 | 78-99 | $-1,688 | -4.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -67,6 +67,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Crystal Palace FC win on 2026-12-20? → No @ 68¢ [CUTJALENHURTS] — open
+- unanimous_2: Will Crystal Palace FC win on 2026-12-20? → No @ 68¢ — open
+- conviction: Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs → B8 @ 68¢ [0x2c33] — open
+- whale_100k: Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs → B8 @ 68¢ [0x2c33] — open
 - conviction: Spread: Seahawks (-10.5) → Eagles @ 46¢ [VirIntrepidus] — open
 - whale_100k: Spread: Seahawks (-10.5) → Seahawks @ 54¢ [sinasinner] — open
 - unanimous_2: Spread: FC Barcelona (-4.5) → Real Sociedad de Fútbol @ 80¢ — open
@@ -88,9 +92,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - money_100k: Iowa vs. Tennessee → Iowa @ 36¢ — open
 - unanimous_2: Spread: Tennessee (-5.5) → Tennessee @ 46¢ — open
 - conviction: FC Alverca vs. Gil Vicente FC: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — open
-- crowd_3: Iowa vs. Tennessee: O/U 38.5 → Under @ 56¢ — open
-- whale_100k: Iowa vs. Tennessee: O/U 38.5 → Over @ 44¢ [Sassy-Bucket] — open
-- conviction: Spread: Tottenham Hotspur FC (-3.5) → Liverpool FC @ 99¢ [Flaznorp] — open
-- unanimous_2: Liverpool FC vs. Tottenham Hotspur FC: O/U 3.5 → Over @ 46¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
