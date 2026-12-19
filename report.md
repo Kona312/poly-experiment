@@ -1,42 +1,42 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 06:25
+Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 06:40
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 13 | 11 | 6-5 | 55% | 59¢ | $-52 | -4.3% |
+| money_100k | 13 | 12 | 7-5 | 58% | 59¢ | $+39 | +3.0% |
 | crowd_3 | 13 | 11 | 7-4 | 64% | 64¢ | $+113 | +9.4% |
 | money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
-| unanimous_2 | 71 | 43 | 20-23 | 47% | 54¢ | $-144 | -2.3% |
-| whale_100k | 14 | 12 | 9-3 | 75% | 57¢ | $+544 | +41.8% |
-| conviction | 86 | 49 | 18-31 | 37% | 57¢ | $-1,751 | -25.0% |
+| unanimous_2 | 72 | 44 | 20-24 | 45% | 54¢ | $-244 | -3.8% |
+| whale_100k | 14 | 13 | 10-3 | 77% | 57¢ | $+634 | +45.3% |
+| conviction | 86 | 49 | 18-31 | 37% | 57¢ | $-1,896 | -26.0% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
-| fade_money | 13 | 11 | 4-7 | 36% | 41¢ | $-62 | -5.2% |
+| fade_money | 13 | 12 | 4-8 | 33% | 41¢ | $-162 | -12.5% |
 
 **By price paid** (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
-| money_100k | 0-1 (-100%) | 3-3 (+9%) | 4-1 (-1%) | — |
+| money_100k | 0-1 (-100%) | 4-3 (+20%) | 4-1 (-1%) | — |
 | crowd_3 | — | 4-2 (+33%) | 3-2 (-24%) | — |
 | money_250k | — | 1-0 (+130%) | 1-0 (+29%) | — |
 | money_and_crowd | — | — | 3-0 (+25%) | — |
-| unanimous_2 | 3-5 (+7%) | 15-18 (-8%) | 9-1 (+15%) | — |
-| whale_100k | — | 7-2 (+64%) | 3-1 (-8%) | — |
-| conviction | 2-2 (+30%) | 10-28 (-39%) | 11-3 (+3%) | 3-0 (+5%) |
+| unanimous_2 | 3-5 (+7%) | 15-19 (-10%) | 9-1 (+15%) | — |
+| whale_100k | — | 8-2 (+67%) | 3-1 (-8%) | — |
+| conviction | 2-2 (+30%) | 10-28 (-40%) | 11-3 (+3%) | 3-0 (+5%) |
 | follow:BreakTheBank | 0-1 (-100%) | 2-2 (+48%) | 1-0 (+20%) | — |
-| fade_money | 1-4 (-18%) | 3-3 (-1%) | 1-0 (+32%) | — |
+| fade_money | 1-4 (-18%) | 3-4 (-15%) | 1-0 (+32%) | — |
 
 **Per trader** (copying each watched trader's pre-game bets; traders with settled games)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 139 | 66 | 45-21 | $+1,297 | +11.2% |
+| nigiri99 | 140 | 66 | 45-21 | $+1,620 | +13.3% |
 | cigarettes | 34 | 12 | 9-3 | $+1,098 | +57.8% |
-| keeptheblueflag | 63 | 43 | 25-18 | $+637 | +11.2% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
+| keeptheblueflag | 63 | 43 | 25-18 | $+437 | +7.4% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 9 | 4 | 2-2 | $+255 | +28.3% |
 | Sassy-Bucket | 1 | 1 | 1-0 | $+120 | +119.8% |
@@ -45,13 +45,13 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 2 | 2 | 1-1 | $-10 | -4.8% |
+| surfandturf | 4 | 4 | 2-2 | $-29 | -7.3% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
-| surfandturf | 4 | 3 | 1-2 | $-120 | -39.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 35 | 19 | 10-9 | $-310 | -10.0% |
 | Robloxlegend2008 | 34 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
-| 0x2c33 | 56 | 35 | 14-21 | $-753 | -15.1% |
-| Flaznorp | 323 | 102 | 47-55 | $-872 | -3.8% |
+| Flaznorp | 325 | 104 | 48-56 | $-680 | -2.9% |
+| 0x2c33 | 57 | 36 | 14-22 | $-953 | -18.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -66,6 +66,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Sevilla FC win on 2026-12-19? → Yes @ 68¢ — open
 - conviction: Brentford FC vs. Newcastle United FC: O/U 2.5 → Under @ 40¢ [keeptheblueflag] — open
 - conviction: Will Leeds United FC win on 2026-12-19? → No @ 48¢ [Flaznorp] — open
 - conviction: Leeds United FC vs. Fulham FC: O/U 2.5 → Under @ 52¢ [Flaznorp] — open
@@ -85,11 +86,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Bears (-3.5) → Bills @ 73¢ [CUTJALENHURTS] — open
 - unanimous_2: Kings vs. Pelicans: O/U 228.5 → Over @ 56¢ — won (+77)
 - unanimous_2: Lakers vs. Timberwolves: O/U 226.5 → Under @ 54¢ — lost (-100)
-- conviction: Spread: Indiana (-3.5) → BYU @ 64¢ [nigiri99] — open
+- conviction: Spread: Indiana (-3.5) → BYU @ 64¢ [nigiri99] — won (+55)
 - conviction: Spread: Timberwolves (-1.5) → Lakers @ 50¢ [keeptheblueflag] — won (+98)
 - conviction: Rockets vs. Grizzlies → Rockets @ 66¢ [keeptheblueflag] — won (+53)
 - conviction: Spread: Heat (-9.5) → Clippers @ 50¢ [CUTJALENHURTS] — lost (-100)
 - unanimous_2: Lakers vs. Timberwolves: O/U 224.5 → Under @ 46¢ — lost (-100)
-- conviction: Ducks vs. Wild → Ducks @ 38¢ [nigiri99] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
