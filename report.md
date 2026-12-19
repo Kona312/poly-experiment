@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 17:56
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 18:12
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 17 | 12 | 8-4 | 67% | 65¢ | $+136 | +10.4% |
 | money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
 | money_and_crowd | 5 | 4 | 4-0 | 100% | 77¢ | $+99 | +24.7% |
-| unanimous_2 | 94 | 56 | 27-29 | 48% | 55¢ | $-97 | -1.2% |
+| unanimous_2 | 95 | 56 | 27-29 | 48% | 55¢ | $-97 | -1.2% |
 | whale_100k | 17 | 14 | 11-3 | 79% | 58¢ | $+657 | +43.8% |
-| conviction | 123 | 62 | 22-40 | 35% | 60¢ | $-2,323 | -24.5% |
+| conviction | 125 | 62 | 22-40 | 35% | 59¢ | $-2,323 | -24.5% |
 | follow:BreakTheBank | 10 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 16 | 13 | 4-9 | 31% | 41¢ | $-262 | -18.7% |
 
@@ -34,14 +34,14 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | nigiri99 | 173 | 73 | 49-24 | $+1,675 | +12.9% |
-| cigarettes | 39 | 18 | 12-6 | $+1,044 | +31.6% |
+| cigarettes | 39 | 19 | 12-7 | $+944 | +27.8% |
 | keeptheblueflag | 85 | 54 | 32-22 | $+730 | +10.4% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 10 | 4 | 2-2 | $+255 | +28.3% |
 | Sassy-Bucket | 2 | 1 | 1-0 | $+120 | +119.8% |
 | 0x492442EaB586F242B53bDa | 1 | 1 | 1-0 | $+102 | +102.0% |
-| AnonymousUsername | 34 | 22 | 13-9 | $+79 | +2.6% |
+| AnonymousUsername | 35 | 22 | 13-9 | $+79 | +2.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | surfandturf | 6 | 5 | 3-2 | $-7 | -1.3% |
@@ -51,8 +51,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0xBc43c8bfBC4d77c2FC9011 | 41 | 20 | 11-9 | $-150 | -4.7% |
 | Robloxlegend2008 | 35 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 17 | 8 | 2-6 | $-548 | -60.9% |
-| 0x2c33 | 86 | 52 | 24-28 | $-715 | -10.2% |
-| Flaznorp | 461 | 176 | 78-98 | $-1,588 | -4.4% |
+| 0x2c33 | 86 | 53 | 24-29 | $-815 | -11.5% |
+| Flaznorp | 462 | 177 | 78-99 | $-1,688 | -4.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -67,6 +67,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Packers (-13.5) → Packers @ 53¢ [0xBc43c8bfBC4d77c2FC9011] — open
+- conviction: Spread: Packers (-14.5) → Packers @ 46¢ [0xBc43c8bfBC4d77c2FC9011] — open
+- unanimous_2: Spread: Packers (-14.5) → Packers @ 46¢ — open
 - conviction: Calgary Flames vs. Florida Panthers → Florida Panthers @ 72¢ [nigiri99] — open
 - unanimous_2: Calgary Flames vs. Florida Panthers → Florida Panthers @ 72¢ — open
 - conviction: Spread: FC Barcelona (-4.5) → Real Sociedad de Fútbol @ 80¢ [Flaznorp] — open
@@ -89,8 +92,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Cercle Brugge vs. SV Zulte Waregem: O/U 2.5 → Under @ 44¢ — open
 - conviction: Iowa vs. Tennessee: O/U 38.5 → Over @ 44¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Tennessee (-3.5) → Iowa @ 50¢ — open
-- conviction: Liverpool FC vs. Tottenham Hotspur FC: O/U 3.5 → Over @ 44¢ [Flaznorp] — open
-- unanimous_2: Spread: Bears (-3.5) → Bills @ 72¢ — open
-- fade_money: Bears vs. Bills → Bears @ 38¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
