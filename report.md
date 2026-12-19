@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 16:21
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 16:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 15 | 11 | 7-4 | 64% | 65¢ | $+113 | +9.4% |
 | money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
 | money_and_crowd | 5 | 3 | 3-0 | 100% | 77¢ | $+76 | +25.4% |
-| unanimous_2 | 88 | 48 | 23-25 | 48% | 56¢ | $-46 | -0.7% |
+| unanimous_2 | 90 | 48 | 23-25 | 48% | 55¢ | $-46 | -0.7% |
 | whale_100k | 16 | 13 | 10-3 | 77% | 59¢ | $+634 | +45.3% |
-| conviction | 114 | 56 | 21-35 | 38% | 58¢ | $-1,944 | -23.4% |
+| conviction | 116 | 56 | 21-35 | 38% | 58¢ | $-1,944 | -23.4% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 15 | 12 | 4-8 | 33% | 39¢ | $-162 | -12.5% |
 
@@ -33,13 +33,13 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 163 | 70 | 48-22 | $+1,815 | +14.4% |
+| nigiri99 | 165 | 70 | 48-22 | $+1,815 | +14.4% |
 | cigarettes | 39 | 16 | 11-5 | $+1,098 | +37.8% |
-| keeptheblueflag | 79 | 49 | 29-20 | $+671 | +10.3% |
+| keeptheblueflag | 82 | 49 | 29-20 | $+671 | +10.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 9 | 4 | 2-2 | $+255 | +28.3% |
-| Sassy-Bucket | 1 | 1 | 1-0 | $+120 | +119.8% |
+| Sassy-Bucket | 2 | 1 | 1-0 | $+120 | +119.8% |
 | 0x492442EaB586F242B53bDa | 1 | 1 | 1-0 | $+102 | +102.0% |
 | AnonymousUsername | 34 | 20 | 12-8 | $+32 | +1.1% |
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
@@ -47,11 +47,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | sinasinner | 2 | 2 | 1-1 | $-10 | -4.8% |
 | surfandturf | 6 | 4 | 2-2 | $-29 | -7.3% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
-| 0xBc43c8bfBC4d77c2FC9011 | 40 | 20 | 11-9 | $-150 | -4.7% |
+| fantasy7788 | 1 | 1 | 0-1 | $-100 | -100.0% |
+| 0xBc43c8bfBC4d77c2FC9011 | 41 | 20 | 11-9 | $-150 | -4.7% |
 | Robloxlegend2008 | 35 | 16 | 5-11 | $-384 | -11.3% |
-| Flaznorp | 429 | 134 | 63-71 | $-442 | -1.6% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
-| 0x2c33 | 84 | 39 | 15-24 | $-1,076 | -19.6% |
+| Flaznorp | 434 | 138 | 63-75 | $-689 | -2.5% |
+| 0x2c33 | 84 | 40 | 16-24 | $-993 | -17.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -66,6 +67,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Tottenham Hotspur FC (-3.5) → Liverpool FC @ 99¢ [Flaznorp] — open
+- unanimous_2: Liverpool FC vs. Tottenham Hotspur FC: O/U 3.5 → Over @ 46¢ — open
+- unanimous_2: Cercle Brugge vs. SV Zulte Waregem: O/U 2.5 → Under @ 44¢ — open
+- conviction: Iowa vs. Tennessee: O/U 38.5 → Over @ 44¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Tennessee (-3.5) → Iowa @ 50¢ — open
 - conviction: Liverpool FC vs. Tottenham Hotspur FC: O/U 3.5 → Over @ 44¢ [Flaznorp] — open
 - unanimous_2: Spread: Bears (-3.5) → Bills @ 72¢ — open
@@ -87,9 +92,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - fade_money: Will Manchester City FC win on 2026-12-19? → No @ 18¢ — open
 - whale_100k: Will Manchester City FC win on 2026-12-19? → Yes @ 82¢ [surfandturf] — open
 - money_and_crowd: Will Manchester City FC win on 2026-12-19? → Yes @ 82¢ — open
-- crowd_3: Will Manchester City FC win on 2026-12-19? → Yes @ 82¢ — open
-- money_100k: Will Manchester City FC win on 2026-12-19? → Yes @ 82¢ — open
-- unanimous_2: AFC Wimbledon vs. Oxford United FC: O/U 2.5 → Under @ 42¢ — open
-- conviction: Leeds United FC vs. Fulham FC: O/U 3.5 → Under @ 80¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
