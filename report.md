@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 10:36
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 10:52
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
 | unanimous_2 | 74 | 44 | 20-24 | 45% | 55¢ | $-244 | -3.8% |
 | whale_100k | 14 | 13 | 10-3 | 77% | 57¢ | $+634 | +45.3% |
-| conviction | 91 | 49 | 18-31 | 37% | 57¢ | $-1,896 | -26.0% |
+| conviction | 92 | 49 | 18-31 | 37% | 57¢ | $-1,896 | -26.0% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 13 | 12 | 4-8 | 33% | 41¢ | $-162 | -12.5% |
 
@@ -50,8 +50,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0xBc43c8bfBC4d77c2FC9011 | 36 | 19 | 10-9 | $-310 | -10.0% |
 | Robloxlegend2008 | 34 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
-| Flaznorp | 349 | 109 | 49-60 | $-933 | -3.9% |
-| 0x2c33 | 77 | 36 | 14-22 | $-953 | -18.3% |
+| Flaznorp | 353 | 109 | 49-60 | $-933 | -3.9% |
+| 0x2c33 | 78 | 36 | 14-22 | $-953 | -18.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -66,6 +66,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Manchester City FC win on 2026-12-19? → Yes @ 80¢ [Flaznorp] — open
 - conviction: Alcione Milano vs. Juventus Next Gen: O/U 2.5 → Over @ 52¢ [0x2c33] — open
 - unanimous_2: Guanzate: Giorgio Tabacco vs Gabriel Debru → Giorgio Tabacco @ 38¢ — open
 - unanimous_2: Boise State vs. Texas → Texas @ 88¢ — open
@@ -90,6 +91,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Clippers vs. Heat: O/U 234.5 → Over @ 44¢ [Robloxlegend2008] — lost (-100)
 - whale_100k: Clippers vs. Heat: O/U 234.5 → Over @ 44¢ [Robloxlegend2008] — lost (-100)
 - money_100k: Clippers vs. Heat: O/U 234.5 → Over @ 44¢ — lost (-100)
-- conviction: Spread: Bears (-3.5) → Bills @ 73¢ [CUTJALENHURTS] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
