@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 21:20
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 21:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -7,7 +7,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 16 | 13 | 8-5 | 62% | 59¢ | $+62 | +4.4% |
 | crowd_3 | 19 | 14 | 10-4 | 71% | 64¢ | $+304 | +20.2% |
-| money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
+| money_250k | 3 | 2 | 2-0 | 100% | 61¢ | $+159 | +79.5% |
 | money_and_crowd | 5 | 4 | 4-0 | 100% | 77¢ | $+99 | +24.7% |
 | unanimous_2 | 99 | 62 | 30-32 | 48% | 55¢ | $-108 | -1.3% |
 | whale_100k | 21 | 14 | 11-3 | 79% | 56¢ | $+657 | +43.8% |
@@ -33,7 +33,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 192 | 81 | 53-28 | $+1,608 | +11.3% |
+| nigiri99 | 193 | 84 | 53-31 | $+1,308 | +9.0% |
 | keeptheblueflag | 91 | 61 | 38-23 | $+1,172 | +15.2% |
 | cigarettes | 39 | 19 | 12-7 | $+944 | +27.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
@@ -44,16 +44,16 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | AnonymousUsername | 35 | 22 | 13-9 | $+79 | +2.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | chubbytoro | 4 | 1 | 1-0 | $+42 | +41.8% |
+| 0xBc43c8bfBC4d77c2FC9011 | 43 | 22 | 13-9 | $+36 | +1.1% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | surfandturf | 6 | 5 | 3-2 | $-7 | -1.3% |
 | sinasinner | 4 | 2 | 1-1 | $-10 | -4.8% |
 | fantasy7788 | 2 | 1 | 0-1 | $-100 | -100.0% |
-| 0xBc43c8bfBC4d77c2FC9011 | 43 | 20 | 11-9 | $-150 | -4.7% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | Robloxlegend2008 | 38 | 17 | 5-12 | $-484 | -13.8% |
-| CUTJALENHURTS | 19 | 8 | 2-6 | $-548 | -60.9% |
+| CUTJALENHURTS | 20 | 8 | 2-6 | $-548 | -60.9% |
 | 0x2c33 | 89 | 62 | 28-34 | $-1,002 | -12.5% |
-| Flaznorp | 489 | 197 | 87-110 | $-1,478 | -3.6% |
+| Flaznorp | 489 | 200 | 88-112 | $-1,660 | -4.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -68,6 +68,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- money_250k: Bears vs. Bills → Bills @ 62¢ — open
 - conviction: Spread: Seahawks (-13.5) → Eagles @ 56¢ [0x2c33] — open
 - conviction: Seahawks vs. Eagles: O/U 38.5 → Under @ 44¢ [keeptheblueflag] — open
 - unanimous_2: Seahawks vs. Eagles: O/U 38.5 → Over @ 56¢ — open
@@ -92,6 +93,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs → B8 @ 68¢ [0x2c33] — open
 - whale_100k: Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs → B8 @ 68¢ [0x2c33] — open
 - conviction: Spread: Seahawks (-10.5) → Eagles @ 46¢ [VirIntrepidus] — open
-- whale_100k: Spread: Seahawks (-10.5) → Seahawks @ 54¢ [sinasinner] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
