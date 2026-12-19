@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 18:59
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 19:15
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 5 | 4 | 4-0 | 100% | 77¢ | $+99 | +24.7% |
 | unanimous_2 | 97 | 56 | 27-29 | 48% | 56¢ | $-97 | -1.2% |
 | whale_100k | 19 | 14 | 11-3 | 79% | 59¢ | $+657 | +43.8% |
-| conviction | 128 | 62 | 22-40 | 35% | 59¢ | $-2,323 | -24.5% |
+| conviction | 129 | 62 | 22-40 | 35% | 60¢ | $-2,323 | -24.5% |
 | follow:BreakTheBank | 10 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 16 | 13 | 4-9 | 31% | 41¢ | $-262 | -18.7% |
 
@@ -37,7 +37,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | cigarettes | 39 | 19 | 12-7 | $+944 | +27.8% |
 | keeptheblueflag | 87 | 54 | 32-22 | $+730 | +10.4% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| VirIntrepidus | 6 | 3 | 2-1 | $+384 | +76.8% |
+| VirIntrepidus | 7 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 10 | 4 | 2-2 | $+255 | +28.3% |
 | Sassy-Bucket | 2 | 1 | 1-0 | $+120 | +119.8% |
 | 0x492442EaB586F242B53bDa | 1 | 1 | 1-0 | $+102 | +102.0% |
@@ -52,7 +52,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Robloxlegend2008 | 35 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 19 | 8 | 2-6 | $-548 | -60.9% |
 | 0x2c33 | 87 | 53 | 24-29 | $-815 | -11.5% |
-| Flaznorp | 467 | 177 | 78-99 | $-1,688 | -4.7% |
+| Flaznorp | 471 | 177 | 78-99 | $-1,688 | -4.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -67,6 +67,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Juventus FC (-2.5) → AS Roma @ 97¢ [Flaznorp] — open
 - conviction: Will Crystal Palace FC win on 2026-12-20? → No @ 68¢ [CUTJALENHURTS] — open
 - unanimous_2: Will Crystal Palace FC win on 2026-12-20? → No @ 68¢ — open
 - conviction: Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs → B8 @ 68¢ [0x2c33] — open
@@ -91,6 +92,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Iowa vs. Tennessee → Iowa @ 36¢ — open
 - money_100k: Iowa vs. Tennessee → Iowa @ 36¢ — open
 - unanimous_2: Spread: Tennessee (-5.5) → Tennessee @ 46¢ — open
-- conviction: FC Alverca vs. Gil Vicente FC: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
