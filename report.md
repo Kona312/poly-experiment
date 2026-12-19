@@ -1,17 +1,17 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 19 04:19
+Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 04:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 13 | 10 | 6-4 | 60% | 59¢ | $+48 | +4.4% |
-| crowd_3 | 12 | 11 | 7-4 | 64% | 66¢ | $+113 | +9.4% |
+| crowd_3 | 13 | 11 | 7-4 | 64% | 64¢ | $+113 | +9.4% |
 | money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
 | unanimous_2 | 71 | 41 | 19-22 | 46% | 54¢ | $-131 | -2.2% |
 | whale_100k | 14 | 12 | 9-3 | 75% | 57¢ | $+544 | +41.8% |
-| conviction | 82 | 45 | 16-29 | 36% | 58¢ | $-1,745 | -26.4% |
+| conviction | 83 | 45 | 16-29 | 36% | 57¢ | $-1,745 | -26.4% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 13 | 10 | 3-7 | 30% | 41¢ | $-95 | -8.6% |
 
@@ -51,7 +51,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | CUTJALENHURTS | 16 | 7 | 2-5 | $-448 | -56.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 34 | 17 | 8-9 | $-500 | -17.2% |
 | 0x2c33 | 55 | 34 | 14-20 | $-653 | -13.3% |
-| Flaznorp | 310 | 100 | 46-54 | $-913 | -4.0% |
+| Flaznorp | 313 | 100 | 46-54 | $-913 | -4.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -66,6 +66,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: FC Barcelona (-2.5) → FC Barcelona @ 46¢ [Flaznorp] — open
+- crowd_3: RB Leipzig vs. BV Borussia 09 Dortmund: O/U 3.5 → Under @ 46¢ — open
 - conviction: Will RB Leipzig win on 2026-12-19? → Yes @ 55¢ [Flaznorp] — open
 - unanimous_2: Will RB Leipzig win on 2026-12-19? → Yes @ 55¢ — open
 - conviction: Lakers vs. Nuggets → Lakers @ 40¢ [CUTJALENHURTS] — open
@@ -89,7 +91,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Hurricanes vs. Avalanche → Hurricanes @ 54¢ — open
 - unanimous_2: Suns vs. Bucks → Bucks @ 28¢ — lost (-100)
 - conviction: Bulls vs. Spurs → Spurs @ 82¢ [keeptheblueflag] — lost (-100)
-- crowd_3: Bulls vs. Spurs → Spurs @ 82¢ — lost (-100)
-- fade_money: Clippers vs. Heat → Clippers @ 22¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
