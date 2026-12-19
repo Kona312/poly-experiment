@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 20:33
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 20:49
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 5 | 4 | 4-0 | 100% | 77¢ | $+99 | +24.7% |
 | unanimous_2 | 98 | 61 | 29-32 | 48% | 55¢ | $-148 | -1.8% |
 | whale_100k | 21 | 14 | 11-3 | 79% | 56¢ | $+657 | +43.8% |
-| conviction | 134 | 70 | 28-42 | 40% | 60¢ | $-2,098 | -19.6% |
+| conviction | 134 | 71 | 29-42 | 41% | 60¢ | $-2,018 | -18.7% |
 | follow:BreakTheBank | 14 | 5 | 3-2 | 60% | 48¢ | $+342 | +34.2% |
 | fade_money | 16 | 13 | 4-9 | 31% | 41¢ | $-262 | -18.7% |
 
@@ -25,7 +25,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | — | 4-0 (+25%) | — |
 | unanimous_2 | 4-7 (+2%) | 21-25 (-7%) | 11-1 (+16%) | 1-0 (+8%) |
 | whale_100k | — | 8-2 (+67%) | 4-1 (-2%) | — |
-| conviction | 3-5 (-2%) | 18-35 (-30%) | 15-4 (+1%) | 8-1 (-5%) |
+| conviction | 3-5 (-2%) | 19-35 (-28%) | 15-4 (+1%) | 8-1 (-5%) |
 | follow:BreakTheBank | 0-1 (-100%) | 3-2 (+53%) | 1-0 (+20%) | — |
 | fade_money | 1-5 (-32%) | 3-4 (-15%) | 1-0 (+32%) | — |
 
@@ -33,11 +33,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 189 | 79 | 53-26 | $+1,768 | +12.7% |
-| keeptheblueflag | 89 | 60 | 37-23 | $+1,092 | +14.4% |
+| nigiri99 | 190 | 79 | 53-26 | $+1,768 | +12.7% |
+| keeptheblueflag | 89 | 61 | 38-23 | $+1,172 | +15.2% |
 | cigarettes | 39 | 19 | 12-7 | $+944 | +27.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| VirIntrepidus | 8 | 3 | 2-1 | $+384 | +76.8% |
+| VirIntrepidus | 9 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 14 | 5 | 3-2 | $+342 | +34.2% |
 | Sassy-Bucket | 2 | 1 | 1-0 | $+120 | +119.8% |
 | 0x492442EaB586F242B53bDa | 1 | 1 | 1-0 | $+102 | +102.0% |
@@ -51,8 +51,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | Robloxlegend2008 | 35 | 17 | 5-12 | $-484 | -13.8% |
 | CUTJALENHURTS | 19 | 8 | 2-6 | $-548 | -60.9% |
-| 0x2c33 | 89 | 61 | 27-34 | $-1,044 | -13.2% |
-| Flaznorp | 486 | 195 | 85-110 | $-1,746 | -4.3% |
+| 0x2c33 | 89 | 62 | 28-34 | $-1,002 | -12.5% |
+| Flaznorp | 489 | 196 | 86-110 | $-1,619 | -3.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
