@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 05:05
+Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 05:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
 | unanimous_2 | 71 | 42 | 19-23 | 45% | 54¢ | $-231 | -3.7% |
 | whale_100k | 14 | 12 | 9-3 | 75% | 57¢ | $+544 | +41.8% |
-| conviction | 85 | 46 | 16-30 | 35% | 57¢ | $-1,845 | -27.5% |
+| conviction | 85 | 47 | 17-30 | 36% | 57¢ | $-1,810 | -26.6% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 13 | 11 | 4-7 | 36% | 41¢ | $-62 | -5.2% |
 
@@ -25,7 +25,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | — | 3-0 (+25%) | — |
 | unanimous_2 | 3-5 (+7%) | 14-18 (-11%) | 9-1 (+15%) | — |
 | whale_100k | — | 7-2 (+64%) | 3-1 (-8%) | — |
-| conviction | 1-2 (-13%) | 10-27 (-38%) | 10-3 (+0%) | 3-0 (+5%) |
+| conviction | 1-2 (-13%) | 10-27 (-38%) | 11-3 (+3%) | 3-0 (+5%) |
 | follow:BreakTheBank | 0-1 (-100%) | 2-2 (+48%) | 1-0 (+20%) | — |
 | fade_money | 1-4 (-18%) | 3-3 (-1%) | 1-0 (+32%) | — |
 
@@ -34,7 +34,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 31 | 11 | 8-3 | $+1,094 | +64.4% |
-| nigiri99 | 137 | 61 | 41-20 | $+1,044 | +9.5% |
+| nigiri99 | 137 | 62 | 41-21 | $+944 | +8.5% |
 | keeptheblueflag | 61 | 41 | 24-17 | $+552 | +10.2% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
@@ -48,7 +48,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 4 | 3 | 1-2 | $-120 | -39.9% |
 | Robloxlegend2008 | 34 | 15 | 5-10 | $-284 | -8.6% |
-| 0xBc43c8bfBC4d77c2FC9011 | 34 | 18 | 9-9 | $-416 | -13.9% |
+| 0xBc43c8bfBC4d77c2FC9011 | 34 | 19 | 10-9 | $-310 | -10.0% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
 | 0x2c33 | 56 | 35 | 14-21 | $-753 | -15.1% |
 | Flaznorp | 318 | 101 | 46-55 | $-1,013 | -4.4% |
