@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 16:53
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 17:09
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 5 | 3 | 3-0 | 100% | 77¢ | $+76 | +25.4% |
 | unanimous_2 | 93 | 50 | 23-27 | 46% | 55¢ | $-246 | -3.5% |
 | whale_100k | 17 | 13 | 10-3 | 77% | 58¢ | $+634 | +45.3% |
-| conviction | 119 | 57 | 21-36 | 37% | 59¢ | $-2,044 | -24.3% |
+| conviction | 120 | 57 | 21-36 | 37% | 59¢ | $-2,044 | -24.3% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 16 | 12 | 4-8 | 33% | 41¢ | $-162 | -12.5% |
 
@@ -33,7 +33,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 168 | 71 | 48-23 | $+1,615 | +12.6% |
+| nigiri99 | 169 | 71 | 48-23 | $+1,615 | +12.6% |
 | cigarettes | 39 | 16 | 11-5 | $+1,098 | +37.8% |
 | keeptheblueflag | 85 | 51 | 30-21 | $+631 | +9.4% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
@@ -51,7 +51,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0xBc43c8bfBC4d77c2FC9011 | 41 | 20 | 11-9 | $-150 | -4.7% |
 | Robloxlegend2008 | 35 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 17 | 8 | 2-6 | $-548 | -60.9% |
-| Flaznorp | 445 | 150 | 69-81 | $-878 | -2.9% |
+| Flaznorp | 455 | 150 | 69-81 | $-878 | -2.9% |
 | 0x2c33 | 86 | 40 | 16-24 | $-993 | -17.7% |
 
 **Strategies**
@@ -67,6 +67,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Exact Score: Liverpool FC 3 - 2 Tottenham Hotspur FC? → No @ 95¢ [Flaznorp] — open
 - conviction: Exact Score: RB Leipzig 0 - 0 BV Borussia 09 Dortmund? → No @ 98¢ [Flaznorp] — open
 - conviction: Spread: Tottenham Hotspur FC (-2.5) → Liverpool FC @ 96¢ [Flaznorp] — open
 - unanimous_2: FC Barcelona vs. Real Sociedad de Fútbol: O/U 4.5 → Under @ 52¢ — open
@@ -91,6 +92,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - money_and_crowd: Bears vs. Bills → Bills @ 62¢ — open
 - crowd_3: Bears vs. Bills → Bills @ 62¢ — open
 - money_100k: Bears vs. Bills → Bills @ 62¢ — open
-- conviction: Iowa vs. Tennessee → Iowa @ 36¢ [0x2c33] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
