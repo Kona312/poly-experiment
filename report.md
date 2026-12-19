@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 15:18
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 15:34
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 4 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
 | unanimous_2 | 83 | 47 | 22-25 | 47% | 56¢ | $-136 | -2.0% |
 | whale_100k | 15 | 13 | 10-3 | 77% | 59¢ | $+634 | +45.3% |
-| conviction | 108 | 53 | 21-32 | 40% | 59¢ | $-1,735 | -22.0% |
+| conviction | 110 | 53 | 21-32 | 40% | 59¢ | $-1,735 | -22.0% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 14 | 12 | 4-8 | 33% | 40¢ | $-162 | -12.5% |
 
@@ -33,9 +33,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 152 | 69 | 47-22 | $+1,576 | +12.6% |
+| nigiri99 | 153 | 69 | 47-22 | $+1,576 | +12.6% |
 | cigarettes | 39 | 15 | 11-4 | $+1,105 | +39.4% |
-| keeptheblueflag | 75 | 47 | 28-19 | $+681 | +10.8% |
+| keeptheblueflag | 76 | 47 | 28-19 | $+681 | +10.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 9 | 4 | 2-2 | $+255 | +28.3% |
@@ -47,10 +47,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | sinasinner | 2 | 2 | 1-1 | $-10 | -4.8% |
 | surfandturf | 6 | 4 | 2-2 | $-29 | -7.3% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
-| 0xBc43c8bfBC4d77c2FC9011 | 36 | 20 | 11-9 | $-150 | -4.7% |
+| 0xBc43c8bfBC4d77c2FC9011 | 37 | 20 | 11-9 | $-150 | -4.7% |
 | Robloxlegend2008 | 34 | 16 | 5-11 | $-384 | -11.3% |
+| Flaznorp | 425 | 129 | 61-68 | $-394 | -1.5% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
-| Flaznorp | 424 | 127 | 59-68 | $-714 | -2.7% |
 | 0x2c33 | 82 | 38 | 15-23 | $-976 | -18.1% |
 
 **Strategies**
@@ -66,6 +66,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5 → Over @ 64¢ [Flaznorp] — open
+- conviction: Iowa vs. Tennessee: O/U 36.5 → Under @ 46¢ [keeptheblueflag] — open
 - unanimous_2: Will Manchester City FC vs. Hull City AFC end in a draw? → No @ 88¢ — open
 - unanimous_2: Will Hull City AFC win on 2026-12-19? → No @ 92¢ — open
 - fade_money: Will Manchester City FC win on 2026-12-19? → No @ 18¢ — open
@@ -89,7 +91,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Will Hull City AFC win on 2026-12-19? → No @ 92¢ [Flaznorp] — open
 - unanimous_2: Leeds United FC vs. Fulham FC: O/U 2.5 → Under @ 56¢ — open
 - conviction: Spread: Newcastle United FC (-2.5) → Brentford FC @ 97¢ [Flaznorp] — lost (-100)
-- conviction: Spread: Texas (-17.5) → Boise State @ 52¢ [keeptheblueflag] — open
-- conviction: CE Sabadell FC vs. UD Las Palmas: O/U 2.5 → Under @ 55¢ [keeptheblueflag] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
