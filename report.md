@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 06:40
+Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 06:56
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
 | unanimous_2 | 72 | 44 | 20-24 | 45% | 54¢ | $-244 | -3.8% |
 | whale_100k | 14 | 13 | 10-3 | 77% | 57¢ | $+634 | +45.3% |
-| conviction | 86 | 49 | 18-31 | 37% | 57¢ | $-1,896 | -26.0% |
+| conviction | 89 | 49 | 18-31 | 37% | 56¢ | $-1,896 | -26.0% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 13 | 12 | 4-8 | 33% | 41¢ | $-162 | -12.5% |
 
@@ -50,8 +50,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0xBc43c8bfBC4d77c2FC9011 | 35 | 19 | 10-9 | $-310 | -10.0% |
 | Robloxlegend2008 | 34 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
-| Flaznorp | 325 | 104 | 48-56 | $-680 | -2.9% |
-| 0x2c33 | 57 | 36 | 14-22 | $-953 | -18.3% |
+| Flaznorp | 326 | 104 | 48-56 | $-680 | -2.9% |
+| 0x2c33 | 58 | 36 | 14-22 | $-953 | -18.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -66,6 +66,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will FC Augsburg win on 2026-12-19? → No @ 36¢ [Flaznorp] — open
+- conviction: RB Leipzig vs. BV Borussia 09 Dortmund: O/U 3.5 → Under @ 42¢ [Flaznorp] — open
+- conviction: Spread: Sevilla FC (-1.5) → Sevilla FC @ 44¢ [Flaznorp] — open
 - unanimous_2: Will Sevilla FC win on 2026-12-19? → Yes @ 68¢ — open
 - conviction: Brentford FC vs. Newcastle United FC: O/U 2.5 → Under @ 40¢ [keeptheblueflag] — open
 - conviction: Will Leeds United FC win on 2026-12-19? → No @ 48¢ [Flaznorp] — open
@@ -88,8 +91,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Lakers vs. Timberwolves: O/U 226.5 → Under @ 54¢ — lost (-100)
 - conviction: Spread: Indiana (-3.5) → BYU @ 64¢ [nigiri99] — won (+55)
 - conviction: Spread: Timberwolves (-1.5) → Lakers @ 50¢ [keeptheblueflag] — won (+98)
-- conviction: Rockets vs. Grizzlies → Rockets @ 66¢ [keeptheblueflag] — won (+53)
-- conviction: Spread: Heat (-9.5) → Clippers @ 50¢ [CUTJALENHURTS] — lost (-100)
-- unanimous_2: Lakers vs. Timberwolves: O/U 224.5 → Under @ 46¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
