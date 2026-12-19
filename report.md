@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 17:40
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 17:56
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 17 | 12 | 8-4 | 67% | 65¢ | $+136 | +10.4% |
 | money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
 | money_and_crowd | 5 | 4 | 4-0 | 100% | 77¢ | $+99 | +24.7% |
-| unanimous_2 | 93 | 54 | 27-27 | 50% | 55¢ | $+103 | +1.4% |
+| unanimous_2 | 94 | 56 | 27-29 | 48% | 55¢ | $-97 | -1.2% |
 | whale_100k | 17 | 14 | 11-3 | 79% | 58¢ | $+657 | +43.8% |
-| conviction | 122 | 60 | 22-38 | 37% | 59¢ | $-2,150 | -23.6% |
+| conviction | 123 | 62 | 22-40 | 35% | 60¢ | $-2,323 | -24.5% |
 | follow:BreakTheBank | 10 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 16 | 13 | 4-9 | 31% | 41¢ | $-262 | -18.7% |
 
@@ -23,9 +23,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | — | 4-2 (+33%) | 4-2 (-16%) | — |
 | money_250k | — | 1-0 (+130%) | 1-0 (+29%) | — |
 | money_and_crowd | — | — | 4-0 (+25%) | — |
-| unanimous_2 | 4-6 (+12%) | 19-21 (-5%) | 11-1 (+16%) | 1-0 (+8%) |
+| unanimous_2 | 4-6 (+12%) | 19-23 (-8%) | 11-1 (+16%) | 1-0 (+8%) |
 | whale_100k | — | 8-2 (+67%) | 4-1 (-2%) | — |
-| conviction | 3-5 (-2%) | 14-31 (-34%) | 14-4 (-0%) | 4-1 (-15%) |
+| conviction | 3-5 (-2%) | 14-33 (-36%) | 15-4 (+1%) | 5-1 (-12%) |
 | follow:BreakTheBank | 0-1 (-100%) | 2-2 (+48%) | 1-0 (+20%) | — |
 | fade_money | 1-5 (-32%) | 3-4 (-15%) | 1-0 (+32%) | — |
 
@@ -33,15 +33,15 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 170 | 72 | 49-23 | $+1,775 | +13.8% |
+| nigiri99 | 173 | 73 | 49-24 | $+1,675 | +12.9% |
 | cigarettes | 39 | 18 | 12-6 | $+1,044 | +31.6% |
-| keeptheblueflag | 85 | 53 | 32-21 | $+830 | +12.0% |
+| keeptheblueflag | 85 | 54 | 32-22 | $+730 | +10.4% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 10 | 4 | 2-2 | $+255 | +28.3% |
-| AnonymousUsername | 34 | 21 | 13-8 | $+179 | +6.0% |
 | Sassy-Bucket | 2 | 1 | 1-0 | $+120 | +119.8% |
 | 0x492442EaB586F242B53bDa | 1 | 1 | 1-0 | $+102 | +102.0% |
+| AnonymousUsername | 34 | 22 | 13-9 | $+79 | +2.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | surfandturf | 6 | 5 | 3-2 | $-7 | -1.3% |
@@ -52,7 +52,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Robloxlegend2008 | 35 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 17 | 8 | 2-6 | $-548 | -60.9% |
 | 0x2c33 | 86 | 52 | 24-28 | $-715 | -10.2% |
-| Flaznorp | 461 | 170 | 76-94 | $-1,397 | -4.1% |
+| Flaznorp | 461 | 176 | 78-98 | $-1,588 | -4.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -67,6 +67,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Calgary Flames vs. Florida Panthers → Florida Panthers @ 72¢ [nigiri99] — open
+- unanimous_2: Calgary Flames vs. Florida Panthers → Florida Panthers @ 72¢ — open
 - conviction: Spread: FC Barcelona (-4.5) → Real Sociedad de Fútbol @ 80¢ [Flaznorp] — open
 - crowd_3: Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5 → Over @ 68¢ — open
 - conviction: Will Liverpool FC win on 2026-12-19? → No @ 46¢ [Flaznorp] — open
@@ -90,7 +92,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Liverpool FC vs. Tottenham Hotspur FC: O/U 3.5 → Over @ 44¢ [Flaznorp] — open
 - unanimous_2: Spread: Bears (-3.5) → Bills @ 72¢ — open
 - fade_money: Bears vs. Bills → Bears @ 38¢ — open
-- conviction: Bears vs. Bills → Bills @ 62¢ [0xBc43c8bfBC4d77c2FC9011] — open
-- whale_100k: Bears vs. Bills → Bills @ 62¢ [0xBc43c8bfBC4d77c2FC9011] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
