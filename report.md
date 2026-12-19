@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 19 02:31
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 19 02:46
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 3 | 2 | 2-0 | 100% | 80¢ | $+47 | +23.6% |
 | unanimous_2 | 69 | 31 | 15-16 | 48% | 54¢ | $-52 | -1.2% |
 | whale_100k | 14 | 6 | 5-1 | 83% | 57¢ | $+336 | +55.9% |
-| conviction | 78 | 32 | 14-18 | 44% | 58¢ | $-860 | -20.5% |
+| conviction | 78 | 33 | 14-19 | 42% | 58¢ | $-960 | -22.3% |
 | follow:BreakTheBank | 9 | 0 | 0-0 | 0% | 52¢ | $+0 | +0.0% |
 | fade_money | 13 | 5 | 1-4 | 20% | 41¢ | $-92 | -18.4% |
 
@@ -25,7 +25,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | — | 2-0 (+24%) | — |
 | unanimous_2 | 3-3 (+43%) | 10-13 (-16%) | 7-1 (+14%) | — |
 | whale_100k | — | 4-0 (+104%) | 1-1 (-40%) | — |
-| conviction | 1-0 (+160%) | 8-18 (-39%) | 7-1 (+15%) | 3-0 (+5%) |
+| conviction | 1-0 (+160%) | 8-19 (-41%) | 7-1 (+15%) | 3-0 (+5%) |
 | follow:BreakTheBank | — | — | — | — |
 | fade_money | 1-2 (+36%) | 0-2 (-100%) | — | — |
 
@@ -34,17 +34,18 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 26 | 11 | 8-3 | $+1,094 | +64.4% |
-| keeptheblueflag | 59 | 29 | 19-10 | $+710 | +20.9% |
+| keeptheblueflag | 59 | 30 | 19-11 | $+610 | +17.4% |
+| totoro3miyazaki | 11 | 4 | 4-0 | $+424 | +84.8% |
 | Robloxlegend2008 | 34 | 4 | 2-2 | $+280 | +46.7% |
-| nigiri99 | 131 | 44 | 29-15 | $+200 | +3.0% |
-| totoro3miyazaki | 11 | 3 | 3-0 | $+175 | +58.4% |
+| VirIntrepidus | 5 | 1 | 1-0 | $+222 | +110.9% |
+| nigiri99 | 131 | 45 | 30-15 | $+222 | +3.3% |
 | AnonymousUsername | 33 | 19 | 12-7 | $+132 | +4.7% |
 | Sassy-Bucket | 1 | 1 | 1-0 | $+120 | +119.8% |
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 2 | 2 | 1-1 | $-10 | -4.8% |
-| 0x2c33 | 55 | 29 | 14-15 | $-12 | -0.3% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
+| 0x2c33 | 55 | 30 | 14-16 | $-112 | -2.9% |
 | surfandturf | 4 | 3 | 1-2 | $-120 | -39.9% |
 | CUTJALENHURTS | 15 | 4 | 1-3 | $-254 | -63.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 34 | 13 | 8-5 | $-385 | -17.5% |
