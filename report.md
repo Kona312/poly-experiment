@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 05:53
+Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 06:09
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
 | unanimous_2 | 71 | 43 | 20-23 | 47% | 54¢ | $-144 | -2.3% |
 | whale_100k | 14 | 12 | 9-3 | 75% | 57¢ | $+544 | +41.8% |
-| conviction | 85 | 47 | 17-30 | 36% | 57¢ | $-1,810 | -26.6% |
+| conviction | 85 | 49 | 18-31 | 37% | 57¢ | $-1,751 | -25.0% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 13 | 11 | 4-7 | 36% | 41¢ | $-62 | -5.2% |
 
@@ -25,7 +25,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | — | 3-0 (+25%) | — |
 | unanimous_2 | 3-5 (+7%) | 15-18 (-8%) | 9-1 (+15%) | — |
 | whale_100k | — | 7-2 (+64%) | 3-1 (-8%) | — |
-| conviction | 1-2 (-13%) | 10-27 (-38%) | 11-3 (+3%) | 3-0 (+5%) |
+| conviction | 2-2 (+30%) | 10-28 (-39%) | 11-3 (+3%) | 3-0 (+5%) |
 | follow:BreakTheBank | 0-1 (-100%) | 2-2 (+48%) | 1-0 (+20%) | — |
 | fade_money | 1-4 (-18%) | 3-3 (-1%) | 1-0 (+32%) | — |
 
@@ -33,9 +33,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
+| nigiri99 | 139 | 65 | 44-21 | $+1,293 | +11.2% |
 | cigarettes | 31 | 12 | 9-3 | $+1,098 | +57.8% |
-| nigiri99 | 139 | 63 | 42-21 | $+1,035 | +9.2% |
-| keeptheblueflag | 63 | 42 | 25-17 | $+639 | +11.6% |
+| keeptheblueflag | 63 | 43 | 25-18 | $+637 | +11.2% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 9 | 4 | 2-2 | $+255 | +28.3% |
@@ -51,7 +51,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Robloxlegend2008 | 34 | 16 | 5-11 | $-384 | -11.3% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
 | 0x2c33 | 56 | 35 | 14-21 | $-753 | -15.1% |
-| Flaznorp | 320 | 101 | 46-55 | $-1,013 | -4.4% |
+| Flaznorp | 323 | 101 | 46-55 | $-1,013 | -4.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
