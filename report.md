@@ -1,53 +1,53 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 19 00:58
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 19 01:13
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 13 | 4 | 3-1 | 75% | 59¢ | $+133 | +33.2% |
-| crowd_3 | 12 | 5 | 2-3 | 40% | 66¢ | $-221 | -44.2% |
+| money_100k | 13 | 5 | 4-1 | 80% | 59¢ | $+153 | +30.5% |
+| crowd_3 | 12 | 6 | 3-3 | 50% | 66¢ | $-201 | -33.6% |
 | money_250k | 2 | 0 | 0-0 | 0% | 60¢ | $+0 | +0.0% |
-| money_and_crowd | 3 | 1 | 1-0 | 100% | 80¢ | $+27 | +27.4% |
-| unanimous_2 | 68 | 30 | 14-16 | 47% | 55¢ | $-149 | -3.7% |
-| whale_100k | 14 | 5 | 4-1 | 80% | 57¢ | $+316 | +63.2% |
-| conviction | 78 | 31 | 14-17 | 45% | 58¢ | $-760 | -20.0% |
+| money_and_crowd | 3 | 2 | 2-0 | 100% | 80¢ | $+47 | +23.6% |
+| unanimous_2 | 69 | 31 | 15-16 | 48% | 54¢ | $-52 | -1.2% |
+| whale_100k | 14 | 6 | 5-1 | 83% | 57¢ | $+336 | +55.9% |
+| conviction | 78 | 32 | 14-18 | 44% | 58¢ | $-860 | -20.5% |
 | follow:BreakTheBank | 9 | 0 | 0-0 | 0% | 52¢ | $+0 | +0.0% |
-| fade_money | 13 | 4 | 1-3 | 25% | 41¢ | $+8 | +2.0% |
+| fade_money | 13 | 5 | 1-4 | 20% | 41¢ | $-92 | -18.4% |
 
 **By price paid** (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
-| money_100k | — | 2-0 (+103%) | 1-1 (-36%) | — |
-| crowd_3 | — | 1-2 (-51%) | 1-1 (-35%) | — |
+| money_100k | — | 2-0 (+103%) | 2-1 (-18%) | — |
+| crowd_3 | — | 1-2 (-51%) | 2-1 (-17%) | — |
 | money_250k | — | — | — | — |
-| money_and_crowd | — | — | 1-0 (+27%) | — |
-| unanimous_2 | 3-3 (+43%) | 9-13 (-20%) | 6-1 (+13%) | — |
-| whale_100k | — | 4-0 (+104%) | 0-1 (-100%) | — |
-| conviction | 1-0 (+160%) | 8-17 (-38%) | 6-1 (+14%) | 3-0 (+5%) |
+| money_and_crowd | — | — | 2-0 (+24%) | — |
+| unanimous_2 | 3-3 (+43%) | 10-13 (-16%) | 7-1 (+14%) | — |
+| whale_100k | — | 4-0 (+104%) | 1-1 (-40%) | — |
+| conviction | 1-0 (+160%) | 8-18 (-39%) | 7-1 (+15%) | 3-0 (+5%) |
 | follow:BreakTheBank | — | — | — | — |
-| fade_money | 1-1 (+104%) | 0-2 (-100%) | — | — |
+| fade_money | 1-2 (+36%) | 0-2 (-100%) | — | — |
 
 **Per trader** (copying each watched trader's pre-game bets; traders with settled games)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 26 | 11 | 8-3 | $+1,094 | +64.4% |
-| keeptheblueflag | 59 | 28 | 18-10 | $+600 | +18.2% |
-| nigiri99 | 130 | 42 | 28-14 | $+301 | +4.9% |
+| keeptheblueflag | 59 | 29 | 19-10 | $+710 | +20.9% |
 | totoro3miyazaki | 11 | 3 | 3-0 | $+175 | +58.4% |
+| AnonymousUsername | 33 | 19 | 12-7 | $+132 | +4.7% |
 | Sassy-Bucket | 1 | 1 | 1-0 | $+120 | +119.8% |
-| AnonymousUsername | 33 | 18 | 11-7 | $+114 | +4.2% |
+| nigiri99 | 131 | 43 | 28-15 | $+109 | +1.7% |
 | Robloxlegend2008 | 34 | 3 | 1-2 | $+30 | +7.6% |
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 2 | 2 | 1-1 | $-10 | -4.8% |
+| 0x2c33 | 55 | 29 | 14-15 | $-12 | -0.3% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
-| surfandturf | 4 | 2 | 0-2 | $-200 | -100.0% |
-| 0x2c33 | 55 | 28 | 13-15 | $-227 | -6.5% |
+| surfandturf | 4 | 3 | 1-2 | $-120 | -39.9% |
 | CUTJALENHURTS | 15 | 4 | 1-3 | $-254 | -63.5% |
-| 0xBc43c8bfBC4d77c2FC9011 | 34 | 11 | 6-5 | $-489 | -24.4% |
+| 0xBc43c8bfBC4d77c2FC9011 | 34 | 12 | 7-5 | $-472 | -22.5% |
 | Flaznorp | 303 | 91 | 39-52 | $-1,665 | -8.1% |
 
 **Strategies**
@@ -63,6 +63,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 3.5 → Under @ 38¢ — open
 - fade_money: Clippers vs. Heat: O/U 234.5 → Under @ 56¢ — open
 - conviction: Clippers vs. Heat: O/U 234.5 → Over @ 44¢ [Robloxlegend2008] — open
 - whale_100k: Clippers vs. Heat: O/U 234.5 → Over @ 44¢ [Robloxlegend2008] — open
@@ -87,6 +88,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - money_250k: Clippers vs. Heat → Heat @ 78¢ — open
 - money_100k: Clippers vs. Heat → Heat @ 78¢ — open
 - conviction: Spread: BYU (-1.5) → Indiana @ 50¢ [keeptheblueflag] — open
-- unanimous_2: Spread: BYU (-1.5) → Indiana @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
