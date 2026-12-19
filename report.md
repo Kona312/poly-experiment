@@ -1,17 +1,17 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 22:23
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 22:24
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 17 | 13 | 8-5 | 62% | 59¢ | $+62 | +4.4% |
-| crowd_3 | 19 | 14 | 10-4 | 71% | 64¢ | $+304 | +20.2% |
+| crowd_3 | 19 | 15 | 11-4 | 73% | 64¢ | $+325 | +20.3% |
 | money_250k | 3 | 2 | 2-0 | 100% | 61¢ | $+159 | +79.5% |
 | money_and_crowd | 5 | 4 | 4-0 | 100% | 77¢ | $+99 | +24.7% |
-| unanimous_2 | 100 | 62 | 30-32 | 48% | 55¢ | $-108 | -1.3% |
+| unanimous_2 | 100 | 63 | 31-32 | 49% | 55¢ | $+7 | +0.1% |
 | whale_100k | 22 | 15 | 12-3 | 80% | 56¢ | $+703 | +43.9% |
-| conviction | 141 | 74 | 31-43 | 42% | 60¢ | $-2,032 | -18.3% |
+| conviction | 141 | 76 | 33-43 | 43% | 60¢ | $-1,882 | -16.4% |
 | follow:BreakTheBank | 14 | 5 | 3-2 | 60% | 48¢ | $+342 | +34.2% |
 | fade_money | 17 | 13 | 4-9 | 31% | 41¢ | $-262 | -18.7% |
 
@@ -20,12 +20,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 0-1 (-100%) | 4-3 (+20%) | 5-1 (+3%) | — |
-| crowd_3 | — | 6-2 (+45%) | 4-2 (-16%) | — |
+| crowd_3 | — | 6-2 (+45%) | 5-2 (-11%) | — |
 | money_250k | — | 1-0 (+130%) | 1-0 (+29%) | — |
 | money_and_crowd | — | — | 4-0 (+25%) | — |
-| unanimous_2 | 4-7 (+2%) | 21-25 (-7%) | 12-1 (+17%) | 1-0 (+8%) |
+| unanimous_2 | 4-7 (+2%) | 22-25 (-5%) | 13-1 (+18%) | 1-0 (+8%) |
 | whale_100k | — | 9-2 (+65%) | 4-1 (-2%) | — |
-| conviction | 3-5 (-2%) | 20-35 (-27%) | 16-4 (+3%) | 8-2 (-13%) |
+| conviction | 3-5 (-2%) | 21-35 (-25%) | 17-4 (+4%) | 10-2 (-10%) |
 | follow:BreakTheBank | 0-1 (-100%) | 3-2 (+53%) | 1-0 (+20%) | — |
 | fade_money | 1-5 (-32%) | 3-4 (-15%) | 1-0 (+32%) | — |
 
@@ -33,27 +33,27 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 92 | 62 | 39-23 | $+1,274 | +16.3% |
-| nigiri99 | 195 | 86 | 54-32 | $+1,216 | +8.3% |
+| nigiri99 | 195 | 88 | 56-32 | $+1,348 | +9.0% |
+| keeptheblueflag | 92 | 63 | 39-24 | $+1,174 | +14.9% |
 | cigarettes | 39 | 19 | 12-7 | $+944 | +27.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 9 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 14 | 5 | 3-2 | $+342 | +34.2% |
 | Sassy-Bucket | 2 | 1 | 1-0 | $+120 | +119.8% |
 | 0x492442EaB586F242B53bDa | 1 | 1 | 1-0 | $+102 | +102.0% |
-| AnonymousUsername | 35 | 22 | 13-9 | $+79 | +2.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | chubbytoro | 4 | 1 | 1-0 | $+42 | +41.8% |
 | 0xBc43c8bfBC4d77c2FC9011 | 44 | 22 | 13-9 | $+36 | +1.1% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | surfandturf | 6 | 5 | 3-2 | $-7 | -1.3% |
 | sinasinner | 4 | 2 | 1-1 | $-10 | -4.8% |
+| AnonymousUsername | 35 | 23 | 13-10 | $-21 | -0.6% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | fantasy7788 | 3 | 2 | 0-2 | $-200 | -100.0% |
 | Robloxlegend2008 | 38 | 17 | 5-12 | $-484 | -13.8% |
 | CUTJALENHURTS | 20 | 9 | 3-6 | $-502 | -50.2% |
-| 0x2c33 | 89 | 64 | 30-34 | $-920 | -11.2% |
-| Flaznorp | 491 | 204 | 90-114 | $-1,847 | -4.3% |
+| 0x2c33 | 89 | 65 | 31-34 | $-899 | -10.8% |
+| Flaznorp | 491 | 206 | 91-115 | $-1,226 | -2.8% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -84,8 +84,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Magic vs. Hawks: O/U 218.5 → Over @ 44¢ — open
 - crowd_3: Lakers vs. Nuggets → Lakers @ 30¢ — open
 - conviction: Will Saint-Pierre Milizac vs. Paris Saint-Germain FC end in a draw? → No @ 98¢ [cigarettes] — open
-- conviction: Spread: Real Sociedad de Fútbol (-1.5) → FC Barcelona @ 98¢ [Flaznorp] — open
-- crowd_3: Spread: FC Barcelona (-4.5) → Real Sociedad de Fútbol @ 82¢ — open
+- conviction: Spread: Real Sociedad de Fútbol (-1.5) → FC Barcelona @ 98¢ [Flaznorp] — won (+2)
+- crowd_3: Spread: FC Barcelona (-4.5) → Real Sociedad de Fútbol @ 82¢ — won (+21)
 - follow:BreakTheBank: Spread: Seahawks (-8.5) → Eagles @ 42¢ [BreakTheBank] — open
 - conviction: Spread: Seahawks (-8.5) → Eagles @ 42¢ [BreakTheBank] — open
 - follow:BreakTheBank: Spread: Seahawks (-10.5) → Eagles @ 48¢ [BreakTheBank] — open
