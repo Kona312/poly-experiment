@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 04:50
+Started Dec 14, 2026 · day 6 of 30 · 95 traders watched · updated Dec 19 05:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
 | unanimous_2 | 71 | 42 | 19-23 | 45% | 54¢ | $-231 | -3.7% |
 | whale_100k | 14 | 12 | 9-3 | 75% | 57¢ | $+544 | +41.8% |
-| conviction | 84 | 46 | 16-30 | 35% | 57¢ | $-1,845 | -27.5% |
+| conviction | 85 | 46 | 16-30 | 35% | 57¢ | $-1,845 | -27.5% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 13 | 11 | 4-7 | 36% | 41¢ | $-62 | -5.2% |
 
@@ -34,24 +34,24 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 31 | 11 | 8-3 | $+1,094 | +64.4% |
-| nigiri99 | 135 | 61 | 41-20 | $+1,044 | +9.5% |
-| keeptheblueflag | 60 | 41 | 24-17 | $+552 | +10.2% |
+| nigiri99 | 137 | 61 | 41-20 | $+1,044 | +9.5% |
+| keeptheblueflag | 61 | 41 | 24-17 | $+552 | +10.2% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 9 | 4 | 2-2 | $+255 | +28.3% |
 | Sassy-Bucket | 1 | 1 | 1-0 | $+120 | +119.8% |
 | 0x492442EaB586F242B53bDa | 1 | 1 | 1-0 | $+102 | +102.0% |
-| AnonymousUsername | 33 | 20 | 12-8 | $+32 | +1.1% |
+| AnonymousUsername | 34 | 20 | 12-8 | $+32 | +1.1% |
 | CoffeeDespiser | 2 | 1 | 1-0 | $+18 | +18.3% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 2 | 2 | 1-1 | $-10 | -4.8% |
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 4 | 3 | 1-2 | $-120 | -39.9% |
 | Robloxlegend2008 | 34 | 15 | 5-10 | $-284 | -8.6% |
-| 0xBc43c8bfBC4d77c2FC9011 | 34 | 17 | 8-9 | $-500 | -17.2% |
+| 0xBc43c8bfBC4d77c2FC9011 | 34 | 18 | 9-9 | $-416 | -13.9% |
 | CUTJALENHURTS | 16 | 8 | 2-6 | $-548 | -60.9% |
-| 0x2c33 | 55 | 35 | 14-21 | $-753 | -15.1% |
-| Flaznorp | 315 | 101 | 46-55 | $-1,013 | -4.4% |
+| 0x2c33 | 56 | 35 | 14-21 | $-753 | -15.1% |
+| Flaznorp | 318 | 101 | 46-55 | $-1,013 | -4.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -66,6 +66,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Leeds United FC win on 2026-12-19? → No @ 48¢ [Flaznorp] — open
 - conviction: Leeds United FC vs. Fulham FC: O/U 2.5 → Under @ 52¢ [Flaznorp] — open
 - conviction: Spread: FC Barcelona (-2.5) → FC Barcelona @ 46¢ [Flaznorp] — open
 - crowd_3: RB Leipzig vs. BV Borussia 09 Dortmund: O/U 3.5 → Under @ 46¢ — open
@@ -90,6 +91,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Lakers vs. Timberwolves: O/U 224.5 → Under @ 46¢ — lost (-100)
 - conviction: Ducks vs. Wild → Ducks @ 38¢ [nigiri99] — lost (-100)
 - unanimous_2: Hurricanes vs. Avalanche → Hurricanes @ 54¢ — open
-- unanimous_2: Suns vs. Bucks → Bucks @ 28¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
