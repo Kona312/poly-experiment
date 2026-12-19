@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 19 04:04
+Started Dec 14, 2026 · day 5 of 30 · 95 traders watched · updated Dec 19 04:19
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 12 | 11 | 7-4 | 64% | 66¢ | $+113 | +9.4% |
 | money_250k | 2 | 2 | 2-0 | 100% | 60¢ | $+159 | +79.5% |
 | money_and_crowd | 3 | 3 | 3-0 | 100% | 80¢ | $+76 | +25.4% |
-| unanimous_2 | 70 | 41 | 19-22 | 46% | 54¢ | $-131 | -2.2% |
+| unanimous_2 | 71 | 41 | 19-22 | 46% | 54¢ | $-131 | -2.2% |
 | whale_100k | 14 | 12 | 9-3 | 75% | 57¢ | $+544 | +41.8% |
-| conviction | 79 | 45 | 16-29 | 36% | 58¢ | $-1,745 | -26.4% |
+| conviction | 82 | 45 | 16-29 | 36% | 58¢ | $-1,745 | -26.4% |
 | follow:BreakTheBank | 9 | 4 | 2-2 | 50% | 52¢ | $+255 | +28.3% |
 | fade_money | 13 | 10 | 3-7 | 30% | 41¢ | $-95 | -8.6% |
 
@@ -33,9 +33,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| cigarettes | 30 | 11 | 8-3 | $+1,094 | +64.4% |
-| nigiri99 | 134 | 59 | 39-20 | $+1,002 | +9.3% |
-| keeptheblueflag | 59 | 41 | 24-17 | $+552 | +10.2% |
+| cigarettes | 31 | 11 | 8-3 | $+1,094 | +64.4% |
+| nigiri99 | 135 | 59 | 39-20 | $+1,002 | +9.3% |
+| keeptheblueflag | 60 | 41 | 24-17 | $+552 | +10.2% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 5 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 9 | 4 | 2-2 | $+255 | +28.3% |
@@ -48,10 +48,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | pleaseletmealone | 3 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 4 | 3 | 1-2 | $-120 | -39.9% |
 | Robloxlegend2008 | 34 | 15 | 5-10 | $-284 | -8.6% |
-| 0xBc43c8bfBC4d77c2FC9011 | 34 | 15 | 8-7 | $-402 | -15.5% |
-| CUTJALENHURTS | 15 | 7 | 2-5 | $-448 | -56.0% |
+| CUTJALENHURTS | 16 | 7 | 2-5 | $-448 | -56.0% |
+| 0xBc43c8bfBC4d77c2FC9011 | 34 | 17 | 8-9 | $-500 | -17.2% |
 | 0x2c33 | 55 | 34 | 14-20 | $-653 | -13.3% |
-| Flaznorp | 305 | 100 | 46-54 | $-913 | -4.0% |
+| Flaznorp | 310 | 100 | 46-54 | $-913 | -4.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -66,6 +66,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will RB Leipzig win on 2026-12-19? → Yes @ 55¢ [Flaznorp] — open
+- unanimous_2: Will RB Leipzig win on 2026-12-19? → Yes @ 55¢ — open
+- conviction: Lakers vs. Nuggets → Lakers @ 40¢ [CUTJALENHURTS] — open
+- conviction: Guanzate: Giorgio Tabacco vs Gabriel Debru → Giorgio Tabacco @ 38¢ [keeptheblueflag] — open
 - unanimous_2: Lakers vs. Nuggets → Lakers @ 42¢ — open
 - conviction: Will Sevilla FC win on 2026-12-19? → Yes @ 66¢ [nigiri99] — open
 - unanimous_2: Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 3.5 → Under @ 38¢ — open
@@ -87,9 +91,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Bulls vs. Spurs → Spurs @ 82¢ [keeptheblueflag] — lost (-100)
 - crowd_3: Bulls vs. Spurs → Spurs @ 82¢ — lost (-100)
 - fade_money: Clippers vs. Heat → Clippers @ 22¢ — lost (-100)
-- whale_100k: Clippers vs. Heat → Heat @ 78¢ [Robloxlegend2008] — won (+29)
-- money_and_crowd: Clippers vs. Heat → Heat @ 78¢ — won (+29)
-- crowd_3: Clippers vs. Heat → Heat @ 78¢ — won (+29)
-- money_250k: Clippers vs. Heat → Heat @ 78¢ — won (+29)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
