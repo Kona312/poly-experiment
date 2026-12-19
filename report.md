@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 21:36
+Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 21:52
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 19 | 14 | 10-4 | 71% | 64¢ | $+304 | +20.2% |
 | money_250k | 3 | 2 | 2-0 | 100% | 61¢ | $+159 | +79.5% |
 | money_and_crowd | 5 | 4 | 4-0 | 100% | 77¢ | $+99 | +24.7% |
-| unanimous_2 | 99 | 62 | 30-32 | 48% | 55¢ | $-108 | -1.3% |
+| unanimous_2 | 100 | 62 | 30-32 | 48% | 55¢ | $-108 | -1.3% |
 | whale_100k | 21 | 14 | 11-3 | 79% | 56¢ | $+657 | +43.8% |
-| conviction | 137 | 72 | 30-42 | 42% | 60¢ | $-1,978 | -18.1% |
+| conviction | 139 | 72 | 30-42 | 42% | 60¢ | $-1,978 | -18.1% |
 | follow:BreakTheBank | 14 | 5 | 3-2 | 60% | 48¢ | $+342 | +34.2% |
 | fade_money | 16 | 13 | 4-9 | 31% | 41¢ | $-262 | -18.7% |
 
@@ -33,7 +33,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 193 | 84 | 53-31 | $+1,308 | +9.0% |
+| nigiri99 | 194 | 84 | 53-31 | $+1,308 | +9.0% |
 | keeptheblueflag | 91 | 61 | 38-23 | $+1,172 | +15.2% |
 | cigarettes | 39 | 19 | 12-7 | $+944 | +27.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
@@ -44,7 +44,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | AnonymousUsername | 35 | 22 | 13-9 | $+79 | +2.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | chubbytoro | 4 | 1 | 1-0 | $+42 | +41.8% |
-| 0xBc43c8bfBC4d77c2FC9011 | 43 | 22 | 13-9 | $+36 | +1.1% |
+| 0xBc43c8bfBC4d77c2FC9011 | 44 | 22 | 13-9 | $+36 | +1.1% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | surfandturf | 6 | 5 | 3-2 | $-7 | -1.3% |
 | sinasinner | 4 | 2 | 1-1 | $-10 | -4.8% |
@@ -68,6 +68,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Bills (-10.5) → Bills @ 26¢ [nigiri99] — open
+- unanimous_2: Spread: Bills (-10.5) → Bills @ 26¢ — open
+- conviction: Texas Tech vs. Miami (FL): O/U 62.5 → Over @ 48¢ [nigiri99] — open
 - money_250k: Bears vs. Bills → Bills @ 62¢ — open
 - conviction: Spread: Seahawks (-13.5) → Eagles @ 56¢ [0x2c33] — open
 - conviction: Seahawks vs. Eagles: O/U 38.5 → Under @ 44¢ [keeptheblueflag] — open
@@ -90,8 +93,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Juventus FC (-2.5) → AS Roma @ 97¢ [Flaznorp] — open
 - conviction: Will Crystal Palace FC win on 2026-12-20? → No @ 68¢ [CUTJALENHURTS] — open
 - unanimous_2: Will Crystal Palace FC win on 2026-12-20? → No @ 68¢ — open
-- conviction: Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs → B8 @ 68¢ [0x2c33] — open
-- whale_100k: Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs → B8 @ 68¢ [0x2c33] — open
-- conviction: Spread: Seahawks (-10.5) → Eagles @ 46¢ [VirIntrepidus] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
