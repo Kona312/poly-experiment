@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 08:06
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 08:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -50,13 +50,13 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | VirIntrepidus | 12 | 5 | 3-2 | $+507 | +42.3% |
 | keeptheblueflag | 105 | 74 | 42-32 | $+507 | +5.1% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| nigiri99 | 211 | 109 | 64-45 | $+334 | +1.7% |
+| nigiri99 | 212 | 109 | 64-45 | $+334 | +1.7% |
 | Sassy-Bucket | 3 | 3 | 3-0 | $+318 | +106.0% |
 | fantasy7788 | 5 | 4 | 2-2 | $+70 | +17.6% |
-| 0xBc43c8bfBC4d77c2FC9011 | 46 | 26 | 15-11 | $+66 | +1.6% |
+| 0xBc43c8bfBC4d77c2FC9011 | 47 | 26 | 15-11 | $+66 | +1.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | chubbytoro | 4 | 3 | 2-1 | $+46 | +11.4% |
-| AnonymousUsername | 50 | 28 | 17-11 | $+25 | +0.7% |
+| AnonymousUsername | 51 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 6 | 5 | 2-3 | $-119 | -23.8% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
@@ -65,7 +65,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | surfandturf | 8 | 8 | 3-5 | $-307 | -38.3% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
-| Flaznorp | 521 | 215 | 96-119 | $-843 | -1.8% |
+| Flaznorp | 522 | 215 | 96-119 | $-843 | -1.8% |
 | 0x2c33 | 106 | 74 | 34-40 | $-1,401 | -14.0% |
 
 **Strategies**
