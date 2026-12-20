@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 22:37
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 22:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,15 +11,15 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 8 | 8 | 6-2 | 75% | 73¢ | $+59 | +7.4% |
 | unanimous_2 | 136 | 89 | 46-43 | 52% | 56¢ | $-185 | -1.4% |
 | whale_100k | 36 | 27 | 19-8 | 70% | 56¢ | $+926 | +28.0% |
-| conviction | 217 | 122 | 62-60 | 51% | 60¢ | $-1,599 | -7.9% |
+| conviction | 220 | 122 | 62-60 | 51% | 60¢ | $-1,599 | -7.9% |
 | follow:BreakTheBank | 19 | 7 | 5-2 | 71% | 47¢ | $+680 | +45.4% |
 | fade_money | 27 | 22 | 7-15 | 32% | 41¢ | $-819 | -32.8% |
 | pre:money_100k | 8 | 5 | 3-2 | 60% | 61¢ | $+157 | +26.2% |
 | pre:money_250k | 1 | 1 | 1-0 | 100% | 48¢ | $+106 | +106.2% |
-| pre:crowd_3 | 9 | 4 | 3-1 | 75% | 57¢ | $-6 | -0.9% |
+| pre:crowd_3 | 10 | 4 | 3-1 | 75% | 59¢ | $-6 | -0.9% |
 | pre:money_and_crowd | 2 | 2 | 1-1 | 50% | 72¢ | $+3 | +1.4% |
 | pre:whale_100k | 8 | 4 | 2-2 | 50% | 61¢ | $-46 | -9.1% |
-| pre:follow:BreakTheBank | 3 | 0 | 0-0 | 0% | 53¢ | $+0 | +0.0% |
+| pre:follow:BreakTheBank | 4 | 0 | 0-0 | 0% | 43¢ | $+0 | +0.0% |
 
 **By price paid** (game W-L, ROI)
 
@@ -45,7 +45,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| VirIntrepidus | 26 | 9 | 6-3 | $+1,204 | +57.3% |
+| VirIntrepidus | 27 | 9 | 6-3 | $+1,204 | +57.3% |
 | nigiri99 | 297 | 130 | 78-52 | $+989 | +4.1% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | keeptheblueflag | 141 | 100 | 54-46 | $+681 | +5.2% |
@@ -64,11 +64,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0x492442EaB586F242B53bDa | 5 | 3 | 1-2 | $-198 | -49.5% |
 | sinasinner | 7 | 6 | 2-4 | $-219 | -36.5% |
 | surfandturf | 12 | 9 | 4-5 | $-292 | -32.5% |
-| Robloxlegend2008 | 67 | 31 | 12-19 | $-484 | -8.2% |
+| Robloxlegend2008 | 71 | 31 | 12-19 | $-484 | -8.2% |
 | CUTJALENHURTS | 28 | 18 | 7-11 | $-577 | -25.1% |
 | AnonymousUsername | 73 | 44 | 22-22 | $-1,071 | -15.8% |
 | 0x2c33 | 118 | 86 | 41-45 | $-1,087 | -9.5% |
-| Flaznorp | 657 | 292 | 134-158 | $-1,457 | -2.3% |
+| Flaznorp | 661 | 292 | 134-158 | $-1,457 | -2.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -89,6 +89,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Jazz vs. Cavaliers: O/U 241.5 → Over @ 42¢ [Robloxlegend2008] — open
+- conviction: Spread: Cavaliers (-8.5) → Cavaliers @ 50¢ [nigiri99] — open
+- pre:crowd_3: Jazz vs. Cavaliers → Cavaliers @ 72¢ — open
+- conviction: Jazz vs. Cavaliers → Cavaliers @ 72¢ [nigiri99] — open
+- pre:follow:BreakTheBank: Kings vs. Heat → Kings @ 14¢ [BreakTheBank] — open
 - unanimous_2: Los Angeles Kings vs. Buffalo Sabres → Los Angeles Kings @ 42¢ — open
 - crowd_3: Jazz vs. Cavaliers → Cavaliers @ 72¢ — open
 - unanimous_2: Spread: Spurs (-10.5) → Spurs @ 48¢ — open
@@ -109,10 +114,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - whale_100k: Spread: Rams (-3.5) → Cowboys @ 50¢ [BreakTheBank] — open
 - money_100k: Spread: Rams (-3.5) → Cowboys @ 50¢ — open
 - pre:whale_100k: Spread: Broncos (-7.5) → Raiders @ 56¢ [sinasinner] — open
-- pre:crowd_3: Broncos vs. Raiders → Raiders @ 26¢ — open
-- crowd_3: Broncos vs. Raiders → Raiders @ 26¢ — open
-- pre:whale_100k: Broncos vs. Raiders → Broncos @ 74¢ [juice-fruit] — open
-- pre:money_100k: Broncos vs. Raiders → Broncos @ 74¢ — open
-- conviction: Spread: Rams (-10.5) → Cowboys @ 70¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
