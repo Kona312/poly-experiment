@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 14:36
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 14:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,8 +10,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_250k | 3 | 3 | 3-0 | 100% | 61¢ | $+219 | +73.0% |
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
 | unanimous_2 | 115 | 72 | 36-36 | 50% | 55¢ | $-89 | -0.8% |
-| whale_100k | 29 | 24 | 16-8 | 67% | 54¢ | $+678 | +23.4% |
-| conviction | 174 | 93 | 43-50 | 46% | 60¢ | $-1,900 | -12.6% |
+| whale_100k | 30 | 24 | 16-8 | 67% | 54¢ | $+678 | +23.4% |
+| conviction | 177 | 93 | 43-50 | 46% | 60¢ | $-1,900 | -12.6% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 20 | 18 | 6-12 | 33% | 42¢ | $-437 | -21.8% |
 | pre:money_100k | 1 | 1 | 0-1 | 0% | 52¢ | $-100 | -100.0% |
@@ -47,10 +47,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|
 | cigarettes | 43 | 24 | 15-9 | $+936 | +22.8% |
 | BreakTheBank | 15 | 7 | 5-2 | $+680 | +45.4% |
-| VirIntrepidus | 15 | 5 | 3-2 | $+507 | +42.3% |
+| VirIntrepidus | 16 | 5 | 3-2 | $+507 | +42.3% |
 | keeptheblueflag | 115 | 76 | 43-33 | $+490 | +4.9% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| nigiri99 | 222 | 109 | 64-45 | $+334 | +1.7% |
+| nigiri99 | 223 | 109 | 64-45 | $+334 | +1.7% |
 | Sassy-Bucket | 3 | 3 | 3-0 | $+318 | +106.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 49 | 26 | 15-11 | $+66 | +1.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
@@ -64,9 +64,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | surfandturf | 8 | 8 | 3-5 | $-307 | -38.3% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
-| Flaznorp | 585 | 224 | 100-124 | $-580 | -1.2% |
+| Flaznorp | 586 | 225 | 100-125 | $-680 | -1.4% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
-| 0x2c33 | 111 | 75 | 35-40 | $-1,303 | -12.9% |
+| 0x2c33 | 112 | 75 | 35-40 | $-1,303 | -12.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -87,6 +87,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Dolphins vs. Packers → Packers @ 88¢ [AnonymousUsername] — open
+- whale_100k: Dolphins vs. Packers: O/U 44.5 → Under @ 52¢ [VirIntrepidus] — open
+- conviction: Dolphins vs. Packers: O/U 44.5 → Over @ 48¢ [nigiri99] — open
+- conviction: Spread: Texans (-3.5) → Jaguars @ 48¢ [0x2c33] — open
 - unanimous_2: Spread: Packers (-13.5) → Packers @ 50¢ — open
 - conviction: FC Thun vs. FC Sion: O/U 3.5 → Over @ 56¢ [keeptheblueflag] — open
 - conviction: Exact Score: Arsenal FC 2 - 3 Manchester United FC? → No @ 99¢ [Flaznorp] — open
@@ -108,9 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Ravens vs. Steelers: O/U 40.5 → Under @ 56¢ [keeptheblueflag] — open
 - unanimous_2: Will Brighton & Hove Albion FC win on 2026-12-20? → Yes @ 74¢ — open
 - pre:whale_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ [fantasy7788] — lost (-100)
-- pre:money_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ — lost (-100)
-- conviction: Spread: RC Deportivo A Coruña (-1.5) → Real Madrid CF @ 98¢ [Flaznorp] — open
-- conviction: Ottawa Senators vs. Chicago Blackhawks → Ottawa Senators @ 72¢ [nigiri99] — open
-- fade_money: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → BC.Game Esports @ 48¢ — won (+106)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
