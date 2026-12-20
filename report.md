@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 20:50
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 20:55
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -12,14 +12,14 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | unanimous_2 | 133 | 82 | 42-40 | 51% | 56¢ | $-182 | -1.6% |
 | whale_100k | 34 | 25 | 17-8 | 68% | 56¢ | $+724 | +24.1% |
 | conviction | 213 | 109 | 54-55 | 50% | 60¢ | $-1,622 | -9.2% |
-| follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
+| follow:BreakTheBank | 16 | 7 | 5-2 | 71% | 48¢ | $+680 | +45.4% |
 | fade_money | 25 | 19 | 6-13 | 32% | 41¢ | $-537 | -25.5% |
 | pre:money_100k | 6 | 2 | 1-1 | 50% | 60¢ | $-54 | -27.0% |
 | pre:money_250k | 1 | 0 | 0-0 | 0% | 48¢ | $+0 | +0.0% |
 | pre:crowd_3 | 7 | 2 | 2-0 | 100% | 62¢ | $+97 | +48.4% |
 | pre:money_and_crowd | 2 | 0 | 0-0 | 0% | 72¢ | $+0 | +0.0% |
 | pre:whale_100k | 5 | 2 | 1-1 | 50% | 62¢ | $-54 | -27.0% |
-| pre:follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
+| pre:follow:BreakTheBank | 1 | 0 | 0-0 | 0% | 34¢ | $+0 | +0.0% |
 
 **By price paid** (game W-L, ROI)
 
@@ -48,7 +48,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | nigiri99 | 286 | 120 | 72-48 | $+740 | +3.5% |
 | keeptheblueflag | 140 | 93 | 52-41 | $+693 | +5.8% |
-| BreakTheBank | 15 | 7 | 5-2 | $+680 | +45.4% |
+| BreakTheBank | 16 | 7 | 5-2 | $+680 | +45.4% |
 | VirIntrepidus | 24 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 6 | 4 | 4-0 | $+360 | +90.0% |
@@ -89,6 +89,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:follow:BreakTheBank: Jets vs. Cardinals → Cardinals @ 34¢ [BreakTheBank] — open
+- follow:BreakTheBank: Jets vs. Cardinals → Cardinals @ 34¢ [BreakTheBank] — open
 - whale_100k: Spread: Broncos (-7.5) → Raiders @ 56¢ [sinasinner] — open
 - conviction: Spread: Broncos (-7.5) → Broncos @ 44¢ [VirIntrepidus] — open
 - conviction: Los Angeles Kings vs. Buffalo Sabres → Los Angeles Kings @ 42¢ [keeptheblueflag] — open
@@ -112,7 +114,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Lions vs. Vikings: O/U 48.5 → Over @ 40¢ [nigiri99] — open
 - pre:whale_100k: Dolphins vs. Packers → Packers @ 88¢ [Robloxlegend2008] — open
 - pre:money_and_crowd: Dolphins vs. Packers → Packers @ 88¢ — open
-- pre:crowd_3: Dolphins vs. Packers → Packers @ 88¢ — open
-- pre:money_100k: Dolphins vs. Packers → Packers @ 88¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
