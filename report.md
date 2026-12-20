@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 00:28
+Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 00:44
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 21 | 16 | 11-5 | 69% | 63¢ | $+225 | +13.2% |
 | money_250k | 3 | 2 | 2-0 | 100% | 61¢ | $+159 | +79.5% |
 | money_and_crowd | 6 | 4 | 4-0 | 100% | 73¢ | $+99 | +24.7% |
-| unanimous_2 | 106 | 64 | 32-32 | 50% | 55¢ | $+183 | +2.0% |
+| unanimous_2 | 106 | 65 | 33-32 | 51% | 55¢ | $+263 | +2.9% |
 | whale_100k | 26 | 16 | 13-3 | 81% | 55¢ | $+828 | +48.7% |
-| conviction | 152 | 79 | 36-43 | 46% | 59¢ | $-1,589 | -13.2% |
+| conviction | 152 | 80 | 36-44 | 45% | 59¢ | $-1,689 | -14.0% |
 | follow:BreakTheBank | 14 | 5 | 3-2 | 60% | 48¢ | $+342 | +34.2% |
 | fade_money | 18 | 14 | 4-10 | 29% | 41¢ | $-362 | -24.2% |
 
@@ -23,9 +23,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | — | 6-3 (+30%) | 5-2 (-11%) | — |
 | money_250k | — | 1-0 (+130%) | 1-0 (+29%) | — |
 | money_and_crowd | — | — | 4-0 (+25%) | — |
-| unanimous_2 | 5-7 (+16%) | 23-25 (-5%) | 13-1 (+18%) | 1-0 (+8%) |
+| unanimous_2 | 5-7 (+16%) | 24-25 (-4%) | 13-1 (+18%) | 1-0 (+8%) |
 | whale_100k | — | 10-2 (+70%) | 4-1 (-2%) | — |
-| conviction | 4-5 (+18%) | 23-35 (-23%) | 17-4 (+4%) | 11-2 (-10%) |
+| conviction | 4-5 (+18%) | 23-36 (-24%) | 17-4 (+4%) | 11-2 (-10%) |
 | follow:BreakTheBank | 0-1 (-100%) | 3-2 (+53%) | 1-0 (+20%) | — |
 | fade_money | 1-5 (-32%) | 3-5 (-25%) | 1-0 (+32%) | — |
 
@@ -33,8 +33,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 96 | 65 | 40-25 | $+1,194 | +14.0% |
-| nigiri99 | 197 | 92 | 57-35 | $+1,046 | +6.7% |
+| nigiri99 | 197 | 93 | 58-35 | $+1,136 | +7.2% |
+| keeptheblueflag | 96 | 66 | 40-26 | $+1,094 | +12.7% |
 | cigarettes | 40 | 21 | 13-8 | $+848 | +22.9% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 11 | 3 | 2-1 | $+384 | +76.8% |
@@ -51,7 +51,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | AnonymousUsername | 39 | 23 | 13-10 | $-21 | -0.6% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | fantasy7788 | 3 | 2 | 0-2 | $-200 | -100.0% |
-| Robloxlegend2008 | 43 | 17 | 5-12 | $-484 | -13.8% |
+| Robloxlegend2008 | 43 | 18 | 6-12 | $-404 | -11.2% |
 | CUTJALENHURTS | 24 | 10 | 3-7 | $-602 | -54.7% |
 | 0x2c33 | 98 | 67 | 32-35 | $-842 | -9.7% |
 | Flaznorp | 504 | 210 | 94-116 | $-1,019 | -2.3% |
