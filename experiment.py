@@ -48,10 +48,14 @@ STRATEGIES = {
     "follow:BreakTheBank": "Copy every BreakTheBank pre-game bet",
     "fade_money":      "CONTROL: bet AGAINST the money_100k side",
 }
+# "pre:" variants: the same rules judged only on the state ~10 min before kickoff (ignores early money that left)
+PRE_WINDOW_MIN = 12
+PRE_BASE = ["money_100k", "money_250k", "crowd_3", "money_and_crowd", "whale_100k", "follow:BreakTheBank"]
+STRATEGIES.update({f"pre:{k}": f"{STRATEGIES[k]} — judged ~10 min before kickoff" for k in PRE_BASE})
 
 
 # Phone alerts (ntfy) only for the rarer, bigger signals; every strategy still runs in the experiment.
-ALERT_STRATEGIES = {"money_250k", "money_and_crowd", "follow:BreakTheBank"}
+ALERT_STRATEGIES = {"pre:money_250k", "pre:money_and_crowd", "pre:follow:BreakTheBank"}  # alerts only ~10 min pre-kickoff
 
 
 def get(url, tries=3):
@@ -246,6 +250,8 @@ def scan(c):
             if money: fired.append(("fade_money", 1 - oi, None))
             for t in me:  # per-trader record (follow:<name>) for every watched trader
                 fired.append((f"follow:{t}", oi, t))
+            if gs <= now() + timedelta(minutes=PRE_WINDOW_MIN):  # kickoff is close: judge on the current state
+                fired += [(f"pre:{st}", sd, tr) for st, sd, tr in list(fired) if st in PRE_BASE]
             for strat, side, trader in fired:
                 outcome, title, price, slug = label.get((cid, side), (None, None, None, None))
                 if price is None:  # opposite side price = 1 - our side's price
@@ -270,6 +276,11 @@ def scan(c):
                                                      mine, theirs, avgp, label))
     c.commit()
     notify(alerts)
+    # wake the loop ~10 min before the next kickoff if that comes before the regular 15-min scan
+    t0 = now().timestamp()
+    kicks = sorted({parse_ts(starts.get(x)).timestamp() for x in book if parse_ts(starts.get(x))})
+    cands = [k - 600 for k in kicks if k - 600 > t0 + 60]
+    (HERE / ".next_wake").write_text(str(int(min([t0 + 900] + cands))))
     return new
 
 
@@ -282,6 +293,7 @@ def alert_text(strat, title, outcome, price, gs, slug, cid, side, mine, theirs, 
     from zoneinfo import ZoneInfo
     et = gs.astimezone(ZoneInfo("America/New_York"))
     start = et.strftime("%a %b %d, %I:%M %p ET").replace(" 0", " ")
+    start += f" (in {max(0, round((gs - now()).total_seconds() / 60))} min)"
     other_outcome = label.get((cid, 1 - side), (None,))[0] or "other side"
     def who(d, s):
         top = sorted(d.items(), key=lambda kv: -kv[1])[:4]
@@ -309,7 +321,7 @@ def notify(blocks):
         return
     body = "\n\n".join(blocks[:8]) + (f"\n\n...and {len(blocks) - 8} more" if len(blocks) > 8 else "")
     first = blocks[0].split("\n")[0]
-    title = first if len(blocks) == 1 else f"{len(blocks)} new signals — {first}"
+    title = ("Kickoff soon: " + first) if len(blocks) == 1 else f"Kickoff soon: {len(blocks)} signals — {first}"
     try:
         req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body[:3900].encode(),
                                      headers={"Title": title.encode("ascii", "ignore").decode()[:200], **UA})

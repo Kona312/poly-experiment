@@ -1,5 +1,5 @@
 name: scan
-# One run loops for ~5h45m (scan every 15 min), then starts its own successor.
+# One run loops for ~5h45m (scan every 15 min, plus a check ~10 min before each kickoff), then starts its own successor.
 # The hourly schedule is only a backup in case the chain ever breaks.
 on:
   schedule:
@@ -28,14 +28,19 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           end=$(( $(date +%s) + 345*60 ))
           while :; do
+            rm -f .next_wake
             python experiment.py run || echo "scan failed; retrying next cycle"
             git add experiment.db report.md
             if ! git diff --cached --quiet; then
               git commit -q -m "scan $(date -u +%Y-%m-%dT%H:%MZ)"
               git pull -q --rebase && git push -q || echo "push failed; will retry next cycle"
             fi
-            [ $(( $(date +%s) + 15*60 )) -lt $end ] || break
-            sleep 900
+            # next check: 15 min from now, or ~10 min before the next kickoff if sooner (written by the script)
+            now=$(date +%s); wake=$(cat .next_wake 2>/dev/null || echo $((now + 900)))
+            [ "$wake" -gt $((now + 30)) ] 2>/dev/null || wake=$((now + 30))
+            [ "$wake" -gt $((now + 900)) ] && wake=$((now + 900))
+            [ "$wake" -lt "$end" ] || break
+            sleep $((wake - now))
           done
       - name: Start the next run
         if: always()
