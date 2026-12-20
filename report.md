@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 05:56
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 06:12
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 23 | 20 | 13-7 | 65% | 62¢ | $+395 | +17.9% |
 | money_250k | 3 | 3 | 3-0 | 100% | 61¢ | $+219 | +73.0% |
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
-| unanimous_2 | 110 | 70 | 35-35 | 50% | 55¢ | $-87 | -0.8% |
+| unanimous_2 | 110 | 71 | 35-36 | 49% | 55¢ | $-187 | -1.8% |
 | whale_100k | 29 | 22 | 16-6 | 73% | 54¢ | $+878 | +32.5% |
 | conviction | 157 | 90 | 40-50 | 44% | 59¢ | $-2,242 | -15.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
@@ -29,7 +29,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 1-0 (+239%) | 7-5 (+17%) | 5-2 (-11%) | — |
 | money_250k | — | 2-0 (+95%) | 1-0 (+29%) | — |
 | money_and_crowd | — | 1-1 (-20%) | 4-0 (+25%) | — |
-| unanimous_2 | 5-8 (-1%) | 26-28 (-6%) | 15-1 (+19%) | 1-0 (+8%) |
+| unanimous_2 | 5-8 (-1%) | 26-29 (-7%) | 15-1 (+19%) | 1-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 13-4 (+39%) | 4-1 (-2%) | — |
 | conviction | 5-7 (+9%) | 26-42 (-24%) | 18-4 (+6%) | 11-2 (-10%) |
 | follow:BreakTheBank | 0-2 (-100%) | 5-2 (+72%) | 1-0 (+20%) | — |
@@ -51,16 +51,16 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | VirIntrepidus | 12 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 3 | 3 | 3-0 | $+318 | +106.0% |
-| nigiri99 | 204 | 106 | 63-43 | $+281 | +1.5% |
+| nigiri99 | 204 | 107 | 63-44 | $+181 | +0.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 44 | 25 | 15-10 | $+166 | +4.1% |
-| chubbytoro | 4 | 2 | 2-0 | $+86 | +42.9% |
 | Mentallyillgambld | 6 | 2 | 1-1 | $+76 | +19.0% |
 | fantasy7788 | 5 | 4 | 2-2 | $+70 | +17.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
-| AnonymousUsername | 45 | 28 | 17-11 | $+25 | +0.7% |
+| chubbytoro | 4 | 3 | 2-1 | $+46 | +11.4% |
+| AnonymousUsername | 46 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 6 | 4 | 2-2 | $-19 | -4.8% |
-| 0x492442EaB586F242B53bDa | 4 | 2 | 1-1 | $-98 | -32.7% |
+| 0x492442EaB586F242B53bDa | 4 | 3 | 1-2 | $-198 | -49.5% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | surfandturf | 8 | 7 | 3-4 | $-207 | -29.5% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
@@ -95,7 +95,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Ottawa Senators vs. Chicago Blackhawks → Ottawa Senators @ 70¢ — open
 - conviction: Colts vs. Titans → Colts @ 50¢ [AnonymousUsername] — open
 - crowd_3: Will Crystal Palace FC win on 2026-12-20? → No @ 68¢ — open
-- unanimous_2: San Jose Sharks vs. Vancouver Canucks → Vancouver Canucks @ 40¢ — open
+- unanimous_2: San Jose Sharks vs. Vancouver Canucks → Vancouver Canucks @ 40¢ — lost (-100)
 - conviction: Saints vs. Buccaneers → Buccaneers @ 72¢ [keeptheblueflag] — open
 - whale_100k: Lakers vs. Nuggets → Lakers @ 32¢ [fantasy7788] — won (+208)
 - conviction: Bears vs. Bills: O/U 54.5 → Under @ 48¢ [keeptheblueflag] — lost (-100)
