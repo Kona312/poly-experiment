@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 06:43
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 06:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -14,11 +14,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | conviction | 159 | 90 | 40-50 | 44% | 59¢ | $-2,242 | -15.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 20 | 17 | 5-12 | 29% | 42¢ | $-543 | -28.6% |
-| pre:money_100k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
+| pre:money_100k | 1 | 0 | 0-0 | 0% | 52¢ | $+0 | +0.0% |
 | pre:money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:crowd_3 | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:money_and_crowd | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
-| pre:whale_100k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
+| pre:whale_100k | 1 | 0 | 0-0 | 0% | 52¢ | $+0 | +0.0% |
 | pre:follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 
 **By price paid** (game W-L, ROI)
@@ -65,7 +65,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | surfandturf | 8 | 7 | 3-4 | $-207 | -29.5% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
-| Flaznorp | 514 | 215 | 96-119 | $-843 | -1.8% |
+| Flaznorp | 515 | 215 | 96-119 | $-843 | -1.8% |
 | 0x2c33 | 104 | 73 | 33-40 | $-1,511 | -15.3% |
 
 **Strategies**
@@ -87,6 +87,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:whale_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ [fantasy7788] — open
+- pre:money_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ — open
 - conviction: Spread: RC Deportivo A Coruña (-1.5) → Real Madrid CF @ 98¢ [Flaznorp] — open
 - conviction: Ottawa Senators vs. Chicago Blackhawks → Ottawa Senators @ 72¢ [nigiri99] — open
 - fade_money: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → BC.Game Esports @ 48¢ — open
@@ -110,7 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - crowd_3: Bears vs. Bills: O/U 52.5 → Under @ 40¢ — lost (-100)
 - conviction: Texas Tech vs. Miami (FL) → Miami (FL) @ 74¢ [nigiri99] — open
 - conviction: Spread: Bills (-2.5) → Bears @ 42¢ [nigiri99] — lost (-100)
-- conviction: Bears vs. Bills: O/U 52.5 → Under @ 40¢ [CUTJALENHURTS] — lost (-100)
-- unanimous_2: Bears vs. Bills: O/U 52.5 → Under @ 40¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
