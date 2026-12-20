@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 02:01
+Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 02:17
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 6 | 4 | 4-0 | 100% | 73¢ | $+99 | +24.7% |
 | unanimous_2 | 107 | 66 | 33-33 | 50% | 55¢ | $+163 | +1.8% |
 | whale_100k | 28 | 18 | 14-4 | 78% | 54¢ | $+820 | +39.0% |
-| conviction | 154 | 81 | 37-44 | 46% | 59¢ | $-1,546 | -12.1% |
+| conviction | 155 | 81 | 37-44 | 46% | 59¢ | $-1,546 | -12.1% |
 | follow:BreakTheBank | 15 | 6 | 4-2 | 67% | 49¢ | $+623 | +44.5% |
 | fade_money | 19 | 15 | 4-11 | 27% | 41¢ | $-462 | -28.9% |
 
@@ -33,8 +33,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 100 | 66 | 40-26 | $+1,014 | +11.5% |
-| nigiri99 | 202 | 95 | 58-37 | $+909 | +5.5% |
+| nigiri99 | 202 | 96 | 59-37 | $+1,080 | +6.5% |
+| keeptheblueflag | 101 | 66 | 40-26 | $+1,014 | +11.5% |
 | cigarettes | 42 | 22 | 13-9 | $+748 | +19.7% |
 | BreakTheBank | 15 | 6 | 4-2 | $+623 | +44.5% |
 | VirIntrepidus | 12 | 4 | 3-1 | $+534 | +66.8% |
@@ -69,6 +69,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Saints vs. Buccaneers → Buccaneers @ 72¢ [keeptheblueflag] — open
 - whale_100k: Lakers vs. Nuggets → Lakers @ 32¢ [fantasy7788] — open
 - conviction: Bears vs. Bills: O/U 54.5 → Under @ 48¢ [keeptheblueflag] — open
 - follow:BreakTheBank: Bears vs. Bills → Bills @ 64¢ [BreakTheBank] — open
@@ -93,6 +94,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Hawks (-4.5) → Magic @ 54¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Hawks (-4.5) → Magic @ 54¢ — open
 - crowd_3: Magic vs. Hawks → Hawks @ 58¢ — open
-- conviction: Magic vs. Hawks → Magic @ 42¢ [Robloxlegend2008] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
