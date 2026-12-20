@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 08:21
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 08:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 23 | 20 | 13-7 | 65% | 62¢ | $+395 | +17.9% |
 | money_250k | 3 | 3 | 3-0 | 100% | 61¢ | $+219 | +73.0% |
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
-| unanimous_2 | 111 | 71 | 35-36 | 49% | 56¢ | $-187 | -1.8% |
+| unanimous_2 | 113 | 71 | 35-36 | 49% | 55¢ | $-187 | -1.8% |
 | whale_100k | 29 | 23 | 16-7 | 70% | 54¢ | $+778 | +27.8% |
-| conviction | 159 | 91 | 41-50 | 45% | 59¢ | $-1,990 | -13.4% |
+| conviction | 161 | 91 | 41-50 | 45% | 59¢ | $-1,990 | -13.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 20 | 17 | 5-12 | 29% | 42¢ | $-543 | -28.6% |
 | pre:money_100k | 1 | 0 | 0-0 | 0% | 52¢ | $+0 | +0.0% |
@@ -48,15 +48,15 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | cigarettes | 42 | 24 | 15-9 | $+936 | +22.8% |
 | BreakTheBank | 15 | 7 | 5-2 | $+680 | +45.4% |
 | VirIntrepidus | 12 | 5 | 3-2 | $+507 | +42.3% |
-| keeptheblueflag | 105 | 74 | 42-32 | $+507 | +5.1% |
+| keeptheblueflag | 107 | 74 | 42-32 | $+507 | +5.1% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| nigiri99 | 212 | 109 | 64-45 | $+334 | +1.7% |
+| nigiri99 | 215 | 109 | 64-45 | $+334 | +1.7% |
 | Sassy-Bucket | 3 | 3 | 3-0 | $+318 | +106.0% |
 | fantasy7788 | 5 | 4 | 2-2 | $+70 | +17.6% |
 | 0xBc43c8bfBC4d77c2FC9011 | 47 | 26 | 15-11 | $+66 | +1.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | chubbytoro | 4 | 3 | 2-1 | $+46 | +11.4% |
-| AnonymousUsername | 51 | 28 | 17-11 | $+25 | +0.7% |
+| AnonymousUsername | 52 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 6 | 5 | 2-3 | $-119 | -23.8% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
@@ -65,8 +65,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | surfandturf | 8 | 8 | 3-5 | $-307 | -38.3% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
-| Flaznorp | 522 | 215 | 96-119 | $-843 | -1.8% |
-| 0x2c33 | 106 | 74 | 34-40 | $-1,401 | -14.0% |
+| Flaznorp | 524 | 215 | 96-119 | $-843 | -1.8% |
+| 0x2c33 | 107 | 74 | 34-40 | $-1,401 | -14.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -87,6 +87,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Falcons vs. Commanders: O/U 42.5 → Under @ 46¢ — open
+- conviction: Brighton & Hove Albion FC vs. Ipswich Town FC: O/U 2.5 → Under @ 38¢ [nigiri99] — open
+- unanimous_2: ACF Fiorentina vs. Bologna FC 1909: O/U 2.5 → Over @ 50¢ — open
+- conviction: Ravens vs. Steelers: O/U 40.5 → Under @ 56¢ [keeptheblueflag] — open
 - unanimous_2: Will Brighton & Hove Albion FC win on 2026-12-20? → Yes @ 74¢ — open
 - pre:whale_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ [fantasy7788] — open
 - pre:money_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ — open
@@ -108,9 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - fade_money: Bears vs. Bills: O/U 54.5 → Under @ 48¢ — lost (-100)
 - whale_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ [sinasinner] — won (+90)
 - money_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ — won (+90)
-- unanimous_2: Spread: Bills (-7.5) → Bills @ 32¢ — lost (-100)
-- conviction: Bulls vs. Mavericks → Mavericks @ 66¢ [Robloxlegend2008] — won (+50)
-- crowd_3: Bears vs. Bills: O/U 52.5 → Under @ 40¢ — lost (-100)
-- conviction: Texas Tech vs. Miami (FL) → Miami (FL) @ 74¢ [nigiri99] — won (+36)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
