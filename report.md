@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 03:03
+Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 03:19
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 6 | 4 | 4-0 | 100% | 73¢ | $+99 | +24.7% |
 | unanimous_2 | 108 | 68 | 34-34 | 50% | 55¢ | $-26 | -0.3% |
 | whale_100k | 28 | 19 | 14-5 | 74% | 54¢ | $+720 | +32.7% |
-| conviction | 155 | 84 | 37-47 | 44% | 59¢ | $-1,946 | -14.7% |
+| conviction | 155 | 86 | 38-48 | 44% | 59¢ | $-1,963 | -14.6% |
 | follow:BreakTheBank | 15 | 6 | 4-2 | 67% | 49¢ | $+623 | +44.5% |
 | fade_money | 19 | 15 | 4-11 | 27% | 41¢ | $-462 | -28.9% |
 
@@ -25,7 +25,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | — | 4-0 (+25%) | — |
 | unanimous_2 | 5-7 (+16%) | 25-27 (-8%) | 14-1 (+18%) | 1-0 (+8%) |
 | whale_100k | 0-1 (-100%) | 12-3 (+52%) | 4-1 (-2%) | — |
-| conviction | 4-6 (+6%) | 24-39 (-23%) | 17-4 (+4%) | 11-2 (-10%) |
+| conviction | 4-6 (+6%) | 25-40 (-22%) | 17-4 (+4%) | 11-2 (-10%) |
 | follow:BreakTheBank | 0-2 (-100%) | 4-2 (+73%) | 1-0 (+20%) | — |
 | fade_money | 1-6 (-42%) | 3-5 (-25%) | 1-0 (+32%) | — |
 
@@ -34,7 +34,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | keeptheblueflag | 101 | 68 | 41-27 | $+987 | +10.7% |
-| nigiri99 | 202 | 100 | 60-40 | $+881 | +5.0% |
+| nigiri99 | 202 | 101 | 61-40 | $+890 | +5.0% |
 | cigarettes | 42 | 22 | 13-9 | $+748 | +19.7% |
 | BreakTheBank | 15 | 6 | 4-2 | $+623 | +44.5% |
 | VirIntrepidus | 12 | 4 | 3-1 | $+534 | +66.8% |
@@ -51,10 +51,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | sinasinner | 5 | 3 | 1-2 | $-110 | -36.5% |
 | fantasy7788 | 4 | 3 | 1-2 | $-137 | -45.8% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
-| Robloxlegend2008 | 47 | 19 | 7-12 | $-280 | -6.8% |
-| CUTJALENHURTS | 24 | 12 | 3-9 | $-902 | -64.4% |
+| Robloxlegend2008 | 47 | 21 | 8-13 | $-297 | -6.9% |
+| CUTJALENHURTS | 24 | 13 | 4-9 | $-755 | -50.3% |
 | 0x2c33 | 100 | 70 | 33-37 | $-1,171 | -12.5% |
-| Flaznorp | 506 | 213 | 95-118 | $-1,187 | -2.6% |
+| Flaznorp | 508 | 213 | 95-118 | $-1,187 | -2.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -84,8 +84,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Bills (-2.5) → Bears @ 42¢ [nigiri99] — open
 - conviction: Bears vs. Bills: O/U 52.5 → Under @ 40¢ [CUTJALENHURTS] — open
 - unanimous_2: Bears vs. Bills: O/U 52.5 → Under @ 40¢ — open
-- conviction: Tampa Bay Lightning vs. Toronto Maple Leafs → Tampa Bay Lightning @ 55¢ [Robloxlegend2008] — open
-- conviction: Dallas Stars vs. Winnipeg Jets → Dallas Stars @ 60¢ [Robloxlegend2008] — open
+- conviction: Tampa Bay Lightning vs. Toronto Maple Leafs → Tampa Bay Lightning @ 55¢ [Robloxlegend2008] — won (+83)
+- conviction: Dallas Stars vs. Winnipeg Jets → Dallas Stars @ 60¢ [Robloxlegend2008] — lost (-100)
 - conviction: Los Angeles Kings vs. Columbus Blue Jackets → Columbus Blue Jackets @ 46¢ [keeptheblueflag] — open
 - fade_money: Los Angeles Kings vs. Columbus Blue Jackets → Columbus Blue Jackets @ 46¢ — open
 - whale_100k: Los Angeles Kings vs. Columbus Blue Jackets → Los Angeles Kings @ 55¢ [0x492442EaB586F242B53bDa] — open
