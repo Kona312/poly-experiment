@@ -1,12 +1,12 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 22:21
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 22:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 27 | 22 | 14-8 | 64% | 59¢ | $+499 | +19.9% |
-| crowd_3 | 33 | 25 | 17-8 | 68% | 60¢ | $+439 | +14.6% |
+| crowd_3 | 34 | 25 | 17-8 | 68% | 61¢ | $+439 | +14.6% |
 | money_250k | 4 | 4 | 4-0 | 100% | 58¢ | $+323 | +80.8% |
 | money_and_crowd | 8 | 8 | 6-2 | 75% | 73¢ | $+59 | +7.4% |
 | unanimous_2 | 135 | 89 | 46-43 | 52% | 56¢ | $-185 | -1.4% |
@@ -46,7 +46,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | VirIntrepidus | 26 | 9 | 6-3 | $+1,204 | +57.3% |
-| nigiri99 | 295 | 130 | 78-52 | $+989 | +4.1% |
+| nigiri99 | 296 | 130 | 78-52 | $+989 | +4.1% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | keeptheblueflag | 140 | 100 | 54-46 | $+681 | +5.2% |
 | BreakTheBank | 19 | 7 | 5-2 | $+680 | +45.4% |
@@ -89,6 +89,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Jazz vs. Cavaliers → Cavaliers @ 72¢ — open
 - unanimous_2: Spread: Spurs (-10.5) → Spurs @ 48¢ — open
 - follow:BreakTheBank: Kings vs. Heat → Kings @ 14¢ [BreakTheBank] — open
 - pre:crowd_3: Dallas Stars vs. Winnipeg Jets → Dallas Stars @ 55¢ — open
@@ -113,6 +114,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - pre:money_100k: Broncos vs. Raiders → Broncos @ 74¢ — open
 - conviction: Spread: Rams (-10.5) → Cowboys @ 70¢ [nigiri99] — open
 - conviction: Broncos vs. Raiders → Raiders @ 26¢ [CUTJALENHURTS] — open
-- fade_money: Broncos vs. Raiders → Raiders @ 26¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
