@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 02:33
+Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 02:48
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 22 | 16 | 11-5 | 69% | 62¢ | $+225 | +13.2% |
 | money_250k | 3 | 2 | 2-0 | 100% | 61¢ | $+159 | +79.5% |
 | money_and_crowd | 6 | 4 | 4-0 | 100% | 73¢ | $+99 | +24.7% |
-| unanimous_2 | 107 | 67 | 34-33 | 51% | 55¢ | $+274 | +2.9% |
+| unanimous_2 | 108 | 67 | 34-33 | 51% | 55¢ | $+274 | +2.9% |
 | whale_100k | 28 | 18 | 14-4 | 78% | 54¢ | $+820 | +39.0% |
 | conviction | 155 | 82 | 37-45 | 45% | 59¢ | $-1,646 | -12.8% |
 | follow:BreakTheBank | 15 | 6 | 4-2 | 67% | 49¢ | $+623 | +44.5% |
@@ -41,7 +41,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 3 | 2 | 2-0 | $+247 | +123.5% |
 | Mentallyillgambld | 6 | 1 | 1-0 | $+176 | +58.7% |
-| 0x492442EaB586F242B53bDa | 3 | 1 | 1-0 | $+102 | +102.0% |
+| 0x492442EaB586F242B53bDa | 4 | 1 | 1-0 | $+102 | +102.0% |
 | chubbytoro | 4 | 2 | 2-0 | $+86 | +42.9% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 44 | 24 | 14-10 | $+23 | +0.6% |
@@ -69,6 +69,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: San Jose Sharks vs. Vancouver Canucks → Vancouver Canucks @ 40¢ — open
 - conviction: Saints vs. Buccaneers → Buccaneers @ 72¢ [keeptheblueflag] — open
 - whale_100k: Lakers vs. Nuggets → Lakers @ 32¢ [fantasy7788] — open
 - conviction: Bears vs. Bills: O/U 54.5 → Under @ 48¢ [keeptheblueflag] — open
@@ -93,6 +94,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - money_100k: Los Angeles Kings vs. Columbus Blue Jackets → Los Angeles Kings @ 55¢ — open
 - conviction: Spread: Hawks (-4.5) → Magic @ 54¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Hawks (-4.5) → Magic @ 54¢ — open
-- crowd_3: Magic vs. Hawks → Hawks @ 58¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
