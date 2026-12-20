@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 16:37
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 16:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,14 +9,14 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 28 | 21 | 14-7 | 67% | 63¢ | $+441 | +19.2% |
 | money_250k | 4 | 3 | 3-0 | 100% | 58¢ | $+219 | +73.0% |
 | money_and_crowd | 7 | 6 | 5-1 | 83% | 75¢ | $+59 | +9.8% |
-| unanimous_2 | 123 | 75 | 39-36 | 52% | 56¢ | $+35 | +0.3% |
+| unanimous_2 | 125 | 75 | 39-36 | 52% | 56¢ | $+35 | +0.3% |
 | whale_100k | 32 | 24 | 16-8 | 67% | 56¢ | $+678 | +23.4% |
 | conviction | 192 | 101 | 49-52 | 49% | 60¢ | $-1,525 | -9.5% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 23 | 18 | 6-12 | 33% | 40¢ | $-437 | -21.8% |
 | pre:money_100k | 2 | 1 | 0-1 | 0% | 60¢ | $-100 | -100.0% |
 | pre:money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
-| pre:crowd_3 | 1 | 0 | 0-0 | 0% | 70¢ | $+0 | +0.0% |
+| pre:crowd_3 | 2 | 0 | 0-0 | 0% | 68¢ | $+0 | +0.0% |
 | pre:money_and_crowd | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:whale_100k | 2 | 1 | 0-1 | 0% | 60¢ | $-100 | -100.0% |
 | pre:follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
@@ -47,8 +47,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|
 | cigarettes | 43 | 24 | 15-9 | $+936 | +22.8% |
 | BreakTheBank | 15 | 7 | 5-2 | $+680 | +45.4% |
-| nigiri99 | 246 | 114 | 68-46 | $+660 | +3.2% |
-| keeptheblueflag | 126 | 82 | 47-35 | $+593 | +5.5% |
+| nigiri99 | 247 | 115 | 69-46 | $+665 | +3.2% |
+| keeptheblueflag | 129 | 82 | 47-35 | $+593 | +5.5% |
 | VirIntrepidus | 21 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 4 | 3 | 3-0 | $+318 | +106.0% |
@@ -66,7 +66,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Robloxlegend2008 | 50 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 16 | 6-10 | $-637 | -30.3% |
 | 0x2c33 | 114 | 77 | 36-41 | $-1,247 | -12.0% |
-| Flaznorp | 620 | 248 | 112-136 | $-1,273 | -2.5% |
+| Flaznorp | 623 | 250 | 112-138 | $-1,376 | -2.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -87,6 +87,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Colts vs. Titans: O/U 48.5 → Over @ 44¢ — open
+- unanimous_2: Deportivo Alavés vs. Elche CF: O/U 2.5 → Over @ 54¢ — open
+- pre:crowd_3: Genoa CFC vs. Udinese Calcio: O/U 2.5 → Under @ 64¢ — open
 - fade_money: Dolphins vs. Packers → Dolphins @ 12¢ — open
 - whale_100k: Dolphins vs. Packers → Packers @ 88¢ [Robloxlegend2008] — open
 - money_and_crowd: Dolphins vs. Packers → Packers @ 88¢ — open
@@ -109,8 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Commanders (-5.5) → Commanders @ 52¢ [0xBc43c8bfBC4d77c2FC9011] — open
 - unanimous_2: Spread: Commanders (-5.5) → Commanders @ 52¢ — open
 - conviction: Exact Score: Arsenal FC 2 - 1 Manchester United FC? → No @ 90¢ [Flaznorp] — open
-- conviction: Philadelphia Flyers vs. Boston Bruins → Philadelphia Flyers @ 50¢ [chubbytoro] — open
-- unanimous_2: Genoa CFC vs. Udinese Calcio: O/U 2.5 → Under @ 62¢ — open
-- crowd_3: Genoa CFC vs. Udinese Calcio: O/U 2.5 → Under @ 62¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
