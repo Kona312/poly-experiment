@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 19:50
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 20:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 30 | 23 | 16-7 | 70% | 62¢ | $+545 | +21.8% |
 | money_250k | 4 | 3 | 3-0 | 100% | 58¢ | $+219 | +73.0% |
 | money_and_crowd | 8 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
-| unanimous_2 | 133 | 81 | 41-40 | 51% | 56¢ | $-265 | -2.3% |
+| unanimous_2 | 133 | 82 | 42-40 | 51% | 56¢ | $-182 | -1.6% |
 | whale_100k | 33 | 25 | 17-8 | 68% | 56¢ | $+724 | +24.1% |
-| conviction | 211 | 108 | 53-55 | 49% | 60¢ | $-1,699 | -9.7% |
+| conviction | 211 | 109 | 54-55 | 50% | 60¢ | $-1,622 | -9.2% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 25 | 19 | 6-13 | 32% | 41¢ | $-537 | -25.5% |
 | pre:money_100k | 6 | 2 | 1-1 | 50% | 60¢ | $-54 | -27.0% |
@@ -29,9 +29,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 1-0 (+239%) | 9-5 (+21%) | 6-2 (-4%) | — |
 | money_250k | — | 2-0 (+95%) | 1-0 (+29%) | — |
 | money_and_crowd | — | 1-1 (-20%) | 4-0 (+25%) | — |
-| unanimous_2 | 5-8 (-1%) | 30-33 (-9%) | 17-1 (+19%) | 1-0 (+8%) |
+| unanimous_2 | 5-8 (-1%) | 31-33 (-7%) | 17-1 (+19%) | 1-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 14-6 (+27%) | 4-1 (-2%) | — |
-| conviction | 5-9 (-6%) | 35-45 (-16%) | 22-4 (+10%) | 15-2 (-5%) |
+| conviction | 5-9 (-6%) | 36-45 (-15%) | 22-4 (+10%) | 15-2 (-5%) |
 | follow:BreakTheBank | 0-2 (-100%) | 5-2 (+72%) | 1-0 (+20%) | — |
 | fade_money | 1-8 (-55%) | 5-6 (-7%) | 1-0 (+32%) | — |
 | pre:money_100k | — | 1-1 (-27%) | — | — |
@@ -46,29 +46,29 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
+| keeptheblueflag | 140 | 92 | 52-40 | $+793 | +6.7% |
+| nigiri99 | 281 | 120 | 72-48 | $+740 | +3.5% |
 | BreakTheBank | 15 | 7 | 5-2 | $+680 | +45.4% |
-| nigiri99 | 281 | 119 | 71-48 | $+630 | +3.0% |
-| keeptheblueflag | 139 | 90 | 50-40 | $+563 | +4.9% |
 | VirIntrepidus | 22 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 6 | 4 | 4-0 | $+360 | +90.0% |
-| 0xBc43c8bfBC4d77c2FC9011 | 53 | 29 | 17-12 | $+162 | +3.7% |
+| 0xBc43c8bfBC4d77c2FC9011 | 53 | 31 | 18-13 | $+198 | +4.3% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | juice-fruit | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
-| xtxpleasecallme | 5 | 1 | 0-0 | $-0 | -0.0% |
 | fantasy7788 | 5 | 5 | 2-3 | $-30 | -5.9% |
 | chubbytoro | 10 | 4 | 2-2 | $-54 | -10.9% |
+| xtxpleasecallme | 5 | 2 | 0-1 | $-77 | -15.5% |
 | sinasinner | 6 | 5 | 2-3 | $-119 | -23.8% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 4 | 3 | 1-2 | $-198 | -49.5% |
 | surfandturf | 9 | 8 | 3-5 | $-307 | -38.3% |
-| Robloxlegend2008 | 60 | 24 | 9-15 | $-547 | -11.6% |
+| Robloxlegend2008 | 61 | 24 | 9-15 | $-547 | -11.6% |
 | AnonymousUsername | 72 | 34 | 18-16 | $-564 | -11.8% |
 | CUTJALENHURTS | 26 | 16 | 6-10 | $-637 | -30.3% |
-| 0x2c33 | 116 | 81 | 38-43 | $-1,306 | -12.0% |
-| Flaznorp | 655 | 276 | 123-153 | $-2,052 | -3.5% |
+| 0x2c33 | 116 | 82 | 39-43 | $-1,265 | -11.5% |
+| Flaznorp | 655 | 279 | 125-154 | $-2,025 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
