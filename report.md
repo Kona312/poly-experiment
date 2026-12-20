@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 03:34
+Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 03:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 6 | 5 | 4-1 | 80% | 73¢ | $-1 | -0.2% |
 | unanimous_2 | 108 | 68 | 34-34 | 50% | 55¢ | $-26 | -0.3% |
 | whale_100k | 28 | 20 | 14-6 | 70% | 54¢ | $+620 | +27.0% |
-| conviction | 156 | 87 | 39-48 | 45% | 59¢ | $-1,843 | -13.7% |
+| conviction | 156 | 88 | 39-49 | 44% | 59¢ | $-1,893 | -13.8% |
 | follow:BreakTheBank | 15 | 6 | 4-2 | 67% | 49¢ | $+623 | +44.5% |
 | fade_money | 19 | 16 | 5-11 | 31% | 41¢ | $-343 | -20.2% |
 
@@ -25,7 +25,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | 0-1 (-100%) | 4-0 (+25%) | — |
 | unanimous_2 | 5-7 (+16%) | 25-27 (-8%) | 14-1 (+18%) | 1-0 (+8%) |
 | whale_100k | 0-1 (-100%) | 12-4 (+43%) | 4-1 (-2%) | — |
-| conviction | 4-6 (+6%) | 26-40 (-21%) | 17-4 (+4%) | 11-2 (-10%) |
+| conviction | 4-6 (+6%) | 26-41 (-21%) | 17-4 (+4%) | 11-2 (-10%) |
 | follow:BreakTheBank | 0-2 (-100%) | 4-2 (+73%) | 1-0 (+20%) | — |
 | fade_money | 1-6 (-42%) | 4-5 (-9%) | 1-0 (+32%) | — |
 
@@ -33,9 +33,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 101 | 69 | 42-27 | $+1,107 | +11.9% |
+| keeptheblueflag | 101 | 70 | 42-28 | $+1,007 | +10.7% |
+| nigiri99 | 203 | 103 | 62-41 | $+828 | +4.6% |
 | cigarettes | 42 | 22 | 13-9 | $+748 | +19.7% |
-| nigiri99 | 203 | 102 | 61-41 | $+690 | +3.9% |
 | BreakTheBank | 15 | 6 | 4-2 | $+623 | +44.5% |
 | VirIntrepidus | 12 | 4 | 3-1 | $+534 | +66.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
@@ -51,10 +51,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | sinasinner | 5 | 3 | 1-2 | $-110 | -36.5% |
 | fantasy7788 | 4 | 3 | 1-2 | $-137 | -45.8% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
-| Robloxlegend2008 | 47 | 21 | 8-13 | $-297 | -6.9% |
+| Robloxlegend2008 | 47 | 22 | 9-13 | $-247 | -5.6% |
 | CUTJALENHURTS | 24 | 13 | 4-9 | $-755 | -50.3% |
-| Flaznorp | 508 | 213 | 95-118 | $-1,187 | -2.6% |
 | 0x2c33 | 100 | 71 | 33-38 | $-1,271 | -13.4% |
+| Flaznorp | 509 | 214 | 95-119 | $-1,387 | -3.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -80,7 +80,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - whale_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ [sinasinner] — open
 - money_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ — open
 - unanimous_2: Spread: Bills (-7.5) → Bills @ 32¢ — open
-- conviction: Bulls vs. Mavericks → Mavericks @ 66¢ [Robloxlegend2008] — open
+- conviction: Bulls vs. Mavericks → Mavericks @ 66¢ [Robloxlegend2008] — won (+50)
 - crowd_3: Bears vs. Bills: O/U 52.5 → Under @ 40¢ — open
 - conviction: Texas Tech vs. Miami (FL) → Miami (FL) @ 74¢ [nigiri99] — open
 - conviction: Spread: Bills (-2.5) → Bears @ 42¢ [nigiri99] — open
