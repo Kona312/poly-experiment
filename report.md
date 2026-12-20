@@ -1,19 +1,19 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 15:35
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 15:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 20 | 18 | 11-7 | 61% | 58¢ | $+249 | +12.4% |
-| crowd_3 | 24 | 20 | 13-7 | 65% | 63¢ | $+395 | +17.9% |
+| money_100k | 21 | 18 | 11-7 | 61% | 58¢ | $+249 | +12.4% |
+| crowd_3 | 25 | 20 | 13-7 | 65% | 62¢ | $+395 | +17.9% |
 | money_250k | 3 | 3 | 3-0 | 100% | 61¢ | $+219 | +73.0% |
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
 | unanimous_2 | 117 | 72 | 36-36 | 50% | 55¢ | $-89 | -0.8% |
 | whale_100k | 30 | 24 | 16-8 | 67% | 54¢ | $+678 | +23.4% |
 | conviction | 185 | 95 | 45-50 | 47% | 60¢ | $-1,740 | -11.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
-| fade_money | 20 | 18 | 6-12 | 33% | 42¢ | $-437 | -21.8% |
+| fade_money | 21 | 18 | 6-12 | 33% | 42¢ | $-437 | -21.8% |
 | pre:money_100k | 1 | 1 | 0-1 | 0% | 52¢ | $-100 | -100.0% |
 | pre:money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:crowd_3 | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
@@ -50,9 +50,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | keeptheblueflag | 124 | 79 | 45-34 | $+569 | +5.5% |
 | VirIntrepidus | 20 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| nigiri99 | 239 | 109 | 64-45 | $+334 | +1.7% |
+| nigiri99 | 241 | 109 | 64-45 | $+334 | +1.7% |
 | Sassy-Bucket | 4 | 3 | 3-0 | $+318 | +106.0% |
-| 0xBc43c8bfBC4d77c2FC9011 | 50 | 26 | 15-11 | $+66 | +1.6% |
+| 0xBc43c8bfBC4d77c2FC9011 | 51 | 26 | 15-11 | $+66 | +1.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | chubbytoro | 8 | 3 | 2-1 | $+46 | +11.4% |
 | AnonymousUsername | 64 | 28 | 17-11 | $+25 | +0.7% |
@@ -65,7 +65,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | surfandturf | 8 | 8 | 3-5 | $-307 | -38.3% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
-| Flaznorp | 603 | 233 | 102-131 | $-1,111 | -2.3% |
+| Flaznorp | 606 | 233 | 102-131 | $-1,111 | -2.3% |
 | 0x2c33 | 112 | 76 | 35-41 | $-1,305 | -12.7% |
 
 **Strategies**
@@ -87,6 +87,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- fade_money: Dolphins vs. Packers: O/U 44.5 → Over @ 50¢ — open
+- money_100k: Dolphins vs. Packers: O/U 44.5 → Under @ 50¢ — open
+- crowd_3: Ravens vs. Steelers: O/U 38.5 → Over @ 52¢ — open
 - conviction: Arsenal FC vs. Manchester United FC: O/U 3.5 → Over @ 46¢ [keeptheblueflag] — open
 - conviction: Lions vs. Vikings → Lions @ 36¢ [keeptheblueflag] — open
 - unanimous_2: Jazz vs. Cavaliers → Cavaliers @ 72¢ — open
@@ -109,8 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Arsenal FC (-1.5) → Arsenal FC @ 48¢ [Flaznorp] — open
 - unanimous_2: Spread: Arsenal FC (-1.5) → Arsenal FC @ 48¢ — open
 - conviction: Spread: Ottawa Senators (-1.5) → Ottawa Senators @ 50¢ [nigiri99] — open
-- conviction: Will Sunderland AFC win on 2026-12-20? → No @ 64¢ [nigiri99] — open
-- conviction: Nottingham Forest FC vs. Everton FC: O/U 2.5 → Under @ 55¢ [keeptheblueflag] — open
-- conviction: Albacete Balompié vs. RCD Mallorca: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — won (+77)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
