@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 97 traders watched · updated Dec 19 23:57
+Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 00:13
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,9 +9,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 21 | 16 | 11-5 | 69% | 63¢ | $+225 | +13.2% |
 | money_250k | 3 | 2 | 2-0 | 100% | 61¢ | $+159 | +79.5% |
 | money_and_crowd | 6 | 4 | 4-0 | 100% | 73¢ | $+99 | +24.7% |
-| unanimous_2 | 105 | 64 | 32-32 | 50% | 55¢ | $+183 | +2.0% |
+| unanimous_2 | 106 | 64 | 32-32 | 50% | 55¢ | $+183 | +2.0% |
 | whale_100k | 26 | 16 | 13-3 | 81% | 55¢ | $+828 | +48.7% |
-| conviction | 149 | 79 | 36-43 | 46% | 59¢ | $-1,589 | -13.2% |
+| conviction | 152 | 79 | 36-43 | 46% | 59¢ | $-1,589 | -13.2% |
 | follow:BreakTheBank | 14 | 5 | 3-2 | 60% | 48¢ | $+342 | +34.2% |
 | fade_money | 18 | 14 | 4-10 | 29% | 41¢ | $-362 | -24.2% |
 
@@ -34,10 +34,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | keeptheblueflag | 96 | 65 | 40-25 | $+1,194 | +14.0% |
-| nigiri99 | 196 | 92 | 57-35 | $+1,046 | +6.7% |
+| nigiri99 | 197 | 92 | 57-35 | $+1,046 | +6.7% |
 | cigarettes | 40 | 21 | 13-8 | $+848 | +22.9% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| VirIntrepidus | 10 | 3 | 2-1 | $+384 | +76.8% |
+| VirIntrepidus | 11 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 14 | 5 | 3-2 | $+342 | +34.2% |
 | Sassy-Bucket | 3 | 2 | 2-0 | $+247 | +123.5% |
 | Mentallyillgambld | 6 | 1 | 1-0 | $+176 | +58.7% |
@@ -52,9 +52,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | fantasy7788 | 3 | 2 | 0-2 | $-200 | -100.0% |
 | Robloxlegend2008 | 43 | 17 | 5-12 | $-484 | -13.8% |
-| CUTJALENHURTS | 23 | 10 | 3-7 | $-602 | -54.7% |
-| 0x2c33 | 97 | 67 | 32-35 | $-842 | -9.7% |
-| Flaznorp | 499 | 210 | 94-116 | $-1,019 | -2.3% |
+| CUTJALENHURTS | 24 | 10 | 3-7 | $-602 | -54.7% |
+| 0x2c33 | 98 | 67 | 32-35 | $-842 | -9.7% |
+| Flaznorp | 503 | 210 | 94-116 | $-1,019 | -2.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -69,6 +69,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Texas Tech vs. Miami (FL) → Miami (FL) @ 74¢ [nigiri99] — open
+- conviction: Spread: Bills (-2.5) → Bears @ 42¢ [nigiri99] — open
+- conviction: Bears vs. Bills: O/U 52.5 → Under @ 40¢ [CUTJALENHURTS] — open
+- unanimous_2: Bears vs. Bills: O/U 52.5 → Under @ 40¢ — open
 - conviction: Tampa Bay Lightning vs. Toronto Maple Leafs → Tampa Bay Lightning @ 55¢ [Robloxlegend2008] — open
 - conviction: Dallas Stars vs. Winnipeg Jets → Dallas Stars @ 60¢ [Robloxlegend2008] — open
 - conviction: Los Angeles Kings vs. Columbus Blue Jackets → Columbus Blue Jackets @ 46¢ [keeptheblueflag] — open
@@ -90,9 +94,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Will Club Atlético de Madrid win on 2026-12-20? → No @ 54¢ — open
 - conviction: Spread: Trail Blazers (-5.5) → Hornets @ 56¢ [CUTJALENHURTS] — open
 - unanimous_2: Spread: Trail Blazers (-5.5) → Hornets @ 56¢ — open
-- conviction: St. Louis Blues vs. Washington Capitals → Washington Capitals @ 62¢ [nigiri99] — open
-- fade_money: Trail Blazers vs. Hornets → Hornets @ 38¢ — open
-- whale_100k: Trail Blazers vs. Hornets → Trail Blazers @ 62¢ [fantasy7788] — open
-- money_100k: Trail Blazers vs. Hornets → Trail Blazers @ 62¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
