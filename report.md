@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 15:20
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 15:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
 | unanimous_2 | 117 | 72 | 36-36 | 50% | 55¢ | $-89 | -0.8% |
 | whale_100k | 30 | 24 | 16-8 | 67% | 54¢ | $+678 | +23.4% |
-| conviction | 183 | 93 | 43-50 | 46% | 60¢ | $-1,900 | -12.6% |
+| conviction | 185 | 95 | 45-50 | 47% | 60¢ | $-1,740 | -11.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 20 | 18 | 6-12 | 33% | 42¢ | $-437 | -21.8% |
 | pre:money_100k | 1 | 1 | 0-1 | 0% | 52¢ | $-100 | -100.0% |
@@ -31,7 +31,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | 1-1 (-20%) | 4-0 (+25%) | — |
 | unanimous_2 | 5-8 (-1%) | 27-29 (-6%) | 15-1 (+19%) | 1-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 13-6 (+26%) | 4-1 (-2%) | — |
-| conviction | 5-7 (+9%) | 28-42 (-20%) | 19-4 (+7%) | 12-2 (-9%) |
+| conviction | 5-7 (+9%) | 30-42 (-18%) | 19-4 (+7%) | 12-2 (-9%) |
 | follow:BreakTheBank | 0-2 (-100%) | 5-2 (+72%) | 1-0 (+20%) | — |
 | fade_money | 1-7 (-49%) | 5-6 (-7%) | 1-0 (+32%) | — |
 | pre:money_100k | — | 0-1 (-100%) | — | — |
@@ -47,15 +47,15 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|
 | cigarettes | 43 | 24 | 15-9 | $+936 | +22.8% |
 | BreakTheBank | 15 | 7 | 5-2 | $+680 | +45.4% |
-| keeptheblueflag | 123 | 77 | 44-33 | $+592 | +5.8% |
+| keeptheblueflag | 124 | 79 | 45-34 | $+569 | +5.5% |
 | VirIntrepidus | 20 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| nigiri99 | 231 | 109 | 64-45 | $+334 | +1.7% |
+| nigiri99 | 239 | 109 | 64-45 | $+334 | +1.7% |
 | Sassy-Bucket | 4 | 3 | 3-0 | $+318 | +106.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 50 | 26 | 15-11 | $+66 | +1.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
-| chubbytoro | 6 | 3 | 2-1 | $+46 | +11.4% |
-| AnonymousUsername | 63 | 28 | 17-11 | $+25 | +0.7% |
+| chubbytoro | 8 | 3 | 2-1 | $+46 | +11.4% |
+| AnonymousUsername | 64 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 5 | 1 | 0-0 | $-0 | -0.0% |
 | fantasy7788 | 5 | 5 | 2-3 | $-30 | -5.9% |
 | sinasinner | 6 | 5 | 2-3 | $-119 | -23.8% |
@@ -65,8 +65,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | surfandturf | 8 | 8 | 3-5 | $-307 | -38.3% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
-| Flaznorp | 599 | 228 | 101-127 | $-774 | -1.6% |
-| 0x2c33 | 112 | 75 | 35-40 | $-1,303 | -12.9% |
+| Flaznorp | 603 | 233 | 102-131 | $-1,111 | -2.3% |
+| 0x2c33 | 112 | 76 | 35-41 | $-1,305 | -12.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -87,6 +87,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Arsenal FC vs. Manchester United FC: O/U 3.5 → Over @ 46¢ [keeptheblueflag] — open
+- conviction: Lions vs. Vikings → Lions @ 36¢ [keeptheblueflag] — open
 - unanimous_2: Jazz vs. Cavaliers → Cavaliers @ 72¢ — open
 - crowd_3: Will Arsenal FC win on 2026-12-20? → Yes @ 70¢ — open
 - unanimous_2: Spread: Beşiktaş JK (-1.5) → Çaykur Rizespor @ 48¢ — open
@@ -109,8 +111,6 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Ottawa Senators (-1.5) → Ottawa Senators @ 50¢ [nigiri99] — open
 - conviction: Will Sunderland AFC win on 2026-12-20? → No @ 64¢ [nigiri99] — open
 - conviction: Nottingham Forest FC vs. Everton FC: O/U 2.5 → Under @ 55¢ [keeptheblueflag] — open
-- conviction: Albacete Balompié vs. RCD Mallorca: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — open
-- conviction: FC Vaduz vs. FC Lugano: O/U 3.5 → Over @ 55¢ [keeptheblueflag] — open
-- conviction: Will ACF Fiorentina win on 2026-12-20? → No @ 54¢ [Flaznorp] — won (+87)
+- conviction: Albacete Balompié vs. RCD Mallorca: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — won (+77)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
