@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 21:50
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 22:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,10 +9,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 33 | 24 | 17-7 | 71% | 60¢ | $+552 | +19.7% |
 | money_250k | 4 | 4 | 4-0 | 100% | 58¢ | $+323 | +80.8% |
 | money_and_crowd | 8 | 7 | 6-1 | 86% | 73¢ | $+72 | +10.3% |
-| unanimous_2 | 134 | 88 | 45-43 | 51% | 56¢ | $-227 | -1.8% |
+| unanimous_2 | 135 | 88 | 45-43 | 51% | 56¢ | $-227 | -1.8% |
 | whale_100k | 36 | 27 | 19-8 | 70% | 56¢ | $+926 | +28.0% |
-| conviction | 217 | 117 | 59-58 | 50% | 60¢ | $-1,558 | -8.0% |
-| follow:BreakTheBank | 18 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
+| conviction | 217 | 119 | 61-58 | 51% | 60¢ | $-1,493 | -7.6% |
+| follow:BreakTheBank | 19 | 7 | 5-2 | 71% | 47¢ | $+680 | +45.4% |
 | fade_money | 27 | 21 | 6-15 | 29% | 41¢ | $-837 | -34.9% |
 | pre:money_100k | 8 | 4 | 3-1 | 75% | 61¢ | $+168 | +33.7% |
 | pre:money_250k | 1 | 1 | 1-0 | 100% | 48¢ | $+106 | +106.2% |
@@ -31,7 +31,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | 1-1 (-20%) | 5-0 (+22%) | — |
 | unanimous_2 | 5-8 (-1%) | 34-35 (-6%) | 17-2 (+14%) | 1-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 16-6 (+33%) | 5-1 (+1%) | — |
-| conviction | 5-9 (-6%) | 41-47 (-12%) | 23-5 (+6%) | 15-2 (-5%) |
+| conviction | 5-9 (-6%) | 42-47 (-11%) | 23-5 (+6%) | 16-2 (-5%) |
 | follow:BreakTheBank | 0-2 (-100%) | 5-2 (+72%) | 1-0 (+20%) | — |
 | fade_money | 1-9 (-59%) | 5-8 (-21%) | 1-0 (+32%) | — |
 | pre:money_100k | — | 3-1 (+39%) | 1-0 (+14%) | — |
@@ -45,11 +45,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 293 | 126 | 76-50 | $+1,168 | +4.9% |
+| nigiri99 | 295 | 126 | 76-50 | $+1,168 | +4.9% |
 | VirIntrepidus | 26 | 8 | 5-3 | $+1,014 | +53.3% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | keeptheblueflag | 140 | 99 | 54-45 | $+717 | +5.6% |
-| BreakTheBank | 18 | 7 | 5-2 | $+680 | +45.4% |
+| BreakTheBank | 19 | 7 | 5-2 | $+680 | +45.4% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 54 | 35 | 21-14 | $+378 | +7.3% |
 | Sassy-Bucket | 6 | 6 | 5-1 | $+362 | +60.3% |
@@ -68,7 +68,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | CUTJALENHURTS | 28 | 18 | 7-11 | $-577 | -25.1% |
 | AnonymousUsername | 73 | 42 | 21-21 | $-909 | -14.4% |
 | 0x2c33 | 118 | 85 | 41-44 | $-1,074 | -9.4% |
-| Flaznorp | 656 | 285 | 129-156 | $-1,850 | -3.1% |
+| Flaznorp | 656 | 288 | 130-158 | $-1,948 | -3.2% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -89,6 +89,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Spurs (-10.5) → Spurs @ 48¢ — open
+- follow:BreakTheBank: Kings vs. Heat → Kings @ 14¢ [BreakTheBank] — open
 - pre:crowd_3: Dallas Stars vs. Winnipeg Jets → Dallas Stars @ 55¢ — open
 - crowd_3: Lions vs. Vikings → Lions @ 36¢ — open
 - conviction: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 42¢ [chubbytoro] — open
@@ -112,7 +114,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Rams (-10.5) → Cowboys @ 70¢ [nigiri99] — open
 - conviction: Broncos vs. Raiders → Raiders @ 26¢ [CUTJALENHURTS] — open
 - fade_money: Broncos vs. Raiders → Raiders @ 26¢ — open
-- whale_100k: Broncos vs. Raiders → Broncos @ 74¢ [juice-fruit] — open
-- money_100k: Broncos vs. Raiders → Broncos @ 74¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
