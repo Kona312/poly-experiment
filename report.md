@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 00:59
+Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 01:15
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,8 +11,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 6 | 4 | 4-0 | 100% | 73¢ | $+99 | +24.7% |
 | unanimous_2 | 107 | 65 | 33-32 | 51% | 55¢ | $+263 | +2.9% |
 | whale_100k | 27 | 16 | 13-3 | 81% | 55¢ | $+828 | +48.7% |
-| conviction | 153 | 80 | 36-44 | 45% | 59¢ | $-1,689 | -14.0% |
-| follow:BreakTheBank | 14 | 5 | 3-2 | 60% | 48¢ | $+342 | +34.2% |
+| conviction | 154 | 80 | 37-43 | 46% | 59¢ | $-1,582 | -13.0% |
+| follow:BreakTheBank | 15 | 5 | 3-2 | 60% | 49¢ | $+342 | +34.2% |
 | fade_money | 19 | 14 | 4-10 | 29% | 41¢ | $-362 | -24.2% |
 
 **By price paid** (game W-L, ROI)
@@ -25,7 +25,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | — | 4-0 (+25%) | — |
 | unanimous_2 | 5-7 (+16%) | 24-25 (-4%) | 13-1 (+18%) | 1-0 (+8%) |
 | whale_100k | — | 10-2 (+70%) | 4-1 (-2%) | — |
-| conviction | 4-5 (+18%) | 23-36 (-24%) | 17-4 (+4%) | 11-2 (-10%) |
+| conviction | 4-5 (+18%) | 24-35 (-22%) | 17-4 (+4%) | 11-2 (-10%) |
 | follow:BreakTheBank | 0-1 (-100%) | 3-2 (+53%) | 1-0 (+20%) | — |
 | fade_money | 1-5 (-32%) | 3-5 (-25%) | 1-0 (+32%) | — |
 
@@ -33,12 +33,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 199 | 93 | 58-35 | $+1,136 | +7.2% |
-| keeptheblueflag | 97 | 66 | 40-26 | $+1,094 | +12.7% |
-| cigarettes | 41 | 22 | 13-9 | $+748 | +19.7% |
+| nigiri99 | 200 | 93 | 58-35 | $+1,136 | +7.2% |
+| keeptheblueflag | 99 | 66 | 40-26 | $+994 | +11.4% |
+| cigarettes | 42 | 22 | 13-9 | $+748 | +19.7% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | VirIntrepidus | 12 | 3 | 2-1 | $+384 | +76.8% |
-| BreakTheBank | 14 | 5 | 3-2 | $+342 | +34.2% |
+| BreakTheBank | 15 | 5 | 3-2 | $+342 | +34.2% |
 | Sassy-Bucket | 3 | 2 | 2-0 | $+247 | +123.5% |
 | Mentallyillgambld | 6 | 1 | 1-0 | $+176 | +58.7% |
 | 0xBc43c8bfBC4d77c2FC9011 | 44 | 23 | 14-9 | $+123 | +3.5% |
@@ -46,14 +46,14 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | chubbytoro | 4 | 2 | 2-0 | $+86 | +42.9% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
-| surfandturf | 7 | 5 | 3-2 | $-7 | -1.3% |
+| surfandturf | 8 | 5 | 3-2 | $-7 | -1.3% |
 | sinasinner | 5 | 2 | 1-1 | $-10 | -4.8% |
-| AnonymousUsername | 39 | 23 | 13-10 | $-21 | -0.6% |
+| AnonymousUsername | 40 | 23 | 13-10 | $-21 | -0.6% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | fantasy7788 | 3 | 2 | 0-2 | $-200 | -100.0% |
-| Robloxlegend2008 | 44 | 18 | 6-12 | $-404 | -11.2% |
+| Robloxlegend2008 | 45 | 18 | 6-12 | $-297 | -8.0% |
 | CUTJALENHURTS | 24 | 10 | 3-7 | $-602 | -54.7% |
-| 0x2c33 | 98 | 67 | 32-35 | $-842 | -9.7% |
+| 0x2c33 | 99 | 67 | 32-35 | $-842 | -9.7% |
 | Flaznorp | 504 | 210 | 94-116 | $-1,019 | -2.3% |
 
 **Strategies**
@@ -69,6 +69,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Bears vs. Bills: O/U 54.5 → Under @ 48¢ [keeptheblueflag] — open
+- follow:BreakTheBank: Bears vs. Bills → Bills @ 64¢ [BreakTheBank] — open
 - fade_money: Bears vs. Bills: O/U 54.5 → Under @ 48¢ — open
 - whale_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ [sinasinner] — open
 - money_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ — open
@@ -92,7 +94,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - crowd_3: Magic vs. Hawks → Hawks @ 58¢ — open
 - conviction: Magic vs. Hawks → Magic @ 42¢ [Robloxlegend2008] — open
 - whale_100k: Magic vs. Hawks → Magic @ 42¢ [Robloxlegend2008] — open
-- unanimous_2: Will Manchester United FC win on 2026-12-20? → No @ 86¢ — open
-- unanimous_2: Magic vs. Hawks: O/U 216.5 → Over @ 55¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
