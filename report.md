@@ -1,19 +1,19 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 23:21
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 23:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 28 | 22 | 14-8 | 64% | 59¢ | $+499 | +19.9% |
-| crowd_3 | 35 | 25 | 17-8 | 68% | 60¢ | $+439 | +14.6% |
+| money_100k | 29 | 22 | 14-8 | 64% | 58¢ | $+499 | +19.9% |
+| crowd_3 | 36 | 25 | 17-8 | 68% | 60¢ | $+439 | +14.6% |
 | money_250k | 4 | 4 | 4-0 | 100% | 58¢ | $+323 | +80.8% |
-| money_and_crowd | 8 | 8 | 6-2 | 75% | 73¢ | $+59 | +7.4% |
+| money_and_crowd | 9 | 8 | 6-2 | 75% | 70¢ | $+59 | +7.4% |
 | unanimous_2 | 138 | 90 | 47-43 | 52% | 56¢ | $-91 | -0.7% |
 | whale_100k | 37 | 27 | 19-8 | 70% | 56¢ | $+926 | +28.0% |
-| conviction | 221 | 123 | 62-61 | 50% | 60¢ | $-1,699 | -8.3% |
+| conviction | 221 | 124 | 62-62 | 50% | 60¢ | $-1,799 | -8.8% |
 | follow:BreakTheBank | 19 | 7 | 5-2 | 71% | 47¢ | $+680 | +45.4% |
-| fade_money | 28 | 22 | 7-15 | 32% | 41¢ | $-819 | -32.8% |
+| fade_money | 29 | 22 | 7-15 | 32% | 42¢ | $-819 | -32.8% |
 | pre:money_100k | 8 | 5 | 3-2 | 60% | 61¢ | $+157 | +26.2% |
 | pre:money_250k | 1 | 1 | 1-0 | 100% | 48¢ | $+106 | +106.2% |
 | pre:crowd_3 | 10 | 4 | 3-1 | 75% | 59¢ | $-6 | -0.9% |
@@ -31,7 +31,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | 1-2 (-18%) | 5-0 (+22%) | — |
 | unanimous_2 | 5-8 (-1%) | 35-35 (-5%) | 18-2 (+14%) | 2-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 16-6 (+33%) | 5-1 (+1%) | — |
-| conviction | 5-9 (-6%) | 42-50 (-13%) | 24-5 (+6%) | 18-2 (-4%) |
+| conviction | 5-9 (-6%) | 42-50 (-13%) | 24-6 (+3%) | 18-2 (-4%) |
 | follow:BreakTheBank | 0-2 (-100%) | 5-2 (+72%) | 1-0 (+20%) | — |
 | fade_money | 1-9 (-59%) | 6-8 (-19%) | 1-0 (+32%) | — |
 | pre:money_100k | — | 3-2 (+29%) | 1-0 (+14%) | — |
@@ -45,11 +45,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 297 | 133 | 80-53 | $+1,397 | +5.6% |
+| nigiri99 | 300 | 134 | 80-54 | $+1,387 | +5.5% |
 | VirIntrepidus | 27 | 9 | 6-3 | $+1,204 | +57.3% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 19 | 7 | 5-2 | $+680 | +45.4% |
-| keeptheblueflag | 142 | 102 | 55-47 | $+668 | +5.1% |
+| keeptheblueflag | 142 | 103 | 55-48 | $+568 | +4.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 54 | 35 | 21-14 | $+378 | +7.3% |
 | Sassy-Bucket | 7 | 6 | 5-1 | $+362 | +60.3% |
@@ -61,12 +61,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | xtxpleasecallme | 5 | 2 | 0-1 | $-77 | -15.5% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| 0x492442EaB586F242B53bDa | 5 | 3 | 1-2 | $-198 | -49.5% |
+| 0x492442EaB586F242B53bDa | 6 | 3 | 1-2 | $-198 | -49.5% |
 | sinasinner | 7 | 6 | 2-4 | $-219 | -36.5% |
 | surfandturf | 12 | 9 | 4-5 | $-292 | -32.5% |
-| Robloxlegend2008 | 74 | 32 | 13-19 | $-374 | -6.2% |
-| CUTJALENHURTS | 30 | 19 | 7-12 | $-677 | -28.2% |
-| AnonymousUsername | 75 | 44 | 22-22 | $-1,071 | -15.8% |
+| Robloxlegend2008 | 76 | 33 | 13-20 | $-474 | -7.8% |
+| CUTJALENHURTS | 31 | 19 | 7-12 | $-677 | -28.2% |
+| AnonymousUsername | 76 | 44 | 22-22 | $-1,071 | -15.8% |
 | 0x2c33 | 119 | 87 | 41-46 | $-1,187 | -10.2% |
 | Flaznorp | 662 | 295 | 135-160 | $-1,559 | -2.5% |
 
@@ -89,6 +89,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- fade_money: Anaheim Ducks vs. Edmonton Oilers → Edmonton Oilers @ 56¢ — open
+- money_and_crowd: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 44¢ — open
+- crowd_3: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 44¢ — open
+- money_100k: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 44¢ — open
 - unanimous_2: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 44¢ — open
 - unanimous_2: Warriors vs. Bucks → Warriors @ 66¢ — open
 - fade_money: Spread: Vikings (-3.5) → Vikings @ 50¢ — open
@@ -110,9 +114,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 42¢ [chubbytoro] — open
 - unanimous_2: Dallas Stars vs. Winnipeg Jets → Dallas Stars @ 55¢ — open
 - crowd_3: Dallas Stars vs. Winnipeg Jets → Dallas Stars @ 55¢ — open
-- pre:follow:BreakTheBank: Broncos vs. Raiders → Broncos @ 74¢ [BreakTheBank] — open
-- follow:BreakTheBank: Broncos vs. Raiders → Broncos @ 74¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Spread: Rams (-3.5) → Cowboys @ 50¢ [BreakTheBank] — open
-- pre:whale_100k: Spread: Rams (-3.5) → Cowboys @ 50¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
