@@ -1,19 +1,19 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 05:41
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 05:56
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 19 | 17 | 11-6 | 65% | 59¢ | $+349 | +18.3% |
+| money_100k | 20 | 17 | 11-6 | 65% | 58¢ | $+349 | +18.3% |
 | crowd_3 | 23 | 20 | 13-7 | 65% | 62¢ | $+395 | +17.9% |
 | money_250k | 3 | 3 | 3-0 | 100% | 61¢ | $+219 | +73.0% |
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
 | unanimous_2 | 110 | 70 | 35-35 | 50% | 55¢ | $-87 | -0.8% |
-| whale_100k | 28 | 22 | 16-6 | 73% | 54¢ | $+878 | +32.5% |
+| whale_100k | 29 | 22 | 16-6 | 73% | 54¢ | $+878 | +32.5% |
 | conviction | 157 | 90 | 40-50 | 44% | 59¢ | $-2,242 | -15.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
-| fade_money | 19 | 17 | 5-12 | 29% | 41¢ | $-543 | -28.6% |
+| fade_money | 20 | 17 | 5-12 | 29% | 42¢ | $-543 | -28.6% |
 | pre:money_100k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:crowd_3 | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
@@ -55,7 +55,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0xBc43c8bfBC4d77c2FC9011 | 44 | 25 | 15-10 | $+166 | +4.1% |
 | chubbytoro | 4 | 2 | 2-0 | $+86 | +42.9% |
 | Mentallyillgambld | 6 | 2 | 1-1 | $+76 | +19.0% |
-| fantasy7788 | 4 | 4 | 2-2 | $+70 | +17.6% |
+| fantasy7788 | 5 | 4 | 2-2 | $+70 | +17.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | AnonymousUsername | 45 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
@@ -87,6 +87,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- fade_money: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → BC.Game Esports @ 48¢ — open
+- whale_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ [fantasy7788] — open
+- money_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ — open
 - unanimous_2: Will RC Deportivo A Coruña win on 2026-12-20? → No @ 94¢ — open
 - conviction: Spread: Bengals (-3.5) → Panthers @ 52¢ [0x2c33] — open
 - unanimous_2: Ottawa Senators vs. Chicago Blackhawks → Ottawa Senators @ 70¢ — open
@@ -109,8 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: Bears vs. Bills: O/U 52.5 → Under @ 40¢ — lost (-100)
 - conviction: Tampa Bay Lightning vs. Toronto Maple Leafs → Tampa Bay Lightning @ 55¢ [Robloxlegend2008] — won (+83)
 - conviction: Dallas Stars vs. Winnipeg Jets → Dallas Stars @ 60¢ [Robloxlegend2008] — lost (-100)
-- conviction: Los Angeles Kings vs. Columbus Blue Jackets → Columbus Blue Jackets @ 46¢ [keeptheblueflag] — won (+120)
-- fade_money: Los Angeles Kings vs. Columbus Blue Jackets → Columbus Blue Jackets @ 46¢ — won (+120)
-- whale_100k: Los Angeles Kings vs. Columbus Blue Jackets → Los Angeles Kings @ 55¢ [0x492442EaB586F242B53bDa] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
