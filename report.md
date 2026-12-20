@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 05:25
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 05:41
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 23 | 20 | 13-7 | 65% | 62¢ | $+395 | +17.9% |
 | money_250k | 3 | 3 | 3-0 | 100% | 61¢ | $+219 | +73.0% |
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
-| unanimous_2 | 109 | 70 | 35-35 | 50% | 55¢ | $-87 | -0.8% |
+| unanimous_2 | 110 | 70 | 35-35 | 50% | 55¢ | $-87 | -0.8% |
 | whale_100k | 28 | 22 | 16-6 | 73% | 54¢ | $+878 | +32.5% |
 | conviction | 157 | 90 | 40-50 | 44% | 59¢ | $-2,242 | -15.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
@@ -57,7 +57,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Mentallyillgambld | 6 | 2 | 1-1 | $+76 | +19.0% |
 | fantasy7788 | 4 | 4 | 2-2 | $+70 | +17.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
-| AnonymousUsername | 44 | 28 | 17-11 | $+25 | +0.7% |
+| AnonymousUsername | 45 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | sinasinner | 6 | 4 | 2-2 | $-19 | -4.8% |
 | 0x492442EaB586F242B53bDa | 4 | 2 | 1-1 | $-98 | -32.7% |
@@ -87,6 +87,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will RC Deportivo A Coruña win on 2026-12-20? → No @ 94¢ — open
 - conviction: Spread: Bengals (-3.5) → Panthers @ 52¢ [0x2c33] — open
 - unanimous_2: Ottawa Senators vs. Chicago Blackhawks → Ottawa Senators @ 70¢ — open
 - conviction: Colts vs. Titans → Colts @ 50¢ [AnonymousUsername] — open
@@ -111,6 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Los Angeles Kings vs. Columbus Blue Jackets → Columbus Blue Jackets @ 46¢ [keeptheblueflag] — won (+120)
 - fade_money: Los Angeles Kings vs. Columbus Blue Jackets → Columbus Blue Jackets @ 46¢ — won (+120)
 - whale_100k: Los Angeles Kings vs. Columbus Blue Jackets → Los Angeles Kings @ 55¢ [0x492442EaB586F242B53bDa] — lost (-100)
-- money_and_crowd: Los Angeles Kings vs. Columbus Blue Jackets → Los Angeles Kings @ 55¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
