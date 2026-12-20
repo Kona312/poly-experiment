@@ -1,44 +1,44 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 09:54
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 10:10
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 20 | 17 | 11-6 | 65% | 58¢ | $+349 | +18.3% |
+| money_100k | 20 | 18 | 11-7 | 61% | 58¢ | $+249 | +12.4% |
 | crowd_3 | 23 | 20 | 13-7 | 65% | 62¢ | $+395 | +17.9% |
 | money_250k | 3 | 3 | 3-0 | 100% | 61¢ | $+219 | +73.0% |
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
 | unanimous_2 | 113 | 71 | 35-36 | 49% | 55¢ | $-187 | -1.8% |
-| whale_100k | 29 | 23 | 16-7 | 70% | 54¢ | $+778 | +27.8% |
+| whale_100k | 29 | 24 | 16-8 | 67% | 54¢ | $+678 | +23.4% |
 | conviction | 162 | 91 | 41-50 | 45% | 59¢ | $-1,990 | -13.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
-| fade_money | 20 | 17 | 5-12 | 29% | 42¢ | $-543 | -28.6% |
-| pre:money_100k | 1 | 0 | 0-0 | 0% | 52¢ | $+0 | +0.0% |
+| fade_money | 20 | 18 | 6-12 | 33% | 42¢ | $-437 | -21.8% |
+| pre:money_100k | 1 | 1 | 0-1 | 0% | 52¢ | $-100 | -100.0% |
 | pre:money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:crowd_3 | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:money_and_crowd | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
-| pre:whale_100k | 1 | 0 | 0-0 | 0% | 52¢ | $+0 | +0.0% |
+| pre:whale_100k | 1 | 1 | 0-1 | 0% | 52¢ | $-100 | -100.0% |
 | pre:follow:BreakTheBank | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 
 **By price paid** (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
-| money_100k | 1-1 (+37%) | 6-4 (+23%) | 5-1 (+3%) | — |
+| money_100k | 1-1 (+37%) | 6-5 (+13%) | 5-1 (+3%) | — |
 | crowd_3 | 1-0 (+239%) | 7-5 (+17%) | 5-2 (-11%) | — |
 | money_250k | — | 2-0 (+95%) | 1-0 (+29%) | — |
 | money_and_crowd | — | 1-1 (-20%) | 4-0 (+25%) | — |
 | unanimous_2 | 5-8 (-1%) | 26-29 (-7%) | 15-1 (+19%) | 1-0 (+8%) |
-| whale_100k | 1-1 (+54%) | 13-5 (+32%) | 4-1 (-2%) | — |
+| whale_100k | 1-1 (+54%) | 13-6 (+26%) | 4-1 (-2%) | — |
 | conviction | 5-7 (+9%) | 27-42 (-21%) | 19-4 (+7%) | 11-2 (-10%) |
 | follow:BreakTheBank | 0-2 (-100%) | 5-2 (+72%) | 1-0 (+20%) | — |
-| fade_money | 1-7 (-49%) | 4-6 (-18%) | 1-0 (+32%) | — |
-| pre:money_100k | — | — | — | — |
+| fade_money | 1-7 (-49%) | 5-6 (-7%) | 1-0 (+32%) | — |
+| pre:money_100k | — | 0-1 (-100%) | — | — |
 | pre:money_250k | — | — | — | — |
 | pre:crowd_3 | — | — | — | — |
 | pre:money_and_crowd | — | — | — | — |
-| pre:whale_100k | — | — | — | — |
+| pre:whale_100k | — | 0-1 (-100%) | — | — |
 | pre:follow:BreakTheBank | — | — | — | — |
 
 **Per trader** (copying each watched trader's pre-game bets; traders with settled games)
@@ -50,14 +50,14 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | VirIntrepidus | 12 | 5 | 3-2 | $+507 | +42.3% |
 | keeptheblueflag | 107 | 74 | 42-32 | $+507 | +5.1% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| nigiri99 | 215 | 109 | 64-45 | $+334 | +1.7% |
+| nigiri99 | 216 | 109 | 64-45 | $+334 | +1.7% |
 | Sassy-Bucket | 3 | 3 | 3-0 | $+318 | +106.0% |
-| fantasy7788 | 5 | 4 | 2-2 | $+70 | +17.6% |
-| 0xBc43c8bfBC4d77c2FC9011 | 47 | 26 | 15-11 | $+66 | +1.6% |
+| 0xBc43c8bfBC4d77c2FC9011 | 48 | 26 | 15-11 | $+66 | +1.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | chubbytoro | 4 | 3 | 2-1 | $+46 | +11.4% |
 | AnonymousUsername | 52 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
+| fantasy7788 | 5 | 5 | 2-3 | $-30 | -5.9% |
 | sinasinner | 6 | 5 | 2-3 | $-119 | -23.8% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
 | 0x492442EaB586F242B53bDa | 4 | 3 | 1-2 | $-198 | -49.5% |
@@ -65,8 +65,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | surfandturf | 8 | 8 | 3-5 | $-307 | -38.3% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
-| Flaznorp | 529 | 215 | 96-119 | $-843 | -1.8% |
-| 0x2c33 | 110 | 74 | 34-40 | $-1,401 | -14.0% |
+| Flaznorp | 530 | 215 | 96-119 | $-843 | -1.8% |
+| 0x2c33 | 111 | 74 | 34-40 | $-1,401 | -14.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -93,13 +93,13 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - unanimous_2: ACF Fiorentina vs. Bologna FC 1909: O/U 2.5 → Over @ 50¢ — open
 - conviction: Ravens vs. Steelers: O/U 40.5 → Under @ 56¢ [keeptheblueflag] — open
 - unanimous_2: Will Brighton & Hove Albion FC win on 2026-12-20? → Yes @ 74¢ — open
-- pre:whale_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ [fantasy7788] — open
-- pre:money_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ — open
+- pre:whale_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ [fantasy7788] — lost (-100)
+- pre:money_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ — lost (-100)
 - conviction: Spread: RC Deportivo A Coruña (-1.5) → Real Madrid CF @ 98¢ [Flaznorp] — open
 - conviction: Ottawa Senators vs. Chicago Blackhawks → Ottawa Senators @ 72¢ [nigiri99] — open
-- fade_money: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → BC.Game Esports @ 48¢ — open
-- whale_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ [fantasy7788] — open
-- money_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ — open
+- fade_money: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → BC.Game Esports @ 48¢ — won (+106)
+- whale_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ [fantasy7788] — lost (-100)
+- money_100k: Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs → FlyQuest @ 52¢ — lost (-100)
 - unanimous_2: Will RC Deportivo A Coruña win on 2026-12-20? → No @ 94¢ — open
 - conviction: Spread: Bengals (-3.5) → Panthers @ 52¢ [0x2c33] — open
 - unanimous_2: Ottawa Senators vs. Chicago Blackhawks → Ottawa Senators @ 70¢ — open
