@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 09:08
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 09:23
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
 | unanimous_2 | 113 | 71 | 35-36 | 49% | 55¢ | $-187 | -1.8% |
 | whale_100k | 29 | 23 | 16-7 | 70% | 54¢ | $+778 | +27.8% |
-| conviction | 161 | 91 | 41-50 | 45% | 59¢ | $-1,990 | -13.4% |
+| conviction | 162 | 91 | 41-50 | 45% | 59¢ | $-1,990 | -13.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 20 | 17 | 5-12 | 29% | 42¢ | $-543 | -28.6% |
 | pre:money_100k | 1 | 0 | 0-0 | 0% | 52¢ | $+0 | +0.0% |
@@ -87,6 +87,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Brighton & Hove Albion FC win on 2026-12-20? → Yes @ 74¢ [nigiri99] — open
 - unanimous_2: Falcons vs. Commanders: O/U 42.5 → Under @ 46¢ — open
 - conviction: Brighton & Hove Albion FC vs. Ipswich Town FC: O/U 2.5 → Under @ 38¢ [nigiri99] — open
 - unanimous_2: ACF Fiorentina vs. Bologna FC 1909: O/U 2.5 → Over @ 50¢ — open
@@ -111,6 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - follow:BreakTheBank: Bears vs. Bills → Bills @ 64¢ [BreakTheBank] — won (+57)
 - fade_money: Bears vs. Bills: O/U 54.5 → Under @ 48¢ — lost (-100)
 - whale_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ [sinasinner] — won (+90)
-- money_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ — won (+90)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
