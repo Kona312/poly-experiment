@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 05:09
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 05:25
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
 | unanimous_2 | 109 | 70 | 35-35 | 50% | 55¢ | $-87 | -0.8% |
 | whale_100k | 28 | 22 | 16-6 | 73% | 54¢ | $+878 | +32.5% |
-| conviction | 156 | 90 | 40-50 | 44% | 59¢ | $-2,242 | -15.4% |
+| conviction | 157 | 90 | 40-50 | 44% | 59¢ | $-2,242 | -15.4% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 19 | 17 | 5-12 | 29% | 41¢ | $-543 | -28.6% |
 | pre:money_100k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
@@ -51,22 +51,22 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | VirIntrepidus | 12 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 3 | 3 | 3-0 | $+318 | +106.0% |
-| nigiri99 | 203 | 105 | 62-43 | $+237 | +1.2% |
+| nigiri99 | 204 | 106 | 63-43 | $+281 | +1.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 44 | 25 | 15-10 | $+166 | +4.1% |
 | chubbytoro | 4 | 2 | 2-0 | $+86 | +42.9% |
 | Mentallyillgambld | 6 | 2 | 1-1 | $+76 | +19.0% |
 | fantasy7788 | 4 | 4 | 2-2 | $+70 | +17.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
-| AnonymousUsername | 43 | 28 | 17-11 | $+25 | +0.7% |
+| AnonymousUsername | 44 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
-| sinasinner | 5 | 4 | 2-2 | $-19 | -4.8% |
+| sinasinner | 6 | 4 | 2-2 | $-19 | -4.8% |
 | 0x492442EaB586F242B53bDa | 4 | 2 | 1-1 | $-98 | -32.7% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | surfandturf | 8 | 7 | 3-4 | $-207 | -29.5% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
-| Flaznorp | 512 | 215 | 96-119 | $-843 | -1.8% |
-| 0x2c33 | 102 | 73 | 33-40 | $-1,511 | -15.3% |
+| Flaznorp | 514 | 215 | 96-119 | $-843 | -1.8% |
+| 0x2c33 | 103 | 73 | 33-40 | $-1,511 | -15.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -87,6 +87,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Bengals (-3.5) → Panthers @ 52¢ [0x2c33] — open
 - unanimous_2: Ottawa Senators vs. Chicago Blackhawks → Ottawa Senators @ 70¢ — open
 - conviction: Colts vs. Titans → Colts @ 50¢ [AnonymousUsername] — open
 - crowd_3: Will Crystal Palace FC win on 2026-12-20? → No @ 68¢ — open
@@ -111,6 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - fade_money: Los Angeles Kings vs. Columbus Blue Jackets → Columbus Blue Jackets @ 46¢ — won (+120)
 - whale_100k: Los Angeles Kings vs. Columbus Blue Jackets → Los Angeles Kings @ 55¢ [0x492442EaB586F242B53bDa] — lost (-100)
 - money_and_crowd: Los Angeles Kings vs. Columbus Blue Jackets → Los Angeles Kings @ 55¢ — lost (-100)
-- crowd_3: Los Angeles Kings vs. Columbus Blue Jackets → Los Angeles Kings @ 55¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
