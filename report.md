@@ -1,19 +1,19 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 00:44
+Started Dec 14, 2026 · day 6 of 30 · 98 traders watched · updated Dec 20 00:59
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 18 | 14 | 9-5 | 64% | 59¢ | $+236 | +15.7% |
-| crowd_3 | 21 | 16 | 11-5 | 69% | 63¢ | $+225 | +13.2% |
+| money_100k | 19 | 14 | 9-5 | 64% | 59¢ | $+236 | +15.7% |
+| crowd_3 | 22 | 16 | 11-5 | 69% | 62¢ | $+225 | +13.2% |
 | money_250k | 3 | 2 | 2-0 | 100% | 61¢ | $+159 | +79.5% |
 | money_and_crowd | 6 | 4 | 4-0 | 100% | 73¢ | $+99 | +24.7% |
-| unanimous_2 | 106 | 65 | 33-32 | 51% | 55¢ | $+263 | +2.9% |
-| whale_100k | 26 | 16 | 13-3 | 81% | 55¢ | $+828 | +48.7% |
-| conviction | 152 | 80 | 36-44 | 45% | 59¢ | $-1,689 | -14.0% |
+| unanimous_2 | 107 | 65 | 33-32 | 51% | 55¢ | $+263 | +2.9% |
+| whale_100k | 27 | 16 | 13-3 | 81% | 55¢ | $+828 | +48.7% |
+| conviction | 153 | 80 | 36-44 | 45% | 59¢ | $-1,689 | -14.0% |
 | follow:BreakTheBank | 14 | 5 | 3-2 | 60% | 48¢ | $+342 | +34.2% |
-| fade_money | 18 | 14 | 4-10 | 29% | 41¢ | $-362 | -24.2% |
+| fade_money | 19 | 14 | 4-10 | 29% | 41¢ | $-362 | -24.2% |
 
 **By price paid** (game W-L, ROI)
 
@@ -33,11 +33,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 197 | 93 | 58-35 | $+1,136 | +7.2% |
-| keeptheblueflag | 96 | 66 | 40-26 | $+1,094 | +12.7% |
-| cigarettes | 40 | 21 | 13-8 | $+848 | +22.9% |
+| nigiri99 | 199 | 93 | 58-35 | $+1,136 | +7.2% |
+| keeptheblueflag | 97 | 66 | 40-26 | $+1,094 | +12.7% |
+| cigarettes | 41 | 22 | 13-9 | $+748 | +19.7% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| VirIntrepidus | 11 | 3 | 2-1 | $+384 | +76.8% |
+| VirIntrepidus | 12 | 3 | 2-1 | $+384 | +76.8% |
 | BreakTheBank | 14 | 5 | 3-2 | $+342 | +34.2% |
 | Sassy-Bucket | 3 | 2 | 2-0 | $+247 | +123.5% |
 | Mentallyillgambld | 6 | 1 | 1-0 | $+176 | +58.7% |
@@ -47,11 +47,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | xtxpleasecallme | 3 | 1 | 0-0 | $-0 | -0.0% |
 | surfandturf | 7 | 5 | 3-2 | $-7 | -1.3% |
-| sinasinner | 4 | 2 | 1-1 | $-10 | -4.8% |
+| sinasinner | 5 | 2 | 1-1 | $-10 | -4.8% |
 | AnonymousUsername | 39 | 23 | 13-10 | $-21 | -0.6% |
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | fantasy7788 | 3 | 2 | 0-2 | $-200 | -100.0% |
-| Robloxlegend2008 | 43 | 18 | 6-12 | $-404 | -11.2% |
+| Robloxlegend2008 | 44 | 18 | 6-12 | $-404 | -11.2% |
 | CUTJALENHURTS | 24 | 10 | 3-7 | $-602 | -54.7% |
 | 0x2c33 | 98 | 67 | 32-35 | $-842 | -9.7% |
 | Flaznorp | 504 | 210 | 94-116 | $-1,019 | -2.3% |
@@ -69,6 +69,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- fade_money: Bears vs. Bills: O/U 54.5 → Under @ 48¢ — open
+- whale_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ [sinasinner] — open
+- money_100k: Bears vs. Bills: O/U 54.5 → Over @ 52¢ — open
+- unanimous_2: Spread: Bills (-7.5) → Bills @ 32¢ — open
+- conviction: Bulls vs. Mavericks → Mavericks @ 66¢ [Robloxlegend2008] — open
+- crowd_3: Bears vs. Bills: O/U 52.5 → Under @ 40¢ — open
 - conviction: Texas Tech vs. Miami (FL) → Miami (FL) @ 74¢ [nigiri99] — open
 - conviction: Spread: Bills (-2.5) → Bears @ 42¢ [nigiri99] — open
 - conviction: Bears vs. Bills: O/U 52.5 → Under @ 40¢ [CUTJALENHURTS] — open
@@ -88,11 +94,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - whale_100k: Magic vs. Hawks → Magic @ 42¢ [Robloxlegend2008] — open
 - unanimous_2: Will Manchester United FC win on 2026-12-20? → No @ 86¢ — open
 - unanimous_2: Magic vs. Hawks: O/U 216.5 → Over @ 55¢ — open
-- conviction: Bulls vs. Mavericks: O/U 227.5 → Under @ 50¢ [keeptheblueflag] — open
-- whale_100k: Spread: Bills (-3.5) → Bears @ 50¢ [Mentallyillgambld] — open
-- whale_100k: Spread: Miami (FL) (-7.5) → Miami (FL) @ 52¢ [Mentallyillgambld] — open
-- unanimous_2: Will Club Atlético de Madrid win on 2026-12-20? → No @ 54¢ — open
-- conviction: Spread: Trail Blazers (-5.5) → Hornets @ 56¢ [CUTJALENHURTS] — open
-- unanimous_2: Spread: Trail Blazers (-5.5) → Hornets @ 56¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
