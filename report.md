@@ -1,19 +1,19 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 17:05
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 17:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 23 | 18 | 11-7 | 61% | 60¢ | $+249 | +12.4% |
-| crowd_3 | 28 | 21 | 14-7 | 67% | 63¢ | $+441 | +19.2% |
+| money_100k | 24 | 18 | 11-7 | 61% | 60¢ | $+249 | +12.4% |
+| crowd_3 | 29 | 21 | 14-7 | 67% | 63¢ | $+441 | +19.2% |
 | money_250k | 4 | 3 | 3-0 | 100% | 58¢ | $+219 | +73.0% |
-| money_and_crowd | 7 | 6 | 5-1 | 83% | 75¢ | $+59 | +9.8% |
-| unanimous_2 | 125 | 75 | 39-36 | 52% | 56¢ | $+35 | +0.3% |
+| money_and_crowd | 8 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
+| unanimous_2 | 126 | 75 | 39-36 | 52% | 56¢ | $+35 | +0.3% |
 | whale_100k | 32 | 24 | 16-8 | 67% | 56¢ | $+678 | +23.4% |
-| conviction | 195 | 101 | 49-52 | 49% | 60¢ | $-1,525 | -9.5% |
+| conviction | 196 | 101 | 49-52 | 49% | 60¢ | $-1,525 | -9.5% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
-| fade_money | 23 | 18 | 6-12 | 33% | 40¢ | $-437 | -21.8% |
+| fade_money | 24 | 18 | 6-12 | 33% | 40¢ | $-437 | -21.8% |
 | pre:money_100k | 2 | 1 | 0-1 | 0% | 60¢ | $-100 | -100.0% |
 | pre:money_250k | 0 | 0 | 0-0 | 0% | 0¢ | $+0 | +0.0% |
 | pre:crowd_3 | 2 | 0 | 0-0 | 0% | 68¢ | $+0 | +0.0% |
@@ -46,9 +46,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | cigarettes | 43 | 24 | 15-9 | $+936 | +22.8% |
-| keeptheblueflag | 130 | 83 | 48-35 | $+718 | +6.6% |
+| keeptheblueflag | 133 | 83 | 48-35 | $+718 | +6.6% |
 | BreakTheBank | 15 | 7 | 5-2 | $+680 | +45.4% |
-| nigiri99 | 252 | 115 | 69-46 | $+665 | +3.2% |
+| nigiri99 | 255 | 115 | 69-46 | $+665 | +3.2% |
 | VirIntrepidus | 21 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 4 | 3 | 3-0 | $+318 | +106.0% |
@@ -63,10 +63,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | surfandturf | 8 | 8 | 3-5 | $-307 | -38.3% |
 | AnonymousUsername | 70 | 31 | 17-14 | $-375 | -9.2% |
-| Robloxlegend2008 | 54 | 24 | 9-15 | $-547 | -11.6% |
+| Robloxlegend2008 | 56 | 24 | 9-15 | $-547 | -11.6% |
 | CUTJALENHURTS | 24 | 16 | 6-10 | $-637 | -30.3% |
-| 0x2c33 | 114 | 78 | 36-42 | $-1,347 | -12.8% |
-| Flaznorp | 626 | 253 | 113-140 | $-1,369 | -2.6% |
+| 0x2c33 | 115 | 78 | 36-42 | $-1,347 | -12.8% |
+| Flaznorp | 629 | 253 | 113-140 | $-1,369 | -2.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -87,6 +87,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Jaguars vs. Texans: O/U 40.5 → Over @ 50¢ — open
+- conviction: Getafe CF vs. Levante UD: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — open
+- fade_money: Ravens vs. Steelers → Ravens @ 42¢ — open
+- money_and_crowd: Ravens vs. Steelers → Steelers @ 57¢ — open
+- crowd_3: Ravens vs. Steelers → Steelers @ 57¢ — open
+- money_100k: Ravens vs. Steelers → Steelers @ 57¢ — open
 - conviction: Browns vs. Giants → Browns @ 42¢ [nigiri99] — open
 - conviction: Deportivo Alavés vs. Elche CF: O/U 2.5 → Over @ 52¢ [Flaznorp] — open
 - conviction: Bengals vs. Panthers: O/U 54.5 → Over @ 56¢ [keeptheblueflag] — open
@@ -106,11 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Arsenal FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ [Flaznorp] — open
 - unanimous_2: Suns vs. Grizzlies: O/U 223.5 → Under @ 52¢ — open
 - conviction: Arsenal FC vs. Manchester United FC: O/U 2.5 → Under @ 32¢ [0x2c33] — open
-- pre:whale_100k: Arsenal FC vs. Manchester United FC: O/U 2.5 → Over @ 68¢ [skk1ch] — open
-- pre:money_100k: Arsenal FC vs. Manchester United FC: O/U 2.5 → Over @ 68¢ — open
-- fade_money: Arsenal FC vs. Manchester United FC: O/U 2.5 → Under @ 32¢ — open
-- whale_100k: Arsenal FC vs. Manchester United FC: O/U 2.5 → Over @ 68¢ [skk1ch] — open
-- money_100k: Arsenal FC vs. Manchester United FC: O/U 2.5 → Over @ 68¢ — open
-- unanimous_2: Getafe CF vs. Levante UD: O/U 2.5 → Under @ 55¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
