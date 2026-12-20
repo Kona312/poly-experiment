@@ -1,17 +1,17 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 15:05
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 20 15:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 20 | 18 | 11-7 | 61% | 58¢ | $+249 | +12.4% |
-| crowd_3 | 23 | 20 | 13-7 | 65% | 62¢ | $+395 | +17.9% |
+| crowd_3 | 24 | 20 | 13-7 | 65% | 63¢ | $+395 | +17.9% |
 | money_250k | 3 | 3 | 3-0 | 100% | 61¢ | $+219 | +73.0% |
 | money_and_crowd | 6 | 6 | 5-1 | 83% | 73¢ | $+59 | +9.8% |
-| unanimous_2 | 115 | 72 | 36-36 | 50% | 55¢ | $-89 | -0.8% |
+| unanimous_2 | 117 | 72 | 36-36 | 50% | 55¢ | $-89 | -0.8% |
 | whale_100k | 30 | 24 | 16-8 | 67% | 54¢ | $+678 | +23.4% |
-| conviction | 181 | 93 | 43-50 | 46% | 60¢ | $-1,900 | -12.6% |
+| conviction | 183 | 93 | 43-50 | 46% | 60¢ | $-1,900 | -12.6% |
 | follow:BreakTheBank | 15 | 7 | 5-2 | 71% | 49¢ | $+680 | +45.4% |
 | fade_money | 20 | 18 | 6-12 | 33% | 42¢ | $-437 | -21.8% |
 | pre:money_100k | 1 | 1 | 0-1 | 0% | 52¢ | $-100 | -100.0% |
@@ -47,15 +47,15 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|
 | cigarettes | 43 | 24 | 15-9 | $+936 | +22.8% |
 | BreakTheBank | 15 | 7 | 5-2 | $+680 | +45.4% |
-| keeptheblueflag | 116 | 77 | 44-33 | $+592 | +5.8% |
-| VirIntrepidus | 19 | 5 | 3-2 | $+507 | +42.3% |
+| keeptheblueflag | 123 | 77 | 44-33 | $+592 | +5.8% |
+| VirIntrepidus | 20 | 5 | 3-2 | $+507 | +42.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| nigiri99 | 229 | 109 | 64-45 | $+334 | +1.7% |
-| Sassy-Bucket | 3 | 3 | 3-0 | $+318 | +106.0% |
-| 0xBc43c8bfBC4d77c2FC9011 | 49 | 26 | 15-11 | $+66 | +1.6% |
+| nigiri99 | 231 | 109 | 64-45 | $+334 | +1.7% |
+| Sassy-Bucket | 4 | 3 | 3-0 | $+318 | +106.0% |
+| 0xBc43c8bfBC4d77c2FC9011 | 50 | 26 | 15-11 | $+66 | +1.6% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | chubbytoro | 6 | 3 | 2-1 | $+46 | +11.4% |
-| AnonymousUsername | 62 | 28 | 17-11 | $+25 | +0.7% |
+| AnonymousUsername | 63 | 28 | 17-11 | $+25 | +0.7% |
 | xtxpleasecallme | 5 | 1 | 0-0 | $-0 | -0.0% |
 | fantasy7788 | 5 | 5 | 2-3 | $-30 | -5.9% |
 | sinasinner | 6 | 5 | 2-3 | $-119 | -23.8% |
@@ -64,8 +64,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | pleaseletmealone | 3 | 2 | 0-2 | $-200 | -100.0% |
 | surfandturf | 8 | 8 | 3-5 | $-307 | -38.3% |
 | Robloxlegend2008 | 47 | 24 | 9-15 | $-547 | -11.6% |
-| Flaznorp | 593 | 227 | 101-126 | $-674 | -1.4% |
 | CUTJALENHURTS | 24 | 15 | 5-10 | $-683 | -34.1% |
+| Flaznorp | 599 | 228 | 101-127 | $-774 | -1.6% |
 | 0x2c33 | 112 | 75 | 35-40 | $-1,303 | -12.9% |
 
 **Strategies**
@@ -87,6 +87,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Jazz vs. Cavaliers → Cavaliers @ 72¢ — open
+- crowd_3: Will Arsenal FC win on 2026-12-20? → Yes @ 70¢ — open
+- unanimous_2: Spread: Beşiktaş JK (-1.5) → Çaykur Rizespor @ 48¢ — open
+- conviction: Genoa CFC vs. Udinese Calcio: O/U 2.5 → Under @ 60¢ [Flaznorp] — open
+- conviction: Ravens vs. Steelers → Steelers @ 57¢ [keeptheblueflag] — open
 - conviction: Exact Score: RC Celta de Vigo 2 - 0 Club Atlético de Madrid? → No @ 96¢ [Flaznorp] — open
 - conviction: Exact Score: RC Celta de Vigo 2 - 3 Club Atlético de Madrid? → No @ 98¢ [Flaznorp] — open
 - conviction: Dolphins vs. Packers: O/U 42.5 → Over @ 57¢ [nigiri99] — open
@@ -107,10 +112,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Albacete Balompié vs. RCD Mallorca: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — open
 - conviction: FC Vaduz vs. FC Lugano: O/U 3.5 → Over @ 55¢ [keeptheblueflag] — open
 - conviction: Will ACF Fiorentina win on 2026-12-20? → No @ 54¢ [Flaznorp] — won (+87)
-- conviction: Falcons vs. Commanders: O/U 40.5 → Over @ 58¢ [nigiri99] — open
-- conviction: Spread: Bologna FC 1909 (-2.5) → ACF Fiorentina @ 97¢ [Flaznorp] — won (+3)
-- conviction: Will Brighton & Hove Albion FC win on 2026-12-20? → Yes @ 74¢ [nigiri99] — open
-- unanimous_2: Falcons vs. Commanders: O/U 42.5 → Under @ 46¢ — open
-- conviction: Brighton & Hove Albion FC vs. Ipswich Town FC: O/U 2.5 → Under @ 38¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
