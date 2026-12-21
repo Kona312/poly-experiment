@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 21:23
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 21:38
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
 | unanimous_2 | 160 | 100 | 54-46 | 54% | 57¢ | $+415 | +2.9% |
 | whale_100k | 43 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
-| conviction | 243 | 134 | 64-70 | 48% | 60¢ | $-2,334 | -10.3% |
+| conviction | 245 | 134 | 64-70 | 48% | 60¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 34 | 27 | 9-18 | 33% | 41¢ | $-1,044 | -33.7% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 345 | 157 | 94-63 | $+2,468 | +8.0% |
-| VirIntrepidus | 31 | 12 | 7-5 | $+1,083 | +38.7% |
+| nigiri99 | 348 | 157 | 94-63 | $+2,468 | +8.0% |
+| VirIntrepidus | 32 | 12 | 7-5 | $+1,083 | +38.7% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| keeptheblueflag | 151 | 111 | 58-53 | $+425 | +2.9% |
+| keeptheblueflag | 152 | 111 | 58-53 | $+425 | +2.9% |
 | Sassy-Bucket | 9 | 8 | 6-2 | $+364 | +45.5% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 37 | 21-16 | $+230 | +4.2% |
@@ -105,6 +105,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Patriots vs. Chiefs: O/U 36.5 → Over @ 50¢ [nigiri99] — open
+- conviction: Bulls vs. Heat: O/U 235.5 → Over @ 50¢ [keeptheblueflag] — open
 - conviction: Knicks vs. Cavaliers → Cavaliers @ 52¢ [justwins] — open
 - fade_money: St. Louis Blues vs. Florida Panthers → St. Louis Blues @ 32¢ — open
 - conviction: St. Louis Blues vs. Florida Panthers → Florida Panthers @ 68¢ [chubbytoro] — open
@@ -128,7 +130,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Bucks (-11.5) → Spurs @ 96¢ [Flaznorp] — open
 - unanimous_2: Spread: Spurs (-15.5) → Spurs @ 48¢ — open
 - unanimous_2: Chelsea FC vs. Aston Villa FC: O/U 4.5 → Under @ 78¢ — open
-- conviction: Will FC Porto win on 2026-12-21? → Yes @ 72¢ [0x2c33] — open
-- unanimous_2: Will Athletic Club win on 2026-12-21? → No @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
