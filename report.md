@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 08:06
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 08:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
 | unanimous_2 | 144 | 99 | 53-46 | 54% | 56¢ | $+290 | +2.0% |
 | whale_100k | 40 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
-| conviction | 227 | 134 | 64-70 | 48% | 59¢ | $-2,334 | -10.3% |
+| conviction | 228 | 134 | 64-70 | 48% | 59¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 31 | 27 | 9-18 | 33% | 41¢ | $-1,044 | -33.7% |
 | pre:money_100k | 12 | 10 | 6-4 | 60% | 59¢ | $+216 | +18.0% |
@@ -70,7 +70,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0x2c33 | 122 | 90 | 42-48 | $-1,224 | -10.2% |
 | Robloxlegend2008 | 86 | 41 | 15-26 | $-1,446 | -16.8% |
 | AnonymousUsername | 81 | 50 | 23-27 | $-1,665 | -21.9% |
-| Flaznorp | 684 | 305 | 139-166 | $-1,944 | -2.9% |
+| Flaznorp | 686 | 305 | 139-166 | $-1,944 | -2.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -91,6 +91,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Chelsea FC win on 2026-12-21? → No @ 52¢ [AnonymousUsername] — open
 - unanimous_2: Patriots vs. Chiefs → Chiefs @ 84¢ — open
 - unanimous_2: UC Irvine Anteaters vs. Hawaii Rainbow Warriors → UC Irvine Anteaters @ 46¢ — won (+120)
 - conviction: Pacers vs. Clippers → Clippers @ 36¢ [nigiri99] — lost (-100)
@@ -115,6 +116,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - pre:money_100k: Warriors vs. Bucks → Warriors @ 74¢ — won (+34)
 - fade_money: Warriors vs. Bucks → Bucks @ 26¢ — lost (-100)
 - whale_100k: Warriors vs. Bucks → Warriors @ 74¢ [chubbytoro] — won (+34)
-- money_250k: Warriors vs. Bucks → Warriors @ 74¢ — won (+34)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
