@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 05:42
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 05:58
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 37 | 31 | 20-11 | 65% | 59¢ | $+335 | +9.0% |
 | money_250k | 6 | 6 | 6-0 | 100% | 59¢ | $+459 | +76.5% |
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
-| unanimous_2 | 143 | 98 | 52-46 | 53% | 56¢ | $+170 | +1.2% |
+| unanimous_2 | 144 | 98 | 52-46 | 53% | 56¢ | $+170 | +1.2% |
 | whale_100k | 40 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
 | conviction | 227 | 133 | 64-69 | 48% | 59¢ | $-2,234 | -9.9% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -46,7 +46,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | nigiri99 | 313 | 153 | 92-61 | $+2,568 | +8.4% |
-| VirIntrepidus | 28 | 12 | 7-5 | $+1,083 | +38.7% |
+| VirIntrepidus | 29 | 12 | 7-5 | $+1,083 | +38.7% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
@@ -69,7 +69,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | CUTJALENHURTS | 31 | 23 | 10-13 | $-539 | -18.0% |
 | 0x2c33 | 122 | 90 | 42-48 | $-1,224 | -10.2% |
 | Robloxlegend2008 | 86 | 41 | 15-26 | $-1,446 | -16.8% |
-| AnonymousUsername | 79 | 50 | 23-27 | $-1,665 | -21.9% |
+| AnonymousUsername | 80 | 50 | 23-27 | $-1,665 | -21.9% |
 | Flaznorp | 681 | 304 | 138-166 | $-1,864 | -2.8% |
 
 **Strategies**
@@ -91,6 +91,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Patriots vs. Chiefs → Chiefs @ 84¢ — open
 - unanimous_2: UC Irvine Anteaters vs. Hawaii Rainbow Warriors → UC Irvine Anteaters @ 46¢ — open
 - conviction: Pacers vs. Clippers → Clippers @ 36¢ [nigiri99] — open
 - pre:crowd_3: Lions vs. Vikings → Lions @ 36¢ — won (+174)
@@ -115,6 +116,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - fade_money: Warriors vs. Bucks → Bucks @ 26¢ — lost (-100)
 - whale_100k: Warriors vs. Bucks → Warriors @ 74¢ [chubbytoro] — won (+34)
 - money_250k: Warriors vs. Bucks → Warriors @ 74¢ — won (+34)
-- money_100k: Warriors vs. Bucks → Warriors @ 74¢ — won (+34)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
