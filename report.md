@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 21 00:05
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 21 00:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -7,11 +7,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 29 | 22 | 14-8 | 64% | 58¢ | $+499 | +19.9% |
 | crowd_3 | 36 | 25 | 17-8 | 68% | 60¢ | $+439 | +14.6% |
-| money_250k | 4 | 4 | 4-0 | 100% | 58¢ | $+323 | +80.8% |
+| money_250k | 5 | 4 | 4-0 | 100% | 56¢ | $+323 | +80.8% |
 | money_and_crowd | 9 | 8 | 6-2 | 75% | 70¢ | $+59 | +7.4% |
-| unanimous_2 | 139 | 91 | 48-43 | 53% | 56¢ | $-0 | -0.0% |
+| unanimous_2 | 141 | 91 | 48-43 | 53% | 56¢ | $-0 | -0.0% |
 | whale_100k | 38 | 27 | 19-8 | 70% | 55¢ | $+926 | +28.0% |
-| conviction | 221 | 124 | 62-62 | 50% | 60¢ | $-1,799 | -8.8% |
+| conviction | 223 | 124 | 62-62 | 50% | 60¢ | $-1,799 | -8.8% |
 | follow:BreakTheBank | 19 | 7 | 5-2 | 71% | 47¢ | $+680 | +45.4% |
 | fade_money | 29 | 22 | 7-15 | 32% | 42¢ | $-819 | -32.8% |
 | pre:money_100k | 9 | 5 | 3-2 | 60% | 59¢ | $+157 | +26.2% |
@@ -45,11 +45,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| VirIntrepidus | 27 | 9 | 6-3 | $+1,204 | +57.3% |
-| nigiri99 | 301 | 135 | 80-55 | $+1,078 | +4.2% |
+| nigiri99 | 302 | 137 | 82-55 | $+1,296 | +5.0% |
+| VirIntrepidus | 28 | 9 | 6-3 | $+1,204 | +57.3% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 19 | 7 | 5-2 | $+680 | +45.4% |
-| keeptheblueflag | 143 | 103 | 55-48 | $+568 | +4.3% |
+| keeptheblueflag | 144 | 103 | 55-48 | $+568 | +4.3% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 54 | 35 | 21-14 | $+378 | +7.3% |
 | Sassy-Bucket | 7 | 6 | 5-1 | $+362 | +60.3% |
@@ -64,11 +64,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | 0x492442EaB586F242B53bDa | 6 | 3 | 1-2 | $-198 | -49.5% |
 | sinasinner | 7 | 6 | 2-4 | $-219 | -36.5% |
 | surfandturf | 13 | 9 | 4-5 | $-292 | -32.5% |
-| Robloxlegend2008 | 76 | 33 | 13-20 | $-474 | -7.8% |
+| Robloxlegend2008 | 80 | 33 | 13-20 | $-474 | -7.8% |
 | CUTJALENHURTS | 31 | 19 | 7-12 | $-677 | -28.2% |
-| AnonymousUsername | 76 | 44 | 22-22 | $-1,071 | -15.8% |
+| AnonymousUsername | 77 | 44 | 22-22 | $-1,071 | -15.8% |
 | 0x2c33 | 119 | 87 | 41-46 | $-1,187 | -10.2% |
-| Flaznorp | 664 | 296 | 135-161 | $-1,569 | -2.5% |
+| Flaznorp | 669 | 296 | 135-161 | $-1,569 | -2.5% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -89,6 +89,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Pistons vs. Celtics: O/U 214.5 → Over @ 52¢ [Robloxlegend2008] — open
+- conviction: Spread: Bucks (-8.5) → Warriors @ 88¢ [Flaznorp] — open
+- unanimous_2: Warriors vs. Bucks: O/U 229.5 → Over @ 58¢ — open
+- money_250k: Spread: Vikings (-3.5) → Lions @ 50¢ — open
+- unanimous_2: Spread: Warriors (-6.5) → Warriors @ 56¢ — open
 - pre:whale_100k: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 46¢ [0x492442EaB586F242B53bDa] — open
 - pre:money_and_crowd: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 46¢ — open
 - pre:crowd_3: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 46¢ — open
@@ -109,10 +114,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Jazz vs. Cavaliers: O/U 241.5 → Over @ 42¢ [Robloxlegend2008] — open
 - conviction: Spread: Cavaliers (-8.5) → Cavaliers @ 50¢ [nigiri99] — open
 - pre:crowd_3: Jazz vs. Cavaliers → Cavaliers @ 72¢ — open
-- conviction: Jazz vs. Cavaliers → Cavaliers @ 72¢ [nigiri99] — open
-- pre:follow:BreakTheBank: Kings vs. Heat → Kings @ 14¢ [BreakTheBank] — open
-- unanimous_2: Los Angeles Kings vs. Buffalo Sabres → Los Angeles Kings @ 42¢ — open
-- crowd_3: Jazz vs. Cavaliers → Cavaliers @ 72¢ — open
-- unanimous_2: Spread: Spurs (-10.5) → Spurs @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
