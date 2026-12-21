@@ -375,26 +375,37 @@ def report(c):
     L = [f"# Polymarket agreement experiment (paper money, ${STAKE:.0f} flat per bet)",
          f"Started {start:%b %d, %Y} · day {(now() - start).days + 1} of {DURATION_DAYS} · {nw} traders watched · "
          f"updated {datetime.now():%b %d %H:%M}", "",
-         "Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.", "",
-         "| Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |",
-         "|---|---|---|---|---|---|---|---|"]
-    for s in STRATEGIES:
-        total, g, gw, gl, pnl, roi = stats(c, s)
-        avg = c.execute("SELECT AVG(price) FROM bets WHERE strategy=?", (s,)).fetchone()[0] or 0
-        L.append(f"| {s} | {total} | {g} | {gw}-{gl} | {(100 * gw / (gw + gl)) if gw + gl else 0:.0f}% | "
-                 f"{avg * 100:.0f}¢ | ${pnl:+,.0f} | {roi:+.1f}% |")
+         "Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.", ""]
 
-    L += ["", "**By price paid** (game W-L, ROI)", "",
-          "| Strategy | " + " | ".join(b[2] for b in PRICE_BUCKETS) + " |",
-          "|---|" + "---|" * len(PRICE_BUCKETS)]
-    for s in STRATEGIES:
-        cells = []
-        for lo, hi, _ in PRICE_BUCKETS:
-            total, g, gw, gl, pnl, roi = stats(c, s, "AND price>=? AND price<?", (lo, hi))
-            cells.append(f"{gw}-{gl} ({roi:+.0f}%)" if g else "—")
-        L.append(f"| {s} | " + " | ".join(cells) + " |")
+    def tables(strats, label):
+        out = ["| Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |",
+               "|---|---|---|---|---|---|---|---|"]
+        for s in strats:
+            total, g, gw, gl, pnl, roi = stats(c, s)
+            avg = c.execute("SELECT AVG(price) FROM bets WHERE strategy=?", (s,)).fetchone()[0] or 0
+            out.append(f"| {label(s)} | {total} | {g} | {gw}-{gl} | {(100 * gw / (gw + gl)) if gw + gl else 0:.0f}% | "
+                       f"{avg * 100:.0f}¢ | ${pnl:+,.0f} | {roi:+.1f}% |")
+        out += ["", "By price paid (game W-L, ROI)", "",
+                "| Strategy | " + " | ".join(b[2] for b in PRICE_BUCKETS) + " |",
+                "|---|" + "---|" * len(PRICE_BUCKETS)]
+        for s in strats:
+            cells = []
+            for lo, hi, _ in PRICE_BUCKETS:
+                total, g, gw, gl, pnl, roi = stats(c, s, "AND price>=? AND price<?", (lo, hi))
+                cells.append(f"{gw}-{gl} ({roi:+.0f}%)" if g else "—")
+            out.append(f"| {label(s)} | " + " | ".join(cells) + " |")
+        return out
 
-    L += ["", "**Per trader** (copying each watched trader's pre-game bets; traders with settled games)", "",
+    pre = [s for s in STRATEGIES if s.startswith("pre:")]
+    early = [s for s in STRATEGIES if not s.startswith("pre:")]
+    L += ["## Kickoff versions — judged ~10 min before kickoff (what your alerts use)",
+          "⭐ = sends you a notification. Started Dec 20.", ""]
+    L += tables(pre, lambda s: s[4:] + (" ⭐" if s in ALERT_STRATEGIES else ""))
+    L += ["", "## Background: first-signal versions — bet recorded the first time the rule was met (can be hours early)",
+          "Bigger sample (since Dec 14); use only as a rough cross-check.", ""]
+    L += tables(early, lambda s: s)
+
+    L += ["", "## Per trader (background: copying each watched trader's pre-game bets, first-signal timing)", "",
           "| Trader | Bets | Games settled | Game W-L | Profit | ROI |", "|---|---|---|---|---|---|"]
     trows = []
     for (s,) in c.execute("SELECT DISTINCT strategy FROM bets WHERE strategy LIKE 'follow:%'").fetchall():

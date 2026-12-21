@@ -1,7 +1,37 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
+<<<<<<< Updated upstream
 Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 17:50
+=======
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 13:03
+>>>>>>> Stashed changes
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
+
+## Kickoff versions — judged ~10 min before kickoff (what your alerts use)
+⭐ = sends you a notification. Started Dec 20.
+
+| Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
+|---|---|---|---|---|---|---|---|
+| money_100k | 12 | 10 | 6-4 | 60% | 59¢ | $+216 | +18.0% |
+| money_250k ⭐ | 3 | 3 | 3-0 | 100% | 58¢ | $+242 | +80.8% |
+| crowd_3 | 14 | 10 | 6-4 | 60% | 53¢ | $-111 | -7.9% |
+| money_and_crowd ⭐ | 3 | 3 | 1-2 | 33% | 63¢ | $-97 | -32.4% |
+| whale_100k | 12 | 9 | 4-5 | 44% | 60¢ | $-108 | -9.0% |
+| follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
+
+By price paid (game W-L, ROI)
+
+| Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
+|---|---|---|---|---|
+| money_100k | — | 4-4 (+15%) | 3-0 (+28%) | — |
+| money_250k ⭐ | — | 2-0 (+104%) | 1-0 (+34%) | — |
+| crowd_3 | 1-2 (-9%) | 2-4 (-22%) | 3-0 (+31%) | — |
+| money_and_crowd ⭐ | — | 0-2 (-56%) | 1-0 (+14%) | — |
+| whale_100k | — | 3-5 (-21%) | 3-0 (+28%) | — |
+| follow:BreakTheBank ⭐ | 0-2 (-100%) | 1-1 (+1%) | 1-0 (+34%) | — |
+
+## Background: first-signal versions — bet recorded the first time the rule was met (can be hours early)
+Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
@@ -14,14 +44,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | conviction | 236 | 134 | 64-70 | 48% | 60¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 33 | 27 | 9-18 | 33% | 42¢ | $-1,044 | -33.7% |
-| pre:money_100k | 12 | 10 | 6-4 | 60% | 59¢ | $+216 | +18.0% |
-| pre:money_250k | 3 | 3 | 3-0 | 100% | 58¢ | $+242 | +80.8% |
-| pre:crowd_3 | 14 | 10 | 6-4 | 60% | 53¢ | $-111 | -7.9% |
-| pre:money_and_crowd | 3 | 3 | 1-2 | 33% | 63¢ | $-97 | -32.4% |
-| pre:whale_100k | 12 | 9 | 4-5 | 44% | 60¢ | $-108 | -9.0% |
-| pre:follow:BreakTheBank | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
 
-**By price paid** (game W-L, ROI)
+By price paid (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
@@ -34,14 +58,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | conviction | 6-11 (-6%) | 44-57 (-15%) | 27-6 (+5%) | 18-2 (-4%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 1-11 (-66%) | 8-9 (-16%) | 1-0 (+32%) | — |
-| pre:money_100k | — | 4-4 (+15%) | 3-0 (+28%) | — |
-| pre:money_250k | — | 2-0 (+104%) | 1-0 (+34%) | — |
-| pre:crowd_3 | 1-2 (-9%) | 2-4 (-22%) | 3-0 (+31%) | — |
-| pre:money_and_crowd | — | 0-2 (-56%) | 1-0 (+14%) | — |
-| pre:whale_100k | — | 3-5 (-21%) | 3-0 (+28%) | — |
-| pre:follow:BreakTheBank | 0-2 (-100%) | 1-1 (+1%) | 1-0 (+34%) | — |
 
-**Per trader** (copying each watched trader's pre-game bets; traders with settled games)
+## Per trader (background: copying each watched trader's pre-game bets, first-signal timing)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
