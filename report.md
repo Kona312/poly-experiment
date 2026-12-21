@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 15:07
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 15:23
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 38 | 31 | 20-11 | 65% | 59¢ | $+335 | +9.0% |
 | money_250k | 6 | 6 | 6-0 | 100% | 59¢ | $+459 | +76.5% |
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
-| unanimous_2 | 145 | 99 | 53-46 | 54% | 56¢ | $+290 | +2.0% |
+| unanimous_2 | 146 | 99 | 53-46 | 54% | 56¢ | $+290 | +2.0% |
 | whale_100k | 41 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
 | conviction | 231 | 134 | 64-70 | 48% | 59¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -53,7 +53,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | keeptheblueflag | 147 | 111 | 58-53 | $+425 | +2.9% |
 | Sassy-Bucket | 9 | 8 | 6-2 | $+364 | +45.5% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| 0xBc43c8bfBC4d77c2FC9011 | 55 | 37 | 21-16 | $+230 | +4.2% |
+| 0xBc43c8bfBC4d77c2FC9011 | 56 | 37 | 21-16 | $+230 | +4.2% |
 | juice-fruit | 2 | 2 | 2-0 | $+82 | +41.0% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
@@ -68,7 +68,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | chubbytoro | 13 | 9 | 4-5 | $-235 | -19.6% |
 | CUTJALENHURTS | 31 | 23 | 10-13 | $-539 | -18.0% |
 | 0x2c33 | 125 | 90 | 42-48 | $-1,224 | -10.2% |
-| Robloxlegend2008 | 86 | 41 | 15-26 | $-1,446 | -16.8% |
+| Robloxlegend2008 | 87 | 41 | 15-26 | $-1,446 | -16.8% |
 | AnonymousUsername | 84 | 50 | 23-27 | $-1,665 | -21.9% |
 | Flaznorp | 711 | 307 | 140-167 | $-1,919 | -2.9% |
 
@@ -91,6 +91,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Patriots vs. Chiefs: O/U 36.5 → Over @ 52¢ — open
 - crowd_3: Spread: Chiefs (-10.5) → Patriots @ 50¢ — open
 - conviction: Washington Capitals vs. Toronto Maple Leafs → Washington Capitals @ 58¢ [keeptheblueflag] — open
 - unanimous_2: Will Aston Villa FC win on 2026-12-21? → No @ 72¢ — open
@@ -115,6 +116,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - whale_100k: Spread: Vikings (-4.5) → Lions @ 54¢ [sinasinner] — won (+87)
 - money_100k: Spread: Vikings (-4.5) → Lions @ 54¢ — won (+87)
 - conviction: Spread: Vikings (-4.5) → Vikings @ 46¢ [keeptheblueflag] — lost (-100)
-- conviction: Warriors vs. Bucks: O/U 237.5 → Over @ 44¢ [Robloxlegend2008] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
