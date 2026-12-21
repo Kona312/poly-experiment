@@ -1,9 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-<<<<<<< Updated upstream
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 17:50
-=======
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 13:03
->>>>>>> Stashed changes
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 20:51
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -39,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 38 | 31 | 20-11 | 65% | 59¢ | $+335 | +9.0% |
 | money_250k | 6 | 6 | 6-0 | 100% | 59¢ | $+459 | +76.5% |
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
-| unanimous_2 | 152 | 99 | 53-46 | 54% | 56¢ | $+290 | +2.0% |
+| unanimous_2 | 158 | 99 | 53-46 | 54% | 57¢ | $+290 | +2.0% |
 | whale_100k | 42 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
-| conviction | 236 | 134 | 64-70 | 48% | 60¢ | $-2,334 | -10.3% |
+| conviction | 241 | 134 | 64-70 | 48% | 60¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 33 | 27 | 9-18 | 33% | 42¢ | $-1,044 | -33.7% |
 
@@ -63,32 +59,32 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 320 | 156 | 93-63 | $+2,388 | +7.8% |
+| nigiri99 | 345 | 156 | 93-63 | $+2,388 | +7.8% |
 | VirIntrepidus | 31 | 12 | 7-5 | $+1,083 | +38.7% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| keeptheblueflag | 147 | 111 | 58-53 | $+425 | +2.9% |
+| keeptheblueflag | 150 | 111 | 58-53 | $+425 | +2.9% |
 | Sassy-Bucket | 9 | 8 | 6-2 | $+364 | +45.5% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 37 | 21-16 | $+230 | +4.2% |
 | juice-fruit | 2 | 2 | 2-0 | $+82 | +41.0% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
-| fantasy7788 | 6 | 5 | 2-3 | $-30 | -5.9% |
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 5 | 2 | 0-1 | $-77 | -15.5% |
-| justwins | 1 | 1 | 0-1 | $-100 | -100.0% |
+| justwins | 2 | 1 | 0-1 | $-100 | -100.0% |
 | surfandturf | 15 | 13 | 7-6 | $-114 | -8.2% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
+| fantasy7788 | 6 | 6 | 2-4 | $-130 | -21.6% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 6 | 5 | 2-3 | $-214 | -35.7% |
 | chubbytoro | 16 | 9 | 4-5 | $-235 | -19.6% |
-| CUTJALENHURTS | 32 | 23 | 10-13 | $-539 | -18.0% |
+| CUTJALENHURTS | 33 | 23 | 10-13 | $-539 | -18.0% |
 | 0x2c33 | 125 | 90 | 42-48 | $-1,224 | -10.2% |
 | Robloxlegend2008 | 87 | 41 | 15-26 | $-1,446 | -16.8% |
-| AnonymousUsername | 85 | 50 | 23-27 | $-1,665 | -21.9% |
-| Flaznorp | 725 | 310 | 141-169 | $-2,019 | -3.0% |
+| AnonymousUsername | 88 | 50 | 23-27 | $-1,665 | -21.9% |
+| Flaznorp | 743 | 317 | 146-171 | $-1,976 | -2.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -109,6 +105,17 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Patriots vs. Chiefs → Chiefs @ 84¢ [AnonymousUsername] — open
+- unanimous_2: Spread: Spurs (-16.5) → Bucks @ 66¢ — open
+- unanimous_2: Spread: Spurs (-26.5) → Bucks @ 88¢ — open
+- unanimous_2: Spread: Spurs (-30.5) → Bucks @ 94¢ — open
+- unanimous_2: Spread: Spurs (-28.5) → Bucks @ 90¢ — open
+- unanimous_2: Spread: Spurs (-14.5) → Bucks @ 60¢ — open
+- conviction: Northern Illinois Huskies vs. Arizona Wildcats → Arizona Wildcats @ 98¢ [nigiri99] — open
+- conviction: 1H Spread: Chiefs (-6.5) → Chiefs @ 52¢ [nigiri99] — open
+- conviction: Bucks vs. Spurs → Spurs @ 82¢ [nigiri99] — open
+- unanimous_2: Spread: Spurs (-9.5) → Spurs @ 56¢ — open
+- conviction: Spread: Carolina Hurricanes (-1.5) → Vegas Golden Knights @ 62¢ [keeptheblueflag] — open
 - conviction: Spread: Bucks (-9.5) → Spurs @ 95¢ [Flaznorp] — open
 - conviction: Spread: Bucks (-11.5) → Spurs @ 96¢ [Flaznorp] — open
 - unanimous_2: Spread: Spurs (-15.5) → Spurs @ 48¢ — open
@@ -123,16 +130,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Chiefs (-9.5) → Chiefs @ 55¢ [VirIntrepidus] — open
 - whale_100k: Spread: Chiefs (-9.5) → Chiefs @ 55¢ [VirIntrepidus] — open
 - money_100k: Spread: Chiefs (-9.5) → Chiefs @ 55¢ — open
-- unanimous_2: Patriots vs. Chiefs: O/U 36.5 → Over @ 52¢ — open
-- crowd_3: Spread: Chiefs (-10.5) → Patriots @ 50¢ — open
-- conviction: Washington Capitals vs. Toronto Maple Leafs → Washington Capitals @ 58¢ [keeptheblueflag] — open
-- unanimous_2: Will Aston Villa FC win on 2026-12-21? → No @ 72¢ — open
-- conviction: Chelsea FC vs. Aston Villa FC: O/U 4.5 → Under @ 78¢ [Flaznorp] — open
-- fade_money: Spread: Chiefs (-10.5) → Patriots @ 50¢ — open
-- whale_100k: Spread: Chiefs (-10.5) → Chiefs @ 50¢ [VirIntrepidus] — open
-- money_100k: Spread: Chiefs (-10.5) → Chiefs @ 50¢ — open
-- conviction: Spread: Chiefs (-10.5) → Chiefs @ 50¢ [VirIntrepidus] — open
-- conviction: Will Chelsea FC win on 2026-12-21? → No @ 52¢ [AnonymousUsername] — open
-- unanimous_2: Patriots vs. Chiefs → Chiefs @ 84¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
