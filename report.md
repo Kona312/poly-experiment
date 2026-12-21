@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 11:28
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 11:44
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 37 | 31 | 20-11 | 65% | 59¢ | $+335 | +9.0% |
 | money_250k | 6 | 6 | 6-0 | 100% | 59¢ | $+459 | +76.5% |
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
-| unanimous_2 | 144 | 99 | 53-46 | 54% | 56¢ | $+290 | +2.0% |
+| unanimous_2 | 145 | 99 | 53-46 | 54% | 56¢ | $+290 | +2.0% |
 | whale_100k | 41 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
 | conviction | 230 | 134 | 64-70 | 48% | 59¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -65,12 +65,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 6 | 5 | 2-3 | $-214 | -35.7% |
-| chubbytoro | 12 | 9 | 4-5 | $-235 | -19.6% |
+| chubbytoro | 13 | 9 | 4-5 | $-235 | -19.6% |
 | CUTJALENHURTS | 31 | 23 | 10-13 | $-539 | -18.0% |
 | 0x2c33 | 124 | 90 | 42-48 | $-1,224 | -10.2% |
 | Robloxlegend2008 | 86 | 41 | 15-26 | $-1,446 | -16.8% |
-| AnonymousUsername | 82 | 50 | 23-27 | $-1,665 | -21.9% |
-| Flaznorp | 701 | 307 | 140-167 | $-1,919 | -2.9% |
+| AnonymousUsername | 83 | 50 | 23-27 | $-1,665 | -21.9% |
+| Flaznorp | 704 | 307 | 140-167 | $-1,919 | -2.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -91,6 +91,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Aston Villa FC win on 2026-12-21? → No @ 72¢ — open
 - conviction: Chelsea FC vs. Aston Villa FC: O/U 4.5 → Under @ 78¢ [Flaznorp] — open
 - fade_money: Spread: Chiefs (-10.5) → Patriots @ 50¢ — open
 - whale_100k: Spread: Chiefs (-10.5) → Chiefs @ 50¢ [VirIntrepidus] — open
@@ -115,6 +116,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Warriors vs. Bucks: O/U 237.5 → Over @ 44¢ [Robloxlegend2008] — lost (-100)
 - conviction: Lions vs. Vikings: O/U 44.5 → Over @ 58¢ [nigiri99] — won (+71)
 - pre:crowd_3: Warriors vs. Bucks → Bucks @ 26¢ — lost (-100)
-- crowd_3: Warriors vs. Bucks → Bucks @ 26¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
