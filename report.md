@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 12:21
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 12:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
 | unanimous_2 | 145 | 99 | 53-46 | 54% | 56¢ | $+290 | +2.0% |
 | whale_100k | 41 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
-| conviction | 230 | 134 | 64-70 | 48% | 59¢ | $-2,334 | -10.3% |
+| conviction | 231 | 134 | 64-70 | 48% | 59¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 32 | 27 | 9-18 | 33% | 42¢ | $-1,044 | -33.7% |
 | pre:money_100k | 12 | 10 | 6-4 | 60% | 59¢ | $+216 | +18.0% |
@@ -50,7 +50,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
-| keeptheblueflag | 145 | 111 | 58-53 | $+425 | +2.9% |
+| keeptheblueflag | 146 | 111 | 58-53 | $+425 | +2.9% |
 | Sassy-Bucket | 8 | 8 | 6-2 | $+364 | +45.5% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | 0xBc43c8bfBC4d77c2FC9011 | 55 | 37 | 21-16 | $+230 | +4.2% |
@@ -91,6 +91,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Washington Capitals vs. Toronto Maple Leafs → Washington Capitals @ 58¢ [keeptheblueflag] — open
 - unanimous_2: Will Aston Villa FC win on 2026-12-21? → No @ 72¢ — open
 - conviction: Chelsea FC vs. Aston Villa FC: O/U 4.5 → Under @ 78¢ [Flaznorp] — open
 - fade_money: Spread: Chiefs (-10.5) → Patriots @ 50¢ — open
@@ -115,6 +116,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - conviction: Spread: Vikings (-4.5) → Vikings @ 46¢ [keeptheblueflag] — lost (-100)
 - conviction: Warriors vs. Bucks: O/U 237.5 → Over @ 44¢ [Robloxlegend2008] — lost (-100)
 - conviction: Lions vs. Vikings: O/U 44.5 → Over @ 58¢ [nigiri99] — won (+71)
-- pre:crowd_3: Warriors vs. Bucks → Bucks @ 26¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
