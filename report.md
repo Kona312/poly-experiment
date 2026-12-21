@@ -1,19 +1,19 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 09:08
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 09:24
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 31 | 27 | 17-10 | 63% | 59¢ | $+558 | +18.0% |
+| money_100k | 32 | 27 | 17-10 | 63% | 58¢ | $+558 | +18.0% |
 | crowd_3 | 37 | 31 | 20-11 | 65% | 59¢ | $+335 | +9.0% |
 | money_250k | 6 | 6 | 6-0 | 100% | 59¢ | $+459 | +76.5% |
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
 | unanimous_2 | 144 | 99 | 53-46 | 54% | 56¢ | $+290 | +2.0% |
-| whale_100k | 40 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
+| whale_100k | 41 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
 | conviction | 229 | 134 | 64-70 | 48% | 59¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
-| fade_money | 31 | 27 | 9-18 | 33% | 41¢ | $-1,044 | -33.7% |
+| fade_money | 32 | 27 | 9-18 | 33% | 42¢ | $-1,044 | -33.7% |
 | pre:money_100k | 12 | 10 | 6-4 | 60% | 59¢ | $+216 | +18.0% |
 | pre:money_250k | 3 | 3 | 3-0 | 100% | 58¢ | $+242 | +80.8% |
 | pre:crowd_3 | 14 | 10 | 6-4 | 60% | 53¢ | $-111 | -7.9% |
@@ -91,6 +91,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- fade_money: Spread: Chiefs (-10.5) → Patriots @ 50¢ — open
+- whale_100k: Spread: Chiefs (-10.5) → Chiefs @ 50¢ [VirIntrepidus] — open
+- money_100k: Spread: Chiefs (-10.5) → Chiefs @ 50¢ — open
 - conviction: Spread: Chiefs (-10.5) → Chiefs @ 50¢ [VirIntrepidus] — open
 - conviction: Will Chelsea FC win on 2026-12-21? → No @ 52¢ [AnonymousUsername] — open
 - unanimous_2: Patriots vs. Chiefs → Chiefs @ 84¢ — open
@@ -113,8 +116,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - pre:crowd_3: Warriors vs. Bucks → Bucks @ 26¢ — lost (-100)
 - crowd_3: Warriors vs. Bucks → Bucks @ 26¢ — lost (-100)
 - pre:whale_100k: Warriors vs. Bucks → Warriors @ 74¢ [chubbytoro] — won (+34)
-- pre:money_250k: Warriors vs. Bucks → Warriors @ 74¢ — won (+34)
-- pre:money_100k: Warriors vs. Bucks → Warriors @ 74¢ — won (+34)
-- fade_money: Warriors vs. Bucks → Bucks @ 26¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
