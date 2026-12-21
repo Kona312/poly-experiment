@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 21 02:50
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 21 03:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -9,7 +9,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 37 | 28 | 19-9 | 68% | 59¢ | $+461 | +14.0% |
 | money_250k | 6 | 4 | 4-0 | 100% | 59¢ | $+323 | +80.8% |
 | money_and_crowd | 9 | 8 | 6-2 | 75% | 70¢ | $+59 | +7.4% |
-| unanimous_2 | 143 | 95 | 51-44 | 54% | 56¢ | $+49 | +0.4% |
+| unanimous_2 | 143 | 95 | 51-44 | 54% | 56¢ | $+159 | +1.2% |
 | whale_100k | 40 | 29 | 20-9 | 69% | 56¢ | $+942 | +26.2% |
 | conviction | 227 | 128 | 62-66 | 48% | 59¢ | $-2,319 | -10.9% |
 | follow:BreakTheBank | 20 | 11 | 6-5 | 55% | 48¢ | $+415 | +21.8% |
@@ -29,7 +29,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | crowd_3 | 1-1 (+69%) | 10-7 (+15%) | 8-2 (+2%) | — |
 | money_250k | — | 3-0 (+98%) | 1-0 (+29%) | — |
 | money_and_crowd | — | 1-2 (-18%) | 5-0 (+22%) | — |
-| unanimous_2 | 5-8 (-1%) | 37-36 (-4%) | 20-2 (+16%) | 2-0 (+8%) |
+| unanimous_2 | 5-8 (-1%) | 38-36 (-3%) | 20-2 (+16%) | 2-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 17-7 (+29%) | 6-1 (+6%) | — |
 | conviction | 5-10 (-12%) | 42-54 (-16%) | 26-6 (+5%) | 18-2 (-4%) |
 | follow:BreakTheBank | 0-4 (-100%) | 5-3 (+59%) | 2-0 (+27%) | — |
@@ -45,7 +45,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 311 | 147 | 88-59 | $+2,068 | +7.4% |
+| nigiri99 | 312 | 148 | 89-59 | $+2,259 | +8.0% |
 | VirIntrepidus | 28 | 11 | 6-5 | $+840 | +32.3% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
@@ -66,7 +66,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | surfandturf | 14 | 11 | 6-5 | $-188 | -15.7% |
 | CUTJALENHURTS | 31 | 21 | 8-13 | $-694 | -26.7% |
 | 0x2c33 | 120 | 89 | 42-47 | $-1,204 | -10.2% |
-| Flaznorp | 679 | 300 | 138-162 | $-1,334 | -2.1% |
+| Flaznorp | 679 | 300 | 138-162 | $-1,223 | -1.9% |
 | AnonymousUsername | 78 | 47 | 22-25 | $-1,371 | -19.3% |
 | Robloxlegend2008 | 86 | 37 | 13-24 | $-1,670 | -22.3% |
 
