@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 21 01:05
+Started Dec 14, 2026 · day 7 of 30 · 98 traders watched · updated Dec 21 01:10
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,15 +11,15 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 9 | 8 | 6-2 | 75% | 70¢ | $+59 | +7.4% |
 | unanimous_2 | 142 | 92 | 49-43 | 53% | 56¢ | $+83 | +0.6% |
 | whale_100k | 40 | 29 | 20-9 | 69% | 56¢ | $+942 | +26.2% |
-| conviction | 226 | 126 | 62-64 | 49% | 60¢ | $-2,057 | -9.8% |
+| conviction | 227 | 126 | 62-64 | 49% | 59¢ | $-2,057 | -9.8% |
 | follow:BreakTheBank | 20 | 10 | 6-4 | 60% | 48¢ | $+515 | +28.6% |
 | fade_money | 31 | 24 | 8-16 | 33% | 41¢ | $-821 | -30.4% |
-| pre:money_100k | 10 | 7 | 4-3 | 57% | 61¢ | $+93 | +11.6% |
-| pre:money_250k | 2 | 1 | 1-0 | 100% | 62¢ | $+106 | +106.2% |
-| pre:crowd_3 | 12 | 6 | 4-2 | 67% | 55¢ | $-23 | -2.5% |
+| pre:money_100k | 12 | 7 | 4-3 | 57% | 59¢ | $+93 | +11.6% |
+| pre:money_250k | 3 | 1 | 1-0 | 100% | 58¢ | $+106 | +106.2% |
+| pre:crowd_3 | 14 | 6 | 4-2 | 67% | 53¢ | $-23 | -2.5% |
 | pre:money_and_crowd | 3 | 2 | 1-1 | 50% | 63¢ | $+3 | +1.4% |
-| pre:whale_100k | 10 | 6 | 3-3 | 50% | 61¢ | $-29 | -3.7% |
-| pre:follow:BreakTheBank | 4 | 3 | 1-2 | 33% | 43¢ | $-166 | -55.3% |
+| pre:whale_100k | 12 | 6 | 3-3 | 50% | 60¢ | $-29 | -3.7% |
+| pre:follow:BreakTheBank | 5 | 3 | 1-2 | 33% | 44¢ | $-166 | -55.3% |
 
 **By price paid** (game W-L, ROI)
 
@@ -52,7 +52,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | BreakTheBank | 20 | 10 | 6-4 | $+515 | +28.6% |
 | totoro3miyazaki | 11 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 8 | 6 | 5-1 | $+362 | +60.3% |
-| 0xBc43c8bfBC4d77c2FC9011 | 54 | 36 | 21-15 | $+330 | +6.1% |
+| 0xBc43c8bfBC4d77c2FC9011 | 55 | 36 | 21-15 | $+330 | +6.1% |
 | juice-fruit | 2 | 2 | 2-0 | $+82 | +41.0% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
@@ -89,6 +89,15 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Pacers vs. Clippers → Clippers @ 36¢ [nigiri99] — open
+- pre:crowd_3: Lions vs. Vikings → Lions @ 36¢ — open
+- pre:whale_100k: Spread: Vikings (-4.5) → Lions @ 54¢ [sinasinner] — open
+- pre:money_100k: Spread: Vikings (-4.5) → Lions @ 54¢ — open
+- pre:follow:BreakTheBank: Spread: Vikings (-3.5) → Lions @ 50¢ [BreakTheBank] — open
+- pre:money_250k: Spread: Vikings (-3.5) → Lions @ 50¢ — open
+- pre:money_100k: Spread: Vikings (-3.5) → Lions @ 50¢ — open
+- pre:whale_100k: Spread: Vikings (-3.5) → Vikings @ 50¢ [0x2c33] — open
+- pre:crowd_3: Spread: Vikings (-3.5) → Vikings @ 50¢ — open
 - fade_money: Spread: Vikings (-4.5) → Vikings @ 46¢ — open
 - whale_100k: Spread: Vikings (-4.5) → Lions @ 54¢ [sinasinner] — open
 - money_100k: Spread: Vikings (-4.5) → Lions @ 54¢ — open
@@ -105,14 +114,5 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 - money_250k: Warriors vs. Bucks → Warriors @ 74¢ — open
 - money_100k: Warriors vs. Bucks → Warriors @ 74¢ — open
 - unanimous_2: Warriors vs. Bucks: O/U 231.5 → Over @ 54¢ — open
-- follow:BreakTheBank: Spread: Vikings (-3.5) → Lions @ 50¢ [BreakTheBank] — open
-- conviction: Pistons vs. Celtics: O/U 214.5 → Over @ 52¢ [Robloxlegend2008] — open
-- conviction: Spread: Bucks (-8.5) → Warriors @ 88¢ [Flaznorp] — open
-- unanimous_2: Warriors vs. Bucks: O/U 229.5 → Over @ 58¢ — open
-- money_250k: Spread: Vikings (-3.5) → Lions @ 50¢ — open
-- unanimous_2: Spread: Warriors (-6.5) → Warriors @ 56¢ — open
-- pre:whale_100k: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 46¢ [0x492442EaB586F242B53bDa] — open
-- pre:money_and_crowd: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 46¢ — open
-- pre:crowd_3: Anaheim Ducks vs. Edmonton Oilers → Anaheim Ducks @ 46¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
