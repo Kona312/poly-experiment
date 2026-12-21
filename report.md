@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 05:58
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 06:13
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -11,7 +11,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
 | unanimous_2 | 144 | 98 | 52-46 | 53% | 56¢ | $+170 | +1.2% |
 | whale_100k | 40 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
-| conviction | 227 | 133 | 64-69 | 48% | 59¢ | $-2,234 | -9.9% |
+| conviction | 227 | 134 | 64-70 | 48% | 59¢ | $-2,334 | -10.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 31 | 27 | 9-18 | 33% | 41¢ | $-1,044 | -33.7% |
 | pre:money_100k | 12 | 10 | 6-4 | 60% | 59¢ | $+216 | +18.0% |
@@ -31,7 +31,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_and_crowd | — | 1-3 (-38%) | 5-0 (+22%) | — |
 | unanimous_2 | 6-8 (+12%) | 38-38 (-4%) | 20-2 (+16%) | 2-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 17-9 (+23%) | 7-1 (+9%) | — |
-| conviction | 6-10 (-0%) | 44-57 (-15%) | 27-6 (+5%) | 18-2 (-4%) |
+| conviction | 6-11 (-6%) | 44-57 (-15%) | 27-6 (+5%) | 18-2 (-4%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 1-11 (-66%) | 8-9 (-16%) | 1-0 (+32%) | — |
 | pre:money_100k | — | 4-4 (+15%) | 3-0 (+28%) | — |
@@ -45,7 +45,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 313 | 153 | 92-61 | $+2,568 | +8.4% |
+| nigiri99 | 313 | 155 | 92-63 | $+2,268 | +7.4% |
 | VirIntrepidus | 29 | 12 | 7-5 | $+1,083 | +38.7% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -69,8 +69,8 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | CUTJALENHURTS | 31 | 23 | 10-13 | $-539 | -18.0% |
 | 0x2c33 | 122 | 90 | 42-48 | $-1,224 | -10.2% |
 | Robloxlegend2008 | 86 | 41 | 15-26 | $-1,446 | -16.8% |
-| AnonymousUsername | 80 | 50 | 23-27 | $-1,665 | -21.9% |
-| Flaznorp | 681 | 304 | 138-166 | $-1,864 | -2.8% |
+| AnonymousUsername | 81 | 50 | 23-27 | $-1,665 | -21.9% |
+| Flaznorp | 681 | 304 | 138-166 | $-2,064 | -3.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -93,7 +93,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 - unanimous_2: Patriots vs. Chiefs → Chiefs @ 84¢ — open
 - unanimous_2: UC Irvine Anteaters vs. Hawaii Rainbow Warriors → UC Irvine Anteaters @ 46¢ — open
-- conviction: Pacers vs. Clippers → Clippers @ 36¢ [nigiri99] — open
+- conviction: Pacers vs. Clippers → Clippers @ 36¢ [nigiri99] — lost (-100)
 - pre:crowd_3: Lions vs. Vikings → Lions @ 36¢ — won (+174)
 - pre:whale_100k: Spread: Vikings (-4.5) → Lions @ 54¢ [sinasinner] — won (+87)
 - pre:money_100k: Spread: Vikings (-4.5) → Lions @ 54¢ — won (+87)
