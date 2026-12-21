@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 22:20
+Started Dec 14, 2026 · day 8 of 30 · 98 traders watched · updated Dec 21 22:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 39 | 31 | 20-11 | 65% | 59¢ | $+335 | +9.0% |
 | money_250k | 6 | 6 | 6-0 | 100% | 59¢ | $+459 | +76.5% |
 | money_and_crowd | 9 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
-| unanimous_2 | 160 | 102 | 55-47 | 54% | 57¢ | $+431 | +3.0% |
+| unanimous_2 | 160 | 103 | 55-48 | 53% | 57¢ | $+331 | +2.3% |
 | whale_100k | 43 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
 | conviction | 245 | 138 | 68-70 | 49% | 60¢ | $-2,135 | -9.2% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 2-2 (+53%) | 10-9 (+5%) | 8-2 (+2%) | — |
 | money_250k | — | 4-0 (+99%) | 2-0 (+32%) | — |
 | money_and_crowd | — | 1-3 (-38%) | 5-0 (+22%) | — |
-| unanimous_2 | 6-8 (+12%) | 41-38 (-1%) | 21-3 (+12%) | 2-0 (+8%) |
+| unanimous_2 | 6-8 (+12%) | 41-39 (-2%) | 21-3 (+12%) | 2-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 17-9 (+23%) | 7-1 (+9%) | — |
 | conviction | 6-11 (-6%) | 46-57 (-14%) | 28-6 (+6%) | 19-2 (-4%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 351 | 158 | 95-63 | $+2,497 | +8.1% |
+| nigiri99 | 353 | 158 | 95-63 | $+2,497 | +8.1% |
 | VirIntrepidus | 32 | 12 | 7-5 | $+1,083 | +38.7% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -83,8 +83,8 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 33 | 23 | 10-13 | $-539 | -18.0% |
 | 0x2c33 | 125 | 91 | 43-48 | $-1,017 | -8.3% |
 | Robloxlegend2008 | 87 | 42 | 16-26 | $-1,373 | -15.8% |
-| AnonymousUsername | 88 | 51 | 23-28 | $-1,678 | -21.5% |
-| Flaznorp | 749 | 323 | 149-174 | $-1,814 | -2.6% |
+| AnonymousUsername | 88 | 52 | 23-29 | $-1,711 | -21.1% |
+| Flaznorp | 751 | 326 | 150-176 | $-2,029 | -2.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
