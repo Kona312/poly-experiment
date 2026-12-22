@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 23:36
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 23:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 17 | 13 | 7-6 | 54% | 60¢ | $-107 | -6.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 28 | 15 | 8-7 | 53% | 57¢ | $+255 | +9.8% |
+| crowd_3 | 31 | 15 | 8-7 | 53% | 56¢ | $+255 | +9.8% |
 | money_and_crowd ⭐ | 5 | 5 | 1-4 | 20% | 68¢ | $-297 | -59.4% |
 | whale_100k | 20 | 14 | 6-8 | 43% | 57¢ | $-341 | -18.9% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 37 | 30 | 18-12 | 60% | 59¢ | $+241 | +6.7% |
-| crowd_3 | 54 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
+| crowd_3 | 56 | 37 | 23-14 | 62% | 58¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 186 | 117 | 62-55 | 53% | 57¢ | $+69 | +0.4% |
+| unanimous_2 | 187 | 117 | 62-55 | 53% | 57¢ | $+69 | +0.4% |
 | whale_100k | 49 | 37 | 23-14 | 62% | 55¢ | $+637 | +13.8% |
-| conviction | 281 | 155 | 78-77 | 50% | 60¢ | $-2,772 | -10.5% |
+| conviction | 283 | 155 | 78-77 | 50% | 60¢ | $-2,772 | -10.5% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -59,15 +59,15 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 45 | 9 | 8-0 | $+1,273 | +43.9% |
+| Multicoloured-Serf | 47 | 9 | 8-0 | $+1,273 | +43.9% |
 | keeptheblueflag | 167 | 119 | 65-54 | $+1,104 | +7.1% |
-| nigiri99 | 424 | 185 | 110-75 | $+911 | +2.4% |
+| nigiri99 | 425 | 185 | 110-75 | $+911 | +2.4% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | Sassy-Bucket | 10 | 9 | 7-2 | $+462 | +51.3% |
 | VirIntrepidus | 37 | 16 | 8-8 | $+398 | +10.8% |
-| justwins | 9 | 6 | 5-1 | $+377 | +62.9% |
+| justwins | 10 | 6 | 5-1 | $+377 | +62.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | surfandturf | 19 | 14 | 8-6 | $+192 | +11.3% |
@@ -77,15 +77,15 @@ By price paid (game W-L, ROI)
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 10 | 4 | 1-2 | $-54 | -5.4% |
-| CUTJALENHURTS | 45 | 29 | 15-14 | $-120 | -3.1% |
+| CUTJALENHURTS | 46 | 29 | 15-14 | $-120 | -3.1% |
 | Mentallyillgambld | 7 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 9 | 6 | 2-4 | $-224 | -28.0% |
-| chubbytoro | 22 | 11 | 4-7 | $-635 | -39.7% |
+| chubbytoro | 23 | 11 | 4-7 | $-635 | -39.7% |
 | 0x2c33 | 140 | 100 | 50-50 | $-642 | -4.7% |
-| AnonymousUsername | 105 | 62 | 29-33 | $-1,415 | -14.2% |
-| Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 880 | 380 | 173-207 | $-4,097 | -4.9% |
+| AnonymousUsername | 108 | 62 | 29-33 | $-1,415 | -14.2% |
+| Robloxlegend2008 | 113 | 49 | 18-31 | $-2,338 | -21.4% |
+| Flaznorp | 882 | 380 | 173-207 | $-4,097 | -4.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,14 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: St. Louis Blues vs. Tampa Bay Lightning → St. Louis Blues @ 32¢ [Multicoloured-Serf] — open
+- pre:crowd_3: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
+- conviction: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ [CUTJALENHURTS] — open
+- unanimous_2: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
+- crowd_3: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
+- pre:crowd_3: Raptors vs. Wizards → Raptors @ 52¢ — open
+- pre:crowd_3: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
+- crowd_3: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
 - conviction: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [nigiri99] — open
 - conviction: Los Angeles Kings vs. Minnesota Wild → Minnesota Wild @ 66¢ [nigiri99] — open
 - conviction: Raptors vs. Wizards → Wizards @ 48¢ [Multicoloured-Serf] — open
@@ -123,13 +131,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Pistons vs. Thunder: O/U 219.5 → Under @ 54¢ — open
 - conviction: Toledo vs. Georgia Southern → Georgia Southern @ 80¢ [CUTJALENHURTS] — open
 - conviction: Spread: Warriors (-2.5) → Mavericks @ 62¢ [nigiri99] — open
-- conviction: Mavericks vs. Warriors: O/U 223.5 → Under @ 56¢ [CUTJALENHURTS] — open
-- conviction: Mavericks vs. Warriors → Mavericks @ 54¢ [nigiri99] — open
-- unanimous_2: Spread: Warriors (-3.5) → Mavericks @ 62¢ — open
-- conviction: San Jose Sharks vs. Seattle Kraken → Seattle Kraken @ 48¢ [chubbytoro] — open
-- unanimous_2: Maryland Eastern Shore Hawks vs. Liberty Flames → Liberty Flames @ 99¢ — open
-- conviction: Toledo vs. Georgia Southern: O/U 49.5 → Under @ 48¢ [nigiri99] — open
-- conviction: Exact Score: Inter Milano 2 - 2 Lazio Rome? → No @ 93¢ [Flaznorp] — won (+8)
-- conviction: Boston Bruins vs. New York Islanders → Boston Bruins @ 50¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
