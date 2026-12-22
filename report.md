@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 101 traders watched · updated Dec 22 01:05
+Started Dec 14, 2026 · day 8 of 30 · 101 traders watched · updated Dec 22 01:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 49 | 31 | 20-11 | 65% | 59¢ | $+335 | +9.0% |
 | money_250k | 8 | 6 | 6-0 | 100% | 60¢ | $+459 | +76.5% |
 | money_and_crowd | 12 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
-| unanimous_2 | 173 | 103 | 55-48 | 53% | 56¢ | $+331 | +2.3% |
+| unanimous_2 | 174 | 103 | 55-48 | 53% | 56¢ | $+331 | +2.3% |
 | whale_100k | 47 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
 | conviction | 254 | 139 | 69-70 | 50% | 60¢ | $-2,097 | -9.0% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 382 | 158 | 95-63 | $+2,497 | +8.1% |
+| nigiri99 | 382 | 159 | 96-63 | $+2,518 | +8.1% |
 | VirIntrepidus | 37 | 12 | 7-5 | $+1,083 | +38.7% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
+| keeptheblueflag | 154 | 113 | 60-53 | $+576 | +3.9% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
-| keeptheblueflag | 154 | 112 | 59-53 | $+496 | +3.4% |
 | totoro3miyazaki | 16 | 9 | 7-2 | $+440 | +40.0% |
 | Sassy-Bucket | 9 | 8 | 6-2 | $+364 | +45.5% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
@@ -83,7 +83,7 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 38 | 23 | 10-13 | $-539 | -18.0% |
 | 0x2c33 | 130 | 92 | 44-48 | $-950 | -7.7% |
 | Robloxlegend2008 | 104 | 42 | 16-26 | $-1,373 | -15.8% |
-| AnonymousUsername | 98 | 52 | 23-29 | $-1,711 | -21.1% |
+| AnonymousUsername | 99 | 52 | 23-29 | $-1,711 | -21.1% |
 | Flaznorp | 769 | 327 | 150-177 | $-2,129 | -3.0% |
 
 **Strategies**
@@ -105,6 +105,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Utah vs. Vancouver Canucks: O/U 6.5 → Under @ 50¢ — open
 - unanimous_2: Spread: Chiefs (-13.5) → Chiefs @ 44¢ — open
 - unanimous_2: Patriots vs. Chiefs: O/U 40.5 → Under @ 62¢ — open
 - pre:whale_100k: Spread: Chiefs (-9.5) → Chiefs @ 57¢ [VirIntrepidus] — open
@@ -129,6 +130,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Spurs (-11.5) → Spurs @ 52¢ [0x492442EaB586F242B53bDa] — open
 - whale_100k: Spread: Spurs (-11.5) → Spurs @ 52¢ [0x492442EaB586F242B53bDa] — open
 - crowd_3: Spread: Spurs (-11.5) → Spurs @ 52¢ — open
-- conviction: Spread: Heat (-7.5) → Heat @ 50¢ [Multicoloured-Serf] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
