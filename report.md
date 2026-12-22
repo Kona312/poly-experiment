@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 21:37
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 21:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,9 +10,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 17 | 13 | 7-6 | 54% | 60¢ | $-107 | -6.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 27 | 15 | 8-7 | 53% | 56¢ | $+255 | +9.8% |
+| crowd_3 | 28 | 15 | 8-7 | 53% | 57¢ | $+255 | +9.8% |
 | money_and_crowd ⭐ | 5 | 5 | 1-4 | 20% | 68¢ | $-297 | -59.4% |
-| whale_100k | 19 | 14 | 6-8 | 43% | 59¢ | $-341 | -18.9% |
+| whale_100k | 20 | 14 | 6-8 | 43% | 57¢ | $-341 | -18.9% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
 
 By price paid (game W-L, ROI)
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 53 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 183 | 116 | 62-54 | 53% | 57¢ | $+139 | +0.8% |
+| unanimous_2 | 184 | 116 | 62-54 | 53% | 57¢ | $+139 | +0.8% |
 | whale_100k | 49 | 37 | 23-14 | 62% | 55¢ | $+637 | +13.8% |
-| conviction | 276 | 152 | 77-75 | 51% | 60¢ | $-2,291 | -9.0% |
+| conviction | 277 | 152 | 77-75 | 51% | 60¢ | $-2,291 | -9.0% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -59,8 +59,8 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 38 | 9 | 8-0 | $+1,273 | +43.9% |
-| nigiri99 | 413 | 184 | 110-74 | $+1,011 | +2.6% |
+| Multicoloured-Serf | 39 | 9 | 8-0 | $+1,273 | +43.9% |
+| nigiri99 | 416 | 184 | 110-74 | $+1,011 | +2.6% |
 | keeptheblueflag | 164 | 118 | 64-54 | $+994 | +6.5% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 138 | 99 | 49-50 | $-692 | -5.2% |
 | AnonymousUsername | 102 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 876 | 372 | 170-202 | $-3,665 | -4.6% |
+| Flaznorp | 876 | 373 | 171-202 | $-3,629 | -4.5% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Georgia Southern (-13.5) → Georgia Southern @ 52¢ [nigiri99] — open
+- unanimous_2: Spread: Georgia Southern (-13.5) → Georgia Southern @ 52¢ — open
+- pre:crowd_3: Toledo vs. Georgia Southern → Georgia Southern @ 80¢ — open
+- pre:whale_100k: Toledo vs. Georgia Southern → Toledo @ 20¢ [Sassy-Bucket] — open
 - whale_100k: Toledo vs. Georgia Southern → Toledo @ 20¢ [Sassy-Bucket] — open
 - crowd_3: Toledo vs. Georgia Southern → Georgia Southern @ 80¢ — open
 - conviction: Pistons vs. Thunder: O/U 219.5 → Over @ 46¢ [keeptheblueflag] — open
@@ -127,9 +131,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Delaware vs. Miami (OH) → Miami (OH) @ 36¢ — open
 - pre:whale_100k: Delaware vs. Miami (OH) → Delaware @ 64¢ [Mentallyillgambld] — open
 - whale_100k: Delaware vs. Miami (OH) → Delaware @ 64¢ [Mentallyillgambld] — open
-- conviction: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ [keeptheblueflag] — open
-- unanimous_2: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ — open
-- crowd_3: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ — open
-- conviction: Exact Score: Inter Milano 3 - 3 Lazio Rome? → No @ 98¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
