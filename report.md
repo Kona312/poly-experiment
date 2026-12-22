@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 14:43
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 14:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 51 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 175 | 115 | 61-54 | 53% | 56¢ | $+122 | +0.7% |
+| unanimous_2 | 176 | 115 | 61-54 | 53% | 56¢ | $+122 | +0.7% |
 | whale_100k | 47 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
 | conviction | 258 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 133 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 100 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 835 | 357 | 165-192 | $-2,663 | -3.4% |
+| Flaznorp | 837 | 357 | 165-192 | $-2,663 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Asyut Petroleum SC win on 2026-12-22? → No @ 86¢ — open
 - conviction: Will Académico de Viseu FC win on 2026-12-22? → No @ 86¢ [0x2c33] — open
 - conviction: Will Inter Milano win on 2026-12-22? → Yes @ 56¢ [Flaznorp] — open
 - conviction: Will Lazio Rome win on 2026-12-22? → No @ 76¢ [Flaznorp] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - money_100k: Patriots vs. Chiefs → Chiefs @ 84¢ — lost (-100)
 - pre:whale_100k: Spread: Chiefs (-10.5) → Chiefs @ 52¢ [VirIntrepidus] — lost (-100)
 - pre:money_100k: Spread: Chiefs (-10.5) → Chiefs @ 52¢ — lost (-100)
-- conviction: Panthers vs. Steelers → Steelers @ 40¢ [CUTJALENHURTS] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
