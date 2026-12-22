@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 16:06
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 16:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 177 | 115 | 61-54 | 53% | 57¢ | $+122 | +0.7% |
 | whale_100k | 47 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
-| conviction | 258 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
+| conviction | 259 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 134 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 100 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 841 | 361 | 166-195 | $-2,919 | -3.7% |
+| Flaznorp | 842 | 361 | 166-195 | $-2,919 | -3.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Inter Milano vs. Lazio Rome: O/U 3.5 → Over @ 40¢ [Flaznorp] — open
 - unanimous_2: Will Lazio Rome win on 2026-12-22? → No @ 78¢ — open
 - unanimous_2: Will Asyut Petroleum SC win on 2026-12-22? → No @ 86¢ — open
 - conviction: Will Académico de Viseu FC win on 2026-12-22? → No @ 86¢ [0x2c33] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - fade_money: Patriots vs. Chiefs → Patriots @ 16¢ — won (+506)
 - money_and_crowd: Patriots vs. Chiefs → Chiefs @ 84¢ — lost (-100)
 - money_100k: Patriots vs. Chiefs → Chiefs @ 84¢ — lost (-100)
-- pre:whale_100k: Spread: Chiefs (-10.5) → Chiefs @ 52¢ [VirIntrepidus] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
