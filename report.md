@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 21:06
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 21:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 37 | 30 | 18-12 | 60% | 59¢ | $+241 | +6.7% |
-| crowd_3 | 52 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
+| crowd_3 | 53 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 183 | 116 | 62-54 | 53% | 57¢ | $+139 | +0.8% |
 | whale_100k | 48 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
-| conviction | 275 | 151 | 76-75 | 50% | 61¢ | $-2,306 | -9.1% |
+| conviction | 276 | 152 | 77-75 | 51% | 60¢ | $-2,291 | -9.0% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | — | 2-4 (-29%) | 5-1 (+2%) | — |
 | unanimous_2 | 7-9 (+13%) | 47-44 (-2%) | 23-5 (+6%) | 3-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 19-12 (+13%) | 7-1 (+9%) | — |
-| conviction | 6-11 (-6%) | 51-61 (-13%) | 31-8 (+2%) | 21-2 (-3%) |
+| conviction | 6-11 (-6%) | 51-61 (-13%) | 32-8 (+3%) | 21-2 (-3%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 3-11 (-6%) | 9-10 (-8%) | 1-0 (+32%) | — |
 
@@ -60,8 +60,8 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 37 | 9 | 8-0 | $+1,273 | +43.9% |
-| nigiri99 | 408 | 184 | 110-74 | $+1,011 | +2.6% |
-| keeptheblueflag | 161 | 118 | 64-54 | $+994 | +6.5% |
+| nigiri99 | 410 | 184 | 110-74 | $+1,011 | +2.6% |
+| keeptheblueflag | 162 | 118 | 64-54 | $+994 | +6.5% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -71,21 +71,21 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | surfandturf | 17 | 14 | 8-6 | $+192 | +11.3% |
-| juice-fruit | 3 | 2 | 2-0 | $+82 | +41.0% |
+| juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
+| fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 10 | 4 | 1-2 | $-54 | -5.4% |
-| fantasy7788 | 10 | 9 | 4-5 | $-82 | -9.1% |
-| CUTJALENHURTS | 43 | 29 | 15-14 | $-120 | -3.1% |
+| CUTJALENHURTS | 44 | 29 | 15-14 | $-120 | -3.1% |
 | Mentallyillgambld | 7 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 8 | 6 | 2-4 | $-224 | -28.0% |
 | chubbytoro | 22 | 11 | 4-7 | $-635 | -39.7% |
-| 0x2c33 | 138 | 97 | 48-49 | $-658 | -5.1% |
-| AnonymousUsername | 101 | 62 | 29-33 | $-1,415 | -14.2% |
+| 0x2c33 | 138 | 99 | 49-50 | $-692 | -5.2% |
+| AnonymousUsername | 102 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 872 | 370 | 170-200 | $-3,265 | -4.1% |
+| Flaznorp | 872 | 372 | 170-202 | $-3,665 | -4.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Toledo vs. Georgia Southern → Georgia Southern @ 80¢ — open
+- conviction: Pistons vs. Thunder: O/U 219.5 → Over @ 46¢ [keeptheblueflag] — open
 - unanimous_2: Pistons vs. Thunder: O/U 219.5 → Under @ 54¢ — open
 - conviction: Toledo vs. Georgia Southern → Georgia Southern @ 80¢ [CUTJALENHURTS] — open
 - conviction: Spread: Warriors (-2.5) → Mavericks @ 62¢ [nigiri99] — open
@@ -129,7 +131,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ — open
 - conviction: Exact Score: Inter Milano 3 - 3 Lazio Rome? → No @ 98¢ [Flaznorp] — open
 - conviction: Exact Score: Inter Milano 0 - 2 Lazio Rome? → No @ 97¢ [Flaznorp] — open
-- conviction: Exact Score: Inter Milano 2 - 3 Lazio Rome? → No @ 97¢ [Flaznorp] — open
-- unanimous_2: Delaware vs. Miami (OH): O/U 55.5 → Under @ 40¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
