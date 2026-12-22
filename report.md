@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 23:06
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 23:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 37 | 30 | 18-12 | 60% | 59¢ | $+241 | +6.7% |
-| crowd_3 | 53 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
+| crowd_3 | 54 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 186 | 117 | 62-55 | 53% | 57¢ | $+69 | +0.4% |
 | whale_100k | 49 | 37 | 23-14 | 62% | 55¢ | $+637 | +13.8% |
-| conviction | 278 | 155 | 78-77 | 50% | 60¢ | $-2,772 | -10.5% |
+| conviction | 280 | 155 | 78-77 | 50% | 60¢ | $-2,772 | -10.5% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -59,18 +59,18 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 42 | 9 | 8-0 | $+1,273 | +43.9% |
+| Multicoloured-Serf | 44 | 9 | 8-0 | $+1,273 | +43.9% |
 | keeptheblueflag | 167 | 118 | 64-54 | $+994 | +6.5% |
-| nigiri99 | 420 | 185 | 110-75 | $+911 | +2.4% |
+| nigiri99 | 421 | 185 | 110-75 | $+911 | +2.4% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | Sassy-Bucket | 10 | 9 | 7-2 | $+462 | +51.3% |
 | VirIntrepidus | 37 | 16 | 8-8 | $+398 | +10.8% |
-| justwins | 8 | 6 | 5-1 | $+377 | +62.9% |
+| justwins | 9 | 6 | 5-1 | $+377 | +62.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| surfandturf | 18 | 14 | 8-6 | $+192 | +11.3% |
+| surfandturf | 19 | 14 | 8-6 | $+192 | +11.3% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
@@ -82,8 +82,8 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 9 | 6 | 2-4 | $-224 | -28.0% |
 | chubbytoro | 22 | 11 | 4-7 | $-635 | -39.7% |
-| 0x2c33 | 139 | 100 | 50-50 | $-642 | -4.7% |
-| AnonymousUsername | 103 | 62 | 29-33 | $-1,415 | -14.2% |
+| 0x2c33 | 140 | 100 | 50-50 | $-642 | -4.7% |
+| AnonymousUsername | 105 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
 | Flaznorp | 880 | 378 | 173-205 | $-3,797 | -4.6% |
 
@@ -106,6 +106,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Los Angeles Kings vs. Minnesota Wild → Minnesota Wild @ 66¢ [nigiri99] — open
+- conviction: Raptors vs. Wizards → Wizards @ 48¢ [Multicoloured-Serf] — open
+- crowd_3: Raptors vs. Wizards → Raptors @ 52¢ — open
 - unanimous_2: Raptors vs. Wizards → Raptors @ 50¢ — open
 - conviction: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ [keeptheblueflag] — open
 - unanimous_2: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
@@ -128,8 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Exact Score: Inter Milano 2 - 2 Lazio Rome? → No @ 93¢ [Flaznorp] — won (+8)
 - conviction: Boston Bruins vs. New York Islanders → Boston Bruins @ 50¢ [nigiri99] — open
 - conviction: Inter Milano vs. Lazio Rome: Both Teams to Score → No @ 34¢ [Flaznorp] — lost (-100)
-- conviction: Spread: Lazio Rome (-2.5) → Inter Milano @ 97¢ [Flaznorp] — won (+3)
-- conviction: Jackson State Tigers vs. Louisiana Tech Bulldogs → Louisiana Tech Bulldogs @ 90¢ [nigiri99] — open
-- conviction: Inter Milano vs. Lazio Rome: O/U 2.5 → Under @ 34¢ [Flaznorp] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
