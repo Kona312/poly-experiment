@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 101 traders watched · updated Dec 22 01:21
+Started Dec 14, 2026 · day 8 of 30 · 101 traders watched · updated Dec 22 01:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 12 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
 | unanimous_2 | 174 | 103 | 55-48 | 53% | 56¢ | $+331 | +2.3% |
 | whale_100k | 47 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
-| conviction | 254 | 139 | 69-70 | 50% | 60¢ | $-2,097 | -9.0% |
+| conviction | 255 | 139 | 69-70 | 50% | 60¢ | $-2,097 | -9.0% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 27 | 9-18 | 33% | 41¢ | $-1,044 | -33.7% |
 
@@ -105,6 +105,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Pacers vs. Lakers → Lakers @ 78¢ [nigiri99] — open
 - unanimous_2: Utah vs. Vancouver Canucks: O/U 6.5 → Under @ 50¢ — open
 - unanimous_2: Spread: Chiefs (-13.5) → Chiefs @ 44¢ — open
 - unanimous_2: Patriots vs. Chiefs: O/U 40.5 → Under @ 62¢ — open
@@ -129,6 +130,5 @@ By price paid (game W-L, ROI)
 - conviction: Grizzlies vs. Pelicans: O/U 227.5 → Over @ 53¢ [CUTJALENHURTS] — open
 - conviction: Spread: Spurs (-11.5) → Spurs @ 52¢ [0x492442EaB586F242B53bDa] — open
 - whale_100k: Spread: Spurs (-11.5) → Spurs @ 52¢ [0x492442EaB586F242B53bDa] — open
-- crowd_3: Spread: Spurs (-11.5) → Spurs @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
