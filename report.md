@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 06:10
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 06:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 17 | 13 | 7-6 | 54% | 60¢ | $-107 | -6.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 26 | 14 | 7-7 | 50% | 57¢ | $-62 | -2.8% |
+| crowd_3 | 26 | 15 | 8-7 | 53% | 57¢ | $+255 | +9.8% |
 | money_and_crowd ⭐ | 5 | 5 | 1-4 | 20% | 68¢ | $-297 | -59.4% |
 | whale_100k | 18 | 14 | 6-8 | 43% | 58¢ | $-341 | -18.9% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
@@ -21,7 +21,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|
 | money_100k | — | 5-6 (-7%) | 3-1 (-4%) | — |
 | money_250k ⭐ | — | 3-1 (+46%) | 1-0 (+34%) | — |
-| crowd_3 | 1-2 (-9%) | 3-6 (-4%) | 4-1 (+3%) | — |
+| crowd_3 | 1-2 (-9%) | 4-6 (+14%) | 5-1 (+7%) | — |
 | money_and_crowd ⭐ | — | 0-3 (-70%) | 1-1 (-43%) | — |
 | whale_100k | — | 5-8 (-28%) | 3-0 (+28%) | — |
 | follow:BreakTheBank ⭐ | 0-2 (-100%) | 1-1 (+1%) | 1-0 (+34%) | — |
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 37 | 30 | 18-12 | 60% | 59¢ | $+241 | +6.7% |
-| crowd_3 | 51 | 36 | 22-14 | 61% | 59¢ | $+575 | +12.2% |
+| crowd_3 | 51 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 174 | 113 | 61-52 | 54% | 56¢ | $+224 | +1.3% |
+| unanimous_2 | 174 | 114 | 61-53 | 54% | 56¢ | $+222 | +1.3% |
 | whale_100k | 47 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
 | conviction | 255 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -46,10 +46,10 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 1-1 (+37%) | 11-10 (+7%) | 8-2 (+0%) | — |
-| crowd_3 | 2-2 (+53%) | 13-11 (+14%) | 9-3 (-5%) | — |
+| crowd_3 | 2-2 (+53%) | 14-11 (+21%) | 10-3 (-3%) | — |
 | money_250k | — | 5-1 (+63%) | 2-0 (+32%) | — |
 | money_and_crowd | — | 2-4 (-29%) | 5-1 (+2%) | — |
-| unanimous_2 | 7-8 (+20%) | 46-43 (-3%) | 22-5 (+5%) | 3-0 (+8%) |
+| unanimous_2 | 7-9 (+13%) | 47-43 (-2%) | 22-5 (+5%) | 3-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 19-12 (+13%) | 7-1 (+9%) | — |
 | conviction | 6-11 (-6%) | 51-61 (-13%) | 31-8 (+2%) | 21-2 (-3%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
@@ -59,33 +59,33 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 29 | 8 | 8-0 | $+1,273 | +50.9% |
-| keeptheblueflag | 154 | 117 | 63-54 | $+896 | +5.9% |
-| nigiri99 | 382 | 182 | 108-74 | $+892 | +2.4% |
+| Multicoloured-Serf | 29 | 9 | 8-0 | $+1,273 | +43.9% |
+| nigiri99 | 382 | 183 | 109-74 | $+1,003 | +2.6% |
+| keeptheblueflag | 154 | 118 | 64-54 | $+994 | +6.5% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | Sassy-Bucket | 9 | 9 | 7-2 | $+462 | +51.3% |
 | VirIntrepidus | 37 | 16 | 8-8 | $+398 | +10.8% |
+| justwins | 6 | 6 | 5-1 | $+377 | +62.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| justwins | 6 | 5 | 4-1 | $+277 | +55.4% |
 | surfandturf | 17 | 14 | 8-6 | $+192 | +11.3% |
 | juice-fruit | 2 | 2 | 2-0 | $+82 | +41.0% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 5 | 2 | 0-1 | $-77 | -15.5% |
+| CUTJALENHURTS | 41 | 29 | 15-14 | $-120 | -3.1% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
 | fantasy7788 | 8 | 8 | 3-5 | $-153 | -19.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 8 | 6 | 2-4 | $-224 | -28.0% |
-| CUTJALENHURTS | 41 | 28 | 14-14 | $-403 | -11.2% |
 | chubbytoro | 16 | 11 | 4-7 | $-635 | -39.7% |
 | 0x2c33 | 130 | 97 | 48-49 | $-658 | -5.1% |
-| AnonymousUsername | 100 | 61 | 28-33 | $-1,645 | -17.0% |
-| Flaznorp | 783 | 341 | 158-183 | $-1,912 | -2.5% |
-| Robloxlegend2008 | 109 | 48 | 18-30 | $-1,963 | -18.9% |
+| AnonymousUsername | 100 | 62 | 29-33 | $-1,415 | -14.2% |
+| Flaznorp | 783 | 342 | 159-183 | $-1,823 | -2.4% |
+| Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,12 +106,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
-- pre:crowd_3: Nuggets vs. Clippers: O/U 231.5 → Under @ 50¢ — open
-- pre:crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — open
-- crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — open
-- pre:crowd_3: Nuggets vs. Clippers → Nuggets @ 80¢ — open
-- pre:crowd_3: Spread: Nuggets (-10.5) → Nuggets @ 50¢ — open
-- crowd_3: Nuggets vs. Clippers → Nuggets @ 80¢ — open
+- pre:crowd_3: Nuggets vs. Clippers: O/U 231.5 → Under @ 50¢ — won (+102)
+- pre:crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
+- crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
+- pre:crowd_3: Nuggets vs. Clippers → Nuggets @ 80¢ — won (+26)
+- pre:crowd_3: Spread: Nuggets (-10.5) → Nuggets @ 50¢ — won (+102)
+- crowd_3: Nuggets vs. Clippers → Nuggets @ 80¢ — won (+26)
 - conviction: Pacers vs. Lakers → Lakers @ 78¢ [nigiri99] — won (+29)
 - unanimous_2: Utah vs. Vancouver Canucks: O/U 6.5 → Under @ 50¢ — won (+102)
 - unanimous_2: Spread: Chiefs (-13.5) → Chiefs @ 44¢ — lost (-100)
