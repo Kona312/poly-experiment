@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 8 of 30 · 101 traders watched · updated Dec 22 00:50
+Started Dec 14, 2026 · day 8 of 30 · 101 traders watched · updated Dec 22 01:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,11 +8,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 14 | 10 | 6-4 | 60% | 60¢ | $+216 | +18.0% |
+| money_100k | 17 | 10 | 6-4 | 60% | 60¢ | $+216 | +18.0% |
 | money_250k ⭐ | 5 | 3 | 3-0 | 100% | 60¢ | $+242 | +80.8% |
-| crowd_3 | 21 | 10 | 6-4 | 60% | 56¢ | $-111 | -7.9% |
-| money_and_crowd ⭐ | 4 | 3 | 1-2 | 33% | 64¢ | $-97 | -32.4% |
-| whale_100k | 16 | 9 | 4-5 | 44% | 59¢ | $-108 | -9.0% |
+| crowd_3 | 22 | 10 | 6-4 | 60% | 57¢ | $-111 | -7.9% |
+| money_and_crowd ⭐ | 5 | 3 | 1-2 | 33% | 68¢ | $-97 | -32.4% |
+| whale_100k | 18 | 9 | 4-5 | 44% | 58¢ | $-108 | -9.0% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
 
 By price paid (game W-L, ROI)
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 36 | 27 | 17-10 | 63% | 59¢ | $+558 | +18.0% |
+| money_100k | 37 | 27 | 17-10 | 63% | 59¢ | $+558 | +18.0% |
 | crowd_3 | 49 | 31 | 20-11 | 65% | 59¢ | $+335 | +9.0% |
 | money_250k | 8 | 6 | 6-0 | 100% | 60¢ | $+459 | +76.5% |
-| money_and_crowd | 11 | 9 | 6-3 | 67% | 68¢ | $-41 | -4.6% |
-| unanimous_2 | 171 | 103 | 55-48 | 53% | 56¢ | $+331 | +2.3% |
+| money_and_crowd | 12 | 9 | 6-3 | 67% | 70¢ | $-41 | -4.6% |
+| unanimous_2 | 173 | 103 | 55-48 | 53% | 56¢ | $+331 | +2.3% |
 | whale_100k | 47 | 32 | 21-11 | 66% | 56¢ | $+863 | +21.6% |
 | conviction | 254 | 139 | 69-70 | 50% | 60¢ | $-2,097 | -9.0% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
-| fade_money | 36 | 27 | 9-18 | 33% | 41¢ | $-1,044 | -33.7% |
+| fade_money | 37 | 27 | 9-18 | 33% | 41¢ | $-1,044 | -33.7% |
 
 By price paid (game W-L, ROI)
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 379 | 158 | 95-63 | $+2,497 | +8.1% |
+| nigiri99 | 382 | 158 | 95-63 | $+2,497 | +8.1% |
 | VirIntrepidus | 37 | 12 | 7-5 | $+1,083 | +38.7% |
 | cigarettes | 43 | 25 | 15-10 | $+836 | +19.9% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -74,17 +74,17 @@ By price paid (game W-L, ROI)
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 5 | 2 | 0-1 | $-77 | -15.5% |
 | justwins | 6 | 1 | 0-1 | $-100 | -100.0% |
-| surfandturf | 16 | 13 | 7-6 | $-114 | -8.2% |
+| surfandturf | 17 | 13 | 7-6 | $-114 | -8.2% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
 | fantasy7788 | 8 | 6 | 2-4 | $-130 | -21.6% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 8 | 5 | 2-3 | $-214 | -35.7% |
 | chubbytoro | 16 | 10 | 4-6 | $-435 | -31.1% |
-| CUTJALENHURTS | 37 | 23 | 10-13 | $-539 | -18.0% |
+| CUTJALENHURTS | 38 | 23 | 10-13 | $-539 | -18.0% |
 | 0x2c33 | 130 | 92 | 44-48 | $-950 | -7.7% |
 | Robloxlegend2008 | 104 | 42 | 16-26 | $-1,373 | -15.8% |
-| AnonymousUsername | 97 | 52 | 23-29 | $-1,711 | -21.1% |
-| Flaznorp | 768 | 327 | 150-177 | $-2,129 | -3.0% |
+| AnonymousUsername | 98 | 52 | 23-29 | $-1,711 | -21.1% |
+| Flaznorp | 769 | 327 | 150-177 | $-2,129 | -3.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -105,6 +105,18 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Chiefs (-13.5) → Chiefs @ 44¢ — open
+- unanimous_2: Patriots vs. Chiefs: O/U 40.5 → Under @ 62¢ — open
+- pre:whale_100k: Spread: Chiefs (-9.5) → Chiefs @ 57¢ [VirIntrepidus] — open
+- pre:money_100k: Spread: Chiefs (-9.5) → Chiefs @ 57¢ — open
+- pre:money_and_crowd: Patriots vs. Chiefs → Chiefs @ 84¢ — open
+- pre:crowd_3: Patriots vs. Chiefs → Chiefs @ 84¢ — open
+- pre:money_100k: Patriots vs. Chiefs → Chiefs @ 84¢ — open
+- fade_money: Patriots vs. Chiefs → Patriots @ 16¢ — open
+- money_and_crowd: Patriots vs. Chiefs → Chiefs @ 84¢ — open
+- money_100k: Patriots vs. Chiefs → Chiefs @ 84¢ — open
+- pre:whale_100k: Spread: Chiefs (-10.5) → Chiefs @ 52¢ [VirIntrepidus] — open
+- pre:money_100k: Spread: Chiefs (-10.5) → Chiefs @ 52¢ — open
 - conviction: Panthers vs. Steelers → Steelers @ 40¢ [CUTJALENHURTS] — open
 - pre:crowd_3: Bucks vs. Spurs: O/U 224.5 → Under @ 52¢ — open
 - unanimous_2: Carolina Hurricanes vs. Vegas Golden Knights → Vegas Golden Knights @ 40¢ — open
@@ -118,17 +130,5 @@ By price paid (game W-L, ROI)
 - whale_100k: Spread: Spurs (-11.5) → Spurs @ 52¢ [0x492442EaB586F242B53bDa] — open
 - crowd_3: Spread: Spurs (-11.5) → Spurs @ 52¢ — open
 - conviction: Spread: Heat (-7.5) → Heat @ 50¢ [Multicoloured-Serf] — open
-- unanimous_2: Nuggets vs. Clippers → Clippers @ 20¢ — open
-- conviction: Bucks vs. Spurs: O/U 223.5 → Under @ 50¢ [Multicoloured-Serf] — open
-- pre:whale_100k: Trail Blazers vs. Nets: O/U 220.5 → Over @ 52¢ [Robloxlegend2008] — open
-- whale_100k: Trail Blazers vs. Nets: O/U 220.5 → Over @ 52¢ [Robloxlegend2008] — open
-- pre:crowd_3: Spread: Trail Blazers (-9.5) → Trail Blazers @ 50¢ — open
-- crowd_3: Spread: Trail Blazers (-9.5) → Trail Blazers @ 50¢ — open
-- unanimous_2: Spread: Grizzlies (-4.5) → Pelicans @ 52¢ — open
-- crowd_3: Patriots vs. Chiefs → Chiefs @ 84¢ — open
-- conviction: Suns vs. Timberwolves → Timberwolves @ 74¢ [nigiri99] — open
-- crowd_3: Spread: Spurs (-10.5) → Spurs @ 54¢ — open
-- crowd_3: Spread: Spurs (-9.5) → Spurs @ 57¢ — open
-- crowd_3: Spread: Nuggets (-10.5) → Nuggets @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
