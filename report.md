@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 23:20
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 23:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 186 | 117 | 62-55 | 53% | 57¢ | $+69 | +0.4% |
 | whale_100k | 49 | 37 | 23-14 | 62% | 55¢ | $+637 | +13.8% |
-| conviction | 280 | 155 | 78-77 | 50% | 60¢ | $-2,772 | -10.5% |
+| conviction | 281 | 155 | 78-77 | 50% | 60¢ | $-2,772 | -10.5% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 44 | 9 | 8-0 | $+1,273 | +43.9% |
-| keeptheblueflag | 167 | 118 | 64-54 | $+994 | +6.5% |
-| nigiri99 | 421 | 185 | 110-75 | $+911 | +2.4% |
+| Multicoloured-Serf | 45 | 9 | 8-0 | $+1,273 | +43.9% |
+| keeptheblueflag | 167 | 119 | 65-54 | $+1,104 | +7.1% |
+| nigiri99 | 424 | 185 | 110-75 | $+911 | +2.4% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 140 | 100 | 50-50 | $-642 | -4.7% |
 | AnonymousUsername | 105 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 880 | 378 | 173-205 | $-3,797 | -4.6% |
+| Flaznorp | 880 | 380 | 173-207 | $-4,097 | -4.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [nigiri99] — open
 - conviction: Los Angeles Kings vs. Minnesota Wild → Minnesota Wild @ 66¢ [nigiri99] — open
 - conviction: Raptors vs. Wizards → Wizards @ 48¢ [Multicoloured-Serf] — open
 - crowd_3: Raptors vs. Wizards → Raptors @ 52¢ — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Toledo vs. Georgia Southern: O/U 49.5 → Under @ 48¢ [nigiri99] — open
 - conviction: Exact Score: Inter Milano 2 - 2 Lazio Rome? → No @ 93¢ [Flaznorp] — won (+8)
 - conviction: Boston Bruins vs. New York Islanders → Boston Bruins @ 50¢ [nigiri99] — open
-- conviction: Inter Milano vs. Lazio Rome: Both Teams to Score → No @ 34¢ [Flaznorp] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
