@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 20:21
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 20:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 35 | 9 | 8-0 | $+1,273 | +43.9% |
-| nigiri99 | 404 | 184 | 110-74 | $+1,011 | +2.6% |
+| nigiri99 | 406 | 184 | 110-74 | $+1,011 | +2.6% |
 | keeptheblueflag | 159 | 118 | 64-54 | $+994 | +6.5% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -77,7 +77,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 10 | 4 | 1-2 | $-54 | -5.4% |
 | fantasy7788 | 10 | 9 | 4-5 | $-82 | -9.1% |
-| CUTJALENHURTS | 41 | 29 | 15-14 | $-120 | -3.1% |
+| CUTJALENHURTS | 42 | 29 | 15-14 | $-120 | -3.1% |
 | Mentallyillgambld | 7 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 8 | 6 | 2-4 | $-224 | -28.0% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 138 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 101 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 868 | 366 | 167-199 | $-3,297 | -4.2% |
+| Flaznorp | 871 | 366 | 167-199 | $-3,297 | -4.2% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
