@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 13:24
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 13:40
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 51 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 175 | 114 | 61-53 | 54% | 56¢ | $+222 | +1.3% |
+| unanimous_2 | 175 | 115 | 61-54 | 53% | 56¢ | $+122 | +0.7% |
 | whale_100k | 47 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
 | conviction | 258 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 2-2 (+53%) | 14-11 (+21%) | 10-3 (-3%) | — |
 | money_250k | — | 5-1 (+63%) | 2-0 (+32%) | — |
 | money_and_crowd | — | 2-4 (-29%) | 5-1 (+2%) | — |
-| unanimous_2 | 7-9 (+13%) | 47-43 (-2%) | 22-5 (+5%) | 3-0 (+8%) |
+| unanimous_2 | 7-9 (+13%) | 47-44 (-2%) | 22-5 (+5%) | 3-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 19-12 (+13%) | 7-1 (+9%) | — |
 | conviction | 6-11 (-6%) | 51-61 (-13%) | 31-8 (+2%) | 21-2 (-3%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
@@ -75,8 +75,8 @@ By price paid (game W-L, ROI)
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
-| xtxpleasecallme | 8 | 2 | 0-1 | $-77 | -15.5% |
 | fantasy7788 | 10 | 9 | 4-5 | $-82 | -9.1% |
+| xtxpleasecallme | 8 | 3 | 0-2 | $-109 | -13.6% |
 | CUTJALENHURTS | 41 | 29 | 15-14 | $-120 | -3.1% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
@@ -84,7 +84,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 17 | 11 | 4-7 | $-635 | -39.7% |
 | 0x2c33 | 133 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 100 | 62 | 29-33 | $-1,415 | -14.2% |
-| Flaznorp | 822 | 347 | 160-187 | $-2,243 | -2.9% |
+| Flaznorp | 822 | 350 | 162-188 | $-2,314 | -3.0% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
 
 **Strategies**
@@ -109,7 +109,7 @@ By price paid (game W-L, ROI)
 - conviction: Will Académico de Viseu FC win on 2026-12-22? → No @ 86¢ [0x2c33] — open
 - conviction: Will Inter Milano win on 2026-12-22? → Yes @ 56¢ [Flaznorp] — open
 - conviction: Will Lazio Rome win on 2026-12-22? → No @ 76¢ [Flaznorp] — open
-- unanimous_2: Will Rayong FC win on 2026-12-22? → No @ 52¢ — open
+- unanimous_2: Will Rayong FC win on 2026-12-22? → No @ 52¢ — lost (-100)
 - pre:crowd_3: Nuggets vs. Clippers: O/U 231.5 → Under @ 50¢ — won (+102)
 - pre:crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
 - crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
