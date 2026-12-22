@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 19:22
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 19:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 180 | 116 | 62-54 | 53% | 56¢ | $+139 | +0.8% |
 | whale_100k | 48 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
-| conviction | 267 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
+| conviction | 268 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -82,10 +82,10 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 8 | 6 | 2-4 | $-224 | -28.0% |
 | chubbytoro | 20 | 11 | 4-7 | $-635 | -39.7% |
-| 0x2c33 | 137 | 97 | 48-49 | $-658 | -5.1% |
+| 0x2c33 | 138 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 101 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 863 | 365 | 167-198 | $-3,197 | -4.1% |
+| Flaznorp | 864 | 365 | 167-198 | $-3,197 | -4.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Boston Bruins vs. New York Islanders → Boston Bruins @ 50¢ [nigiri99] — open
 - conviction: Inter Milano vs. Lazio Rome: Both Teams to Score → No @ 34¢ [Flaznorp] — open
 - conviction: Spread: Lazio Rome (-2.5) → Inter Milano @ 97¢ [Flaznorp] — open
 - conviction: Jackson State Tigers vs. Louisiana Tech Bulldogs → Louisiana Tech Bulldogs @ 90¢ [nigiri99] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Will Rayong FC win on 2026-12-22? → No @ 52¢ — lost (-100)
 - pre:crowd_3: Nuggets vs. Clippers: O/U 231.5 → Under @ 50¢ — won (+102)
 - pre:crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
-- crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
