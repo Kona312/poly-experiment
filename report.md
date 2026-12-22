@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 18:06
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 18:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,9 +10,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 17 | 13 | 7-6 | 54% | 60¢ | $-107 | -6.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 26 | 15 | 8-7 | 53% | 57¢ | $+255 | +9.8% |
+| crowd_3 | 27 | 15 | 8-7 | 53% | 56¢ | $+255 | +9.8% |
 | money_and_crowd ⭐ | 5 | 5 | 1-4 | 20% | 68¢ | $-297 | -59.4% |
-| whale_100k | 18 | 14 | 6-8 | 43% | 58¢ | $-341 | -18.9% |
+| whale_100k | 19 | 14 | 6-8 | 43% | 59¢ | $-341 | -18.9% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
 
 By price paid (game W-L, ROI)
@@ -81,11 +81,11 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 8 | 6 | 2-4 | $-224 | -28.0% |
-| chubbytoro | 19 | 11 | 4-7 | $-635 | -39.7% |
-| 0x2c33 | 136 | 97 | 48-49 | $-658 | -5.1% |
+| chubbytoro | 20 | 11 | 4-7 | $-635 | -39.7% |
+| 0x2c33 | 137 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 101 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 858 | 365 | 167-198 | $-3,197 | -4.1% |
+| Flaznorp | 859 | 365 | 167-198 | $-3,197 | -4.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Delaware vs. Miami (OH) → Miami (OH) @ 36¢ — open
+- pre:whale_100k: Delaware vs. Miami (OH) → Delaware @ 64¢ [Mentallyillgambld] — open
 - whale_100k: Delaware vs. Miami (OH) → Delaware @ 64¢ [Mentallyillgambld] — open
 - conviction: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ [keeptheblueflag] — open
 - unanimous_2: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ — open
@@ -129,7 +131,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Nuggets (-10.5) → Nuggets @ 50¢ — won (+102)
 - crowd_3: Nuggets vs. Clippers → Nuggets @ 80¢ — won (+26)
 - conviction: Pacers vs. Lakers → Lakers @ 78¢ [nigiri99] — won (+29)
-- unanimous_2: Utah vs. Vancouver Canucks: O/U 6.5 → Under @ 50¢ — won (+102)
-- unanimous_2: Spread: Chiefs (-13.5) → Chiefs @ 44¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
