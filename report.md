@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 20:50
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 21:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 52 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 182 | 116 | 62-54 | 53% | 57¢ | $+139 | +0.8% |
+| unanimous_2 | 183 | 116 | 62-54 | 53% | 57¢ | $+139 | +0.8% |
 | whale_100k | 48 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
-| conviction | 273 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
+| conviction | 275 | 151 | 76-75 | 50% | 61¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -59,15 +59,15 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 36 | 9 | 8-0 | $+1,273 | +43.9% |
-| nigiri99 | 406 | 184 | 110-74 | $+1,011 | +2.6% |
-| keeptheblueflag | 160 | 118 | 64-54 | $+994 | +6.5% |
+| Multicoloured-Serf | 37 | 9 | 8-0 | $+1,273 | +43.9% |
+| nigiri99 | 408 | 184 | 110-74 | $+1,011 | +2.6% |
+| keeptheblueflag | 161 | 118 | 64-54 | $+994 | +6.5% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
-| Sassy-Bucket | 9 | 9 | 7-2 | $+462 | +51.3% |
+| Sassy-Bucket | 10 | 9 | 7-2 | $+462 | +51.3% |
 | VirIntrepidus | 37 | 16 | 8-8 | $+398 | +10.8% |
-| justwins | 6 | 6 | 5-1 | $+377 | +62.9% |
+| justwins | 7 | 6 | 5-1 | $+377 | +62.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | surfandturf | 17 | 14 | 8-6 | $+192 | +11.3% |
@@ -77,7 +77,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 10 | 4 | 1-2 | $-54 | -5.4% |
 | fantasy7788 | 10 | 9 | 4-5 | $-82 | -9.1% |
-| CUTJALENHURTS | 42 | 29 | 15-14 | $-120 | -3.1% |
+| CUTJALENHURTS | 43 | 29 | 15-14 | $-120 | -3.1% |
 | Mentallyillgambld | 7 | 3 | 1-2 | $-124 | -20.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 8 | 6 | 2-4 | $-224 | -28.0% |
@@ -106,6 +106,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Pistons vs. Thunder: O/U 219.5 → Under @ 54¢ — open
+- conviction: Toledo vs. Georgia Southern → Georgia Southern @ 80¢ [CUTJALENHURTS] — open
+- conviction: Spread: Warriors (-2.5) → Mavericks @ 62¢ [nigiri99] — open
 - conviction: Mavericks vs. Warriors: O/U 223.5 → Under @ 56¢ [CUTJALENHURTS] — open
 - conviction: Mavericks vs. Warriors → Mavericks @ 54¢ [nigiri99] — open
 - unanimous_2: Spread: Warriors (-3.5) → Mavericks @ 62¢ — open
@@ -128,8 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Exact Score: Inter Milano 0 - 2 Lazio Rome? → No @ 97¢ [Flaznorp] — open
 - conviction: Exact Score: Inter Milano 2 - 3 Lazio Rome? → No @ 97¢ [Flaznorp] — open
 - unanimous_2: Delaware vs. Miami (OH): O/U 55.5 → Under @ 40¢ — open
-- unanimous_2: Will Inter Milano vs. Lazio Rome end in a draw? → No @ 76¢ — open
-- conviction: Inter Milano vs. Lazio Rome: O/U 3.5 → Over @ 40¢ [Flaznorp] — open
-- unanimous_2: Will Lazio Rome win on 2026-12-22? → No @ 78¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
