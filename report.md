@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 22:37
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 22:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 53 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 185 | 117 | 62-55 | 53% | 57¢ | $+69 | +0.4% |
+| unanimous_2 | 186 | 117 | 62-55 | 53% | 57¢ | $+69 | +0.4% |
 | whale_100k | 49 | 37 | 23-14 | 62% | 55¢ | $+637 | +13.8% |
 | conviction | 278 | 155 | 78-77 | 50% | 60¢ | $-2,772 | -10.5% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 39 | 9 | 8-0 | $+1,273 | +43.9% |
+| Multicoloured-Serf | 41 | 9 | 8-0 | $+1,273 | +43.9% |
 | keeptheblueflag | 167 | 118 | 64-54 | $+994 | +6.5% |
-| nigiri99 | 418 | 185 | 110-75 | $+911 | +2.4% |
+| nigiri99 | 419 | 185 | 110-75 | $+911 | +2.4% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -82,8 +82,8 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | 0x492442EaB586F242B53bDa | 9 | 6 | 2-4 | $-224 | -28.0% |
 | chubbytoro | 22 | 11 | 4-7 | $-635 | -39.7% |
-| 0x2c33 | 138 | 100 | 50-50 | $-642 | -4.7% |
-| AnonymousUsername | 102 | 62 | 29-33 | $-1,415 | -14.2% |
+| 0x2c33 | 139 | 100 | 50-50 | $-642 | -4.7% |
+| AnonymousUsername | 103 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
 | Flaznorp | 879 | 377 | 172-205 | $-3,930 | -4.7% |
 
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Raptors vs. Wizards → Raptors @ 50¢ — open
 - conviction: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ [keeptheblueflag] — open
 - unanimous_2: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
 - conviction: Spread: Georgia Southern (-13.5) → Georgia Southern @ 52¢ [nigiri99] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Lazio Rome (-2.5) → Inter Milano @ 97¢ [Flaznorp] — won (+3)
 - conviction: Jackson State Tigers vs. Louisiana Tech Bulldogs → Louisiana Tech Bulldogs @ 90¢ [nigiri99] — open
 - conviction: Inter Milano vs. Lazio Rome: O/U 2.5 → Under @ 34¢ [Flaznorp] — lost (-100)
-- pre:crowd_3: Delaware vs. Miami (OH) → Miami (OH) @ 36¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
