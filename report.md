@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 17:40
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 17:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 37 | 30 | 18-12 | 60% | 59¢ | $+241 | +6.7% |
-| crowd_3 | 51 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
+| crowd_3 | 52 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 179 | 116 | 62-54 | 53% | 57¢ | $+139 | +0.8% |
+| unanimous_2 | 180 | 116 | 62-54 | 53% | 56¢ | $+139 | +0.8% |
 | whale_100k | 47 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
-| conviction | 262 | 151 | 76-75 | 50% | 61¢ | $-2,306 | -9.1% |
+| conviction | 263 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -61,7 +61,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 31 | 9 | 8-0 | $+1,273 | +43.9% |
 | nigiri99 | 396 | 184 | 110-74 | $+1,011 | +2.6% |
-| keeptheblueflag | 154 | 118 | 64-54 | $+994 | +6.5% |
+| keeptheblueflag | 155 | 118 | 64-54 | $+994 | +6.5% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -83,9 +83,9 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 8 | 6 | 2-4 | $-224 | -28.0% |
 | chubbytoro | 19 | 11 | 4-7 | $-635 | -39.7% |
 | 0x2c33 | 135 | 97 | 48-49 | $-658 | -5.1% |
-| AnonymousUsername | 100 | 62 | 29-33 | $-1,415 | -14.2% |
+| AnonymousUsername | 101 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 854 | 365 | 167-198 | $-3,197 | -4.1% |
+| Flaznorp | 857 | 365 | 167-198 | $-3,197 | -4.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ [keeptheblueflag] — open
+- unanimous_2: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ — open
+- crowd_3: Delaware vs. Miami (OH) → Miami (OH) @ 38¢ — open
 - conviction: Exact Score: Inter Milano 3 - 3 Lazio Rome? → No @ 98¢ [Flaznorp] — open
 - conviction: Exact Score: Inter Milano 0 - 2 Lazio Rome? → No @ 97¢ [Flaznorp] — open
 - conviction: Exact Score: Inter Milano 2 - 3 Lazio Rome? → No @ 97¢ [Flaznorp] — open
@@ -128,8 +131,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Utah vs. Vancouver Canucks: O/U 6.5 → Under @ 50¢ — won (+102)
 - unanimous_2: Spread: Chiefs (-13.5) → Chiefs @ 44¢ — lost (-100)
 - unanimous_2: Patriots vs. Chiefs: O/U 40.5 → Under @ 62¢ — lost (-100)
-- pre:whale_100k: Spread: Chiefs (-9.5) → Chiefs @ 57¢ [VirIntrepidus] — lost (-100)
-- pre:money_100k: Spread: Chiefs (-9.5) → Chiefs @ 57¢ — lost (-100)
-- pre:money_and_crowd: Patriots vs. Chiefs → Chiefs @ 84¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
