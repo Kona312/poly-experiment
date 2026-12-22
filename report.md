@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 09:38
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 09:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 175 | 114 | 61-53 | 54% | 56¢ | $+222 | +1.3% |
 | whale_100k | 47 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
-| conviction | 256 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
+| conviction | 257 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -84,7 +84,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 16 | 11 | 4-7 | $-635 | -39.7% |
 | 0x2c33 | 132 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 100 | 62 | 29-33 | $-1,415 | -14.2% |
-| Flaznorp | 793 | 342 | 159-183 | $-1,823 | -2.4% |
+| Flaznorp | 795 | 342 | 159-183 | $-1,823 | -2.4% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
 
 **Strategies**
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Inter Milano win on 2026-12-22? → Yes @ 56¢ [Flaznorp] — open
 - conviction: Will Lazio Rome win on 2026-12-22? → No @ 76¢ [Flaznorp] — open
 - unanimous_2: Will Rayong FC win on 2026-12-22? → No @ 52¢ — open
 - pre:crowd_3: Nuggets vs. Clippers: O/U 231.5 → Under @ 50¢ — won (+102)
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - pre:money_100k: Spread: Chiefs (-10.5) → Chiefs @ 52¢ — lost (-100)
 - conviction: Panthers vs. Steelers → Steelers @ 40¢ [CUTJALENHURTS] — open
 - pre:crowd_3: Bucks vs. Spurs: O/U 224.5 → Under @ 52¢ — won (+90)
-- unanimous_2: Carolina Hurricanes vs. Vegas Golden Knights → Vegas Golden Knights @ 40¢ — won (+153)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
