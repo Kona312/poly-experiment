@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 18:35
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 18:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 180 | 116 | 62-54 | 53% | 56¢ | $+139 | +0.8% |
 | whale_100k | 48 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
-| conviction | 264 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
+| conviction | 265 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -60,8 +60,8 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 33 | 9 | 8-0 | $+1,273 | +43.9% |
-| nigiri99 | 398 | 184 | 110-74 | $+1,011 | +2.6% |
-| keeptheblueflag | 155 | 118 | 64-54 | $+994 | +6.5% |
+| nigiri99 | 400 | 184 | 110-74 | $+1,011 | +2.6% |
+| keeptheblueflag | 156 | 118 | 64-54 | $+994 | +6.5% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 137 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 101 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 860 | 365 | 167-198 | $-3,197 | -4.1% |
+| Flaznorp | 862 | 365 | 167-198 | $-3,197 | -4.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Jackson State Tigers vs. Louisiana Tech Bulldogs → Louisiana Tech Bulldogs @ 90¢ [nigiri99] — open
 - conviction: Inter Milano vs. Lazio Rome: O/U 2.5 → Under @ 34¢ [Flaznorp] — open
 - pre:crowd_3: Delaware vs. Miami (OH) → Miami (OH) @ 36¢ — open
 - pre:whale_100k: Delaware vs. Miami (OH) → Delaware @ 64¢ [Mentallyillgambld] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
 - pre:crowd_3: Nuggets vs. Clippers → Nuggets @ 80¢ — won (+26)
 - pre:crowd_3: Spread: Nuggets (-10.5) → Nuggets @ 50¢ — won (+102)
-- crowd_3: Nuggets vs. Clippers → Nuggets @ 80¢ — won (+26)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
