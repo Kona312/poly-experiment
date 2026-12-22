@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 06:35
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 06:51
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 51 | 37 | 23-14 | 62% | 59¢ | $+888 | +17.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
-| unanimous_2 | 174 | 114 | 61-53 | 54% | 56¢ | $+222 | +1.3% |
+| unanimous_2 | 175 | 114 | 61-53 | 54% | 56¢ | $+222 | +1.3% |
 | whale_100k | 47 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
 | conviction | 255 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -75,7 +75,7 @@ By price paid (game W-L, ROI)
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
-| xtxpleasecallme | 5 | 2 | 0-1 | $-77 | -15.5% |
+| xtxpleasecallme | 8 | 2 | 0-1 | $-77 | -15.5% |
 | CUTJALENHURTS | 41 | 29 | 15-14 | $-120 | -3.1% |
 | Mentallyillgambld | 6 | 3 | 1-2 | $-124 | -20.7% |
 | fantasy7788 | 8 | 8 | 3-5 | $-153 | -19.1% |
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Rayong FC win on 2026-12-22? → No @ 52¢ — open
 - pre:crowd_3: Nuggets vs. Clippers: O/U 231.5 → Under @ 50¢ — won (+102)
 - pre:crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
 - crowd_3: Nuggets vs. Clippers: O/U 233.5 → Under @ 54¢ — won (+87)
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Bucks vs. Spurs: O/U 224.5 → Under @ 52¢ — won (+90)
 - unanimous_2: Carolina Hurricanes vs. Vegas Golden Knights → Vegas Golden Knights @ 40¢ — won (+153)
 - pre:crowd_3: Bucks vs. Spurs → Spurs @ 82¢ — won (+21)
-- pre:crowd_3: Spread: Spurs (-10.5) → Spurs @ 56¢ — won (+77)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
