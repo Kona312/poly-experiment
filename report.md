@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 20:35
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 20:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 182 | 116 | 62-54 | 53% | 57¢ | $+139 | +0.8% |
 | whale_100k | 48 | 37 | 23-14 | 62% | 56¢ | $+637 | +13.8% |
-| conviction | 272 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
+| conviction | 273 | 151 | 76-75 | 50% | 60¢ | $-2,306 | -9.1% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 35 | 9 | 8-0 | $+1,273 | +43.9% |
+| Multicoloured-Serf | 36 | 9 | 8-0 | $+1,273 | +43.9% |
 | nigiri99 | 406 | 184 | 110-74 | $+1,011 | +2.6% |
-| keeptheblueflag | 159 | 118 | 64-54 | $+994 | +6.5% |
+| keeptheblueflag | 160 | 118 | 64-54 | $+994 | +6.5% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 138 | 97 | 48-49 | $-658 | -5.1% |
 | AnonymousUsername | 101 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 109 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 871 | 366 | 167-199 | $-3,297 | -4.2% |
+| Flaznorp | 872 | 370 | 170-200 | $-3,265 | -4.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Mavericks vs. Warriors: O/U 223.5 → Under @ 56¢ [CUTJALENHURTS] — open
 - conviction: Mavericks vs. Warriors → Mavericks @ 54¢ [nigiri99] — open
 - unanimous_2: Spread: Warriors (-3.5) → Mavericks @ 62¢ — open
 - conviction: San Jose Sharks vs. Seattle Kraken → Seattle Kraken @ 48¢ [chubbytoro] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Will Inter Milano vs. Lazio Rome end in a draw? → No @ 76¢ — open
 - conviction: Inter Milano vs. Lazio Rome: O/U 3.5 → Over @ 40¢ [Flaznorp] — open
 - unanimous_2: Will Lazio Rome win on 2026-12-22? → No @ 78¢ — open
-- unanimous_2: Will Asyut Petroleum SC win on 2026-12-22? → No @ 86¢ — won (+17)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
