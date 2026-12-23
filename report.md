@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 18:38
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 18:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 60 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 193 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
+| unanimous_2 | 194 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
 | conviction | 297 | 171 | 90-81 | 53% | 60¢ | $-1,894 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -59,8 +59,8 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 470 | 210 | 127-83 | $+1,736 | +4.0% |
-| keeptheblueflag | 177 | 132 | 72-60 | $+1,242 | +7.4% |
+| nigiri99 | 471 | 210 | 127-83 | $+1,736 | +4.0% |
+| keeptheblueflag | 179 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | Multicoloured-Serf | 69 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
 | AnonymousUsername | 117 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 979 | 427 | 202-225 | $-3,914 | -4.3% |
+| Flaznorp | 981 | 428 | 203-225 | $-3,901 | -4.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Louisiana vs. Jacksonville State: O/U 47.5 → Over @ 54¢ — open
 - conviction: Spread: Pelicans (-2.5) → Thunder @ 62¢ [nigiri99] — open
 - conviction: Louisiana vs. Jacksonville State → Louisiana @ 68¢ [nigiri99] — open
 - conviction: Thunder vs. Pelicans → Pelicans @ 46¢ [Multicoloured-Serf] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
 - crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
 - pre:whale_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [Sassy-Bucket] — won (+46)
-- pre:money_and_crowd: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — won (+46)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
