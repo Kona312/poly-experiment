@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 03:06
+Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 03:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 18 | 13 | 7-6 | 54% | 61¢ | $-107 | -6.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 33 | 17 | 9-8 | 53% | 56¢ | $+329 | +11.7% |
+| crowd_3 | 35 | 17 | 9-8 | 53% | 56¢ | $+329 | +11.7% |
 | money_and_crowd ⭐ | 6 | 5 | 1-4 | 20% | 68¢ | $-297 | -59.4% |
 | whale_100k | 21 | 15 | 6-9 | 40% | 57¢ | $-441 | -23.2% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 189 | 120 | 64-56 | 53% | 56¢ | $+284 | +1.6% |
 | whale_100k | 50 | 38 | 23-15 | 61% | 56¢ | $+537 | +11.4% |
-| conviction | 287 | 158 | 81-77 | 51% | 60¢ | $-2,490 | -9.3% |
+| conviction | 289 | 158 | 81-77 | 51% | 60¢ | $-2,490 | -9.3% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 30 | 11-19 | 37% | 40¢ | $-212 | -5.9% |
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 54 | 11 | 10-0 | $+1,670 | +49.1% |
-| nigiri99 | 431 | 193 | 116-77 | $+1,167 | +2.9% |
+| nigiri99 | 432 | 194 | 117-77 | $+1,218 | +3.1% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | keeptheblueflag | 168 | 123 | 66-57 | $+964 | +6.1% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 141 | 102 | 51-51 | $-768 | -5.5% |
 | AnonymousUsername | 111 | 64 | 31-33 | $-1,149 | -11.3% |
 | Robloxlegend2008 | 120 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 890 | 389 | 181-208 | $-3,840 | -4.5% |
+| Flaznorp | 892 | 390 | 182-208 | $-3,838 | -4.5% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Mavericks (-16.5) → Warriors @ 84¢ [Flaznorp] — open
+- pre:crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — open
+- pre:crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — open
+- conviction: Spread: Warriors (-3.5) → Mavericks @ 66¢ [Flaznorp] — open
 - conviction: North Dakota State Bison vs. CSUN Matadors → CSUN Matadors @ 70¢ [nigiri99] — open
 - crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — open
 - crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — open
@@ -127,9 +131,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Pistons vs. Thunder → Pistons @ 50¢ — open
 - conviction: St. Louis Blues vs. Tampa Bay Lightning → St. Louis Blues @ 32¢ [Multicoloured-Serf] — open
 - pre:crowd_3: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
-- conviction: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ [CUTJALENHURTS] — open
-- unanimous_2: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
-- crowd_3: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
-- pre:crowd_3: Raptors vs. Wizards → Raptors @ 52¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
