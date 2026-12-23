@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 01:07
+Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 01:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 188 | 119 | 64-55 | 54% | 56¢ | $+384 | +2.1% |
 | whale_100k | 50 | 38 | 23-15 | 61% | 56¢ | $+537 | +11.4% |
-| conviction | 285 | 157 | 80-77 | 51% | 60¢ | $-2,601 | -9.8% |
+| conviction | 286 | 157 | 80-77 | 51% | 60¢ | $-2,601 | -9.8% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 30 | 11-19 | 37% | 40¢ | $-212 | -5.9% |
 
@@ -60,8 +60,8 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 51 | 10 | 9-0 | $+1,659 | +51.9% |
-| keeptheblueflag | 168 | 120 | 66-54 | $+1,264 | +8.1% |
-| nigiri99 | 428 | 188 | 113-75 | $+1,097 | +2.8% |
+| keeptheblueflag | 168 | 122 | 66-56 | $+1,064 | +6.7% |
+| nigiri99 | 429 | 190 | 114-76 | $+1,022 | +2.6% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 23 | 11 | 4-7 | $-635 | -39.7% |
 | AnonymousUsername | 110 | 63 | 30-33 | $-1,256 | -12.4% |
 | Robloxlegend2008 | 118 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 882 | 384 | 177-207 | $-3,961 | -4.7% |
+| Flaznorp | 882 | 385 | 178-207 | $-3,960 | -4.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Arizona State vs. Washington: O/U 47.5 → Over @ 50¢ [nigiri99] — open
 - pre:crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — open
 - crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — open
 - pre:whale_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [Sassy-Bucket] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - crowd_3: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
 - conviction: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [nigiri99] — open
 - conviction: Los Angeles Kings vs. Minnesota Wild → Minnesota Wild @ 66¢ [nigiri99] — open
-- conviction: Raptors vs. Wizards → Wizards @ 48¢ [Multicoloured-Serf] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
