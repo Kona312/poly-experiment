@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 22 23:50
+Started Dec 14, 2026 · day 9 of 30 · 101 traders watched · updated Dec 23 00:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 187 | 117 | 62-55 | 53% | 57¢ | $+69 | +0.4% |
 | whale_100k | 49 | 37 | 23-14 | 62% | 55¢ | $+637 | +13.8% |
-| conviction | 283 | 155 | 78-77 | 50% | 60¢ | $-2,772 | -10.5% |
+| conviction | 283 | 156 | 79-77 | 51% | 60¢ | $-2,760 | -10.4% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | — | 2-4 (-29%) | 5-1 (+2%) | — |
 | unanimous_2 | 7-9 (+13%) | 47-44 (-2%) | 23-6 (+3%) | 3-0 (+8%) |
 | whale_100k | 1-1 (+54%) | 19-12 (+13%) | 7-1 (+9%) | — |
-| conviction | 6-12 (-16%) | 51-63 (-14%) | 32-9 (+0%) | 23-2 (-2%) |
+| conviction | 6-12 (-16%) | 51-63 (-14%) | 33-9 (+0%) | 23-2 (-2%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 3-11 (-6%) | 9-10 (-8%) | 1-0 (+32%) | — |
 
@@ -60,8 +60,8 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 47 | 9 | 8-0 | $+1,273 | +43.9% |
-| keeptheblueflag | 167 | 119 | 65-54 | $+1,104 | +7.1% |
-| nigiri99 | 425 | 185 | 110-75 | $+911 | +2.4% |
+| keeptheblueflag | 168 | 119 | 65-54 | $+1,104 | +7.1% |
+| nigiri99 | 425 | 186 | 111-75 | $+923 | +2.4% |
 | cigarettes | 44 | 25 | 15-10 | $+836 | +19.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -83,9 +83,9 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 9 | 6 | 2-4 | $-224 | -28.0% |
 | chubbytoro | 23 | 11 | 4-7 | $-635 | -39.7% |
 | 0x2c33 | 140 | 100 | 50-50 | $-642 | -4.7% |
-| AnonymousUsername | 108 | 62 | 29-33 | $-1,415 | -14.2% |
+| AnonymousUsername | 109 | 62 | 29-33 | $-1,415 | -14.2% |
 | Robloxlegend2008 | 113 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 882 | 380 | 173-207 | $-4,097 | -4.9% |
+| Flaznorp | 882 | 381 | 174-207 | $-4,084 | -4.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
