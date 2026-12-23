@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 02:46
+Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 02:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 189 | 119 | 64-55 | 54% | 56¢ | $+384 | +2.1% |
 | whale_100k | 50 | 38 | 23-15 | 61% | 56¢ | $+537 | +11.4% |
-| conviction | 286 | 157 | 80-77 | 51% | 60¢ | $-2,601 | -9.8% |
+| conviction | 287 | 157 | 80-77 | 51% | 60¢ | $-2,601 | -9.8% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 30 | 11-19 | 37% | 40¢ | $-212 | -5.9% |
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 54 | 10 | 9-0 | $+1,659 | +51.9% |
-| nigiri99 | 429 | 191 | 115-76 | $+1,141 | +2.9% |
+| nigiri99 | 431 | 191 | 115-76 | $+1,141 | +2.9% |
 | keeptheblueflag | 168 | 122 | 66-56 | $+1,064 | +6.7% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -84,8 +84,8 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 141 | 101 | 51-50 | $-568 | -4.1% |
 | chubbytoro | 23 | 11 | 4-7 | $-635 | -39.7% |
 | AnonymousUsername | 111 | 63 | 30-33 | $-1,256 | -12.4% |
-| Robloxlegend2008 | 118 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 886 | 386 | 178-208 | $-4,060 | -4.8% |
+| Robloxlegend2008 | 120 | 49 | 18-31 | $-2,338 | -21.4% |
+| Flaznorp | 888 | 386 | 178-208 | $-4,060 | -4.8% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: North Dakota State Bison vs. CSUN Matadors → CSUN Matadors @ 70¢ [nigiri99] — open
 - crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — open
 - crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — open
 - unanimous_2: Mavericks vs. Warriors: O/U 221.5 → Under @ 48¢ — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
 - crowd_3: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
 - pre:crowd_3: Raptors vs. Wizards → Raptors @ 52¢ — open
-- pre:crowd_3: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
