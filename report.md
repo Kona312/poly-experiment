@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 15:25
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 15:41
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 191 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 290 | 170 | 89-81 | 52% | 60¢ | $-1,897 | -6.6% |
+| conviction | 290 | 171 | 90-81 | 53% | 60¢ | $-1,894 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | — | 3-4 (-18%) | 5-1 (+2%) | — |
 | unanimous_2 | 8-9 (+28%) | 49-48 (-4%) | 23-6 (+3%) | 4-0 (+7%) |
 | whale_100k | 1-2 (+3%) | 20-13 (+11%) | 7-1 (+9%) | — |
-| conviction | 8-12 (+3%) | 58-67 (-11%) | 36-9 (+2%) | 23-2 (-2%) |
+| conviction | 8-12 (+3%) | 58-67 (-11%) | 36-9 (+2%) | 24-2 (-2%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 3-12 (-12%) | 9-10 (-8%) | 1-0 (+32%) | — |
 
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
 | AnonymousUsername | 115 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 951 | 413 | 196-217 | $-3,527 | -3.9% |
+| Flaznorp | 956 | 418 | 199-219 | $-3,569 | -4.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -108,7 +108,7 @@ By price paid (game W-L, ROI)
 
 - unanimous_2: Will Hull City AFC win on 2026-12-26? → No @ 84¢ — open
 - unanimous_2: Will Newcastle United FC win on 2026-12-26? → No @ 76¢ — open
-- conviction: Will GS Níki Vólou win on 2026-12-23? → No @ 97¢ [Flaznorp] — open
+- conviction: Will GS Níki Vólou win on 2026-12-23? → No @ 97¢ [Flaznorp] — won (+3)
 - conviction: Spread: Mavericks (-16.5) → Warriors @ 84¢ [Flaznorp] — won (+18)
 - pre:crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
 - pre:crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+50)
