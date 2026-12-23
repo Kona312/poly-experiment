@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 23:05
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 23:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 201 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 306 | 173 | 92-81 | 53% | 60¢ | $-1,855 | -6.4% |
+| conviction | 308 | 173 | 92-81 | 53% | 60¢ | $-1,855 | -6.4% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 496 | 211 | 128-83 | $+1,774 | +4.1% |
+| nigiri99 | 498 | 211 | 128-83 | $+1,774 | +4.1% |
 | keeptheblueflag | 182 | 133 | 73-60 | $+1,325 | +7.8% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | Multicoloured-Serf | 84 | 19 | 12-6 | $+969 | +18.6% |
@@ -106,6 +106,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Knicks (-7.5) → Jazz @ 48¢ [VirIntrepidus] — open
+- conviction: Spread: Cavaliers (-8.5) → Wizards @ 44¢ [keeptheblueflag] — open
 - crowd_3: Jazz vs. Knicks → Jazz @ 26¢ — open
 - unanimous_2: Spread: Cavaliers (-8.5) → Wizards @ 44¢ — open
 - unanimous_2: Spread: Knicks (-6.5) → Jazz @ 44¢ — open
@@ -129,7 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: UTSA vs. Air Force: O/U 53.5 → Over @ 48¢ [keeptheblueflag] — open
 - unanimous_2: Louisiana vs. Jacksonville State: O/U 47.5 → Over @ 54¢ — open
 - conviction: Spread: Pelicans (-2.5) → Thunder @ 62¢ [nigiri99] — open
-- conviction: Louisiana vs. Jacksonville State → Louisiana @ 68¢ [nigiri99] — open
-- conviction: Thunder vs. Pelicans → Pelicans @ 46¢ [Multicoloured-Serf] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
