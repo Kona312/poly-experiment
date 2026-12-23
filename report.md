@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 12:38
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 12:40
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 189 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 289 | 170 | 89-81 | 52% | 60¢ | $-1,897 | -6.6% |
+| conviction | 290 | 170 | 89-81 | 52% | 60¢ | $-1,897 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will GS Níki Vólou win on 2026-12-23? → No @ 97¢ [Flaznorp] — open
 - conviction: Spread: Mavericks (-16.5) → Warriors @ 84¢ [Flaznorp] — won (+18)
 - pre:crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
 - pre:crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+50)
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Pistons vs. Thunder: O/U 215.5 → Over @ 56¢ [0x2c33] — won (+80)
 - unanimous_2: Pistons vs. Thunder → Pistons @ 50¢ — won (+102)
 - conviction: St. Louis Blues vs. Tampa Bay Lightning → St. Louis Blues @ 32¢ [Multicoloured-Serf] — won (+217)
-- pre:crowd_3: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
