@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 22:36
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 22:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 38 | 31 | 19-12 | 61% | 60¢ | $+287 | +7.8% |
-| crowd_3 | 62 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
+| crowd_3 | 63 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
-| money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 197 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
+| money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
+| unanimous_2 | 200 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 305 | 172 | 91-81 | 53% | 60¢ | $-1,893 | -6.6% |
+| conviction | 306 | 172 | 91-81 | 53% | 60¢ | $-1,893 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,33 +59,33 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 489 | 210 | 127-83 | $+1,736 | +4.0% |
+| nigiri99 | 493 | 210 | 127-83 | $+1,736 | +4.0% |
 | keeptheblueflag | 180 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 79 | 19 | 12-6 | $+969 | +18.6% |
+| Multicoloured-Serf | 82 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 12 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
-| VirIntrepidus | 39 | 18 | 9-9 | $+400 | +10.3% |
+| VirIntrepidus | 40 | 18 | 9-9 | $+400 | +10.3% |
 | 0xBc43c8bfBC4d77c2FC9011 | 57 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
-| surfandturf | 21 | 16 | 8-8 | $-8 | -0.4% |
+| surfandturf | 22 | 16 | 8-8 | $-8 | -0.4% |
 | sinasinner | 9 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 10 | 4 | 1-2 | $-54 | -5.4% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | CUTJALENHURTS | 47 | 32 | 16-16 | $-184 | -4.3% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
-| 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
+| 0x2c33 | 142 | 103 | 52-51 | $-688 | -4.9% |
 | chubbytoro | 24 | 16 | 7-9 | $-696 | -30.2% |
-| AnonymousUsername | 121 | 71 | 35-36 | $-1,100 | -10.0% |
+| AnonymousUsername | 122 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 993 | 442 | 214-227 | $-3,150 | -3.3% |
+| Flaznorp | 996 | 444 | 215-228 | $-3,185 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Knicks (-6.5) → Jazz @ 44¢ — open
+- unanimous_2: Jazz vs. Knicks: O/U 224.5 → Under @ 46¢ — open
+- conviction: Jazz vs. Knicks → Knicks @ 74¢ [nigiri99] — open
+- money_and_crowd: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 70¢ — open
+- crowd_3: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 70¢ — open
+- unanimous_2: Spread: Knicks (-8.5) → Knicks @ 50¢ — open
 - conviction: Santa Clara Broncos vs. Oregon State Beavers → Oregon State Beavers @ 60¢ [nigiri99] — open
 - conviction: Spread: Air Force (-9.5) → UTSA @ 50¢ [Multicoloured-Serf] — open
 - conviction: Spread: Celtics (-10.5) → Trail Blazers @ 52¢ [Multicoloured-Serf] — open
@@ -125,11 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Thunder vs. Pelicans → Pelicans @ 46¢ [Multicoloured-Serf] — open
 - conviction: Spread: Pelicans (-1.5) → Thunder @ 56¢ [nigiri99] — open
 - conviction: Spread: Cavaliers (-7.5) → Wizards @ 46¢ [Multicoloured-Serf] — open
-- unanimous_2: Spread: Liberty (-2.5) → New Mexico @ 46¢ — open
-- conviction: Exact Score: Olympiacos Piraeus 3 - 3 AEK Athens? → No @ 99¢ [Flaznorp] — won (+1)
-- conviction: Ohio Bobcats vs. Robert Morris Colonials → Ohio Bobcats @ 72¢ [nigiri99] — open
-- unanimous_2: Spread: Warriors (-4.5) → Clippers @ 52¢ — open
-- unanimous_2: Will Hull City AFC win on 2026-12-26? → No @ 84¢ — open
-- unanimous_2: Will Newcastle United FC win on 2026-12-26? → No @ 76¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
