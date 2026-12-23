@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 15:22
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 15:25
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 60 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 190 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
+| unanimous_2 | 191 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
 | conviction | 290 | 170 | 89-81 | 52% | 60¢ | $-1,897 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -83,9 +83,9 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
 | chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
-| AnonymousUsername | 114 | 71 | 35-36 | $-1,100 | -10.0% |
+| AnonymousUsername | 115 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 949 | 412 | 195-217 | $-3,563 | -4.0% |
+| Flaznorp | 951 | 413 | 196-217 | $-3,527 | -3.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Hull City AFC win on 2026-12-26? → No @ 84¢ — open
 - unanimous_2: Will Newcastle United FC win on 2026-12-26? → No @ 76¢ — open
 - conviction: Will GS Níki Vólou win on 2026-12-23? → No @ 97¢ [Flaznorp] — open
 - conviction: Spread: Mavericks (-16.5) → Warriors @ 84¢ [Flaznorp] — won (+18)
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - money_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — won (+46)
 - conviction: Pistons vs. Thunder → Pistons @ 52¢ [VirIntrepidus] — won (+94)
 - conviction: Pistons vs. Thunder: O/U 215.5 → Over @ 56¢ [0x2c33] — won (+80)
-- unanimous_2: Pistons vs. Thunder → Pistons @ 50¢ — won (+102)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
