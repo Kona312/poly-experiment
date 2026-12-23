@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 17:38
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 17:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 193 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 293 | 171 | 90-81 | 53% | 61¢ | $-1,894 | -6.6% |
+| conviction | 295 | 171 | 90-81 | 53% | 60¢ | $-1,894 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 452 | 210 | 127-83 | $+1,736 | +4.0% |
+| nigiri99 | 461 | 210 | 127-83 | $+1,736 | +4.0% |
 | keeptheblueflag | 176 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 61 | 19 | 12-6 | $+969 | +18.6% |
+| Multicoloured-Serf | 67 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
 | AnonymousUsername | 116 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 968 | 423 | 201-222 | $-3,685 | -4.1% |
+| Flaznorp | 976 | 425 | 202-223 | $-3,732 | -4.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Thunder vs. Pelicans → Pelicans @ 46¢ [Multicoloured-Serf] — open
+- conviction: Spread: Pelicans (-1.5) → Thunder @ 56¢ [nigiri99] — open
 - conviction: Spread: Cavaliers (-7.5) → Wizards @ 46¢ [Multicoloured-Serf] — open
 - unanimous_2: Spread: Liberty (-2.5) → New Mexico @ 46¢ — open
 - conviction: Exact Score: Olympiacos Piraeus 3 - 3 AEK Athens? → No @ 99¢ [Flaznorp] — open
@@ -129,7 +131,5 @@ By price paid (game W-L, ROI)
 - pre:money_and_crowd: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — won (+46)
 - pre:crowd_3: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — won (+46)
 - pre:money_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — won (+46)
-- fade_money: Calgary Flames vs. Dallas Stars → Calgary Flames @ 32¢ — lost (-100)
-- whale_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [Sassy-Bucket] — won (+46)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
