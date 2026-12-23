@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 19:06
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 19:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 194 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 298 | 171 | 90-81 | 53% | 60¢ | $-1,894 | -6.6% |
+| conviction | 299 | 171 | 90-81 | 53% | 60¢ | $-1,894 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 474 | 210 | 127-83 | $+1,736 | +4.0% |
-| keeptheblueflag | 179 | 132 | 72-60 | $+1,242 | +7.4% |
+| nigiri99 | 476 | 210 | 127-83 | $+1,736 | +4.0% |
+| keeptheblueflag | 180 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 71 | 19 | 12-6 | $+969 | +18.6% |
+| Multicoloured-Serf | 72 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Stanford vs. Oregon State → Stanford @ 48¢ [keeptheblueflag] — open
 - conviction: UTSA vs. Air Force: O/U 53.5 → Over @ 48¢ [keeptheblueflag] — open
 - unanimous_2: Louisiana vs. Jacksonville State: O/U 47.5 → Over @ 54¢ — open
 - conviction: Spread: Pelicans (-2.5) → Thunder @ 62¢ [nigiri99] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Mavericks vs. Warriors: O/U 221.5 → Under @ 48¢ — lost (-100)
 - conviction: Arizona State vs. Washington: O/U 47.5 → Over @ 50¢ [nigiri99] — won (+102)
 - pre:crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
-- crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
