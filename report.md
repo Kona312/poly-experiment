@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 20:51
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 21:07
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 197 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 300 | 172 | 91-81 | 53% | 60¢ | $-1,893 | -6.6% |
+| conviction | 301 | 172 | 91-81 | 53% | 60¢ | $-1,893 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 481 | 210 | 127-83 | $+1,736 | +4.0% |
+| nigiri99 | 482 | 210 | 127-83 | $+1,736 | +4.0% |
 | keeptheblueflag | 180 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | Multicoloured-Serf | 77 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
+| justwins | 12 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | VirIntrepidus | 39 | 18 | 9-9 | $+400 | +10.3% |
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Texans vs. Eagles: O/U 36.5 → Over @ 46¢ [Multicoloured-Serf] — open
 - unanimous_2: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 70¢ — open
 - conviction: Hornets vs. Magic: O/U 207.5 → Under @ 46¢ [Multicoloured-Serf] — open
 - unanimous_2: Spread: Air Force (-9.5) → UTSA @ 50¢ — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Mavericks (-16.5) → Warriors @ 84¢ [Flaznorp] — won (+18)
 - pre:crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
 - pre:crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+50)
-- conviction: Spread: Warriors (-3.5) → Mavericks @ 66¢ [Flaznorp] — won (+50)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
