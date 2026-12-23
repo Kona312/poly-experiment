@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 00:50
+Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 00:51
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,11 +8,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 17 | 13 | 7-6 | 54% | 60¢ | $-107 | -6.3% |
+| money_100k | 18 | 13 | 7-6 | 54% | 61¢ | $-107 | -6.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 31 | 16 | 9-7 | 56% | 56¢ | $+429 | +15.9% |
-| money_and_crowd ⭐ | 5 | 5 | 1-4 | 20% | 68¢ | $-297 | -59.4% |
-| whale_100k | 20 | 15 | 6-9 | 40% | 57¢ | $-441 | -23.2% |
+| crowd_3 | 33 | 16 | 9-7 | 56% | 56¢ | $+429 | +15.9% |
+| money_and_crowd ⭐ | 6 | 5 | 1-4 | 20% | 68¢ | $-297 | -59.4% |
+| whale_100k | 21 | 15 | 6-9 | 40% | 57¢ | $-441 | -23.2% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
 
 By price paid (game W-L, ROI)
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 37 | 30 | 18-12 | 60% | 59¢ | $+241 | +6.7% |
-| crowd_3 | 56 | 38 | 24-14 | 63% | 58¢ | $+1,048 | +20.1% |
+| money_100k | 38 | 30 | 18-12 | 60% | 60¢ | $+241 | +6.7% |
+| crowd_3 | 58 | 38 | 24-14 | 63% | 59¢ | $+1,048 | +20.1% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
-| money_and_crowd | 12 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
+| money_and_crowd | 13 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 188 | 118 | 63-55 | 53% | 56¢ | $+382 | +2.1% |
-| whale_100k | 49 | 38 | 23-15 | 61% | 55¢ | $+537 | +11.4% |
+| whale_100k | 50 | 38 | 23-15 | 61% | 56¢ | $+537 | +11.4% |
 | conviction | 285 | 157 | 80-77 | 51% | 60¢ | $-2,601 | -9.8% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
-| fade_money | 37 | 30 | 11-19 | 37% | 41¢ | $-212 | -5.9% |
+| fade_money | 38 | 30 | 11-19 | 37% | 40¢ | $-212 | -5.9% |
 
 By price paid (game W-L, ROI)
 
@@ -59,13 +59,13 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 50 | 10 | 9-0 | $+1,659 | +51.9% |
+| Multicoloured-Serf | 51 | 10 | 9-0 | $+1,659 | +51.9% |
 | keeptheblueflag | 168 | 120 | 66-54 | $+1,264 | +8.1% |
 | nigiri99 | 427 | 187 | 112-75 | $+1,096 | +2.8% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
-| Sassy-Bucket | 10 | 9 | 7-2 | $+462 | +51.3% |
+| Sassy-Bucket | 11 | 9 | 7-2 | $+462 | +51.3% |
 | VirIntrepidus | 38 | 16 | 8-8 | $+398 | +10.8% |
 | justwins | 11 | 6 | 5-1 | $+377 | +62.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 38 | 22-16 | $+321 | +5.7% |
@@ -84,8 +84,8 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 141 | 101 | 51-50 | $-568 | -4.1% |
 | chubbytoro | 23 | 11 | 4-7 | $-635 | -39.7% |
 | AnonymousUsername | 110 | 63 | 30-33 | $-1,256 | -12.4% |
-| Robloxlegend2008 | 117 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 882 | 381 | 174-207 | $-4,084 | -4.9% |
+| Robloxlegend2008 | 118 | 49 | 18-31 | $-2,338 | -21.4% |
+| Flaznorp | 882 | 382 | 175-207 | $-4,070 | -4.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,17 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — open
+- crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — open
+- pre:whale_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [Sassy-Bucket] — open
+- pre:money_and_crowd: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — open
+- pre:crowd_3: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — open
+- pre:money_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — open
+- fade_money: Calgary Flames vs. Dallas Stars → Calgary Flames @ 32¢ — open
+- whale_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [Sassy-Bucket] — open
+- money_and_crowd: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — open
+- crowd_3: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — open
+- money_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — open
 - conviction: Pistons vs. Thunder → Pistons @ 52¢ [VirIntrepidus] — open
 - conviction: Pistons vs. Thunder: O/U 215.5 → Over @ 56¢ [0x2c33] — open
 - unanimous_2: Pistons vs. Thunder → Pistons @ 50¢ — open
@@ -120,16 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [nigiri99] — open
 - conviction: Los Angeles Kings vs. Minnesota Wild → Minnesota Wild @ 66¢ [nigiri99] — open
 - conviction: Raptors vs. Wizards → Wizards @ 48¢ [Multicoloured-Serf] — open
-- crowd_3: Raptors vs. Wizards → Raptors @ 52¢ — open
-- unanimous_2: Raptors vs. Wizards → Raptors @ 50¢ — open
-- conviction: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ [keeptheblueflag] — open
-- unanimous_2: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
-- conviction: Spread: Georgia Southern (-13.5) → Georgia Southern @ 52¢ [nigiri99] — open
-- unanimous_2: Spread: Georgia Southern (-13.5) → Georgia Southern @ 52¢ — open
-- pre:crowd_3: Toledo vs. Georgia Southern → Georgia Southern @ 80¢ — open
-- pre:whale_100k: Toledo vs. Georgia Southern → Toledo @ 20¢ [Sassy-Bucket] — open
-- whale_100k: Toledo vs. Georgia Southern → Toledo @ 20¢ [Sassy-Bucket] — open
-- crowd_3: Toledo vs. Georgia Southern → Georgia Southern @ 80¢ — open
-- conviction: Pistons vs. Thunder: O/U 219.5 → Over @ 46¢ [keeptheblueflag] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
