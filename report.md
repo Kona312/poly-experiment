@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 05:26
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 05:42
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -60,8 +60,8 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Multicoloured-Serf | 54 | 16 | 11-4 | $+1,312 | +31.2% |
+| keeptheblueflag | 168 | 128 | 70-58 | $+1,289 | +7.9% |
 | nigiri99 | 433 | 206 | 123-83 | $+1,275 | +3.0% |
-| keeptheblueflag | 168 | 127 | 69-58 | $+1,209 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
 | AnonymousUsername | 112 | 69 | 33-36 | $-1,221 | -11.3% |
 | Robloxlegend2008 | 120 | 57 | 22-35 | $-2,282 | -19.3% |
-| Flaznorp | 895 | 399 | 190-209 | $-3,191 | -3.7% |
+| Flaznorp | 895 | 400 | 190-210 | $-3,291 | -3.8% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
