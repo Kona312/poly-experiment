@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 05:58
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 06:14
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 60 | 44 | 28-16 | 64% | 58¢ | $+1,149 | +19.8% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 189 | 124 | 66-58 | 53% | 56¢ | $+227 | +1.2% |
+| unanimous_2 | 189 | 125 | 66-59 | 53% | 56¢ | $+127 | +0.7% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 289 | 166 | 86-80 | 52% | 60¢ | $-2,058 | -7.4% |
+| conviction | 289 | 167 | 86-81 | 51% | 60¢ | $-2,158 | -7.7% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -49,9 +49,9 @@ By price paid (game W-L, ROI)
 | crowd_3 | 3-2 (+75%) | 17-13 (+20%) | 11-3 (-1%) | — |
 | money_250k | — | 5-1 (+63%) | 2-0 (+32%) | — |
 | money_and_crowd | — | 3-4 (-18%) | 5-1 (+2%) | — |
-| unanimous_2 | 8-9 (+28%) | 49-47 (-4%) | 23-6 (+3%) | 4-0 (+7%) |
+| unanimous_2 | 8-9 (+28%) | 49-48 (-4%) | 23-6 (+3%) | 4-0 (+7%) |
 | whale_100k | 1-2 (+3%) | 20-13 (+11%) | 7-1 (+9%) | — |
-| conviction | 8-12 (+3%) | 56-66 (-12%) | 34-9 (+1%) | 23-2 (-2%) |
+| conviction | 8-12 (+3%) | 56-67 (-12%) | 34-9 (+1%) | 23-2 (-2%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 3-12 (-12%) | 9-10 (-8%) | 1-0 (+32%) | — |
 
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 54 | 16 | 11-4 | $+1,312 | +31.2% |
 | keeptheblueflag | 168 | 128 | 70-58 | $+1,289 | +7.9% |
-| nigiri99 | 433 | 206 | 123-83 | $+1,275 | +3.0% |
+| Multicoloured-Serf | 54 | 17 | 11-5 | $+1,212 | +28.2% |
+| nigiri99 | 433 | 207 | 123-84 | $+1,175 | +2.8% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
@@ -77,15 +77,15 @@ By price paid (game W-L, ROI)
 | surfandturf | 19 | 16 | 8-8 | $-8 | -0.4% |
 | sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 10 | 4 | 1-2 | $-54 | -5.4% |
-| CUTJALENHURTS | 46 | 31 | 16-15 | $-84 | -2.0% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
+| CUTJALENHURTS | 46 | 32 | 16-16 | $-184 | -4.3% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
 | chubbytoro | 23 | 14 | 6-8 | $-598 | -29.9% |
 | 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
 | AnonymousUsername | 112 | 69 | 33-36 | $-1,221 | -11.3% |
-| Robloxlegend2008 | 120 | 57 | 22-35 | $-2,282 | -19.3% |
-| Flaznorp | 895 | 400 | 190-210 | $-3,291 | -3.8% |
+| Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
+| Flaznorp | 895 | 402 | 192-210 | $-2,958 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,7 +113,7 @@ By price paid (game W-L, ROI)
 - conviction: North Dakota State Bison vs. CSUN Matadors → CSUN Matadors @ 70¢ [nigiri99] — open
 - crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — open
 - crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — open
-- unanimous_2: Mavericks vs. Warriors: O/U 221.5 → Under @ 48¢ — open
+- unanimous_2: Mavericks vs. Warriors: O/U 221.5 → Under @ 48¢ — lost (-100)
 - conviction: Arizona State vs. Washington: O/U 47.5 → Over @ 50¢ [nigiri99] — open
 - pre:crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
 - crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
