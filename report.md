@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 21:07
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 21:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 197 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 301 | 172 | 91-81 | 53% | 60¢ | $-1,893 | -6.6% |
+| conviction | 302 | 172 | 91-81 | 53% | 60¢ | $-1,893 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 482 | 210 | 127-83 | $+1,736 | +4.0% |
+| nigiri99 | 483 | 210 | 127-83 | $+1,736 | +4.0% |
 | keeptheblueflag | 180 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | Multicoloured-Serf | 77 | 19 | 12-6 | $+969 | +18.6% |
@@ -75,17 +75,17 @@ By price paid (game W-L, ROI)
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | surfandturf | 21 | 16 | 8-8 | $-8 | -0.4% |
-| sinasinner | 8 | 8 | 4-4 | $-52 | -6.5% |
+| sinasinner | 9 | 8 | 4-4 | $-52 | -6.5% |
 | xtxpleasecallme | 10 | 4 | 1-2 | $-54 | -5.4% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | CUTJALENHURTS | 46 | 32 | 16-16 | $-184 | -4.3% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
-| chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
+| chubbytoro | 24 | 16 | 7-9 | $-696 | -30.2% |
 | AnonymousUsername | 120 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 990 | 442 | 214-227 | $-3,150 | -3.3% |
+| Flaznorp | 991 | 442 | 214-227 | $-3,150 | -3.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: UTSA vs. Air Force: O/U 51.5 → Under @ 48¢ [nigiri99] — open
 - conviction: Texans vs. Eagles: O/U 36.5 → Over @ 46¢ [Multicoloured-Serf] — open
 - unanimous_2: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 70¢ — open
 - conviction: Hornets vs. Magic: O/U 207.5 → Under @ 46¢ [Multicoloured-Serf] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Will GS Níki Vólou win on 2026-12-23? → No @ 97¢ [Flaznorp] — won (+3)
 - conviction: Spread: Mavericks (-16.5) → Warriors @ 84¢ [Flaznorp] — won (+18)
 - pre:crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
-- pre:crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+50)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
