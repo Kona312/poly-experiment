@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 06:46
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 07:01
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 189 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 289 | 168 | 87-81 | 52% | 60¢ | $-2,041 | -7.2% |
+| conviction | 289 | 169 | 88-81 | 52% | 60¢ | $-1,939 | -6.8% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | — | 3-4 (-18%) | 5-1 (+2%) | — |
 | unanimous_2 | 8-9 (+28%) | 49-48 (-4%) | 23-6 (+3%) | 4-0 (+7%) |
 | whale_100k | 1-2 (+3%) | 20-13 (+11%) | 7-1 (+9%) | — |
-| conviction | 8-12 (+3%) | 57-67 (-11%) | 35-9 (+1%) | 23-2 (-2%) |
+| conviction | 8-12 (+3%) | 58-67 (-11%) | 35-9 (+1%) | 23-2 (-2%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 3-12 (-12%) | 9-10 (-8%) | 1-0 (+32%) | — |
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 433 | 208 | 125-83 | $+1,376 | +3.2% |
-| keeptheblueflag | 168 | 131 | 72-59 | $+1,342 | +8.0% |
+| nigiri99 | 433 | 209 | 126-83 | $+1,478 | +3.5% |
+| keeptheblueflag | 168 | 132 | 72-60 | $+1,242 | +7.4% |
+| Multicoloured-Serf | 54 | 19 | 12-6 | $+1,049 | +21.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 54 | 18 | 11-6 | $+947 | +19.7% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -114,7 +114,7 @@ By price paid (game W-L, ROI)
 - crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
 - crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+53)
 - unanimous_2: Mavericks vs. Warriors: O/U 221.5 → Under @ 48¢ — lost (-100)
-- conviction: Arizona State vs. Washington: O/U 47.5 → Over @ 50¢ [nigiri99] — open
+- conviction: Arizona State vs. Washington: O/U 47.5 → Over @ 50¢ [nigiri99] — won (+102)
 - pre:crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
 - crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
 - pre:whale_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [Sassy-Bucket] — won (+46)
