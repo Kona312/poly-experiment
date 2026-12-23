@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 19:50
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 20:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 62 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 195 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
+| unanimous_2 | 196 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
 | conviction | 299 | 171 | 90-81 | 53% | 60¢ | $-1,894 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 480 | 210 | 127-83 | $+1,736 | +4.0% |
+| nigiri99 | 481 | 210 | 127-83 | $+1,736 | +4.0% |
 | keeptheblueflag | 180 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 74 | 19 | 12-6 | $+969 | +18.6% |
+| Multicoloured-Serf | 76 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
 | AnonymousUsername | 120 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 988 | 430 | 205-225 | $-3,731 | -4.1% |
+| Flaznorp | 989 | 430 | 205-225 | $-3,731 | -4.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Air Force (-9.5) → UTSA @ 50¢ — open
 - unanimous_2: Pistons vs. Hawks → Pistons @ 42¢ — open
 - crowd_3: Pistons vs. Hawks → Pistons @ 42¢ — open
 - crowd_3: Thunder vs. Pelicans → Pelicans @ 44¢ — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Warriors (-3.5) → Mavericks @ 66¢ [Flaznorp] — won (+50)
 - conviction: North Dakota State Bison vs. CSUN Matadors → CSUN Matadors @ 70¢ [nigiri99] — won (+42)
 - crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
-- crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+53)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
