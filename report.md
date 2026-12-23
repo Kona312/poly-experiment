@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 22:20
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 22:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 197 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 304 | 172 | 91-81 | 53% | 60¢ | $-1,893 | -6.6% |
+| conviction | 305 | 172 | 91-81 | 53% | 60¢ | $-1,893 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 488 | 210 | 127-83 | $+1,736 | +4.0% |
+| nigiri99 | 489 | 210 | 127-83 | $+1,736 | +4.0% |
 | keeptheblueflag | 180 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 78 | 19 | 12-6 | $+969 | +18.6% |
+| Multicoloured-Serf | 79 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 12 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -83,7 +83,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
 | chubbytoro | 24 | 16 | 7-9 | $-696 | -30.2% |
-| AnonymousUsername | 120 | 71 | 35-36 | $-1,100 | -10.0% |
+| AnonymousUsername | 121 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
 | Flaznorp | 993 | 442 | 214-227 | $-3,150 | -3.3% |
 
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Santa Clara Broncos vs. Oregon State Beavers → Oregon State Beavers @ 60¢ [nigiri99] — open
 - conviction: Spread: Air Force (-9.5) → UTSA @ 50¢ [Multicoloured-Serf] — open
 - conviction: Spread: Celtics (-10.5) → Trail Blazers @ 52¢ [Multicoloured-Serf] — open
 - conviction: UTSA vs. Air Force: O/U 51.5 → Under @ 48¢ [nigiri99] — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Warriors (-4.5) → Clippers @ 52¢ — open
 - unanimous_2: Will Hull City AFC win on 2026-12-26? → No @ 84¢ — open
 - unanimous_2: Will Newcastle United FC win on 2026-12-26? → No @ 76¢ — open
-- conviction: Will GS Níki Vólou win on 2026-12-23? → No @ 97¢ [Flaznorp] — won (+3)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
