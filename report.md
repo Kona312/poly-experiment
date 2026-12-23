@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 06:14
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 06:30
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 18 | 14 | 8-6 | 57% | 61¢ | $-61 | -3.4% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 35 | 22 | 13-9 | 59% | 56¢ | $+530 | +16.1% |
+| crowd_3 | 35 | 23 | 13-10 | 57% | 56¢ | $+481 | +13.7% |
 | money_and_crowd ⭐ | 6 | 6 | 2-4 | 33% | 68¢ | $-251 | -41.9% |
 | whale_100k | 21 | 17 | 7-10 | 41% | 57¢ | $-495 | -23.6% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
@@ -21,7 +21,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|
 | money_100k | — | 6-6 (-3%) | 3-1 (-4%) | — |
 | money_250k ⭐ | — | 3-1 (+46%) | 1-0 (+34%) | — |
-| crowd_3 | 2-2 (+37%) | 7-8 (+14%) | 6-1 (+9%) | — |
+| crowd_3 | 2-2 (+37%) | 7-9 (+11%) | 6-1 (+9%) | — |
 | money_and_crowd ⭐ | — | 1-3 (-41%) | 1-1 (-43%) | — |
 | whale_100k | 0-1 (-100%) | 6-9 (-28%) | 3-0 (+28%) | — |
 | follow:BreakTheBank ⭐ | 0-2 (-100%) | 1-1 (+1%) | 1-0 (+34%) | — |
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 38 | 31 | 19-12 | 61% | 60¢ | $+287 | +7.8% |
-| crowd_3 | 60 | 44 | 28-16 | 64% | 58¢ | $+1,149 | +19.8% |
+| crowd_3 | 60 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 189 | 125 | 66-59 | 53% | 56¢ | $+127 | +0.7% |
+| unanimous_2 | 189 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 289 | 167 | 86-81 | 51% | 60¢ | $-2,158 | -7.7% |
+| conviction | 289 | 168 | 87-81 | 52% | 60¢ | $-2,041 | -7.2% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -46,12 +46,12 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 1-1 (+37%) | 12-10 (+8%) | 8-2 (+0%) | — |
-| crowd_3 | 3-2 (+75%) | 17-13 (+20%) | 11-3 (-1%) | — |
+| crowd_3 | 3-2 (+75%) | 17-14 (+18%) | 11-3 (-1%) | — |
 | money_250k | — | 5-1 (+63%) | 2-0 (+32%) | — |
 | money_and_crowd | — | 3-4 (-18%) | 5-1 (+2%) | — |
 | unanimous_2 | 8-9 (+28%) | 49-48 (-4%) | 23-6 (+3%) | 4-0 (+7%) |
 | whale_100k | 1-2 (+3%) | 20-13 (+11%) | 7-1 (+9%) | — |
-| conviction | 8-12 (+3%) | 56-67 (-12%) | 34-9 (+1%) | 23-2 (-2%) |
+| conviction | 8-12 (+3%) | 57-67 (-11%) | 35-9 (+1%) | 23-2 (-2%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 3-12 (-12%) | 9-10 (-8%) | 1-0 (+32%) | — |
 
@@ -59,15 +59,15 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 168 | 128 | 70-58 | $+1,289 | +7.9% |
-| Multicoloured-Serf | 54 | 17 | 11-5 | $+1,212 | +28.2% |
-| nigiri99 | 433 | 207 | 123-84 | $+1,175 | +2.8% |
+| nigiri99 | 433 | 208 | 125-83 | $+1,376 | +3.2% |
+| keeptheblueflag | 168 | 131 | 72-59 | $+1,342 | +8.0% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
+| Multicoloured-Serf | 54 | 18 | 11-6 | $+947 | +19.7% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
-| VirIntrepidus | 39 | 17 | 9-8 | $+500 | +13.2% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
+| VirIntrepidus | 39 | 18 | 9-9 | $+400 | +10.3% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
@@ -81,11 +81,11 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 46 | 32 | 16-16 | $-184 | -4.3% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
-| chubbytoro | 23 | 14 | 6-8 | $-598 | -29.9% |
 | 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
-| AnonymousUsername | 112 | 69 | 33-36 | $-1,221 | -11.3% |
+| chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
+| AnonymousUsername | 112 | 70 | 34-36 | $-1,130 | -10.4% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 895 | 402 | 192-210 | $-2,958 | -3.4% |
+| Flaznorp | 900 | 402 | 192-210 | $-2,965 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,13 +106,13 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
-- conviction: Spread: Mavericks (-16.5) → Warriors @ 84¢ [Flaznorp] — open
-- pre:crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — open
-- pre:crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — open
-- conviction: Spread: Warriors (-3.5) → Mavericks @ 66¢ [Flaznorp] — open
+- conviction: Spread: Mavericks (-16.5) → Warriors @ 84¢ [Flaznorp] — won (+18)
+- pre:crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
+- pre:crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+50)
+- conviction: Spread: Warriors (-3.5) → Mavericks @ 66¢ [Flaznorp] — won (+50)
 - conviction: North Dakota State Bison vs. CSUN Matadors → CSUN Matadors @ 70¢ [nigiri99] — open
-- crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — open
-- crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — open
+- crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
+- crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+53)
 - unanimous_2: Mavericks vs. Warriors: O/U 221.5 → Under @ 48¢ — lost (-100)
 - conviction: Arizona State vs. Washington: O/U 47.5 → Over @ 50¢ [nigiri99] — open
 - pre:crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — won (+90)
