@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 02:30
+Started Dec 14, 2026 · day 9 of 30 · 102 traders watched · updated Dec 23 02:46
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 38 | 30 | 18-12 | 60% | 60¢ | $+241 | +6.7% |
-| crowd_3 | 58 | 38 | 24-14 | 63% | 59¢ | $+1,048 | +20.1% |
+| crowd_3 | 60 | 38 | 24-14 | 63% | 58¢ | $+1,048 | +20.1% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 13 | 12 | 7-5 | 58% | 70¢ | $-161 | -13.4% |
 | unanimous_2 | 189 | 119 | 64-55 | 54% | 56¢ | $+384 | +2.1% |
@@ -66,7 +66,7 @@ By price paid (game W-L, ROI)
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | Sassy-Bucket | 11 | 9 | 7-2 | $+462 | +51.3% |
-| VirIntrepidus | 38 | 16 | 8-8 | $+398 | +10.8% |
+| VirIntrepidus | 39 | 16 | 8-8 | $+398 | +10.8% |
 | justwins | 11 | 6 | 5-1 | $+377 | +62.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 56 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
@@ -83,9 +83,9 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 9 | 6 | 2-4 | $-224 | -28.0% |
 | 0x2c33 | 141 | 101 | 51-50 | $-568 | -4.1% |
 | chubbytoro | 23 | 11 | 4-7 | $-635 | -39.7% |
-| AnonymousUsername | 110 | 63 | 30-33 | $-1,256 | -12.4% |
+| AnonymousUsername | 111 | 63 | 30-33 | $-1,256 | -12.4% |
 | Robloxlegend2008 | 118 | 49 | 18-31 | $-2,338 | -21.4% |
-| Flaznorp | 884 | 386 | 178-208 | $-4,060 | -4.8% |
+| Flaznorp | 886 | 386 | 178-208 | $-4,060 | -4.8% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — open
+- crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — open
 - unanimous_2: Mavericks vs. Warriors: O/U 221.5 → Under @ 48¢ — open
 - conviction: Arizona State vs. Washington: O/U 47.5 → Over @ 50¢ [nigiri99] — open
 - pre:crowd_3: Pistons vs. Thunder → Pistons @ 52¢ — open
@@ -129,7 +131,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5 → Under @ 44¢ — open
 - pre:crowd_3: Raptors vs. Wizards → Raptors @ 52¢ — open
 - pre:crowd_3: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
-- crowd_3: New Jersey Devils vs. New York Rangers → New York Rangers @ 42¢ — open
-- conviction: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
