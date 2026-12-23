@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 07:01
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 07:17
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 189 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 289 | 169 | 88-81 | 52% | 60¢ | $-1,939 | -6.8% |
+| conviction | 289 | 170 | 89-81 | 52% | 60¢ | $-1,897 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | — | 3-4 (-18%) | 5-1 (+2%) | — |
 | unanimous_2 | 8-9 (+28%) | 49-48 (-4%) | 23-6 (+3%) | 4-0 (+7%) |
 | whale_100k | 1-2 (+3%) | 20-13 (+11%) | 7-1 (+9%) | — |
-| conviction | 8-12 (+3%) | 58-67 (-11%) | 35-9 (+1%) | 23-2 (-2%) |
+| conviction | 8-12 (+3%) | 58-67 (-11%) | 36-9 (+2%) | 23-2 (-2%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 3-12 (-12%) | 9-10 (-8%) | 1-0 (+32%) | — |
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 433 | 209 | 126-83 | $+1,478 | +3.5% |
+| nigiri99 | 433 | 210 | 127-83 | $+1,736 | +4.0% |
 | keeptheblueflag | 168 | 132 | 72-60 | $+1,242 | +7.4% |
-| Multicoloured-Serf | 54 | 19 | 12-6 | $+1,049 | +21.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
+| Multicoloured-Serf | 54 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 11 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -83,9 +83,9 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
 | chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
-| AnonymousUsername | 112 | 70 | 34-36 | $-1,130 | -10.4% |
+| AnonymousUsername | 112 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 901 | 402 | 192-210 | $-2,965 | -3.4% |
+| Flaznorp | 902 | 403 | 192-211 | $-3,265 | -3.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -110,7 +110,7 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
 - pre:crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+50)
 - conviction: Spread: Warriors (-3.5) → Mavericks @ 66¢ [Flaznorp] — won (+50)
-- conviction: North Dakota State Bison vs. CSUN Matadors → CSUN Matadors @ 70¢ [nigiri99] — open
+- conviction: North Dakota State Bison vs. CSUN Matadors → CSUN Matadors @ 70¢ [nigiri99] — won (+42)
 - crowd_3: Mavericks vs. Warriors → Warriors @ 42¢ — lost (-100)
 - crowd_3: Spread: Warriors (-3.5) → Mavericks @ 66¢ — won (+53)
 - unanimous_2: Mavericks vs. Warriors: O/U 221.5 → Under @ 48¢ — lost (-100)
