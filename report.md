@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 23:21
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 23:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 64 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 201 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
+| unanimous_2 | 202 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 308 | 173 | 92-81 | 53% | 60¢ | $-1,855 | -6.4% |
+| conviction | 309 | 173 | 92-81 | 53% | 60¢ | $-1,855 | -6.4% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -106,6 +106,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Oregon State (-1.5) → Oregon State @ 48¢ [keeptheblueflag] — open
+- unanimous_2: Spread: Oregon State (-1.5) → Oregon State @ 48¢ — open
 - conviction: Spread: Knicks (-7.5) → Jazz @ 48¢ [VirIntrepidus] — open
 - conviction: Spread: Cavaliers (-8.5) → Wizards @ 44¢ [keeptheblueflag] — open
 - crowd_3: Jazz vs. Knicks → Jazz @ 26¢ — open
@@ -129,7 +131,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Thunder vs. Pelicans → Pelicans @ 44¢ — open
 - conviction: Stanford vs. Oregon State → Stanford @ 48¢ [keeptheblueflag] — open
 - conviction: UTSA vs. Air Force: O/U 53.5 → Over @ 48¢ [keeptheblueflag] — open
-- unanimous_2: Louisiana vs. Jacksonville State: O/U 47.5 → Over @ 54¢ — open
-- conviction: Spread: Pelicans (-2.5) → Thunder @ 62¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
