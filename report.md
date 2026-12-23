@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 23:22
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 23:38
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 64 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 202 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
+| unanimous_2 | 204 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 309 | 173 | 92-81 | 53% | 60¢ | $-1,855 | -6.4% |
+| conviction | 311 | 173 | 92-81 | 53% | 60¢ | $-1,855 | -6.4% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,8 +59,8 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 498 | 211 | 128-83 | $+1,774 | +4.1% |
-| keeptheblueflag | 182 | 133 | 73-60 | $+1,325 | +7.8% |
+| nigiri99 | 500 | 211 | 128-83 | $+1,774 | +4.1% |
+| keeptheblueflag | 184 | 133 | 73-60 | $+1,325 | +7.8% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | Multicoloured-Serf | 84 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -81,11 +81,11 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 47 | 32 | 16-16 | $-184 | -4.3% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
-| 0x2c33 | 142 | 103 | 52-51 | $-688 | -4.9% |
+| 0x2c33 | 143 | 103 | 52-51 | $-688 | -4.9% |
 | chubbytoro | 24 | 16 | 7-9 | $-696 | -30.2% |
-| AnonymousUsername | 123 | 71 | 35-36 | $-1,100 | -10.0% |
+| AnonymousUsername | 124 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 997 | 446 | 215-230 | $-3,385 | -3.6% |
+| Flaznorp | 998 | 446 | 215-230 | $-3,385 | -3.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Rockets vs. 76ers → Rockets @ 68¢ [nigiri99] — open
+- unanimous_2: Stanford vs. Oregon State → Oregon State @ 52¢ — open
+- conviction: Spurs vs. Nets: O/U 215.5 → Over @ 52¢ [keeptheblueflag] — open
+- unanimous_2: Spurs vs. Nets: O/U 215.5 → Over @ 52¢ — open
 - conviction: Spread: Oregon State (-1.5) → Oregon State @ 48¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Oregon State (-1.5) → Oregon State @ 48¢ — open
 - conviction: Spread: Knicks (-7.5) → Jazz @ 48¢ [VirIntrepidus] — open
@@ -127,9 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Hornets vs. Magic: O/U 207.5 → Under @ 46¢ [Multicoloured-Serf] — open
 - unanimous_2: Spread: Air Force (-9.5) → UTSA @ 50¢ — open
 - unanimous_2: Pistons vs. Hawks → Pistons @ 42¢ — open
-- crowd_3: Pistons vs. Hawks → Pistons @ 42¢ — open
-- crowd_3: Thunder vs. Pelicans → Pelicans @ 44¢ — open
-- conviction: Stanford vs. Oregon State → Stanford @ 48¢ [keeptheblueflag] — open
-- conviction: UTSA vs. Air Force: O/U 53.5 → Over @ 48¢ [keeptheblueflag] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
