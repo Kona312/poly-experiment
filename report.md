@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 16:20
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 16:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 13 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 192 | 125 | 66-59 | 53% | 57¢ | $+189 | +1.0% |
 | whale_100k | 50 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 290 | 171 | 90-81 | 53% | 60¢ | $-1,894 | -6.6% |
+| conviction | 291 | 171 | 90-81 | 53% | 60¢ | $-1,894 | -6.6% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 440 | 210 | 127-83 | $+1,736 | +4.0% |
+| nigiri99 | 443 | 210 | 127-83 | $+1,736 | +4.0% |
 | keeptheblueflag | 170 | 132 | 72-60 | $+1,242 | +7.4% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | Multicoloured-Serf | 56 | 19 | 12-6 | $+969 | +18.6% |
@@ -83,9 +83,9 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 9 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 141 | 103 | 52-51 | $-688 | -4.9% |
 | chubbytoro | 23 | 16 | 7-9 | $-696 | -30.2% |
-| AnonymousUsername | 115 | 71 | 35-36 | $-1,100 | -10.0% |
+| AnonymousUsername | 116 | 71 | 35-36 | $-1,100 | -10.0% |
 | Robloxlegend2008 | 120 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 959 | 419 | 199-220 | $-3,669 | -4.1% |
+| Flaznorp | 961 | 419 | 199-220 | $-3,669 | -4.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Ohio Bobcats vs. Robert Morris Colonials → Ohio Bobcats @ 72¢ [nigiri99] — open
 - unanimous_2: Spread: Warriors (-4.5) → Clippers @ 52¢ — open
 - unanimous_2: Will Hull City AFC win on 2026-12-26? → No @ 84¢ — open
 - unanimous_2: Will Newcastle United FC win on 2026-12-26? → No @ 76¢ — open
@@ -130,6 +131,5 @@ By price paid (game W-L, ROI)
 - money_and_crowd: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — won (+46)
 - crowd_3: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — won (+46)
 - money_100k: Calgary Flames vs. Dallas Stars → Dallas Stars @ 68¢ — won (+46)
-- conviction: Pistons vs. Thunder → Pistons @ 52¢ [VirIntrepidus] — won (+94)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
