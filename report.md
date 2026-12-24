@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 23:46
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 23:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 20 | 16 | 9-7 | 56% | 61¢ | $-67 | -3.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 41 | 28 | 15-13 | 54% | 54¢ | $+464 | +11.3% |
+| crowd_3 | 42 | 28 | 15-13 | 54% | 54¢ | $+464 | +11.3% |
 | money_and_crowd ⭐ | 6 | 6 | 2-4 | 33% | 68¢ | $-251 | -41.9% |
 | whale_100k | 24 | 20 | 8-12 | 40% | 58¢ | $-601 | -25.0% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
@@ -107,6 +107,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Spread: UNLV (-4.5) → San Diego State @ 40¢ — open
 - conviction: San Diego State vs. UNLV → UNLV @ 72¢ [nigiri99] — open
 - conviction: Spread: UNLV (-6.5) → UNLV @ 54¢ [nigiri99] — open
 - conviction: Spread: UNLV (-7.5) → UNLV @ 48¢ [nigiri99] — open
@@ -131,6 +132,5 @@ By price paid (game W-L, ROI)
 - pre:whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — lost (-100)
 - whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — lost (-100)
 - conviction: Pacers vs. Suns → Pacers @ 46¢ [Robloxlegend2008] — won (+120)
-- fade_money: Mavericks vs. Kings: O/U 227.5 → Under @ 50¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
