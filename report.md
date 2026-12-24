@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 02:06
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 02:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 67 | 45 | 28-17 | 62% | 57¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 209 | 126 | 67-59 | 53% | 56¢ | $+276 | +1.5% |
+| unanimous_2 | 210 | 126 | 67-59 | 53% | 56¢ | $+276 | +1.5% |
 | whale_100k | 53 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 323 | 174 | 93-81 | 53% | 60¢ | $-1,809 | -6.2% |
+| conviction | 324 | 174 | 93-81 | 53% | 60¢ | $-1,809 | -6.2% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 40 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 506 | 213 | 129-84 | $+1,901 | +4.4% |
+| nigiri99 | 507 | 213 | 129-84 | $+1,901 | +4.4% |
 | keeptheblueflag | 190 | 135 | 74-61 | $+1,369 | +7.9% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | Multicoloured-Serf | 92 | 19 | 12-6 | $+969 | +18.6% |
@@ -106,6 +106,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Warriors vs. Clippers: 1H O/U 115.5 → Over @ 55¢ — open
+- conviction: Warriors vs. Clippers → Warriors @ 58¢ [Flaznorp] — open
 - pre:whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — open
 - whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — open
 - conviction: Pacers vs. Suns → Pacers @ 46¢ [Robloxlegend2008] — open
@@ -129,7 +131,5 @@ By price paid (game W-L, ROI)
 - conviction: Bulls vs. Heat → Heat @ 76¢ [Robloxlegend2008] — open
 - pre:whale_100k: Jazz vs. Knicks → Knicks @ 74¢ [chubbytoro] — open
 - pre:money_100k: Jazz vs. Knicks → Knicks @ 74¢ — open
-- pre:crowd_3: Jazz vs. Knicks → Jazz @ 26¢ — open
-- pre:crowd_3: Spread: Knicks (-8.5) → Knicks @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
