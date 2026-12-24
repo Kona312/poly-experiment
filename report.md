@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 09:23
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 09:38
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 144 | 105 | 52-53 | $-888 | -6.2% |
 | AnonymousUsername | 127 | 79 | 38-41 | $-1,346 | -10.9% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1017 | 462 | 225-236 | $-3,500 | -3.6% |
+| Flaznorp | 1018 | 462 | 225-236 | $-3,500 | -3.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
