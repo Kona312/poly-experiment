@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 11:25
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 11:40
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 67 | 50 | 30-20 | 60% | 57¢ | $+1,100 | +16.7% |
 | money_250k | 9 | 8 | 7-1 | 88% | 61¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 214 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
+| unanimous_2 | 215 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
 | conviction | 327 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -69,7 +69,7 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 58 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| Multicoloured-Serf | 95 | 34 | 20-13 | $+143 | +1.5% |
+| Multicoloured-Serf | 96 | 34 | 20-13 | $+143 | +1.5% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
@@ -83,7 +83,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 12 | 10 | 4-6 | $-232 | -19.3% |
 | 0xb14d2301f9efb07805f82c | 6 | 1 | 0-1 | $-370 | -61.7% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
-| 0x2c33 | 144 | 105 | 52-53 | $-888 | -6.2% |
+| 0x2c33 | 145 | 105 | 52-53 | $-888 | -6.2% |
 | AnonymousUsername | 127 | 79 | 38-41 | $-1,346 | -10.9% |
 | Flaznorp | 1022 | 464 | 227-236 | $-3,345 | -3.4% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
@@ -107,6 +107,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Jake Paul win by decision? → No @ 56¢ — open
 - conviction: Will Doumbe win by KO/TKO/DQ? → No @ 82¢ [CUTJALENHURTS] — open
 - money_250k: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 72¢ — open
 - conviction: Will Jake Paul win by decision? → No @ 57¢ [CUTJALENHURTS] — open
@@ -131,6 +132,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Nuggets vs. Lakers → Nuggets @ 42¢ — won (+141)
 - conviction: Spread: Thunder (-2.5) → Pelicans @ 50¢ [Multicoloured-Serf] — lost (-100)
 - pre:crowd_3: Timberwolves vs. Bucks: O/U 227.5 → Under @ 48¢ — won (+106)
-- pre:crowd_3: Thunder vs. Pelicans → Pelicans @ 44¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
