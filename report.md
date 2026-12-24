@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 01:37
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 01:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -12,7 +12,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
 | crowd_3 | 41 | 23 | 13-10 | 57% | 54¢ | $+481 | +13.7% |
 | money_and_crowd ⭐ | 6 | 6 | 2-4 | 33% | 68¢ | $-251 | -41.9% |
-| whale_100k | 23 | 17 | 7-10 | 41% | 58¢ | $-495 | -23.6% |
+| whale_100k | 24 | 17 | 7-10 | 41% | 58¢ | $-495 | -23.6% |
 | follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
 
 By price paid (game W-L, ROI)
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 39 | 31 | 19-12 | 61% | 60¢ | $+287 | +7.8% |
+| money_100k | 40 | 31 | 19-12 | 61% | 60¢ | $+287 | +7.8% |
 | crowd_3 | 67 | 45 | 28-17 | 62% | 57¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 208 | 126 | 67-59 | 53% | 56¢ | $+276 | +1.5% |
-| whale_100k | 52 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 322 | 174 | 93-81 | 53% | 60¢ | $-1,809 | -6.2% |
+| unanimous_2 | 209 | 126 | 67-59 | 53% | 56¢ | $+276 | +1.5% |
+| whale_100k | 53 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
+| conviction | 323 | 174 | 93-81 | 53% | 60¢ | $-1,809 | -6.2% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
-| fade_money | 39 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
+| fade_money | 40 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
 By price paid (game W-L, ROI)
 
@@ -59,16 +59,16 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 505 | 213 | 129-84 | $+1,901 | +4.4% |
+| nigiri99 | 506 | 213 | 129-84 | $+1,901 | +4.4% |
 | keeptheblueflag | 190 | 135 | 74-61 | $+1,369 | +7.9% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 91 | 19 | 12-6 | $+969 | +18.6% |
+| Multicoloured-Serf | 92 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 15 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | VirIntrepidus | 42 | 18 | 9-9 | $+400 | +10.3% |
-| 0xBc43c8bfBC4d77c2FC9011 | 57 | 38 | 22-16 | $+321 | +5.7% |
+| 0xBc43c8bfBC4d77c2FC9011 | 58 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -80,11 +80,11 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | CUTJALENHURTS | 47 | 32 | 16-16 | $-184 | -4.3% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| 0x492442EaB586F242B53bDa | 10 | 7 | 2-5 | $-324 | -36.0% |
+| 0x492442EaB586F242B53bDa | 11 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 144 | 103 | 52-51 | $-688 | -4.9% |
 | chubbytoro | 30 | 16 | 7-9 | $-696 | -30.2% |
 | AnonymousUsername | 127 | 72 | 35-37 | $-1,200 | -10.8% |
-| Robloxlegend2008 | 145 | 58 | 23-35 | $-2,065 | -17.2% |
+| Robloxlegend2008 | 146 | 58 | 23-35 | $-2,065 | -17.2% |
 | Flaznorp | 1009 | 448 | 216-231 | $-3,477 | -3.7% |
 
 **Strategies**
@@ -106,6 +106,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — open
+- whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — open
+- conviction: Pacers vs. Suns → Pacers @ 46¢ [Robloxlegend2008] — open
+- fade_money: Mavericks vs. Kings: O/U 227.5 → Under @ 50¢ — open
+- unanimous_2: Mavericks vs. Kings: O/U 227.5 → Over @ 50¢ — open
+- money_100k: Mavericks vs. Kings: O/U 227.5 → Over @ 50¢ — open
 - unanimous_2: Pacers vs. Suns → Suns @ 56¢ — open
 - conviction: Nuggets vs. Lakers → Nuggets @ 42¢ [chubbytoro] — open
 - conviction: Liberty vs. New Mexico → New Mexico @ 42¢ [nigiri99] — open
@@ -125,11 +131,5 @@ By price paid (game W-L, ROI)
 - pre:money_100k: Jazz vs. Knicks → Knicks @ 74¢ — open
 - pre:crowd_3: Jazz vs. Knicks → Jazz @ 26¢ — open
 - pre:crowd_3: Spread: Knicks (-8.5) → Knicks @ 48¢ — open
-- crowd_3: Spread: Knicks (-8.5) → Knicks @ 48¢ — open
-- conviction: Pacers vs. Suns: O/U 223.5 → Under @ 46¢ [Multicoloured-Serf] — open
-- pre:crowd_3: Spread: Oregon State (-1.5) → Oregon State @ 50¢ — open
-- crowd_3: Spread: Oregon State (-1.5) → Oregon State @ 50¢ — open
-- fade_money: Jazz vs. Knicks → Jazz @ 26¢ — open
-- whale_100k: Jazz vs. Knicks → Knicks @ 74¢ [chubbytoro] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
