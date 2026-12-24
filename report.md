@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 07:31
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 07:47
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 67 | 50 | 30-20 | 60% | 57¢ | $+1,100 | +16.7% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 214 | 137 | 70-67 | 51% | 56¢ | $-64 | -0.3% |
+| unanimous_2 | 214 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
-| conviction | 326 | 190 | 100-90 | 53% | 60¢ | $-2,397 | -7.5% |
+| conviction | 326 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 40 | 33 | 12-21 | 36% | 40¢ | $-135 | -3.5% |
 
@@ -49,9 +49,9 @@ By price paid (game W-L, ROI)
 | crowd_3 | 4-2 (+111%) | 18-18 (+10%) | 11-3 (-1%) | — |
 | money_250k | — | 5-1 (+63%) | 2-0 (+32%) | — |
 | money_and_crowd | — | 3-4 (-18%) | 5-1 (+2%) | — |
-| unanimous_2 | 8-9 (+28%) | 53-56 (-5%) | 23-6 (+3%) | 4-0 (+7%) |
+| unanimous_2 | 8-9 (+28%) | 54-56 (-4%) | 23-6 (+3%) | 4-0 (+7%) |
 | whale_100k | 1-2 (+3%) | 21-14 (+10%) | 7-2 (-3%) | — |
-| conviction | 8-12 (+3%) | 66-75 (-11%) | 38-11 (-1%) | 25-2 (-2%) |
+| conviction | 8-12 (+3%) | 67-75 (-10%) | 38-11 (-1%) | 25-2 (-2%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 4-12 (+6%) | 9-11 (-12%) | 1-0 (+32%) | — |
 
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 507 | 231 | 138-93 | $+1,930 | +3.8% |
+| nigiri99 | 507 | 232 | 139-93 | $+1,932 | +3.8% |
+| keeptheblueflag | 190 | 146 | 77-69 | $+1,061 | +5.6% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| keeptheblueflag | 190 | 145 | 76-69 | $+946 | +5.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | VirIntrepidus | 42 | 20 | 10-10 | $+703 | +16.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -69,7 +69,7 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 58 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| Multicoloured-Serf | 95 | 33 | 20-12 | $+243 | +2.6% |
+| Multicoloured-Serf | 95 | 34 | 20-13 | $+143 | +1.5% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
@@ -124,8 +124,8 @@ By price paid (game W-L, ROI)
 - money_100k: Mavericks vs. Kings: O/U 227.5 → Over @ 50¢ — won (+98)
 - unanimous_2: Pacers vs. Suns → Suns @ 56¢ — lost (-100)
 - conviction: Nuggets vs. Lakers → Nuggets @ 42¢ [chubbytoro] — won (+141)
-- conviction: Liberty vs. New Mexico → New Mexico @ 42¢ [nigiri99] — open
-- conviction: Spread: Liberty (-2.5) → New Mexico @ 48¢ [nigiri99] — open
+- conviction: Liberty vs. New Mexico → New Mexico @ 42¢ [nigiri99] — won (+135)
+- conviction: Spread: Liberty (-2.5) → New Mexico @ 48¢ [nigiri99] — won (+111)
 - unanimous_2: Nuggets vs. Lakers → Nuggets @ 42¢ — won (+141)
 - conviction: Spread: Thunder (-2.5) → Pelicans @ 50¢ [Multicoloured-Serf] — lost (-100)
 - pre:crowd_3: Timberwolves vs. Bucks: O/U 227.5 → Under @ 48¢ — won (+106)
