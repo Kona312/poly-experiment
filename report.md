@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 13:57
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 14:13
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 67 | 50 | 30-20 | 60% | 57¢ | $+1,100 | +16.7% |
 | money_250k | 9 | 8 | 7-1 | 88% | 61¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 215 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
+| unanimous_2 | 216 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
 | conviction | 327 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
@@ -61,7 +61,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | nigiri99 | 507 | 232 | 139-93 | $+1,932 | +3.8% |
 | keeptheblueflag | 190 | 146 | 77-69 | $+1,061 | +5.6% |
-| cigarettes | 45 | 26 | 16-10 | $+989 | +23.0% |
+| cigarettes | 46 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | VirIntrepidus | 42 | 20 | 10-10 | $+703 | +16.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -76,7 +76,7 @@ By price paid (game W-L, ROI)
 | CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
 | sinasinner | 10 | 9 | 5-4 | $-46 | -4.6% |
 | xtxpleasecallme | 11 | 4 | 1-2 | $-54 | -5.4% |
-| surfandturf | 22 | 19 | 9-10 | $-128 | -5.8% |
+| surfandturf | 23 | 19 | 9-10 | $-128 | -5.8% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | CUTJALENHURTS | 50 | 33 | 17-16 | $-164 | -3.7% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 146 | 105 | 52-53 | $-888 | -6.2% |
 | AnonymousUsername | 127 | 79 | 38-41 | $-1,346 | -10.9% |
-| Flaznorp | 1024 | 466 | 229-236 | $-3,199 | -3.2% |
+| Flaznorp | 1024 | 467 | 229-237 | $-3,299 | -3.3% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
 
 **Strategies**
@@ -107,6 +107,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Doumbe win by KO/TKO/DQ? → No @ 83¢ — open
 - unanimous_2: Will Jake Paul win by decision? → No @ 56¢ — open
 - conviction: Will Doumbe win by KO/TKO/DQ? → No @ 82¢ [CUTJALENHURTS] — open
 - money_250k: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 72¢ — open
@@ -131,6 +132,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Liberty (-2.5) → New Mexico @ 48¢ [nigiri99] — won (+111)
 - unanimous_2: Nuggets vs. Lakers → Nuggets @ 42¢ — won (+141)
 - conviction: Spread: Thunder (-2.5) → Pelicans @ 50¢ [Multicoloured-Serf] — lost (-100)
-- pre:crowd_3: Timberwolves vs. Bucks: O/U 227.5 → Under @ 48¢ — won (+106)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
