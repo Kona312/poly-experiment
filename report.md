@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 15:41
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 15:56
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 216 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
-| conviction | 327 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
+| conviction | 328 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 40 | 33 | 12-21 | 36% | 40¢ | $-135 | -3.5% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 507 | 232 | 139-93 | $+1,932 | +3.8% |
+| nigiri99 | 508 | 232 | 139-93 | $+1,932 | +3.8% |
 | keeptheblueflag | 190 | 146 | 77-69 | $+1,061 | +5.6% |
 | cigarettes | 46 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -84,7 +84,7 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 6 | 1 | 0-1 | $-370 | -61.7% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 146 | 105 | 52-53 | $-888 | -6.2% |
-| AnonymousUsername | 127 | 79 | 38-41 | $-1,346 | -10.9% |
+| AnonymousUsername | 128 | 79 | 38-41 | $-1,346 | -10.9% |
 | Flaznorp | 1031 | 471 | 231-239 | $-3,329 | -3.4% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
 
@@ -107,6 +107,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Texans vs. Eagles → Texans @ 72¢ [AnonymousUsername] — open
 - unanimous_2: Will Doumbe win by KO/TKO/DQ? → No @ 83¢ — open
 - unanimous_2: Will Jake Paul win by decision? → No @ 56¢ — open
 - conviction: Will Doumbe win by KO/TKO/DQ? → No @ 82¢ [CUTJALENHURTS] — open
@@ -131,6 +132,5 @@ By price paid (game W-L, ROI)
 - conviction: Liberty vs. New Mexico → New Mexico @ 42¢ [nigiri99] — won (+135)
 - conviction: Spread: Liberty (-2.5) → New Mexico @ 48¢ [nigiri99] — won (+111)
 - unanimous_2: Nuggets vs. Lakers → Nuggets @ 42¢ — won (+141)
-- conviction: Spread: Thunder (-2.5) → Pelicans @ 50¢ [Multicoloured-Serf] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
