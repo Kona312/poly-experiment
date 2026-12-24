@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 23:31
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 23:46
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -69,11 +69,11 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 59 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| Multicoloured-Serf | 101 | 34 | 20-13 | $+143 | +1.5% |
+| Multicoloured-Serf | 102 | 34 | 20-13 | $+143 | +1.5% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
-| CoffeeDespiser | 2 | 2 | 2-0 | $+46 | +22.9% |
+| CoffeeDespiser | 3 | 2 | 2-0 | $+46 | +22.9% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | sinasinner | 11 | 9 | 5-4 | $-46 | -4.6% |
 | surfandturf | 23 | 19 | 9-10 | $-128 | -5.8% |
