@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 23 23:50
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 00:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 38 | 31 | 19-12 | 61% | 60¢ | $+287 | +7.8% |
+| money_100k | 39 | 31 | 19-12 | 61% | 60¢ | $+287 | +7.8% |
 | crowd_3 | 64 | 45 | 28-17 | 62% | 58¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 205 | 125 | 66-59 | 53% | 56¢ | $+189 | +1.0% |
-| whale_100k | 51 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
+| whale_100k | 52 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
 | conviction | 312 | 173 | 92-81 | 53% | 60¢ | $-1,855 | -6.4% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
-| fade_money | 38 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
+| fade_money | 39 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
 By price paid (game W-L, ROI)
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 500 | 211 | 128-83 | $+1,774 | +4.1% |
-| keeptheblueflag | 184 | 133 | 73-60 | $+1,325 | +7.8% |
+| nigiri99 | 502 | 211 | 128-83 | $+1,774 | +4.1% |
+| keeptheblueflag | 185 | 133 | 73-60 | $+1,325 | +7.8% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 85 | 19 | 12-6 | $+969 | +18.6% |
+| Multicoloured-Serf | 86 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 12 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -82,10 +82,10 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 10 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 143 | 103 | 52-51 | $-688 | -4.9% |
-| chubbytoro | 25 | 16 | 7-9 | $-696 | -30.2% |
-| AnonymousUsername | 125 | 71 | 35-36 | $-1,100 | -10.0% |
-| Robloxlegend2008 | 121 | 58 | 23-35 | $-2,065 | -17.2% |
-| Flaznorp | 1000 | 446 | 215-230 | $-3,385 | -3.6% |
+| chubbytoro | 27 | 16 | 7-9 | $-696 | -30.2% |
+| AnonymousUsername | 126 | 71 | 35-36 | $-1,100 | -10.0% |
+| Robloxlegend2008 | 125 | 58 | 23-35 | $-2,065 | -17.2% |
+| Flaznorp | 1002 | 446 | 215-230 | $-3,385 | -3.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -106,6 +106,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- fade_money: Jazz vs. Knicks → Jazz @ 26¢ — open
+- whale_100k: Jazz vs. Knicks → Knicks @ 74¢ [chubbytoro] — open
+- money_100k: Jazz vs. Knicks → Knicks @ 74¢ — open
 - conviction: Spread: Hawks (-2.5) → Pistons @ 48¢ [VirIntrepidus] — open
 - pre:whale_100k: Spread: Hawks (-2.5) → Hawks @ 52¢ [0x492442EaB586F242B53bDa] — open
 - whale_100k: Spread: Hawks (-2.5) → Hawks @ 52¢ [0x492442EaB586F242B53bDa] — open
@@ -128,8 +131,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 70¢ — open
 - unanimous_2: Spread: Knicks (-8.5) → Knicks @ 50¢ — open
 - conviction: Santa Clara Broncos vs. Oregon State Beavers → Oregon State Beavers @ 60¢ [nigiri99] — open
-- conviction: Spread: Air Force (-9.5) → UTSA @ 50¢ [Multicoloured-Serf] — open
-- conviction: Spread: Celtics (-10.5) → Trail Blazers @ 52¢ [Multicoloured-Serf] — open
-- conviction: UTSA vs. Air Force: O/U 51.5 → Under @ 48¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
