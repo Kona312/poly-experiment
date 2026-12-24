@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 23:15
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 23:31
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 217 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
-| conviction | 330 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
+| conviction | 333 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 40 | 33 | 12-21 | 36% | 40¢ | $-135 | -3.5% |
 
@@ -59,8 +59,8 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 518 | 232 | 139-93 | $+1,932 | +3.8% |
-| keeptheblueflag | 191 | 146 | 77-69 | $+1,061 | +5.6% |
+| nigiri99 | 520 | 232 | 139-93 | $+1,932 | +3.8% |
+| keeptheblueflag | 192 | 146 | 77-69 | $+1,061 | +5.6% |
 | cigarettes | 47 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | VirIntrepidus | 44 | 20 | 10-10 | $+703 | +16.7% |
@@ -107,6 +107,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: San Diego State vs. UNLV → UNLV @ 72¢ [nigiri99] — open
+- conviction: Spread: UNLV (-6.5) → UNLV @ 54¢ [nigiri99] — open
+- conviction: Spread: UNLV (-7.5) → UNLV @ 48¢ [nigiri99] — open
 - conviction: Texans vs. Eagles: O/U 38.5 → Over @ 40¢ [nigiri99] — open
 - conviction: Spread: UNLV (-4.5) → San Diego State @ 46¢ [CUTJALENHURTS] — open
 - crowd_3: Spread: UNLV (-4.5) → San Diego State @ 46¢ — open
@@ -129,8 +132,5 @@ By price paid (game W-L, ROI)
 - whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — lost (-100)
 - conviction: Pacers vs. Suns → Pacers @ 46¢ [Robloxlegend2008] — won (+120)
 - fade_money: Mavericks vs. Kings: O/U 227.5 → Under @ 50¢ — lost (-100)
-- unanimous_2: Mavericks vs. Kings: O/U 227.5 → Over @ 50¢ — won (+98)
-- money_100k: Mavericks vs. Kings: O/U 227.5 → Over @ 50¢ — won (+98)
-- unanimous_2: Pacers vs. Suns → Suns @ 56¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
