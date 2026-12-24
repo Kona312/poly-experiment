@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 09:50
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 10:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -33,11 +33,11 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 |---|---|---|---|---|---|---|---|
 | money_100k | 40 | 33 | 20-13 | 61% | 60¢ | $+285 | +7.3% |
 | crowd_3 | 67 | 50 | 30-20 | 60% | 57¢ | $+1,100 | +16.7% |
-| money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
+| money_250k | 9 | 8 | 7-1 | 88% | 61¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 214 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
-| conviction | 326 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
+| conviction | 327 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 40 | 33 | 12-21 | 36% | 40¢ | $-135 | -3.5% |
 
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 144 | 105 | 52-53 | $-888 | -6.2% |
 | AnonymousUsername | 127 | 79 | 38-41 | $-1,346 | -10.9% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1018 | 462 | 225-236 | $-3,500 | -3.6% |
+| Flaznorp | 1019 | 462 | 225-236 | $-3,500 | -3.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -107,6 +107,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Doumbe win by KO/TKO/DQ? → No @ 82¢ [CUTJALENHURTS] — open
+- money_250k: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 72¢ — open
 - conviction: Will Jake Paul win by decision? → No @ 57¢ [CUTJALENHURTS] — open
 - conviction: Warriors vs. Clippers: O/U 229.5 → Over @ 50¢ [Robloxlegend2008] — lost (-100)
 - unanimous_2: Warriors vs. Clippers: O/U 229.5 → Under @ 50¢ — won (+98)
@@ -130,7 +132,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Thunder (-2.5) → Pelicans @ 50¢ [Multicoloured-Serf] — lost (-100)
 - pre:crowd_3: Timberwolves vs. Bucks: O/U 227.5 → Under @ 48¢ — won (+106)
 - pre:crowd_3: Thunder vs. Pelicans → Pelicans @ 44¢ — lost (-100)
-- unanimous_2: Timberwolves vs. Bucks: O/U 229.5 → Over @ 48¢ — lost (-100)
-- conviction: Timberwolves vs. Bucks → Timberwolves @ 82¢ [Robloxlegend2008] — won (+21)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
