@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 15:56
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 16:12
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 508 | 232 | 139-93 | $+1,932 | +3.8% |
+| nigiri99 | 509 | 232 | 139-93 | $+1,932 | +3.8% |
 | keeptheblueflag | 190 | 146 | 77-69 | $+1,061 | +5.6% |
-| cigarettes | 46 | 26 | 16-10 | $+989 | +23.0% |
+| cigarettes | 47 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | VirIntrepidus | 42 | 20 | 10-10 | $+703 | +16.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -78,7 +78,7 @@ By price paid (game W-L, ROI)
 | xtxpleasecallme | 11 | 4 | 1-2 | $-54 | -5.4% |
 | surfandturf | 23 | 19 | 9-10 | $-128 | -5.8% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| CUTJALENHURTS | 50 | 33 | 17-16 | $-164 | -3.7% |
+| CUTJALENHURTS | 51 | 33 | 17-16 | $-164 | -3.7% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 12 | 10 | 4-6 | $-232 | -19.3% |
 | 0xb14d2301f9efb07805f82c | 6 | 1 | 0-1 | $-370 | -61.7% |
