@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 02:22
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 02:38
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 210 | 126 | 67-59 | 53% | 56¢ | $+276 | +1.5% |
 | whale_100k | 53 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 324 | 174 | 93-81 | 53% | 60¢ | $-1,809 | -6.2% |
+| conviction | 324 | 175 | 93-82 | 53% | 60¢ | $-1,909 | -6.5% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 40 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | — | 3-4 (-18%) | 5-1 (+2%) | — |
 | unanimous_2 | 8-9 (+28%) | 50-48 (-3%) | 23-6 (+3%) | 4-0 (+7%) |
 | whale_100k | 1-2 (+3%) | 20-13 (+11%) | 7-1 (+9%) | — |
-| conviction | 8-12 (+3%) | 59-67 (-10%) | 37-9 (+3%) | 25-2 (-2%) |
+| conviction | 8-12 (+3%) | 59-68 (-11%) | 37-9 (+3%) | 25-2 (-2%) |
 | follow:BreakTheBank | 0-4 (-100%) | 6-3 (+62%) | 2-0 (+27%) | — |
 | fade_money | 3-12 (-12%) | 9-10 (-8%) | 1-0 (+32%) | — |
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 507 | 213 | 129-84 | $+1,901 | +4.4% |
+| nigiri99 | 507 | 214 | 130-84 | $+1,999 | +4.6% |
 | keeptheblueflag | 190 | 135 | 74-61 | $+1,369 | +7.9% |
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
-| Multicoloured-Serf | 92 | 19 | 12-6 | $+969 | +18.6% |
+| Multicoloured-Serf | 92 | 20 | 12-7 | $+869 | +16.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 15 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
@@ -83,8 +83,8 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 11 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 144 | 103 | 52-51 | $-688 | -4.9% |
 | chubbytoro | 30 | 16 | 7-9 | $-696 | -30.2% |
-| AnonymousUsername | 127 | 72 | 35-37 | $-1,200 | -10.8% |
-| Robloxlegend2008 | 146 | 58 | 23-35 | $-2,065 | -17.2% |
+| AnonymousUsername | 127 | 74 | 35-39 | $-1,400 | -12.4% |
+| Robloxlegend2008 | 147 | 58 | 23-35 | $-2,065 | -17.2% |
 | Flaznorp | 1009 | 448 | 216-231 | $-3,477 | -3.7% |
 
 **Strategies**
