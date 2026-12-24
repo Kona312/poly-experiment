@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 01:22
+Started Dec 14, 2026 · day 10 of 30 · 102 traders watched · updated Dec 24 01:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 67 | 45 | 28-17 | 62% | 57¢ | $+1,102 | +18.4% |
 | money_250k | 8 | 8 | 7-1 | 88% | 60¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 207 | 126 | 67-59 | 53% | 56¢ | $+276 | +1.5% |
+| unanimous_2 | 208 | 126 | 67-59 | 53% | 56¢ | $+276 | +1.5% |
 | whale_100k | 52 | 40 | 24-16 | 60% | 56¢ | $+483 | +9.9% |
-| conviction | 319 | 174 | 93-81 | 53% | 60¢ | $-1,809 | -6.2% |
+| conviction | 322 | 174 | 93-81 | 53% | 60¢ | $-1,809 | -6.2% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 39 | 31 | 11-20 | 35% | 40¢ | $-312 | -8.4% |
 
@@ -64,7 +64,7 @@ By price paid (game W-L, ROI)
 | cigarettes | 44 | 26 | 16-10 | $+989 | +23.0% |
 | Multicoloured-Serf | 91 | 19 | 12-6 | $+969 | +18.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| justwins | 14 | 11 | 8-3 | $+579 | +52.7% |
+| justwins | 15 | 11 | 8-3 | $+579 | +52.7% |
 | BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | VirIntrepidus | 42 | 18 | 9-9 | $+400 | +10.3% |
@@ -82,9 +82,9 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 10 | 7 | 2-5 | $-324 | -36.0% |
 | 0x2c33 | 144 | 103 | 52-51 | $-688 | -4.9% |
-| chubbytoro | 28 | 16 | 7-9 | $-696 | -30.2% |
+| chubbytoro | 30 | 16 | 7-9 | $-696 | -30.2% |
 | AnonymousUsername | 127 | 72 | 35-37 | $-1,200 | -10.8% |
-| Robloxlegend2008 | 140 | 58 | 23-35 | $-2,065 | -17.2% |
+| Robloxlegend2008 | 145 | 58 | 23-35 | $-2,065 | -17.2% |
 | Flaznorp | 1009 | 448 | 216-231 | $-3,477 | -3.7% |
 
 **Strategies**
@@ -106,6 +106,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Pacers vs. Suns → Suns @ 56¢ — open
+- conviction: Nuggets vs. Lakers → Nuggets @ 42¢ [chubbytoro] — open
+- conviction: Liberty vs. New Mexico → New Mexico @ 42¢ [nigiri99] — open
+- conviction: Spread: Liberty (-2.5) → New Mexico @ 48¢ [nigiri99] — open
 - unanimous_2: Nuggets vs. Lakers → Nuggets @ 42¢ — open
 - conviction: Spread: Thunder (-2.5) → Pelicans @ 50¢ [Multicoloured-Serf] — open
 - pre:crowd_3: Timberwolves vs. Bucks: O/U 227.5 → Under @ 48¢ — open
@@ -127,9 +131,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Oregon State (-1.5) → Oregon State @ 50¢ — open
 - fade_money: Jazz vs. Knicks → Jazz @ 26¢ — open
 - whale_100k: Jazz vs. Knicks → Knicks @ 74¢ [chubbytoro] — open
-- money_100k: Jazz vs. Knicks → Knicks @ 74¢ — open
-- conviction: Spread: Hawks (-2.5) → Pistons @ 48¢ [VirIntrepidus] — open
-- pre:whale_100k: Spread: Hawks (-2.5) → Hawks @ 52¢ [0x492442EaB586F242B53bDa] — open
-- whale_100k: Spread: Hawks (-2.5) → Hawks @ 52¢ [0x492442EaB586F242B53bDa] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
