@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 06:29
+Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 24 06:45
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 214 | 137 | 70-67 | 51% | 56¢ | $-64 | -0.3% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
-| conviction | 325 | 190 | 100-90 | 53% | 60¢ | $-2,397 | -7.5% |
+| conviction | 326 | 190 | 100-90 | 53% | 60¢ | $-2,397 | -7.5% |
 | follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
 | fade_money | 40 | 33 | 12-21 | 36% | 40¢ | $-135 | -3.5% |
 
@@ -78,7 +78,7 @@ By price paid (game W-L, ROI)
 | xtxpleasecallme | 10 | 4 | 1-2 | $-54 | -5.4% |
 | surfandturf | 22 | 19 | 9-10 | $-128 | -5.8% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| CUTJALENHURTS | 47 | 33 | 17-16 | $-164 | -3.7% |
+| CUTJALENHURTS | 48 | 33 | 17-16 | $-164 | -3.7% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 12 | 10 | 4-6 | $-232 | -19.3% |
 | 0xb14d2301f9efb07805f82c | 6 | 1 | 0-1 | $-370 | -61.7% |
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 144 | 105 | 52-53 | $-888 | -6.2% |
 | AnonymousUsername | 127 | 79 | 38-41 | $-1,346 | -10.9% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1012 | 462 | 225-236 | $-3,500 | -3.6% |
+| Flaznorp | 1013 | 462 | 225-236 | $-3,500 | -3.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -107,6 +107,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Jake Paul win by decision? → No @ 57¢ [CUTJALENHURTS] — open
 - conviction: Warriors vs. Clippers: O/U 229.5 → Over @ 50¢ [Robloxlegend2008] — lost (-100)
 - unanimous_2: Warriors vs. Clippers: O/U 229.5 → Under @ 50¢ — won (+98)
 - unanimous_2: Nuggets vs. Lakers: O/U 232.5 → Under @ 52¢ — lost (-100)
@@ -131,6 +132,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Thunder vs. Pelicans → Pelicans @ 44¢ — lost (-100)
 - unanimous_2: Timberwolves vs. Bucks: O/U 229.5 → Over @ 48¢ — lost (-100)
 - conviction: Timberwolves vs. Bucks → Timberwolves @ 82¢ [Robloxlegend2008] — won (+21)
-- conviction: Timberwolves vs. Bucks: O/U 228.5 → Over @ 50¢ [Robloxlegend2008] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
