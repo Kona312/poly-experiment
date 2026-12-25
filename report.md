@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 13:11
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 13:27
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -76,7 +76,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 11 | 10 | 6-4 | $+38 | +3.4% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | Multicoloured-Serf | 105 | 36 | 20-15 | $-52 | -0.5% |
-| HomeRunHazard | 74 | 1 | 0-1 | $-65 | -8.2% |
+| HomeRunHazard | 75 | 1 | 0-1 | $-65 | -8.2% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | surfandturf | 23 | 20 | 9-11 | $-228 | -9.9% |
@@ -87,7 +87,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 147 | 108 | 53-55 | $-969 | -6.6% |
 | AnonymousUsername | 134 | 80 | 38-42 | $-1,408 | -11.3% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1064 | 481 | 234-245 | $-3,587 | -3.6% |
+| Flaznorp | 1065 | 481 | 234-245 | $-3,587 | -3.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
