@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 19:36
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 19:51
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 548 | 235 | 141-94 | $+2,094 | +4.0% |
+| nigiri99 | 548 | 236 | 141-95 | $+2,022 | +3.9% |
 | keeptheblueflag | 197 | 147 | 78-69 | $+1,220 | +6.4% |
 | cigarettes | 49 | 29 | 17-12 | $+816 | +17.0% |
 | BreakTheBank | 29 | 13 | 8-5 | $+810 | +32.4% |
@@ -71,11 +71,11 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 66 | 40 | 22-18 | $+139 | +2.4% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 4 | 3 | 3-0 | $+84 | +27.9% |
+| Multicoloured-Serf | 113 | 37 | 21-15 | $+50 | +0.5% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | sinasinner | 12 | 10 | 6-4 | $+38 | +3.4% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
-| Multicoloured-Serf | 113 | 36 | 20-15 | $-52 | -0.5% |
 | HomeRunHazard | 94 | 1 | 0-1 | $-65 | -8.2% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
