@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 147 | 107 | 53-54 | $-869 | -6.0% |
 | AnonymousUsername | 131 | 79 | 38-41 | $-1,346 | -10.9% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1039 | 478 | 234-242 | $-3,439 | -3.4% |
+| Flaznorp | 1040 | 478 | 234-242 | $-3,439 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
