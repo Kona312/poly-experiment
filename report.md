@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 17:06
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 17:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 40 | 34 | 20-14 | 59% | 60¢ | $+185 | +4.6% |
-| crowd_3 | 77 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
+| crowd_3 | 78 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
 | money_250k | 9 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 14 | 14 | 8-6 | 57% | 70¢ | $-215 | -15.4% |
 | unanimous_2 | 241 | 140 | 72-68 | 51% | 55¢ | $+2 | +0.0% |
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 540 | 235 | 141-94 | $+2,094 | +4.0% |
+| nigiri99 | 541 | 235 | 141-94 | $+2,094 | +4.0% |
 | keeptheblueflag | 195 | 147 | 78-69 | $+1,220 | +6.4% |
 | cigarettes | 49 | 28 | 17-11 | $+916 | +19.5% |
 | BreakTheBank | 28 | 13 | 8-5 | $+810 | +32.4% |
@@ -75,11 +75,11 @@ By price paid (game W-L, ROI)
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | sinasinner | 11 | 10 | 6-4 | $+38 | +3.4% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
-| Multicoloured-Serf | 111 | 36 | 20-15 | $-52 | -0.5% |
+| Multicoloured-Serf | 112 | 36 | 20-15 | $-52 | -0.5% |
 | HomeRunHazard | 90 | 1 | 0-1 | $-65 | -8.2% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| surfandturf | 25 | 20 | 9-11 | $-228 | -9.9% |
+| surfandturf | 26 | 20 | 9-11 | $-228 | -9.9% |
 | 0x492442EaB586F242B53bDa | 12 | 10 | 4-6 | $-232 | -19.3% |
 | CUTJALENHURTS | 52 | 36 | 18-18 | $-337 | -6.6% |
 | 0xb14d2301f9efb07805f82c | 6 | 1 | 0-1 | $-370 | -61.7% |
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Packers vs. Bears: O/U 46.5 → Over @ 52¢ — open
 - conviction: Spread: Bills (-2.5) → Broncos @ 44¢ [nigiri99] — open
 - whale_100k: Packers vs. Bears → Packers @ 38¢ [surfandturf] — open
 - conviction: Spread: Timberwolves (-5.5) → Thunder @ 54¢ [HomeRunHazard] — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spurs vs. Knicks: O/U 212.5 → Over @ 50¢ — open
 - unanimous_2: Packers vs. Bears: O/U 50.5 → Under @ 60¢ — open
 - crowd_3: Packers vs. Bears: O/U 48.5 → Over @ 46¢ — open
-- unanimous_2: Spurs vs. Knicks: O/U 215.5 → Under @ 57¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
