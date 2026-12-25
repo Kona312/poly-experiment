@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 13:42
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 13:58
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 14 | 14 | 8-6 | 57% | 70¢ | $-215 | -15.4% |
 | unanimous_2 | 225 | 140 | 72-68 | 51% | 56¢ | $+2 | +0.0% |
 | whale_100k | 53 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
-| conviction | 338 | 194 | 102-92 | 53% | 60¢ | $-2,401 | -7.2% |
+| conviction | 339 | 194 | 102-92 | 53% | 60¢ | $-2,401 | -7.2% |
 | follow:BreakTheBank | 26 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
 | fade_money | 40 | 34 | 13-21 | 38% | 40¢ | $+51 | +1.3% |
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | nigiri99 | 521 | 235 | 141-94 | $+2,094 | +4.0% |
-| keeptheblueflag | 193 | 147 | 78-69 | $+1,220 | +6.4% |
+| keeptheblueflag | 194 | 147 | 78-69 | $+1,220 | +6.4% |
 | cigarettes | 48 | 28 | 17-11 | $+916 | +19.5% |
 | BreakTheBank | 26 | 13 | 8-5 | $+810 | +32.4% |
 | VirIntrepidus | 45 | 21 | 11-10 | $+805 | +17.9% |
@@ -68,7 +68,7 @@ By price paid (game W-L, ROI)
 | justwins | 16 | 16 | 10-6 | $+475 | +29.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| 0xBc43c8bfBC4d77c2FC9011 | 62 | 40 | 22-18 | $+139 | +2.4% |
+| 0xBc43c8bfBC4d77c2FC9011 | 63 | 40 | 22-18 | $+139 | +2.4% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 3 | 3 | 3-0 | $+84 | +27.9% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -87,7 +87,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 147 | 108 | 53-55 | $-969 | -6.6% |
 | AnonymousUsername | 134 | 80 | 38-42 | $-1,408 | -11.3% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1065 | 481 | 234-245 | $-3,587 | -3.6% |
+| Flaznorp | 1066 | 481 | 234-245 | $-3,587 | -3.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Packers vs. Bears: O/U 48.5 → Over @ 48¢ [keeptheblueflag] — open
 - unanimous_2: Heat vs. Celtics → Heat @ 32¢ — open
 - conviction: Spread: Celtics (-6.5) → Heat @ 50¢ [keeptheblueflag] — open
 - follow:BreakTheBank: Packers vs. Bears: O/U 48.5 → Under @ 52¢ [BreakTheBank] — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Bears (-3.5) → Bears @ 48¢ — open
 - crowd_3: Texans vs. Eagles → Texans @ 72¢ — won (+38)
 - follow:BreakTheBank: Texans vs. Eagles: O/U 32.5 → Under @ 40¢ [BreakTheBank] — won (+147)
-- follow:BreakTheBank: Texans vs. Eagles: O/U 28.5 → Under @ 28¢ [BreakTheBank] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
