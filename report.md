@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 22:06
+Started Dec 14, 2026 · day 12 of 30 · 104 traders watched · updated Dec 25 22:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 89 | 55 | 32-23 | 58% | 56¢ | $+894 | +11.9% |
 | money_250k | 10 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 16 | 15 | 9-6 | 60% | 68¢ | $-128 | -8.5% |
-| unanimous_2 | 250 | 143 | 74-69 | 52% | 55¢ | $+101 | +0.4% |
+| unanimous_2 | 251 | 143 | 74-69 | 52% | 55¢ | $+101 | +0.4% |
 | whale_100k | 58 | 45 | 25-20 | 56% | 55¢ | $+177 | +3.3% |
 | conviction | 360 | 196 | 103-93 | 53% | 59¢ | $-2,356 | -6.9% |
 | follow:BreakTheBank | 35 | 14 | 9-5 | 64% | 49¢ | $+1,216 | +41.9% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | sinasinner | 14 | 11 | 7-4 | $+125 | +10.4% |
-| CoffeeDespiser | 4 | 3 | 3-0 | $+84 | +27.9% |
+| CoffeeDespiser | 5 | 3 | 3-0 | $+84 | +27.9% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
@@ -85,9 +85,9 @@ By price paid (game W-L, ROI)
 | surfandturf | 29 | 22 | 9-13 | $-528 | -20.3% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
-| AnonymousUsername | 141 | 82 | 39-43 | $-1,457 | -11.3% |
+| AnonymousUsername | 142 | 82 | 39-43 | $-1,457 | -11.3% |
 | Robloxlegend2008 | 165 | 70 | 28-42 | $-3,306 | -21.1% |
-| Flaznorp | 1098 | 498 | 245-251 | $-3,530 | -3.4% |
+| Flaznorp | 1099 | 498 | 245-251 | $-3,530 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Brighton & Hove Albion FC win on 2026-12-26? → No @ 48¢ — open
 - unanimous_2: Spread: Lakers (-1.5) → Lakers @ 52¢ — open
 - pre:crowd_3: Spread: Lakers (-3.5) → 76ers @ 56¢ — open
 - pre:crowd_3: 76ers vs. Lakers: O/U 218.5 → Over @ 50¢ — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Rams vs. Seahawks: O/U 38.5 → Under @ 52¢ — open
 - pre:follow:BreakTheBank: Spread: Bills (-6.5) → Broncos @ 62¢ [BreakTheBank] — open
 - follow:BreakTheBank: Spread: Bills (-6.5) → Broncos @ 62¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Spread: Bills (-5.5) → Broncos @ 60¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
