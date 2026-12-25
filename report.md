@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 20:54
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 21:10
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,13 +32,13 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 41 | 34 | 20-14 | 59% | 60¢ | $+185 | +4.6% |
-| crowd_3 | 85 | 54 | 32-22 | 59% | 56¢ | $+945 | +13.3% |
+| crowd_3 | 87 | 54 | 32-22 | 59% | 56¢ | $+945 | +13.3% |
 | money_250k | 9 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 15 | 14 | 8-6 | 57% | 68¢ | $-215 | -15.4% |
-| unanimous_2 | 244 | 142 | 74-68 | 52% | 55¢ | $+297 | +1.3% |
-| whale_100k | 54 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
-| conviction | 357 | 195 | 103-92 | 53% | 59¢ | $-2,312 | -6.9% |
-| follow:BreakTheBank | 32 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
+| unanimous_2 | 245 | 142 | 74-68 | 52% | 55¢ | $+297 | +1.3% |
+| whale_100k | 55 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
+| conviction | 358 | 195 | 103-92 | 53% | 59¢ | $-2,312 | -6.9% |
+| follow:BreakTheBank | 33 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
 | fade_money | 41 | 34 | 13-21 | 38% | 40¢ | $+51 | +1.3% |
 
 By price paid (game W-L, ROI)
@@ -59,18 +59,18 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 549 | 237 | 142-95 | $+2,403 | +4.6% |
+| nigiri99 | 550 | 237 | 142-95 | $+2,403 | +4.6% |
 | keeptheblueflag | 198 | 148 | 79-69 | $+1,314 | +6.8% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | cigarettes | 49 | 29 | 17-12 | $+816 | +17.0% |
-| BreakTheBank | 32 | 13 | 8-5 | $+810 | +32.4% |
+| BreakTheBank | 33 | 13 | 8-5 | $+810 | +32.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 19 | 17 | 11-6 | $+573 | +33.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | HomeRunHazard | 95 | 2 | 1-1 | $+407 | +23.9% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | 0xBc43c8bfBC4d77c2FC9011 | 66 | 41 | 23-18 | $+218 | +3.6% |
-| Multicoloured-Serf | 117 | 38 | 22-15 | $+158 | +1.5% |
+| Multicoloured-Serf | 118 | 38 | 22-15 | $+158 | +1.5% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 4 | 3 | 3-0 | $+84 | +27.9% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -80,13 +80,13 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 12 | 10 | 4-6 | $-232 | -19.3% |
-| surfandturf | 26 | 21 | 9-12 | $-328 | -13.7% |
+| surfandturf | 27 | 21 | 9-12 | $-328 | -13.7% |
 | CUTJALENHURTS | 53 | 36 | 18-18 | $-337 | -6.6% |
 | 0xb14d2301f9efb07805f82c | 6 | 1 | 0-1 | $-370 | -61.7% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 148 | 108 | 53-55 | $-969 | -6.6% |
 | AnonymousUsername | 140 | 81 | 38-43 | $-1,608 | -12.7% |
-| Flaznorp | 1091 | 498 | 245-251 | $-3,530 | -3.4% |
+| Flaznorp | 1092 | 498 | 245-251 | $-3,530 | -3.4% |
 | Robloxlegend2008 | 165 | 69 | 27-42 | $-3,635 | -23.8% |
 
 **Strategies**
@@ -108,6 +108,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Nuggets vs. Warriors: O/U 236.5 → Over @ 48¢ — open
+- unanimous_2: Spread: Nuggets (-5.5) → Warriors @ 54¢ — open
+- conviction: 76ers vs. Lakers → 76ers @ 46¢ [HomeRunHazard] — open
+- follow:BreakTheBank: Bills vs. Broncos → Broncos @ 40¢ [BreakTheBank] — open
+- crowd_3: Bills vs. Broncos → Broncos @ 40¢ — open
+- whale_100k: Bills vs. Broncos → Bills @ 60¢ [surfandturf] — open
 - conviction: Spread: Nuggets (-4.5) → Nuggets @ 48¢ [Multicoloured-Serf] — open
 - conviction: Spread: Seahawks (-3.5) → Seahawks @ 50¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Seahawks (-3.5) → Seahawks @ 50¢ — open
@@ -127,11 +133,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Heat vs. Celtics: O/U 226.5 → Over @ 50¢ — open
 - conviction: Heat vs. Celtics: O/U 225.5 → Over @ 52¢ [HomeRunHazard] — open
 - unanimous_2: Heat vs. Celtics: O/U 228.5 → Under @ 56¢ — open
-- conviction: Bills vs. Broncos: O/U 52.5 → Over @ 52¢ [nigiri99] — open
-- crowd_3: Heat vs. Celtics → Heat @ 32¢ — open
-- pre:crowd_3: Packers vs. Bears → Bears @ 62¢ — open
-- pre:whale_100k: Packers vs. Bears → Packers @ 38¢ [surfandturf] — open
-- pre:money_and_crowd: Spread: Bears (-3.5) → Packers @ 54¢ — open
-- pre:crowd_3: Spread: Bears (-3.5) → Packers @ 54¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
