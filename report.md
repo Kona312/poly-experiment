@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 16:21
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 16:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 40 | 34 | 20-14 | 59% | 60¢ | $+185 | +4.6% |
-| crowd_3 | 75 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
+| crowd_3 | 76 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
 | money_250k | 9 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 14 | 14 | 8-6 | 57% | 70¢ | $-215 | -15.4% |
-| unanimous_2 | 237 | 140 | 72-68 | 51% | 55¢ | $+2 | +0.0% |
+| unanimous_2 | 239 | 140 | 72-68 | 51% | 55¢ | $+2 | +0.0% |
 | whale_100k | 53 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
-| conviction | 346 | 194 | 102-92 | 53% | 59¢ | $-2,401 | -7.2% |
+| conviction | 347 | 194 | 102-92 | 53% | 59¢ | $-2,401 | -7.2% |
 | follow:BreakTheBank | 28 | 13 | 8-5 | 62% | 47¢ | $+810 | +32.4% |
 | fade_money | 40 | 34 | 13-21 | 38% | 40¢ | $+51 | +1.3% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 535 | 235 | 141-94 | $+2,094 | +4.0% |
+| nigiri99 | 536 | 235 | 141-94 | $+2,094 | +4.0% |
 | keeptheblueflag | 195 | 147 | 78-69 | $+1,220 | +6.4% |
 | cigarettes | 49 | 28 | 17-11 | $+916 | +19.5% |
 | BreakTheBank | 28 | 13 | 8-5 | $+810 | +32.4% |
@@ -68,15 +68,15 @@ By price paid (game W-L, ROI)
 | justwins | 18 | 16 | 10-6 | $+475 | +29.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| 0xBc43c8bfBC4d77c2FC9011 | 65 | 40 | 22-18 | $+139 | +2.4% |
+| 0xBc43c8bfBC4d77c2FC9011 | 66 | 40 | 22-18 | $+139 | +2.4% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 3 | 3 | 3-0 | $+84 | +27.9% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
 | sinasinner | 11 | 10 | 6-4 | $+38 | +3.4% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
-| Multicoloured-Serf | 109 | 36 | 20-15 | $-52 | -0.5% |
-| HomeRunHazard | 86 | 1 | 0-1 | $-65 | -8.2% |
+| Multicoloured-Serf | 110 | 36 | 20-15 | $-52 | -0.5% |
+| HomeRunHazard | 87 | 1 | 0-1 | $-65 | -8.2% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | surfandturf | 25 | 20 | 9-11 | $-228 | -9.9% |
@@ -87,7 +87,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 148 | 108 | 53-55 | $-969 | -6.6% |
 | AnonymousUsername | 138 | 80 | 38-42 | $-1,408 | -11.3% |
 | Robloxlegend2008 | 158 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1083 | 492 | 241-249 | $-3,462 | -3.4% |
+| Flaznorp | 1085 | 492 | 241-249 | $-3,462 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -108,6 +108,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Kawkab AC vs. Fath Union Sport: O/U 2.5 → Under @ 84¢ — open
+- conviction: Thunder vs. Timberwolves: O/U 223.5 → Under @ 50¢ [Multicoloured-Serf] — open
+- crowd_3: Thunder vs. Timberwolves: O/U 223.5 → Under @ 50¢ — open
+- unanimous_2: Spread: Packers (-3.5) → Packers @ 26¢ — open
 - conviction: Spread: Bears (-3.5) → Packers @ 54¢ [0xBc43c8bfBC4d77c2FC9011] — open
 - follow:BreakTheBank: Packers vs. Bears: O/U 46.5 → Under @ 46¢ [BreakTheBank] — open
 - conviction: Packers vs. Bears → Bears @ 62¢ [AnonymousUsername] — open
@@ -129,9 +133,5 @@ By price paid (game W-L, ROI)
 - conviction: Thunder vs. Timberwolves → Thunder @ 36¢ [HomeRunHazard] — open
 - unanimous_2: 76ers vs. Lakers: O/U 220.5 → Under @ 50¢ — open
 - follow:BreakTheBank: Spread: Bears (-2.5) → Packers @ 42¢ [BreakTheBank] — open
-- unanimous_2: Spread: Bears (-2.5) → Packers @ 42¢ — open
-- unanimous_2: Spurs vs. Knicks → Knicks @ 34¢ — open
-- conviction: Packers vs. Bears: O/U 46.5 → Over @ 56¢ [0xBc43c8bfBC4d77c2FC9011] — open
-- unanimous_2: Packers vs. Bears: O/U 46.5 → Over @ 56¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
