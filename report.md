@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 17:37
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 17:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,12 +8,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 20 | 16 | 9-7 | 56% | 61¢ | $-67 | -3.3% |
+| money_100k | 21 | 16 | 9-7 | 56% | 61¢ | $-67 | -3.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 45 | 30 | 16-14 | 53% | 54¢ | $+402 | +9.4% |
-| money_and_crowd ⭐ | 6 | 6 | 2-4 | 33% | 68¢ | $-251 | -41.9% |
-| whale_100k | 24 | 20 | 8-12 | 40% | 58¢ | $-601 | -25.0% |
-| follow:BreakTheBank ⭐ | 10 | 6 | 3-3 | 50% | 46¢ | $+124 | +12.4% |
+| crowd_3 | 49 | 30 | 16-14 | 53% | 54¢ | $+402 | +9.4% |
+| money_and_crowd ⭐ | 7 | 6 | 2-4 | 33% | 66¢ | $-251 | -41.9% |
+| whale_100k | 25 | 20 | 8-12 | 40% | 57¢ | $-601 | -25.0% |
+| follow:BreakTheBank ⭐ | 14 | 6 | 3-3 | 50% | 47¢ | $+124 | +12.4% |
 
 By price paid (game W-L, ROI)
 
@@ -37,8 +37,8 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 15 | 14 | 8-6 | 57% | 68¢ | $-215 | -15.4% |
 | unanimous_2 | 241 | 140 | 72-68 | 51% | 55¢ | $+2 | +0.0% |
 | whale_100k | 54 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
-| conviction | 349 | 194 | 102-92 | 53% | 59¢ | $-2,401 | -7.2% |
-| follow:BreakTheBank | 28 | 13 | 8-5 | 62% | 47¢ | $+810 | +32.4% |
+| conviction | 350 | 194 | 102-92 | 53% | 59¢ | $-2,401 | -7.2% |
+| follow:BreakTheBank | 29 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
 | fade_money | 41 | 34 | 13-21 | 38% | 40¢ | $+51 | +1.3% |
 
 By price paid (game W-L, ROI)
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 542 | 235 | 141-94 | $+2,094 | +4.0% |
+| nigiri99 | 544 | 235 | 141-94 | $+2,094 | +4.0% |
 | keeptheblueflag | 195 | 147 | 78-69 | $+1,220 | +6.4% |
 | cigarettes | 49 | 28 | 17-11 | $+916 | +19.5% |
-| BreakTheBank | 28 | 13 | 8-5 | $+810 | +32.4% |
+| BreakTheBank | 29 | 13 | 8-5 | $+810 | +32.4% |
 | VirIntrepidus | 46 | 21 | 11-10 | $+805 | +17.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 19 | 16 | 10-6 | $+475 | +29.7% |
@@ -108,6 +108,19 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Packers vs. Bears → Bears @ 62¢ — open
+- pre:whale_100k: Packers vs. Bears → Packers @ 38¢ [surfandturf] — open
+- pre:money_and_crowd: Spread: Bears (-3.5) → Packers @ 54¢ — open
+- pre:crowd_3: Spread: Bears (-3.5) → Packers @ 54¢ — open
+- pre:money_100k: Spread: Bears (-3.5) → Packers @ 54¢ — open
+- conviction: Spread: Packers (-14.5) → Bears @ 94¢ [nigiri99] — open
+- pre:follow:BreakTheBank: Packers vs. Bears: O/U 50.5 → Under @ 60¢ [BreakTheBank] — open
+- follow:BreakTheBank: Packers vs. Bears: O/U 50.5 → Under @ 60¢ [BreakTheBank] — open
+- pre:follow:BreakTheBank: Spread: Bears (-2.5) → Packers @ 42¢ [BreakTheBank] — open
+- pre:follow:BreakTheBank: Packers vs. Bears: O/U 46.5 → Under @ 48¢ [BreakTheBank] — open
+- pre:crowd_3: Packers vs. Bears: O/U 46.5 → Over @ 52¢ — open
+- pre:follow:BreakTheBank: Packers vs. Bears: O/U 48.5 → Under @ 55¢ [BreakTheBank] — open
+- pre:crowd_3: Packers vs. Bears: O/U 48.5 → Over @ 46¢ — open
 - fade_money: Spread: Bears (-3.5) → Bears @ 46¢ — open
 - money_and_crowd: Spread: Bears (-3.5) → Packers @ 54¢ — open
 - crowd_3: Spread: Bears (-3.5) → Packers @ 54¢ — open
@@ -120,18 +133,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Spurs (-4.5) → Knicks @ 50¢ — open
 - unanimous_2: Spread: Bills (-2.5) → Broncos @ 44¢ — open
 - crowd_3: 76ers vs. Lakers: O/U 220.5 → Under @ 52¢ — open
-- pre:crowd_3: Spurs vs. Knicks: O/U 212.5 → Under @ 52¢ — open
-- unanimous_2: Kawkab AC vs. Fath Union Sport: O/U 2.5 → Under @ 84¢ — open
-- conviction: Thunder vs. Timberwolves: O/U 223.5 → Under @ 50¢ [Multicoloured-Serf] — open
-- crowd_3: Thunder vs. Timberwolves: O/U 223.5 → Under @ 50¢ — open
-- unanimous_2: Spread: Packers (-3.5) → Packers @ 26¢ — open
-- conviction: Spread: Bears (-3.5) → Packers @ 54¢ [0xBc43c8bfBC4d77c2FC9011] — open
-- follow:BreakTheBank: Packers vs. Bears: O/U 46.5 → Under @ 46¢ [BreakTheBank] — open
-- conviction: Packers vs. Bears → Bears @ 62¢ [AnonymousUsername] — open
-- crowd_3: Packers vs. Bears → Bears @ 62¢ — open
-- unanimous_2: Will Manchester United FC win on 2026-12-27? → No @ 52¢ — open
-- crowd_3: Spread: Spurs (-4.5) → Knicks @ 48¢ — open
-- unanimous_2: Nuggets vs. Warriors: O/U 236.5 → Over @ 50¢ — open
-- unanimous_2: Nuggets vs. Warriors: O/U 237.5 → Over @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
