@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 03:56
+Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 04:12
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 14 | 14 | 8-6 | 57% | 70¢ | $-215 | -15.4% |
 | unanimous_2 | 223 | 139 | 71-68 | 51% | 56¢ | $-71 | -0.3% |
 | whale_100k | 53 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
-| conviction | 335 | 192 | 101-91 | 53% | 60¢ | $-2,276 | -7.0% |
+| conviction | 336 | 192 | 101-91 | 53% | 60¢ | $-2,276 | -7.0% |
 | follow:BreakTheBank | 25 | 12 | 7-5 | 58% | 47¢ | $+517 | +25.8% |
 | fade_money | 40 | 34 | 13-21 | 38% | 40¢ | $+51 | +1.3% |
 
@@ -107,6 +107,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Bills vs. Broncos → Bills @ 62¢ [AnonymousUsername] — open
 - unanimous_2: 76ers vs. Lakers → Lakers @ 50¢ — open
 - crowd_3: Spread: Lakers (-3.5) → 76ers @ 60¢ — open
 - pre:crowd_3: Texans vs. Eagles → Texans @ 72¢ — open
@@ -131,6 +132,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: UNLV (-4.5) → San Diego State @ 40¢ — open
 - conviction: San Diego State vs. UNLV → UNLV @ 72¢ [nigiri99] — open
 - conviction: Spread: UNLV (-6.5) → UNLV @ 54¢ [nigiri99] — open
-- conviction: Spread: UNLV (-7.5) → UNLV @ 48¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
