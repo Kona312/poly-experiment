@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 20:39
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 20:54
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,13 +32,13 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 41 | 34 | 20-14 | 59% | 60¢ | $+185 | +4.6% |
-| crowd_3 | 83 | 54 | 32-22 | 59% | 56¢ | $+945 | +13.3% |
+| crowd_3 | 85 | 54 | 32-22 | 59% | 56¢ | $+945 | +13.3% |
 | money_250k | 9 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 15 | 14 | 8-6 | 57% | 68¢ | $-215 | -15.4% |
-| unanimous_2 | 243 | 142 | 74-68 | 52% | 55¢ | $+297 | +1.3% |
+| unanimous_2 | 244 | 142 | 74-68 | 52% | 55¢ | $+297 | +1.3% |
 | whale_100k | 54 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
-| conviction | 355 | 195 | 103-92 | 53% | 59¢ | $-2,312 | -6.9% |
-| follow:BreakTheBank | 31 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
+| conviction | 357 | 195 | 103-92 | 53% | 59¢ | $-2,312 | -6.9% |
+| follow:BreakTheBank | 32 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
 | fade_money | 41 | 34 | 13-21 | 38% | 40¢ | $+51 | +1.3% |
 
 By price paid (game W-L, ROI)
@@ -59,18 +59,18 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 548 | 237 | 142-95 | $+2,403 | +4.6% |
-| keeptheblueflag | 197 | 148 | 79-69 | $+1,314 | +6.8% |
+| nigiri99 | 549 | 237 | 142-95 | $+2,403 | +4.6% |
+| keeptheblueflag | 198 | 148 | 79-69 | $+1,314 | +6.8% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | cigarettes | 49 | 29 | 17-12 | $+816 | +17.0% |
-| BreakTheBank | 31 | 13 | 8-5 | $+810 | +32.4% |
+| BreakTheBank | 32 | 13 | 8-5 | $+810 | +32.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 19 | 17 | 11-6 | $+573 | +33.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | HomeRunHazard | 95 | 2 | 1-1 | $+407 | +23.9% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | 0xBc43c8bfBC4d77c2FC9011 | 66 | 41 | 23-18 | $+218 | +3.6% |
-| Multicoloured-Serf | 116 | 38 | 22-15 | $+158 | +1.5% |
+| Multicoloured-Serf | 117 | 38 | 22-15 | $+158 | +1.5% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 4 | 3 | 3-0 | $+84 | +27.9% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -108,6 +108,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Nuggets (-4.5) → Nuggets @ 48¢ [Multicoloured-Serf] — open
+- conviction: Spread: Seahawks (-3.5) → Seahawks @ 50¢ [keeptheblueflag] — open
+- unanimous_2: Spread: Seahawks (-3.5) → Seahawks @ 50¢ — open
+- crowd_3: Spread: Seahawks (-3.5) → Seahawks @ 50¢ — open
+- follow:BreakTheBank: 76ers vs. Lakers → Lakers @ 54¢ [BreakTheBank] — open
+- crowd_3: 76ers vs. Lakers → Lakers @ 54¢ — open
 - follow:BreakTheBank: Spread: Bills (-2.5) → Broncos @ 46¢ [BreakTheBank] — open
 - crowd_3: Spread: Bills (-2.5) → Broncos @ 46¢ — open
 - conviction: Austin Reaves: Points O/U 34.5 → No @ 82¢ [CUTJALENHURTS] — open
@@ -127,11 +133,5 @@ By price paid (game W-L, ROI)
 - pre:whale_100k: Packers vs. Bears → Packers @ 38¢ [surfandturf] — open
 - pre:money_and_crowd: Spread: Bears (-3.5) → Packers @ 54¢ — open
 - pre:crowd_3: Spread: Bears (-3.5) → Packers @ 54¢ — open
-- pre:money_100k: Spread: Bears (-3.5) → Packers @ 54¢ — open
-- conviction: Spread: Packers (-14.5) → Bears @ 94¢ [nigiri99] — open
-- pre:follow:BreakTheBank: Packers vs. Bears: O/U 50.5 → Under @ 60¢ [BreakTheBank] — open
-- follow:BreakTheBank: Packers vs. Bears: O/U 50.5 → Under @ 60¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Spread: Bears (-2.5) → Packers @ 42¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Packers vs. Bears: O/U 46.5 → Under @ 48¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
