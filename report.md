@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 104 traders watched · updated Dec 25 23:08
+Started Dec 14, 2026 · day 12 of 30 · 104 traders watched · updated Dec 25 23:23
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 16 | 15 | 9-6 | 60% | 68¢ | $-128 | -8.5% |
 | unanimous_2 | 251 | 144 | 74-70 | 51% | 55¢ | $-19 | -0.1% |
 | whale_100k | 58 | 45 | 25-20 | 56% | 55¢ | $+177 | +3.3% |
-| conviction | 361 | 197 | 103-94 | 52% | 59¢ | $-2,756 | -8.0% |
+| conviction | 362 | 197 | 103-94 | 52% | 59¢ | $-2,756 | -8.0% |
 | follow:BreakTheBank | 35 | 14 | 9-5 | 64% | 49¢ | $+1,216 | +41.9% |
 | fade_money | 43 | 35 | 13-22 | 37% | 41¢ | $-49 | -1.2% |
 
@@ -59,13 +59,13 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 561 | 238 | 142-96 | $+2,185 | +4.1% |
+| nigiri99 | 562 | 238 | 142-96 | $+2,185 | +4.1% |
 | BreakTheBank | 35 | 14 | 9-5 | $+1,216 | +41.9% |
 | keeptheblueflag | 202 | 150 | 79-71 | $+1,114 | +5.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | cigarettes | 50 | 29 | 17-12 | $+816 | +17.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| HomeRunHazard | 100 | 4 | 3-1 | $+654 | +21.1% |
+| HomeRunHazard | 101 | 4 | 3-1 | $+654 | +21.1% |
 | justwins | 19 | 17 | 11-6 | $+573 | +33.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
@@ -78,7 +78,7 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0x492442EaB586F242B53bDa | 13 | 10 | 4-6 | $-232 | -19.3% |
-| Multicoloured-Serf | 121 | 39 | 21-17 | $-242 | -2.3% |
+| Multicoloured-Serf | 122 | 39 | 21-17 | $-242 | -2.3% |
 | 0xBc43c8bfBC4d77c2FC9011 | 67 | 42 | 23-19 | $-282 | -4.3% |
 | CUTJALENHURTS | 53 | 36 | 18-18 | $-337 | -6.6% |
 | 0xb14d2301f9efb07805f82c | 12 | 1 | 0-1 | $-370 | -61.7% |
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Timberwolves (-4.5) → Timberwolves @ 48¢ [Multicoloured-Serf] — open
 - conviction: Thunder vs. Timberwolves: 1H O/U 112.5 → Under @ 64¢ [0xb14d2301f9efb07805f82c] — open
 - unanimous_2: Will Brighton & Hove Albion FC win on 2026-12-26? → No @ 48¢ — open
 - unanimous_2: Spread: Lakers (-1.5) → Lakers @ 52¢ — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - conviction: Bills vs. Broncos: O/U 54.5 → Over @ 44¢ [HomeRunHazard] — open
 - unanimous_2: Bills vs. Broncos: O/U 54.5 → Over @ 44¢ — open
 - unanimous_2: Rams vs. Seahawks: O/U 38.5 → Under @ 52¢ — open
-- pre:follow:BreakTheBank: Spread: Bills (-6.5) → Broncos @ 62¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
