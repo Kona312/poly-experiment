@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 12:56
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 13:11
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 71 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
 | money_250k | 9 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 14 | 14 | 8-6 | 57% | 70¢ | $-215 | -15.4% |
-| unanimous_2 | 224 | 140 | 72-68 | 51% | 56¢ | $+2 | +0.0% |
+| unanimous_2 | 225 | 140 | 72-68 | 51% | 56¢ | $+2 | +0.0% |
 | whale_100k | 53 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
 | conviction | 338 | 194 | 102-92 | 53% | 60¢ | $-2,401 | -7.2% |
 | follow:BreakTheBank | 26 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Heat vs. Celtics → Heat @ 32¢ — open
 - conviction: Spread: Celtics (-6.5) → Heat @ 50¢ [keeptheblueflag] — open
 - follow:BreakTheBank: Packers vs. Bears: O/U 48.5 → Under @ 52¢ [BreakTheBank] — open
 - crowd_3: Spread: Celtics (-6.5) → Heat @ 50¢ — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Texans vs. Eagles → Texans @ 72¢ — won (+38)
 - follow:BreakTheBank: Texans vs. Eagles: O/U 32.5 → Under @ 40¢ [BreakTheBank] — won (+147)
 - follow:BreakTheBank: Texans vs. Eagles: O/U 28.5 → Under @ 28¢ [BreakTheBank] — lost (-100)
-- follow:BreakTheBank: Texans vs. Eagles: O/U 34.5 → Under @ 48¢ [BreakTheBank] — won (+106)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
