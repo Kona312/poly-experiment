@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 00:21
+Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 00:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 69 | 50 | 30-20 | 60% | 57¢ | $+1,100 | +16.7% |
 | money_250k | 9 | 8 | 7-1 | 88% | 61¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 221 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
+| unanimous_2 | 222 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
-| conviction | 333 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
+| conviction | 334 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
 | follow:BreakTheBank | 25 | 12 | 7-5 | 58% | 47¢ | $+517 | +25.8% |
 | fade_money | 40 | 33 | 12-21 | 36% | 40¢ | $-135 | -3.5% |
 
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 147 | 106 | 53-53 | $-848 | -5.9% |
 | AnonymousUsername | 131 | 79 | 38-41 | $-1,346 | -10.9% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1035 | 478 | 234-242 | $-3,439 | -3.4% |
+| Flaznorp | 1036 | 478 | 234-242 | $-3,439 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -107,6 +107,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Jaguars vs. Cowboys → Jaguars @ 64¢ [HomeRunHazard] — open
+- unanimous_2: Nuggets vs. Warriors → Warriors @ 36¢ — open
 - unanimous_2: Spread: Celtics (-6.5) → Heat @ 50¢ — open
 - unanimous_2: Spread: Spurs (-4.5) → Knicks @ 46¢ — open
 - unanimous_2: Spread: Lakers (-3.5) → 76ers @ 48¢ — open
@@ -130,7 +132,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Will Jake Paul win by decision? → No @ 56¢ — open
 - conviction: Will Doumbe win by KO/TKO/DQ? → No @ 82¢ [CUTJALENHURTS] — open
 - money_250k: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 72¢ — open
-- conviction: Will Jake Paul win by decision? → No @ 57¢ [CUTJALENHURTS] — open
-- conviction: Warriors vs. Clippers: O/U 229.5 → Over @ 50¢ [Robloxlegend2008] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
