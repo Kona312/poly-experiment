@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 10:11
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 10:26
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 40 | 34 | 20-14 | 59% | 60¢ | $+185 | +4.6% |
-| crowd_3 | 70 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
+| crowd_3 | 71 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
 | money_250k | 9 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 14 | 14 | 8-6 | 57% | 70¢ | $-215 | -15.4% |
 | unanimous_2 | 224 | 140 | 72-68 | 51% | 56¢ | $+2 | +0.0% |
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | nigiri99 | 521 | 235 | 141-94 | $+2,094 | +4.0% |
-| keeptheblueflag | 192 | 147 | 78-69 | $+1,220 | +6.4% |
+| keeptheblueflag | 193 | 147 | 78-69 | $+1,220 | +6.4% |
 | cigarettes | 48 | 27 | 16-11 | $+906 | +19.7% |
 | BreakTheBank | 25 | 13 | 8-5 | $+810 | +32.4% |
 | VirIntrepidus | 45 | 21 | 11-10 | $+805 | +17.9% |
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Celtics (-6.5) → Heat @ 50¢ — open
 - unanimous_2: 76ers vs. Lakers: O/U 222.5 → Over @ 42¢ — open
 - conviction: Spread: Buccaneers (-2.5) → Falcons @ 46¢ [HomeRunHazard] — open
 - conviction: Bills vs. Broncos → Bills @ 62¢ [AnonymousUsername] — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - follow:BreakTheBank: Texans vs. Eagles: O/U 34.5 → Under @ 48¢ [BreakTheBank] — won (+106)
 - follow:BreakTheBank: Texans vs. Eagles: O/U 36.5 → Under @ 56¢ [BreakTheBank] — won (+80)
 - follow:BreakTheBank: Texans vs. Eagles: O/U 38.5 → Under @ 62¢ [BreakTheBank] — won (+60)
-- pre:crowd_3: Spread: UNLV (-4.5) → San Diego State @ 40¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
