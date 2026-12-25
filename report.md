@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 102 traders watched · updated Dec 25 00:05
+Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 00:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,13 +32,13 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 40 | 33 | 20-13 | 61% | 60¢ | $+285 | +7.3% |
-| crowd_3 | 68 | 50 | 30-20 | 60% | 57¢ | $+1,100 | +16.7% |
+| crowd_3 | 69 | 50 | 30-20 | 60% | 57¢ | $+1,100 | +16.7% |
 | money_250k | 9 | 8 | 7-1 | 88% | 61¢ | $+439 | +54.9% |
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
-| unanimous_2 | 217 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
+| unanimous_2 | 221 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
 | conviction | 333 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
-| follow:BreakTheBank | 20 | 12 | 7-5 | 58% | 48¢ | $+517 | +25.8% |
+| follow:BreakTheBank | 25 | 12 | 7-5 | 58% | 47¢ | $+517 | +25.8% |
 | fade_money | 40 | 33 | 12-21 | 36% | 40¢ | $-135 | -3.5% |
 
 By price paid (game W-L, ROI)
@@ -63,13 +63,13 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 192 | 146 | 77-69 | $+1,061 | +5.6% |
 | cigarettes | 47 | 26 | 16-10 | $+989 | +23.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| VirIntrepidus | 44 | 20 | 10-10 | $+703 | +16.7% |
-| BreakTheBank | 20 | 12 | 7-5 | $+517 | +25.8% |
+| VirIntrepidus | 45 | 20 | 10-10 | $+703 | +16.7% |
+| BreakTheBank | 25 | 12 | 7-5 | $+517 | +25.8% |
 | justwins | 16 | 16 | 10-6 | $+475 | +29.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 60 | 38 | 22-16 | $+321 | +5.7% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| Multicoloured-Serf | 102 | 34 | 20-13 | $+143 | +1.5% |
+| Multicoloured-Serf | 103 | 34 | 20-13 | $+143 | +1.5% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | skk1ch | 1 | 1 | 1-0 | $+46 | +46.0% |
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 147 | 106 | 53-53 | $-848 | -5.9% |
 | AnonymousUsername | 131 | 79 | 38-41 | $-1,346 | -10.9% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1034 | 478 | 234-242 | $-3,439 | -3.4% |
+| Flaznorp | 1035 | 478 | 234-242 | $-3,439 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -107,6 +107,16 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Celtics (-6.5) → Heat @ 50¢ — open
+- unanimous_2: Spread: Spurs (-4.5) → Knicks @ 46¢ — open
+- unanimous_2: Spread: Lakers (-3.5) → 76ers @ 48¢ — open
+- unanimous_2: Spread: Bears (-3.5) → Bears @ 48¢ — open
+- crowd_3: Texans vs. Eagles → Texans @ 72¢ — open
+- follow:BreakTheBank: Texans vs. Eagles: O/U 32.5 → Under @ 40¢ [BreakTheBank] — open
+- follow:BreakTheBank: Texans vs. Eagles: O/U 28.5 → Under @ 28¢ [BreakTheBank] — open
+- follow:BreakTheBank: Texans vs. Eagles: O/U 34.5 → Under @ 48¢ [BreakTheBank] — open
+- follow:BreakTheBank: Texans vs. Eagles: O/U 36.5 → Under @ 56¢ [BreakTheBank] — open
+- follow:BreakTheBank: Texans vs. Eagles: O/U 38.5 → Under @ 62¢ [BreakTheBank] — open
 - pre:crowd_3: Spread: UNLV (-4.5) → San Diego State @ 40¢ — open
 - conviction: San Diego State vs. UNLV → UNLV @ 72¢ [nigiri99] — open
 - conviction: Spread: UNLV (-6.5) → UNLV @ 54¢ [nigiri99] — open
@@ -122,15 +132,5 @@ By price paid (game W-L, ROI)
 - money_250k: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 72¢ — open
 - conviction: Will Jake Paul win by decision? → No @ 57¢ [CUTJALENHURTS] — open
 - conviction: Warriors vs. Clippers: O/U 229.5 → Over @ 50¢ [Robloxlegend2008] — lost (-100)
-- unanimous_2: Warriors vs. Clippers: O/U 229.5 → Under @ 50¢ — won (+98)
-- unanimous_2: Nuggets vs. Lakers: O/U 232.5 → Under @ 52¢ — lost (-100)
-- pre:money_100k: Mavericks vs. Kings: O/U 227.5 → Over @ 52¢ — won (+94)
-- unanimous_2: Spread: Warriors (-5.5) → Clippers @ 48¢ — won (+106)
-- unanimous_2: Spread: Warriors (-6.5) → Clippers @ 52¢ — won (+94)
-- unanimous_2: Warriors vs. Clippers: 1H O/U 115.5 → Over @ 55¢ — lost (-100)
-- conviction: Warriors vs. Clippers → Warriors @ 58¢ [Flaznorp] — lost (-100)
-- pre:whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — lost (-100)
-- whale_100k: Pacers vs. Suns → Suns @ 55¢ [chubbytoro] — lost (-100)
-- conviction: Pacers vs. Suns → Pacers @ 46¢ [Robloxlegend2008] — won (+120)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
