@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 14:13
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 14:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 71 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
 | money_250k | 9 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 14 | 14 | 8-6 | 57% | 70¢ | $-215 | -15.4% |
-| unanimous_2 | 226 | 140 | 72-68 | 51% | 56¢ | $+2 | +0.0% |
+| unanimous_2 | 227 | 140 | 72-68 | 51% | 56¢ | $+2 | +0.0% |
 | whale_100k | 53 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
 | conviction | 340 | 194 | 102-92 | 53% | 60¢ | $-2,401 | -7.2% |
 | follow:BreakTheBank | 26 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
@@ -85,9 +85,9 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 6 | 1 | 0-1 | $-370 | -61.7% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 147 | 108 | 53-55 | $-969 | -6.6% |
-| AnonymousUsername | 134 | 80 | 38-42 | $-1,408 | -11.3% |
+| AnonymousUsername | 135 | 80 | 38-42 | $-1,408 | -11.3% |
 | Robloxlegend2008 | 151 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1067 | 482 | 234-246 | $-3,687 | -3.7% |
+| Flaznorp | 1068 | 482 | 234-246 | $-3,687 | -3.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spurs vs. Knicks → Knicks @ 34¢ — open
 - conviction: Packers vs. Bears: O/U 46.5 → Over @ 56¢ [0xBc43c8bfBC4d77c2FC9011] — open
 - unanimous_2: Packers vs. Bears: O/U 46.5 → Over @ 56¢ — open
 - conviction: Packers vs. Bears: O/U 48.5 → Over @ 48¢ [keeptheblueflag] — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Celtics (-6.5) → Heat @ 50¢ — open
 - unanimous_2: Spread: Spurs (-4.5) → Knicks @ 46¢ — open
 - unanimous_2: Spread: Lakers (-3.5) → 76ers @ 48¢ — open
-- unanimous_2: Spread: Bears (-3.5) → Bears @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
