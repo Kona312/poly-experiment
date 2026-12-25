@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 00:52
+Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 01:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,10 +10,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 20 | 16 | 9-7 | 56% | 61¢ | $-67 | -3.3% |
 | money_250k ⭐ | 5 | 5 | 4-1 | 80% | 60¢ | $+219 | +43.9% |
-| crowd_3 | 42 | 28 | 15-13 | 54% | 54¢ | $+464 | +11.3% |
+| crowd_3 | 43 | 28 | 15-13 | 54% | 54¢ | $+464 | +11.3% |
 | money_and_crowd ⭐ | 6 | 6 | 2-4 | 33% | 68¢ | $-251 | -41.9% |
 | whale_100k | 24 | 20 | 8-12 | 40% | 58¢ | $-601 | -25.0% |
-| follow:BreakTheBank ⭐ | 5 | 5 | 2-3 | 40% | 44¢ | $-164 | -32.8% |
+| follow:BreakTheBank ⭐ | 10 | 5 | 2-3 | 40% | 46¢ | $-164 | -32.8% |
 
 By price paid (game W-L, ROI)
 
@@ -107,6 +107,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Texans vs. Eagles → Texans @ 72¢ — open
+- pre:follow:BreakTheBank: Texans vs. Eagles: O/U 32.5 → Under @ 42¢ [BreakTheBank] — open
+- pre:follow:BreakTheBank: Texans vs. Eagles: O/U 28.5 → Under @ 28¢ [BreakTheBank] — open
+- pre:follow:BreakTheBank: Texans vs. Eagles: O/U 34.5 → Under @ 48¢ [BreakTheBank] — open
+- pre:follow:BreakTheBank: Texans vs. Eagles: O/U 36.5 → Under @ 56¢ [BreakTheBank] — open
+- pre:follow:BreakTheBank: Texans vs. Eagles: O/U 38.5 → Under @ 62¢ [BreakTheBank] — open
 - conviction: Spread: Eagles (-3.5) → Eagles @ 16¢ [nigiri99] — open
 - conviction: Jaguars vs. Cowboys → Jaguars @ 64¢ [HomeRunHazard] — open
 - unanimous_2: Nuggets vs. Warriors → Warriors @ 36¢ — open
@@ -126,11 +132,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: UNLV (-7.5) → UNLV @ 48¢ [nigiri99] — open
 - conviction: Texans vs. Eagles: O/U 38.5 → Over @ 40¢ [nigiri99] — open
 - conviction: Spread: UNLV (-4.5) → San Diego State @ 46¢ [CUTJALENHURTS] — open
-- crowd_3: Spread: UNLV (-4.5) → San Diego State @ 46¢ — open
-- unanimous_2: Spread: UNLV (-3.5) → UNLV @ 58¢ — open
-- conviction: Texans vs. Eagles → Texans @ 72¢ [AnonymousUsername] — open
-- unanimous_2: Will Doumbe win by KO/TKO/DQ? → No @ 83¢ — open
-- unanimous_2: Will Jake Paul win by decision? → No @ 56¢ — open
-- conviction: Will Doumbe win by KO/TKO/DQ? → No @ 82¢ [CUTJALENHURTS] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
