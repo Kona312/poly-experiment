@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 18:21
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 18:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 15 | 14 | 8-6 | 57% | 68¢ | $-215 | -15.4% |
 | unanimous_2 | 241 | 140 | 72-68 | 51% | 55¢ | $+2 | +0.0% |
 | whale_100k | 54 | 44 | 25-19 | 57% | 56¢ | $+277 | +5.2% |
-| conviction | 350 | 194 | 102-92 | 53% | 59¢ | $-2,401 | -7.2% |
+| conviction | 351 | 194 | 102-92 | 53% | 59¢ | $-2,401 | -7.2% |
 | follow:BreakTheBank | 29 | 13 | 8-5 | 62% | 48¢ | $+810 | +32.4% |
 | fade_money | 41 | 34 | 13-21 | 38% | 40¢ | $+51 | +1.3% |
 
@@ -87,7 +87,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 148 | 108 | 53-55 | $-969 | -6.6% |
 | AnonymousUsername | 138 | 80 | 38-42 | $-1,408 | -11.3% |
 | Robloxlegend2008 | 158 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1089 | 495 | 243-250 | $-3,560 | -3.4% |
+| Flaznorp | 1089 | 496 | 244-250 | $-3,500 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Bills vs. Broncos: O/U 52.5 → Over @ 52¢ [nigiri99] — open
 - crowd_3: Heat vs. Celtics → Heat @ 32¢ — open
 - pre:crowd_3: Packers vs. Bears → Bears @ 62¢ — open
 - pre:whale_100k: Packers vs. Bears → Packers @ 38¢ [surfandturf] — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Timberwolves (-5.5) → Thunder @ 54¢ [HomeRunHazard] — open
 - unanimous_2: Will Brentford FC win on 2026-12-26? → No @ 42¢ — open
 - pre:crowd_3: Spread: Spurs (-4.5) → Knicks @ 50¢ — open
-- unanimous_2: Spread: Bills (-2.5) → Broncos @ 44¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
