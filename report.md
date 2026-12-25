@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 18:06
+Started Dec 14, 2026 · day 12 of 30 · 103 traders watched · updated Dec 25 18:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 41 | 34 | 20-14 | 59% | 60¢ | $+185 | +4.6% |
-| crowd_3 | 79 | 53 | 31-22 | 58% | 57¢ | $+938 | +13.6% |
+| crowd_3 | 80 | 53 | 31-22 | 58% | 56¢ | $+938 | +13.6% |
 | money_250k | 9 | 9 | 7-2 | 78% | 61¢ | $+339 | +37.7% |
 | money_and_crowd | 15 | 14 | 8-6 | 57% | 68¢ | $-215 | -15.4% |
 | unanimous_2 | 241 | 140 | 72-68 | 51% | 55¢ | $+2 | +0.0% |
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| nigiri99 | 545 | 235 | 141-94 | $+2,094 | +4.0% |
+| nigiri99 | 546 | 235 | 141-94 | $+2,094 | +4.0% |
 | keeptheblueflag | 195 | 147 | 78-69 | $+1,220 | +6.4% |
 | cigarettes | 49 | 28 | 17-11 | $+916 | +19.5% |
 | BreakTheBank | 29 | 13 | 8-5 | $+810 | +32.4% |
@@ -87,7 +87,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 148 | 108 | 53-55 | $-969 | -6.6% |
 | AnonymousUsername | 138 | 80 | 38-42 | $-1,408 | -11.3% |
 | Robloxlegend2008 | 158 | 68 | 27-41 | $-3,435 | -22.7% |
-| Flaznorp | 1088 | 495 | 243-250 | $-3,560 | -3.4% |
+| Flaznorp | 1089 | 495 | 243-250 | $-3,560 | -3.4% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Heat vs. Celtics → Heat @ 32¢ — open
 - pre:crowd_3: Packers vs. Bears → Bears @ 62¢ — open
 - pre:whale_100k: Packers vs. Bears → Packers @ 38¢ [surfandturf] — open
 - pre:money_and_crowd: Spread: Bears (-3.5) → Packers @ 54¢ — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Will Brentford FC win on 2026-12-26? → No @ 42¢ — open
 - pre:crowd_3: Spread: Spurs (-4.5) → Knicks @ 50¢ — open
 - unanimous_2: Spread: Bills (-2.5) → Broncos @ 44¢ — open
-- crowd_3: 76ers vs. Lakers: O/U 220.5 → Under @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
