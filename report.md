@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 00:36
+Started Dec 14, 2026 · day 11 of 30 · 103 traders watched · updated Dec 25 00:52
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 14 | 13 | 8-5 | 62% | 70¢ | $-115 | -8.8% |
 | unanimous_2 | 222 | 138 | 71-67 | 51% | 56¢ | $+51 | +0.2% |
 | whale_100k | 53 | 43 | 25-18 | 58% | 56¢ | $+377 | +7.3% |
-| conviction | 334 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
+| conviction | 335 | 191 | 101-90 | 53% | 60¢ | $-2,152 | -6.7% |
 | follow:BreakTheBank | 25 | 12 | 7-5 | 58% | 47¢ | $+517 | +25.8% |
 | fade_money | 40 | 33 | 12-21 | 36% | 40¢ | $-135 | -3.5% |
 
@@ -107,6 +107,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Eagles (-3.5) → Eagles @ 16¢ [nigiri99] — open
 - conviction: Jaguars vs. Cowboys → Jaguars @ 64¢ [HomeRunHazard] — open
 - unanimous_2: Nuggets vs. Warriors → Warriors @ 36¢ — open
 - unanimous_2: Spread: Celtics (-6.5) → Heat @ 50¢ — open
@@ -131,6 +132,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Will Doumbe win by KO/TKO/DQ? → No @ 83¢ — open
 - unanimous_2: Will Jake Paul win by decision? → No @ 56¢ — open
 - conviction: Will Doumbe win by KO/TKO/DQ? → No @ 82¢ [CUTJALENHURTS] — open
-- money_250k: Boxing: Jake Paul vs. Cédric Doumbé → Paul @ 72¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
