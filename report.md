@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 21:08
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 21:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,11 +8,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 25 | 21 | 11-10 | 52% | 59¢ | $-120 | -4.8% |
+| money_100k | 26 | 21 | 11-10 | 52% | 60¢ | $-120 | -4.8% |
 | money_250k ⭐ | 7 | 7 | 4-3 | 57% | 59¢ | $+19 | +2.8% |
-| crowd_3 | 82 | 45 | 26-19 | 58% | 53¢ | $+916 | +11.7% |
+| crowd_3 | 85 | 45 | 26-19 | 58% | 53¢ | $+916 | +11.7% |
 | money_and_crowd ⭐ | 9 | 9 | 4-5 | 44% | 62¢ | $-105 | -11.6% |
-| whale_100k | 35 | 27 | 9-18 | 33% | 55¢ | $-1,176 | -34.6% |
+| whale_100k | 36 | 27 | 9-18 | 33% | 55¢ | $-1,176 | -34.6% |
 | follow:BreakTheBank ⭐ | 29 | 11 | 6-5 | 55% | 48¢ | $-41 | -1.4% |
 
 By price paid (game W-L, ROI)
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 127 | 69 | 40-29 | 58% | 55¢ | $+1,197 | +10.8% |
 | money_250k | 11 | 11 | 7-4 | 64% | 60¢ | $+139 | +12.7% |
 | money_and_crowd | 18 | 17 | 10-7 | 59% | 67¢ | $-68 | -4.0% |
-| unanimous_2 | 315 | 161 | 81-80 | 50% | 55¢ | $-719 | -2.7% |
+| unanimous_2 | 316 | 161 | 81-80 | 50% | 55¢ | $-719 | -2.7% |
 | whale_100k | 65 | 51 | 26-25 | 51% | 55¢ | $-145 | -2.3% |
 | conviction | 435 | 212 | 109-103 | 51% | 59¢ | $-2,901 | -7.4% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 225 | 10 | 7-3 | $+1,526 | +15.6% |
+| HomeRunHazard | 227 | 10 | 7-3 | $+1,526 | +15.6% |
 | Multicoloured-Serf | 154 | 53 | 31-21 | $+1,207 | +8.9% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | keeptheblueflag | 232 | 164 | 85-79 | $+896 | +4.1% |
-| nigiri99 | 626 | 246 | 146-100 | $+818 | +1.4% |
+| nigiri99 | 627 | 246 | 146-100 | $+818 | +1.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 20 | 20 | 13-7 | $+658 | +32.9% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 72 | 45 | 24-21 | $-427 | -6.3% |
 | surfandturf | 37 | 28 | 12-16 | $-449 | -13.6% |
 | 0x492442EaB586F242B53bDa | 16 | 13 | 4-9 | $-532 | -35.5% |
-| mooseborzoi | 94 | 2 | 1-1 | $-598 | -54.4% |
+| mooseborzoi | 95 | 2 | 1-1 | $-598 | -54.4% |
 | chubbytoro | 38 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 158 | 113 | 56-57 | $-877 | -5.7% |
 | AnonymousUsername | 168 | 93 | 45-48 | $-1,022 | -7.0% |
@@ -112,6 +112,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Spread: Bengals (-9.5) → Bengals @ 50¢ — open
+- unanimous_2: Spread: Bengals (-17.5) → Bengals @ 30¢ — open
+- pre:whale_100k: Bengals vs. Colts → Bengals @ 80¢ [mooseborzoi] — open
+- pre:money_100k: Bengals vs. Colts → Bengals @ 80¢ — open
+- pre:crowd_3: Bengals vs. Colts: O/U 52.5 → Over @ 54¢ — open
+- pre:crowd_3: Bengals vs. Colts: O/U 54.5 → Over @ 46¢ — open
 - conviction: Spread: Bengals (-17.5) → Bengals @ 28¢ [nigiri99] — open
 - conviction: Bengals vs. Colts: O/U 52.5 → Over @ 54¢ [keeptheblueflag] — open
 - crowd_3: Bengals vs. Colts: O/U 52.5 → Over @ 54¢ — open
@@ -131,11 +137,5 @@ By price paid (game W-L, ROI)
 - conviction: Newcastle United FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ [Flaznorp] — open
 - unanimous_2: Newcastle United FC vs. Manchester City FC: O/U 2.5 → Over @ 62¢ — open
 - unanimous_2: Illinois vs. North Carolina: O/U 47.5 → Under @ 54¢ — open
-- unanimous_2: Hornets vs. Hawks: O/U 209.5 → Under @ 44¢ — open
-- unanimous_2: Pistons vs. Bulls → Pistons @ 62¢ — open
-- conviction: Newcastle United FC vs. Manchester City FC: O/U 1.5 → Over @ 82¢ [Flaznorp] — open
-- unanimous_2: Spread: Newcastle United FC (-2.5) → Manchester City FC @ 97¢ — open
-- crowd_3: Spread: Bengals (-9.5) → Bengals @ 50¢ — open
-- conviction: Spread: Manchester City FC (-1.5) → Newcastle United FC @ 72¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
