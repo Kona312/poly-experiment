@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 18:06
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 18:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 46 | 38 | 21-17 | 55% | 59¢ | $-28 | -0.6% |
-| crowd_3 | 122 | 66 | 38-28 | 58% | 55¢ | $+882 | +8.6% |
+| crowd_3 | 123 | 66 | 38-28 | 58% | 55¢ | $+882 | +8.6% |
 | money_250k | 11 | 11 | 7-4 | 64% | 60¢ | $+139 | +12.7% |
 | money_and_crowd | 18 | 16 | 9-7 | 56% | 67¢ | $-228 | -14.3% |
-| unanimous_2 | 300 | 156 | 80-76 | 51% | 55¢ | $-259 | -1.0% |
+| unanimous_2 | 301 | 156 | 80-76 | 51% | 55¢ | $-259 | -1.0% |
 | whale_100k | 64 | 49 | 25-24 | 51% | 55¢ | $-205 | -3.4% |
-| conviction | 425 | 206 | 108-98 | 52% | 59¢ | $-2,668 | -7.1% |
+| conviction | 427 | 206 | 108-98 | 52% | 59¢ | $-2,668 | -7.1% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 46 | 38 | 16-22 | 42% | 41¢ | $+284 | +6.5% |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 209 | 9 | 6-3 | $+1,107 | +13.2% |
-| Multicoloured-Serf | 148 | 49 | 29-19 | $+1,099 | +8.5% |
-| nigiri99 | 606 | 243 | 144-99 | $+975 | +1.7% |
+| HomeRunHazard | 211 | 9 | 6-3 | $+1,107 | +13.2% |
+| Multicoloured-Serf | 149 | 49 | 29-19 | $+1,099 | +8.5% |
+| nigiri99 | 607 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| keeptheblueflag | 225 | 158 | 82-76 | $+920 | +4.4% |
+| keeptheblueflag | 226 | 158 | 82-76 | $+920 | +4.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
 | cigarettes | 54 | 31 | 17-14 | $+616 | +12.3% |
@@ -82,15 +82,15 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | CUTJALENHURTS | 54 | 37 | 19-18 | $-316 | -6.1% |
-| 0xBc43c8bfBC4d77c2FC9011 | 71 | 44 | 24-20 | $-327 | -4.9% |
+| 0xBc43c8bfBC4d77c2FC9011 | 72 | 44 | 24-20 | $-327 | -4.9% |
 | surfandturf | 34 | 27 | 12-15 | $-349 | -10.9% |
 | 0x492442EaB586F242B53bDa | 15 | 12 | 4-8 | $-432 | -30.8% |
 | chubbytoro | 36 | 21 | 10-11 | $-638 | -21.3% |
-| mooseborzoi | 76 | 1 | 0-1 | $-800 | -100.0% |
+| mooseborzoi | 80 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 156 | 111 | 54-57 | $-972 | -6.4% |
-| AnonymousUsername | 165 | 89 | 43-46 | $-1,173 | -8.3% |
+| AnonymousUsername | 166 | 90 | 43-47 | $-1,273 | -9.0% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1253 | 565 | 286-277 | $-3,387 | -2.9% |
+| Flaznorp | 1256 | 566 | 286-278 | $-3,487 | -3.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -111,6 +111,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Hornets vs. Hawks → Hornets @ 34¢ [mooseborzoi] — open
+- unanimous_2: Spread: North Carolina (-6.5) → North Carolina @ 57¢ — open
+- conviction: Grizzlies vs. Clippers → Grizzlies @ 78¢ [mooseborzoi] — open
+- crowd_3: Grizzlies vs. Clippers → Grizzlies @ 78¢ — open
 - conviction: Pistons vs. Bulls: O/U 225.5 → Under @ 50¢ [Multicoloured-Serf] — open
 - conviction: Newcastle United FC vs. Manchester City FC: O/U 2.5 → Over @ 62¢ [Flaznorp] — open
 - conviction: Pelicans vs. Nets: O/U 225.5 → Over @ 48¢ [HomeRunHazard] — open
@@ -132,9 +136,5 @@ By price paid (game W-L, ROI)
 - conviction: Trail Blazers vs. Wizards: O/U 221.5 → Over @ 50¢ [HomeRunHazard] — open
 - unanimous_2: Trail Blazers vs. Wizards: O/U 221.5 → Over @ 50¢ — open
 - conviction: Trail Blazers vs. Wizards → Wizards @ 28¢ [Multicoloured-Serf] — open
-- unanimous_2: Vegas Golden Knights vs. San Jose Sharks → Vegas Golden Knights @ 60¢ — open
-- unanimous_2: Trail Blazers vs. Wizards: O/U 220.5 → Under @ 48¢ — open
-- conviction: Spread: James Madison (-10.5) → James Madison @ 47¢ [HomeRunHazard] — open
-- conviction: Spread: James Madison (-7.5) → James Madison @ 56¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
