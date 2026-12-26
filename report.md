@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 107 traders watched · updated Dec 26 03:11
+Started Dec 14, 2026 · day 12 of 30 · 107 traders watched · updated Dec 26 03:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 23 | 19 | 10-9 | 53% | 60¢ | $-180 | -7.8% |
 | money_250k ⭐ | 6 | 6 | 4-2 | 67% | 59¢ | $+119 | +19.9% |
-| crowd_3 | 61 | 35 | 18-17 | 51% | 53¢ | $+337 | +5.9% |
+| crowd_3 | 66 | 35 | 18-17 | 51% | 53¢ | $+337 | +5.9% |
 | money_and_crowd ⭐ | 8 | 8 | 3-5 | 38% | 65¢ | $-264 | -33.0% |
 | whale_100k | 29 | 23 | 8-15 | 35% | 56¢ | $-935 | -32.2% |
 | follow:BreakTheBank ⭐ | 29 | 9 | 5-4 | 56% | 48¢ | $+454 | +22.7% |
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
 | unanimous_2 | 262 | 147 | 76-71 | 52% | 55¢ | $-33 | -0.1% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
-| conviction | 374 | 201 | 105-96 | 52% | 59¢ | $-2,664 | -7.5% |
+| conviction | 377 | 201 | 105-96 | 52% | 59¢ | $-2,664 | -7.5% |
 | follow:BreakTheBank | 44 | 16 | 10-6 | 62% | 48¢ | $+1,148 | +32.8% |
 | fade_money | 43 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -81,13 +81,13 @@ By price paid (game W-L, ROI)
 | surfandturf | 31 | 24 | 11-13 | $-232 | -8.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | CUTJALENHURTS | 53 | 37 | 19-18 | $-316 | -6.1% |
-| 0x492442EaB586F242B53bDa | 13 | 11 | 4-7 | $-332 | -25.5% |
+| 0x492442EaB586F242B53bDa | 14 | 11 | 4-7 | $-332 | -25.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 67 | 43 | 23-20 | $-382 | -5.8% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 146 | 84 | 40-44 | $-1,477 | -11.1% |
 | Flaznorp | 1118 | 500 | 247-251 | $-3,027 | -2.9% |
-| Robloxlegend2008 | 169 | 72 | 29-43 | $-3,422 | -20.9% |
+| Robloxlegend2008 | 171 | 72 | 29-43 | $-3,422 | -20.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -108,6 +108,14 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Nuggets (-3.5) → Warriors @ 50¢ [mooseborzoi] — open
+- conviction: Spread: Nuggets (-2.5) → Warriors @ 46¢ [mooseborzoi] — open
+- pre:crowd_3: Spread: Nuggets (-5.5) → Warriors @ 57¢ — open
+- pre:crowd_3: Nuggets vs. Warriors: O/U 234.5 → Over @ 55¢ — open
+- pre:crowd_3: Nuggets vs. Warriors: O/U 235.5 → Over @ 52¢ — open
+- pre:crowd_3: Nuggets vs. Warriors → Nuggets @ 58¢ — open
+- conviction: Nuggets vs. Warriors → Nuggets @ 58¢ [Robloxlegend2008] — open
+- pre:crowd_3: Nuggets vs. Warriors: O/U 236.5 → Over @ 48¢ — open
 - unanimous_2: Nuggets vs. Warriors: O/U 232.5 → Over @ 58¢ — open
 - conviction: Spread: Jaguars (-6.5) → Cowboys @ 58¢ [mooseborzoi] — open
 - crowd_3: Spread: Nuggets (-3.5) → Nuggets @ 50¢ — open
@@ -125,13 +133,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Nuggets vs. Warriors: O/U 235.5 → Over @ 52¢ — open
 - crowd_3: Bengals vs. Colts → Bengals @ 78¢ — open
 - crowd_3: Spread: Nuggets (-4.5) → Warriors @ 54¢ — open
-- unanimous_2: Will Aston Villa FC win on 2026-12-26? → No @ 55¢ — open
-- crowd_3: Nuggets vs. Warriors → Nuggets @ 60¢ — open
-- conviction: Nuggets vs. Warriors: O/U 236.5 → Over @ 46¢ [keeptheblueflag] — open
-- pre:crowd_3: Rams vs. Seahawks: O/U 38.5 → Under @ 50¢ — open
-- pre:follow:BreakTheBank: Rams vs. Seahawks: O/U 38.5 → Over @ 50¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Spread: Seahawks (-1.5) → Rams @ 38¢ [BreakTheBank] — open
-- follow:BreakTheBank: Spread: Seahawks (-1.5) → Rams @ 38¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Spread: Seahawks (-5.5) → Rams @ 55¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
