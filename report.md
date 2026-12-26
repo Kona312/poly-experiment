@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 22:36
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 22:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,11 +8,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 26 | 21 | 11-10 | 52% | 60¢ | $-120 | -4.8% |
+| money_100k | 28 | 21 | 11-10 | 52% | 59¢ | $-120 | -4.8% |
 | money_250k ⭐ | 7 | 7 | 4-3 | 57% | 59¢ | $+19 | +2.8% |
-| crowd_3 | 85 | 47 | 26-21 | 55% | 53¢ | $+814 | +10.0% |
-| money_and_crowd ⭐ | 9 | 9 | 4-5 | 44% | 62¢ | $-105 | -11.6% |
-| whale_100k | 36 | 28 | 10-18 | 36% | 55¢ | $-1,077 | -30.8% |
+| crowd_3 | 86 | 47 | 26-21 | 55% | 53¢ | $+814 | +10.0% |
+| money_and_crowd ⭐ | 10 | 9 | 4-5 | 44% | 61¢ | $-105 | -11.6% |
+| whale_100k | 37 | 28 | 10-18 | 36% | 55¢ | $-1,077 | -30.8% |
 | follow:BreakTheBank ⭐ | 29 | 11 | 6-5 | 55% | 48¢ | $-41 | -1.4% |
 
 By price paid (game W-L, ROI)
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 47 | 39 | 22-17 | 56% | 59¢ | $+132 | +2.9% |
-| crowd_3 | 128 | 71 | 40-31 | 56% | 55¢ | $+1,074 | +9.4% |
+| money_100k | 48 | 39 | 22-17 | 56% | 59¢ | $+132 | +2.9% |
+| crowd_3 | 129 | 71 | 40-31 | 56% | 55¢ | $+1,074 | +9.4% |
 | money_250k | 11 | 11 | 7-4 | 64% | 60¢ | $+139 | +12.7% |
-| money_and_crowd | 18 | 17 | 10-7 | 59% | 67¢ | $-68 | -4.0% |
-| unanimous_2 | 318 | 164 | 82-82 | 50% | 55¢ | $-751 | -2.7% |
+| money_and_crowd | 19 | 17 | 10-7 | 59% | 66¢ | $-68 | -4.0% |
+| unanimous_2 | 320 | 164 | 82-82 | 50% | 55¢ | $-751 | -2.7% |
 | whale_100k | 66 | 52 | 27-25 | 52% | 55¢ | $-47 | -0.7% |
-| conviction | 438 | 216 | 112-104 | 52% | 59¢ | $-2,569 | -6.4% |
+| conviction | 439 | 216 | 112-104 | 52% | 59¢ | $-2,569 | -6.4% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
-| fade_money | 47 | 39 | 16-23 | 41% | 41¢ | $+184 | +4.1% |
+| fade_money | 48 | 39 | 16-23 | 41% | 41¢ | $+184 | +4.1% |
 
 By price paid (game W-L, ROI)
 
@@ -59,8 +59,8 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 232 | 11 | 7-4 | $+1,500 | +14.1% |
-| Multicoloured-Serf | 156 | 55 | 31-23 | $+1,007 | +7.3% |
+| HomeRunHazard | 233 | 11 | 7-4 | $+1,500 | +14.1% |
+| Multicoloured-Serf | 157 | 55 | 31-23 | $+1,007 | +7.3% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | nigiri99 | 628 | 249 | 148-101 | $+879 | +1.5% |
 | cigarettes | 54 | 33 | 18-15 | $+731 | +13.8% |
@@ -83,15 +83,15 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | CUTJALENHURTS | 54 | 38 | 19-19 | $-416 | -7.8% |
-| 0x492442EaB586F242B53bDa | 16 | 13 | 4-9 | $-532 | -35.5% |
+| 0x492442EaB586F242B53bDa | 17 | 13 | 4-9 | $-532 | -35.5% |
 | surfandturf | 37 | 29 | 12-17 | $-549 | -16.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 72 | 47 | 24-23 | $-627 | -9.0% |
-| chubbytoro | 39 | 21 | 10-11 | $-638 | -21.3% |
+| chubbytoro | 40 | 21 | 10-11 | $-638 | -21.3% |
 | AnonymousUsername | 168 | 95 | 47-48 | $-815 | -5.4% |
-| mooseborzoi | 96 | 3 | 1-2 | $-863 | -45.4% |
-| 0x2c33 | 158 | 113 | 56-57 | $-877 | -5.7% |
+| mooseborzoi | 98 | 3 | 1-2 | $-863 | -45.4% |
+| 0x2c33 | 159 | 113 | 56-57 | $-877 | -5.7% |
 | Robloxlegend2008 | 173 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1272 | 584 | 295-287 | $-3,572 | -2.9% |
+| Flaznorp | 1273 | 584 | 295-287 | $-3,572 | -2.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -112,6 +112,18 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Toronto Maple Leafs vs. Montreal Canadiens: O/U 5.5 → Over @ 58¢ [chubbytoro] — open
+- unanimous_2: Pelicans vs. Nets: O/U 223.5 → Over @ 48¢ — open
+- unanimous_2: Spread: Vikings (-4.5) → Vikings @ 58¢ — open
+- pre:money_and_crowd: Tampa Bay Lightning vs. Florida Panthers → Tampa Bay Lightning @ 52¢ — open
+- pre:crowd_3: Tampa Bay Lightning vs. Florida Panthers → Tampa Bay Lightning @ 52¢ — open
+- pre:money_100k: Tampa Bay Lightning vs. Florida Panthers → Tampa Bay Lightning @ 52¢ — open
+- fade_money: Tampa Bay Lightning vs. Florida Panthers → Florida Panthers @ 48¢ — open
+- money_and_crowd: Tampa Bay Lightning vs. Florida Panthers → Tampa Bay Lightning @ 52¢ — open
+- crowd_3: Tampa Bay Lightning vs. Florida Panthers → Tampa Bay Lightning @ 52¢ — open
+- money_100k: Tampa Bay Lightning vs. Florida Panthers → Tampa Bay Lightning @ 52¢ — open
+- pre:whale_100k: Pelicans vs. Nets → Nets @ 56¢ [robloxgamblemaster-2008-] — open
+- pre:money_100k: Pelicans vs. Nets → Nets @ 56¢ — open
 - unanimous_2: Pistons vs. Bulls: O/U 225.5 → Under @ 50¢ — open
 - conviction: Spread: Nets (-1.5) → Nets @ 52¢ [HomeRunHazard] — open
 - crowd_3: Pistons vs. Bulls → Pistons @ 62¢ — open
@@ -125,17 +137,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Bengals (-17.5) → Bengals @ 30¢ — open
 - pre:whale_100k: Bengals vs. Colts → Bengals @ 80¢ [mooseborzoi] — open
 - pre:money_100k: Bengals vs. Colts → Bengals @ 80¢ — open
-- pre:crowd_3: Bengals vs. Colts: O/U 52.5 → Over @ 54¢ — open
-- pre:crowd_3: Bengals vs. Colts: O/U 54.5 → Over @ 46¢ — open
-- conviction: Spread: Bengals (-17.5) → Bengals @ 28¢ [nigiri99] — open
-- conviction: Bengals vs. Colts: O/U 52.5 → Over @ 54¢ [keeptheblueflag] — open
-- crowd_3: Bengals vs. Colts: O/U 52.5 → Over @ 54¢ — open
-- unanimous_2: Spread: Bengals (-7.5) → Colts @ 46¢ — open
-- pre:crowd_3: Hornets vs. Hawks → Hornets @ 32¢ — open
-- crowd_3: Hornets vs. Hawks → Hornets @ 32¢ — open
-- unanimous_2: Spread: Chargers (-3.5) → Dolphins @ 48¢ — open
-- unanimous_2: Spread: UCF (-2.5) → Minnesota @ 44¢ — open
-- unanimous_2: Hornets vs. Hawks: O/U 211.5 → Under @ 50¢ — open
-- unanimous_2: 1H Spread: Bengals (-6.5) → Bengals @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
