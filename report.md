@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 06:55
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 07:11
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
 | unanimous_2 | 271 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
-| conviction | 384 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
+| conviction | 385 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 43 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 138 | 9 | 6-3 | $+1,107 | +13.2% |
+| HomeRunHazard | 139 | 9 | 6-3 | $+1,107 | +13.2% |
 | keeptheblueflag | 208 | 154 | 81-73 | $+1,079 | +5.2% |
 | nigiri99 | 570 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
@@ -87,7 +87,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | mooseborzoi | 50 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
-| AnonymousUsername | 149 | 85 | 41-44 | $-1,375 | -10.3% |
+| AnonymousUsername | 150 | 85 | 41-44 | $-1,375 | -10.3% |
 | Flaznorp | 1134 | 504 | 250-252 | $-3,036 | -2.9% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
 
@@ -110,6 +110,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Northwestern (-2.5) → Northwestern @ 53¢ [mooseborzoi] — open
 - unanimous_2: Spread: James Madison (-7.5) → James Madison @ 48¢ — open
 - unanimous_2: Hull City AFC vs. Liverpool FC: Both Teams to Score → Yes @ 62¢ — open
 - conviction: Exact Score: Hull City AFC 1 - 1 Liverpool FC? → No @ 92¢ [Flaznorp] — open
@@ -134,6 +135,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Nuggets vs. Warriors: O/U 234.5 → Over @ 55¢ — lost (-100)
 - pre:crowd_3: Nuggets vs. Warriors: O/U 235.5 → Over @ 52¢ — lost (-100)
 - pre:crowd_3: Nuggets vs. Warriors → Nuggets @ 58¢ — won (+71)
-- conviction: Nuggets vs. Warriors → Nuggets @ 58¢ [Robloxlegend2008] — won (+71)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
