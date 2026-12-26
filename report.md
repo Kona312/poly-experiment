@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 15:37
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 15:53
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 44 | 37 | 21-16 | 57% | 59¢ | $+72 | +1.7% |
-| crowd_3 | 105 | 63 | 35-28 | 56% | 55¢ | $+539 | +5.4% |
+| crowd_3 | 106 | 63 | 35-28 | 56% | 55¢ | $+539 | +5.4% |
 | money_250k | 11 | 10 | 7-3 | 70% | 60¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 283 | 152 | 78-74 | 51% | 55¢ | $-291 | -1.1% |
+| unanimous_2 | 284 | 152 | 78-74 | 51% | 55¢ | $-291 | -1.1% |
 | whale_100k | 61 | 47 | 25-22 | 53% | 56¢ | $-58 | -1.0% |
-| conviction | 396 | 203 | 106-97 | 52% | 59¢ | $-2,693 | -7.2% |
+| conviction | 397 | 203 | 106-97 | 52% | 59¢ | $-2,693 | -7.2% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 44 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 165 | 9 | 6-3 | $+1,107 | +13.2% |
-| keeptheblueflag | 213 | 155 | 81-74 | $+979 | +4.7% |
-| nigiri99 | 570 | 243 | 144-99 | $+975 | +1.7% |
+| HomeRunHazard | 170 | 9 | 6-3 | $+1,107 | +13.2% |
+| keeptheblueflag | 214 | 155 | 81-74 | $+979 | +4.7% |
+| nigiri99 | 573 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| Multicoloured-Serf | 135 | 47 | 27-19 | $+828 | +6.5% |
+| Multicoloured-Serf | 137 | 47 | 27-19 | $+828 | +6.5% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
 | cigarettes | 52 | 31 | 17-14 | $+616 | +12.3% |
@@ -81,15 +81,15 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | CUTJALENHURTS | 53 | 37 | 19-18 | $-316 | -6.1% |
-| 0xBc43c8bfBC4d77c2FC9011 | 68 | 44 | 24-20 | $-327 | -4.9% |
+| 0xBc43c8bfBC4d77c2FC9011 | 69 | 44 | 24-20 | $-327 | -4.9% |
 | 0x492442EaB586F242B53bDa | 15 | 12 | 4-8 | $-432 | -30.8% |
 | surfandturf | 34 | 26 | 11-15 | $-432 | -13.9% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
-| mooseborzoi | 58 | 1 | 0-1 | $-800 | -100.0% |
+| mooseborzoi | 60 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 153 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 157 | 86 | 41-45 | $-1,399 | -10.2% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1229 | 532 | 263-267 | $-3,678 | -3.3% |
+| Flaznorp | 1231 | 532 | 263-267 | $-3,678 | -3.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -110,6 +110,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: James Madison vs. Pittsburgh → James Madison @ 74¢ — open
+- crowd_3: Virginia vs. Northwestern: O/U 44.5 → Over @ 50¢ — open
+- conviction: US Avellino 1912 vs. SS Juve Stabia: O/U 2.5 → Under @ 50¢ [keeptheblueflag] — open
 - unanimous_2: Pelicans vs. Nets → Pelicans @ 44¢ — open
 - pre:crowd_3: Will Brentford FC win on 2026-12-26? → No @ 44¢ — open
 - conviction: Exact Score: Newcastle United FC 1 - 3 Manchester City FC? → No @ 94¢ [Flaznorp] — open
@@ -132,8 +135,5 @@ By price paid (game W-L, ROI)
 - money_100k: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5 → Over @ 56¢ — open
 - crowd_3: Will Brentford FC win on 2026-12-26? → No @ 44¢ — open
 - conviction: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 4.5 → Under @ 84¢ [Flaznorp] — open
-- whale_100k: Will Everton FC win on 2026-12-26? → Yes @ 54¢ [juice-fruit] — open
-- unanimous_2: Preston North End FC vs. Derby County FC: O/U 2.5 → Over @ 46¢ — open
-- conviction: Fulham FC vs. Brighton & Hove Albion FC: O/U 2.5 → Under @ 48¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
