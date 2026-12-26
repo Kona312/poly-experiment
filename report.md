@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 05:58
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 06:13
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 101 | 60 | 34-26 | 57% | 56¢ | $+767 | +8.5% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 268 | 148 | 77-71 | 52% | 55¢ | $+150 | +0.6% |
+| unanimous_2 | 269 | 148 | 77-71 | 52% | 55¢ | $+150 | +0.6% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
 | conviction | 382 | 201 | 106-95 | 53% | 59¢ | $-2,370 | -6.5% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 129 | 8 | 6-2 | $+1,797 | +24.6% |
+| HomeRunHazard | 135 | 8 | 6-2 | $+1,797 | +24.6% |
 | nigiri99 | 570 | 242 | 144-98 | $+1,575 | +2.8% |
 | keeptheblueflag | 208 | 153 | 81-72 | $+1,379 | +6.8% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | surfandturf | 32 | 25 | 11-14 | $-332 | -11.1% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
-| AnonymousUsername | 147 | 84 | 40-44 | $-1,477 | -11.1% |
+| AnonymousUsername | 148 | 84 | 40-44 | $-1,477 | -11.1% |
 | Flaznorp | 1126 | 502 | 249-251 | $-2,959 | -2.8% |
 | Robloxlegend2008 | 171 | 73 | 30-43 | $-3,205 | -19.1% |
 
@@ -109,6 +109,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Duke vs. Arizona → Arizona @ 66¢ — open
 - unanimous_2: Spread: Arizona (-5.5) → Arizona @ 52¢ — open
 - unanimous_2: Virginia vs. Northwestern: O/U 42.5 → Over @ 52¢ — open
 - unanimous_2: Spread: James Madison (-6.5) → James Madison @ 55¢ — open
@@ -133,6 +134,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Nuggets vs. Warriors: O/U 232.5 → Over @ 58¢ — open
 - conviction: Spread: Jaguars (-6.5) → Cowboys @ 58¢ [mooseborzoi] — open
 - crowd_3: Spread: Nuggets (-3.5) → Nuggets @ 50¢ — open
-- unanimous_2: Spread: Nuggets (-3.5) → Nuggets @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
