@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 13:07
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 13:23
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 103 | 61 | 34-27 | 56% | 56¢ | $+528 | +5.4% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 276 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
+| unanimous_2 | 278 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
 | conviction | 391 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -85,10 +85,10 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 15 | 12 | 4-8 | $-432 | -30.8% |
 | surfandturf | 32 | 26 | 11-15 | $-432 | -13.9% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
-| mooseborzoi | 51 | 1 | 0-1 | $-800 | -100.0% |
+| mooseborzoi | 52 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 155 | 85 | 41-44 | $-1,375 | -10.3% |
-| Flaznorp | 1183 | 515 | 254-259 | $-3,261 | -3.0% |
+| Flaznorp | 1188 | 515 | 254-259 | $-3,261 | -3.0% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
 
 **Strategies**
@@ -110,6 +110,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Bengals (-8.5) → Colts @ 48¢ — open
+- unanimous_2: Will Manchester City FC win on 2026-12-26? → No @ 52¢ — open
 - unanimous_2: Spread: Bengals (-6.5) → Bengals @ 60¢ — open
 - pre:crowd_3: Will Aston Villa FC win on 2026-12-26? → No @ 56¢ — open
 - unanimous_2: Sheffield United FC vs. Middlesbrough FC: O/U 2.5 → Under @ 46¢ — open
@@ -133,7 +135,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Arizona (-5.5) → Arizona @ 52¢ — open
 - unanimous_2: Virginia vs. Northwestern: O/U 42.5 → Over @ 52¢ — open
 - unanimous_2: Spread: James Madison (-6.5) → James Madison @ 55¢ — open
-- unanimous_2: Spread: Northwestern (-2.5) → Northwestern @ 52¢ — open
-- conviction: Spread: Chargers (-4.5) → Dolphins @ 52¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
