@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 13:40
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 13:56
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 103 | 61 | 34-27 | 56% | 56¢ | $+528 | +5.4% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 278 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
+| unanimous_2 | 280 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
-| conviction | 391 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
+| conviction | 392 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 43 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -60,17 +60,17 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | HomeRunHazard | 157 | 9 | 6-3 | $+1,107 | +13.2% |
-| keeptheblueflag | 209 | 154 | 81-73 | $+1,079 | +5.2% |
+| keeptheblueflag | 211 | 154 | 81-73 | $+1,079 | +5.2% |
 | nigiri99 | 570 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Multicoloured-Serf | 128 | 44 | 25-18 | $+693 | +5.6% |
+| Multicoloured-Serf | 129 | 44 | 25-18 | $+693 | +5.6% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
 | cigarettes | 52 | 31 | 17-14 | $+616 | +12.3% |
 | justwins | 19 | 19 | 12-7 | $+564 | +29.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| juice-fruit | 4 | 3 | 3-0 | $+128 | +42.7% |
+| juice-fruit | 5 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 5 | 3 | 3-0 | $+84 | +27.9% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -89,7 +89,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 155 | 85 | 41-44 | $-1,375 | -10.3% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1190 | 517 | 255-260 | $-3,350 | -3.1% |
+| Flaznorp | 1193 | 517 | 255-260 | $-3,350 | -3.1% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -110,6 +110,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Preston North End FC vs. Derby County FC: O/U 2.5 → Over @ 46¢ — open
+- conviction: Fulham FC vs. Brighton & Hove Albion FC: O/U 2.5 → Under @ 48¢ [Flaznorp] — open
+- unanimous_2: Hull City AFC vs. Liverpool FC: O/U 3.5 → Over @ 46¢ — open
 - unanimous_2: Spread: Bengals (-8.5) → Colts @ 48¢ — open
 - unanimous_2: Will Manchester City FC win on 2026-12-26? → No @ 52¢ — open
 - unanimous_2: Spread: Bengals (-6.5) → Bengals @ 60¢ — open
@@ -132,8 +135,5 @@ By price paid (game W-L, ROI)
 - conviction: Exact Score: Hull City AFC 1 - 1 Liverpool FC? → No @ 92¢ [Flaznorp] — open
 - conviction: Spread: Panthers (-3.5) → Steelers @ 56¢ [HomeRunHazard] — open
 - unanimous_2: Duke vs. Arizona → Arizona @ 66¢ — open
-- unanimous_2: Spread: Arizona (-5.5) → Arizona @ 52¢ — open
-- unanimous_2: Virginia vs. Northwestern: O/U 42.5 → Over @ 52¢ — open
-- unanimous_2: Spread: James Madison (-6.5) → James Madison @ 55¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
