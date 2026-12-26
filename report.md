@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 04:50
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 04:55
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
 | unanimous_2 | 264 | 148 | 77-71 | 52% | 55¢ | $+150 | +0.6% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
-| conviction | 381 | 201 | 106-95 | 53% | 59¢ | $-2,370 | -6.5% |
+| conviction | 382 | 201 | 106-95 | 53% | 59¢ | $-2,370 | -6.5% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 43 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -109,6 +109,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Chargers (-4.5) → Dolphins @ 52¢ [mooseborzoi] — open
 - conviction: Titans vs. Raiders → Raiders @ 60¢ [mooseborzoi] — open
 - conviction: Spread: Jets (-2.5) → Jets @ 54¢ [mooseborzoi] — open
 - unanimous_2: Virginia vs. Northwestern → Northwestern @ 56¢ — open
@@ -133,6 +134,5 @@ By price paid (game W-L, ROI)
 - conviction: Nuggets vs. Warriors: O/U 237.5 → Over @ 48¢ [mooseborzoi] — open
 - unanimous_2: Patriots vs. Jets → Patriots @ 42¢ — open
 - conviction: Spread: Bengals (-5.5) → Bengals @ 61¢ [mooseborzoi] — open
-- unanimous_2: Browns vs. Ravens: O/U 40.5 → Over @ 54¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
