@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 10:50
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 11:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 102 | 61 | 34-27 | 56% | 56¢ | $+528 | +5.4% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 273 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
+| unanimous_2 | 274 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
 | conviction | 389 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 145 | 9 | 6-3 | $+1,107 | +13.2% |
+| HomeRunHazard | 147 | 9 | 6-3 | $+1,107 | +13.2% |
 | keeptheblueflag | 208 | 154 | 81-73 | $+1,079 | +5.2% |
 | nigiri99 | 570 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
@@ -85,10 +85,10 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 15 | 12 | 4-8 | $-432 | -30.8% |
 | surfandturf | 32 | 26 | 11-15 | $-432 | -13.9% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
-| mooseborzoi | 50 | 1 | 0-1 | $-800 | -100.0% |
+| mooseborzoi | 51 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 154 | 85 | 41-44 | $-1,375 | -10.3% |
-| Flaznorp | 1164 | 507 | 252-253 | $-3,093 | -2.9% |
+| Flaznorp | 1166 | 509 | 252-255 | $-3,257 | -3.1% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
 
 **Strategies**
@@ -110,6 +110,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Virginia vs. Northwestern: O/U 44.5 → Over @ 48¢ — open
 - conviction: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5 → Over @ 56¢ [skk1ch] — open
 - conviction: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 3.5 → Over @ 34¢ [skk1ch] — open
 - crowd_3: Everton FC vs. Sunderland AFC: O/U 2.5 → Under @ 55¢ — open
@@ -134,6 +135,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Virginia vs. Northwestern → Northwestern @ 56¢ — open
 - conviction: Spread: Ravens (-4.5) → Browns @ 58¢ [mooseborzoi] — open
 - conviction: Bengals vs. Colts → Bengals @ 80¢ [mooseborzoi] — open
-- unanimous_2: W35 Pune: Sahaja Yamalapalli vs Franziska Sziedat → Franziska Sziedat @ 24¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
