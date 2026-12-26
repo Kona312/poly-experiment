@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 21:50
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 22:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 18 | 17 | 10-7 | 59% | 67¢ | $-68 | -4.0% |
 | unanimous_2 | 316 | 161 | 81-80 | 50% | 55¢ | $-719 | -2.7% |
 | whale_100k | 65 | 51 | 26-25 | 51% | 55¢ | $-145 | -2.3% |
-| conviction | 436 | 212 | 109-103 | 51% | 59¢ | $-2,901 | -7.4% |
+| conviction | 437 | 212 | 109-103 | 51% | 59¢ | $-2,901 | -7.4% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 46 | 39 | 16-23 | 41% | 41¢ | $+184 | +4.1% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 228 | 10 | 7-3 | $+1,526 | +15.6% |
+| HomeRunHazard | 229 | 10 | 7-3 | $+1,526 | +15.6% |
 | Multicoloured-Serf | 155 | 53 | 31-21 | $+1,207 | +8.9% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | keeptheblueflag | 232 | 164 | 85-79 | $+896 | +4.1% |
@@ -87,7 +87,7 @@ By price paid (game W-L, ROI)
 | surfandturf | 37 | 28 | 12-16 | $-449 | -13.6% |
 | 0x492442EaB586F242B53bDa | 16 | 13 | 4-9 | $-532 | -35.5% |
 | mooseborzoi | 95 | 2 | 1-1 | $-598 | -54.4% |
-| chubbytoro | 38 | 21 | 10-11 | $-638 | -21.3% |
+| chubbytoro | 39 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 158 | 113 | 56-57 | $-877 | -5.7% |
 | AnonymousUsername | 168 | 93 | 45-48 | $-1,022 | -7.0% |
 | Robloxlegend2008 | 173 | 74 | 30-44 | $-3,337 | -19.5% |
@@ -112,6 +112,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Pelicans vs. Nets → Nets @ 56¢ [chubbytoro] — open
 - conviction: Pacers vs. Jazz: O/U 232.5 → Over @ 50¢ [Multicoloured-Serf] — open
 - pre:crowd_3: Spread: Bengals (-9.5) → Bengals @ 50¢ — open
 - unanimous_2: Spread: Bengals (-17.5) → Bengals @ 30¢ — open
@@ -136,6 +137,5 @@ By price paid (game W-L, ROI)
 - pre:whale_100k: Will Manchester City FC win on 2026-12-26? → Yes @ 50¢ [keeptheblueflag] — open
 - whale_100k: Will Manchester City FC win on 2026-12-26? → Yes @ 50¢ [keeptheblueflag] — open
 - conviction: Newcastle United FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ [Flaznorp] — open
-- unanimous_2: Newcastle United FC vs. Manchester City FC: O/U 2.5 → Over @ 62¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
