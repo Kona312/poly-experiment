@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 107 traders watched · updated Dec 26 03:36
+Started Dec 14, 2026 · day 12 of 30 · 107 traders watched · updated Dec 26 03:51
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 43 | 37 | 21-16 | 57% | 59¢ | $+72 | +1.7% |
-| crowd_3 | 99 | 58 | 32-26 | 55% | 56¢ | $+475 | +5.6% |
+| crowd_3 | 100 | 58 | 32-26 | 55% | 56¢ | $+475 | +5.6% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
 | unanimous_2 | 262 | 147 | 76-71 | 52% | 55¢ | $-33 | -0.1% |
@@ -68,7 +68,7 @@ By price paid (game W-L, ROI)
 | cigarettes | 50 | 30 | 17-13 | $+716 | +14.6% |
 | justwins | 19 | 18 | 11-7 | $+473 | +26.3% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
-| Multicoloured-Serf | 124 | 42 | 23-18 | $+407 | +3.5% |
+| Multicoloured-Serf | 125 | 42 | 23-18 | $+407 | +3.5% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 5 | 3 | 3-0 | $+84 | +27.9% |
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 146 | 84 | 40-44 | $-1,477 | -11.1% |
-| Flaznorp | 1120 | 500 | 247-251 | $-3,027 | -2.9% |
+| Flaznorp | 1121 | 501 | 248-251 | $-3,005 | -2.9% |
 | Robloxlegend2008 | 171 | 72 | 29-43 | $-3,422 | -20.9% |
 
 **Strategies**
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Will Aston Villa FC win on 2026-12-26? → No @ 56¢ — open
 - conviction: Spread: Nuggets (-3.5) → Warriors @ 50¢ [mooseborzoi] — open
 - conviction: Spread: Nuggets (-2.5) → Warriors @ 46¢ [mooseborzoi] — open
 - pre:crowd_3: Spread: Nuggets (-5.5) → Warriors @ 57¢ — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Nuggets vs. Warriors: O/U 234.5 → Over @ 56¢ — open
 - crowd_3: Nuggets vs. Warriors: O/U 235.5 → Over @ 52¢ — open
 - crowd_3: Bengals vs. Colts → Bengals @ 78¢ — open
-- crowd_3: Spread: Nuggets (-4.5) → Warriors @ 54¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
