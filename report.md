@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 11:25
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 11:41
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 103 | 61 | 34-27 | 56% | 56¢ | $+528 | +5.4% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 274 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
+| unanimous_2 | 275 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
 | conviction | 391 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -64,7 +64,7 @@ By price paid (game W-L, ROI)
 | nigiri99 | 570 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Multicoloured-Serf | 127 | 44 | 25-18 | $+693 | +5.6% |
+| Multicoloured-Serf | 128 | 44 | 25-18 | $+693 | +5.6% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
 | cigarettes | 51 | 31 | 17-14 | $+616 | +12.3% |
 | justwins | 19 | 19 | 12-7 | $+564 | +29.7% |
@@ -87,8 +87,8 @@ By price paid (game W-L, ROI)
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | mooseborzoi | 51 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
-| AnonymousUsername | 154 | 85 | 41-44 | $-1,375 | -10.3% |
-| Flaznorp | 1171 | 511 | 253-256 | $-3,007 | -2.8% |
+| AnonymousUsername | 155 | 85 | 41-44 | $-1,375 | -10.3% |
+| Flaznorp | 1176 | 513 | 254-257 | $-3,061 | -2.9% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
 
 **Strategies**
@@ -110,6 +110,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Sheffield United FC vs. Middlesbrough FC: O/U 2.5 → Under @ 46¢ — open
 - conviction: Hull City AFC vs. Liverpool FC: O/U 1.5 → Over @ 86¢ [Flaznorp] — open
 - crowd_3: Aston Villa FC vs. Leeds United FC: O/U 2.5 → Under @ 48¢ — open
 - conviction: Aston Villa FC vs. Leeds United FC: O/U 2.5 → Over @ 52¢ [keeptheblueflag] — open
@@ -134,6 +135,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Chargers (-4.5) → Dolphins @ 52¢ [mooseborzoi] — open
 - conviction: Titans vs. Raiders → Raiders @ 60¢ [mooseborzoi] — open
 - conviction: Spread: Jets (-2.5) → Jets @ 54¢ [mooseborzoi] — open
-- unanimous_2: Virginia vs. Northwestern → Northwestern @ 56¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
