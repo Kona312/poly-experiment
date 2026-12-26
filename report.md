@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 07:56
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 08:12
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 101 | 61 | 34-27 | 56% | 56¢ | $+528 | +5.4% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 271 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
+| unanimous_2 | 272 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
-| conviction | 386 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
+| conviction | 387 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 43 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -87,8 +87,8 @@ By price paid (game W-L, ROI)
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | mooseborzoi | 50 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
-| AnonymousUsername | 150 | 85 | 41-44 | $-1,375 | -10.3% |
-| Flaznorp | 1137 | 504 | 250-252 | $-3,036 | -2.9% |
+| AnonymousUsername | 152 | 85 | 41-44 | $-1,375 | -10.3% |
+| Flaznorp | 1141 | 504 | 250-252 | $-3,036 | -2.9% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
 
 **Strategies**
@@ -110,6 +110,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Everton FC vs. Sunderland AFC: O/U 2.5 → Under @ 52¢ [Flaznorp] — open
+- unanimous_2: Everton FC vs. Sunderland AFC: O/U 2.5 → Under @ 52¢ — open
 - conviction: Hull City AFC vs. Liverpool FC: O/U 3.5 → Over @ 46¢ [keeptheblueflag] — open
 - conviction: Spread: Northwestern (-2.5) → Northwestern @ 53¢ [mooseborzoi] — open
 - unanimous_2: Spread: James Madison (-7.5) → James Madison @ 48¢ — open
@@ -133,7 +135,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Nuggets (-3.5) → Warriors @ 50¢ [mooseborzoi] — lost (-100)
 - conviction: Spread: Nuggets (-2.5) → Warriors @ 46¢ [mooseborzoi] — lost (-100)
 - pre:crowd_3: Spread: Nuggets (-5.5) → Warriors @ 57¢ — lost (-100)
-- pre:crowd_3: Nuggets vs. Warriors: O/U 234.5 → Over @ 55¢ — lost (-100)
-- pre:crowd_3: Nuggets vs. Warriors: O/U 235.5 → Over @ 52¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
