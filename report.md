@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 107 traders watched · updated Dec 26 04:11
+Started Dec 14, 2026 · day 12 of 30 · 107 traders watched · updated Dec 26 04:26
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 100 | 59 | 33-26 | 56% | 56¢ | $+571 | +6.5% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 262 | 147 | 76-71 | 52% | 55¢ | $-42 | -0.2% |
+| unanimous_2 | 263 | 147 | 76-71 | 52% | 55¢ | $-42 | -0.2% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
 | conviction | 377 | 201 | 105-96 | 52% | 59¢ | $-2,502 | -6.9% |
 | follow:BreakTheBank | 44 | 17 | 11-6 | 65% | 48¢ | $+1,352 | +36.5% |
@@ -59,13 +59,13 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 118 | 7 | 5-2 | $+1,591 | +23.7% |
+| HomeRunHazard | 120 | 7 | 5-2 | $+1,591 | +23.7% |
 | keeptheblueflag | 207 | 152 | 81-71 | $+1,386 | +7.0% |
 | BreakTheBank | 44 | 17 | 11-6 | $+1,352 | +36.5% |
 | nigiri99 | 570 | 242 | 143-99 | $+1,328 | +2.4% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| cigarettes | 50 | 30 | 17-13 | $+716 | +14.6% |
+| cigarettes | 51 | 30 | 17-13 | $+716 | +14.6% |
 | justwins | 19 | 19 | 12-7 | $+564 | +29.7% |
 | Multicoloured-Serf | 125 | 43 | 24-18 | $+409 | +3.5% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 146 | 84 | 40-44 | $-1,477 | -11.1% |
-| Flaznorp | 1123 | 501 | 248-251 | $-3,005 | -2.9% |
+| Flaznorp | 1126 | 501 | 248-251 | $-3,005 | -2.9% |
 | Robloxlegend2008 | 171 | 73 | 30-43 | $-3,205 | -19.1% |
 
 **Strategies**
@@ -108,6 +108,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: W35 Pune: Sahaja Yamalapalli vs Franziska Sziedat → Franziska Sziedat @ 24¢ — open
 - crowd_3: Will Aston Villa FC win on 2026-12-26? → No @ 56¢ — open
 - conviction: Spread: Nuggets (-3.5) → Warriors @ 50¢ [mooseborzoi] — open
 - conviction: Spread: Nuggets (-2.5) → Warriors @ 46¢ [mooseborzoi] — open
@@ -132,6 +133,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Nuggets vs. Warriors: O/U 237.5 → Under @ 52¢ — open
 - crowd_3: Nuggets vs. Warriors: O/U 234.5 → Over @ 56¢ — open
 - crowd_3: Nuggets vs. Warriors: O/U 235.5 → Over @ 52¢ — open
-- crowd_3: Bengals vs. Colts → Bengals @ 78¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
