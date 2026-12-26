@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 105 traders watched · updated Dec 26 01:36
+Started Dec 14, 2026 · day 12 of 30 · 105 traders watched · updated Dec 26 01:52
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 43 | 37 | 21-16 | 57% | 59¢ | $+72 | +1.7% |
-| crowd_3 | 91 | 58 | 32-26 | 55% | 56¢ | $+475 | +5.6% |
+| crowd_3 | 92 | 58 | 32-26 | 55% | 56¢ | $+475 | +5.6% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 254 | 146 | 75-71 | 51% | 55¢ | $-176 | -0.7% |
+| unanimous_2 | 255 | 146 | 75-71 | 51% | 55¢ | $-176 | -0.7% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
 | conviction | 371 | 199 | 104-95 | 52% | 59¢ | $-2,753 | -7.8% |
 | follow:BreakTheBank | 44 | 16 | 10-6 | 62% | 48¢ | $+1,148 | +32.8% |
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | nigiri99 | 570 | 240 | 142-98 | $+1,509 | +2.8% |
-| HomeRunHazard | 106 | 6 | 4-2 | $+1,307 | +24.2% |
+| HomeRunHazard | 111 | 6 | 4-2 | $+1,307 | +24.2% |
 | BreakTheBank | 44 | 16 | 10-6 | $+1,148 | +32.8% |
 | keeptheblueflag | 207 | 151 | 80-71 | $+1,125 | +5.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
@@ -85,8 +85,8 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 67 | 43 | 23-20 | $-382 | -5.8% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
-| AnonymousUsername | 142 | 84 | 40-44 | $-1,477 | -11.1% |
-| Flaznorp | 1107 | 500 | 247-251 | $-3,027 | -2.9% |
+| AnonymousUsername | 143 | 84 | 40-44 | $-1,477 | -11.1% |
+| Flaznorp | 1110 | 500 | 247-251 | $-3,027 | -2.9% |
 | Robloxlegend2008 | 168 | 72 | 29-43 | $-3,422 | -20.9% |
 
 **Strategies**
@@ -108,6 +108,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Aston Villa FC win on 2026-12-26? → No @ 55¢ — open
+- crowd_3: Nuggets vs. Warriors → Nuggets @ 60¢ — open
 - conviction: Nuggets vs. Warriors: O/U 236.5 → Over @ 46¢ [keeptheblueflag] — open
 - pre:crowd_3: Rams vs. Seahawks: O/U 38.5 → Under @ 50¢ — open
 - pre:follow:BreakTheBank: Rams vs. Seahawks: O/U 38.5 → Over @ 50¢ [BreakTheBank] — open
@@ -131,7 +133,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Thunder vs. Timberwolves: O/U 223.5 → Under @ 50¢ — open
 - pre:crowd_3: Thunder vs. Timberwolves → Timberwolves @ 62¢ — open
 - pre:follow:BreakTheBank: Spread: Timberwolves (-3.5) → Thunder @ 48¢ [BreakTheBank] — open
-- follow:BreakTheBank: Spread: Timberwolves (-3.5) → Thunder @ 48¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Spread: Timberwolves (-4.5) → Thunder @ 52¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
