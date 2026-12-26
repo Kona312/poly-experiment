@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 20:06
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 20:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 25 | 21 | 11-10 | 52% | 59¢ | $-120 | -4.8% |
 | money_250k ⭐ | 7 | 7 | 4-3 | 57% | 59¢ | $+19 | +2.8% |
-| crowd_3 | 81 | 44 | 25-19 | 57% | 53¢ | $+771 | +10.4% |
+| crowd_3 | 82 | 44 | 25-19 | 57% | 53¢ | $+771 | +10.4% |
 | money_and_crowd ⭐ | 9 | 9 | 4-5 | 44% | 62¢ | $-105 | -11.6% |
 | whale_100k | 35 | 27 | 9-18 | 33% | 55¢ | $-1,176 | -34.6% |
 | follow:BreakTheBank ⭐ | 29 | 11 | 6-5 | 55% | 48¢ | $-41 | -1.4% |
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 46 | 39 | 22-17 | 56% | 59¢ | $+132 | +2.9% |
-| crowd_3 | 125 | 68 | 39-29 | 57% | 55¢ | $+1,026 | +9.6% |
+| crowd_3 | 126 | 68 | 39-29 | 57% | 55¢ | $+1,026 | +9.6% |
 | money_250k | 11 | 11 | 7-4 | 64% | 60¢ | $+139 | +12.7% |
 | money_and_crowd | 18 | 17 | 10-7 | 59% | 67¢ | $-68 | -4.0% |
 | unanimous_2 | 314 | 160 | 81-79 | 51% | 55¢ | $-521 | -2.0% |
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 152 | 52 | 31-20 | $+1,230 | +9.3% |
-| nigiri99 | 624 | 245 | 146-99 | $+1,150 | +2.0% |
-| HomeRunHazard | 221 | 9 | 6-3 | $+1,107 | +13.2% |
+| Multicoloured-Serf | 153 | 52 | 31-20 | $+1,230 | +9.3% |
+| nigiri99 | 625 | 245 | 146-99 | $+1,150 | +2.0% |
+| HomeRunHazard | 224 | 9 | 6-3 | $+1,107 | +13.2% |
 | keeptheblueflag | 230 | 163 | 85-78 | $+1,096 | +5.1% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -84,13 +84,13 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 54 | 38 | 19-19 | $-416 | -7.8% |
 | 0xBc43c8bfBC4d77c2FC9011 | 72 | 45 | 24-21 | $-427 | -6.3% |
 | surfandturf | 35 | 28 | 12-16 | $-449 | -13.6% |
-| 0x492442EaB586F242B53bDa | 15 | 13 | 4-9 | $-532 | -35.5% |
+| 0x492442EaB586F242B53bDa | 16 | 13 | 4-9 | $-532 | -35.5% |
 | chubbytoro | 37 | 21 | 10-11 | $-638 | -21.3% |
 | mooseborzoi | 89 | 1 | 0-1 | $-800 | -100.0% |
-| 0x2c33 | 157 | 113 | 56-57 | $-877 | -5.7% |
-| AnonymousUsername | 166 | 93 | 45-48 | $-1,022 | -7.0% |
-| Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1271 | 573 | 289-282 | $-3,601 | -3.0% |
+| 0x2c33 | 158 | 113 | 56-57 | $-877 | -5.7% |
+| AnonymousUsername | 168 | 93 | 45-48 | $-1,022 | -7.0% |
+| Robloxlegend2008 | 173 | 74 | 30-44 | $-3,337 | -19.5% |
+| Flaznorp | 1272 | 575 | 289-284 | $-3,974 | -3.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -111,6 +111,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Hornets vs. Hawks → Hornets @ 32¢ — open
+- crowd_3: Hornets vs. Hawks → Hornets @ 32¢ — open
 - unanimous_2: Spread: Chargers (-3.5) → Dolphins @ 48¢ — open
 - unanimous_2: Spread: UCF (-2.5) → Minnesota @ 44¢ — open
 - unanimous_2: Hornets vs. Hawks: O/U 211.5 → Under @ 50¢ — open
@@ -134,7 +136,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: North Carolina (-4.5) → North Carolina @ 62¢ — open
 - unanimous_2: Spread: Bengals (-3.5) → Bengals @ 68¢ — open
 - crowd_3: Pelicans vs. Nets → Pelicans @ 44¢ — open
-- conviction: James Madison vs. Pittsburgh: O/U 47.5 → Over @ 52¢ [HomeRunHazard] — open
-- conviction: Hornets vs. Hawks → Hornets @ 34¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
