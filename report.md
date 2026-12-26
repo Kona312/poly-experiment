@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 12 of 30 · 105 traders watched · updated Dec 26 01:52
+Started Dec 14, 2026 · day 12 of 30 · 107 traders watched · updated Dec 26 02:07
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 43 | 37 | 21-16 | 57% | 59¢ | $+72 | +1.7% |
-| crowd_3 | 92 | 58 | 32-26 | 55% | 56¢ | $+475 | +5.6% |
+| crowd_3 | 97 | 58 | 32-26 | 55% | 56¢ | $+475 | +5.6% |
 | money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 255 | 146 | 75-71 | 51% | 55¢ | $-176 | -0.7% |
+| unanimous_2 | 260 | 146 | 75-71 | 51% | 55¢ | $-176 | -0.7% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
-| conviction | 371 | 199 | 104-95 | 52% | 59¢ | $-2,753 | -7.8% |
+| conviction | 372 | 199 | 104-95 | 52% | 59¢ | $-2,753 | -7.8% |
 | follow:BreakTheBank | 44 | 16 | 10-6 | 62% | 48¢ | $+1,148 | +32.8% |
 | fade_money | 43 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | nigiri99 | 570 | 240 | 142-98 | $+1,509 | +2.8% |
-| HomeRunHazard | 111 | 6 | 4-2 | $+1,307 | +24.2% |
+| HomeRunHazard | 112 | 6 | 4-2 | $+1,307 | +24.2% |
 | BreakTheBank | 44 | 16 | 10-6 | $+1,148 | +32.8% |
 | keeptheblueflag | 207 | 151 | 80-71 | $+1,125 | +5.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
@@ -69,7 +69,7 @@ By price paid (game W-L, ROI)
 | justwins | 19 | 18 | 11-7 | $+473 | +26.3% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| Multicoloured-Serf | 123 | 41 | 22-18 | $+191 | +1.7% |
+| Multicoloured-Serf | 124 | 41 | 22-18 | $+191 | +1.7% |
 | juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 5 | 3 | 3-0 | $+84 | +27.9% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -78,15 +78,15 @@ By price paid (game W-L, ROI)
 | sinasinner | 14 | 13 | 7-6 | $-75 | -5.4% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| surfandturf | 30 | 24 | 11-13 | $-232 | -8.0% |
+| surfandturf | 31 | 24 | 11-13 | $-232 | -8.0% |
 | CUTJALENHURTS | 53 | 37 | 19-18 | $-316 | -6.1% |
 | 0x492442EaB586F242B53bDa | 13 | 11 | 4-7 | $-332 | -25.5% |
-| 0xb14d2301f9efb07805f82c | 13 | 1 | 0-1 | $-370 | -61.7% |
 | 0xBc43c8bfBC4d77c2FC9011 | 67 | 43 | 23-20 | $-382 | -5.8% |
+| 0xb14d2301f9efb07805f82c | 13 | 2 | 0-2 | $-470 | -67.2% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 143 | 84 | 40-44 | $-1,477 | -11.1% |
-| Flaznorp | 1110 | 500 | 247-251 | $-3,027 | -2.9% |
+| Flaznorp | 1112 | 500 | 247-251 | $-3,027 | -2.9% |
 | Robloxlegend2008 | 168 | 72 | 29-43 | $-3,422 | -20.9% |
 
 **Strategies**
@@ -108,6 +108,17 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Patriots vs. Jets → Patriots @ 42¢ — open
+- conviction: Spread: Bengals (-5.5) → Bengals @ 61¢ [mooseborzoi] — open
+- unanimous_2: Browns vs. Ravens: O/U 40.5 → Over @ 54¢ — open
+- unanimous_2: Spread: Jets (-2.5) → Jets @ 54¢ — open
+- unanimous_2: Spread: Panthers (-3.5) → Steelers @ 56¢ — open
+- unanimous_2: Spread: Buccaneers (-2.5) → Falcons @ 44¢ — open
+- crowd_3: Nuggets vs. Warriors: O/U 237.5 → Under @ 52¢ — open
+- crowd_3: Nuggets vs. Warriors: O/U 234.5 → Over @ 56¢ — open
+- crowd_3: Nuggets vs. Warriors: O/U 235.5 → Over @ 52¢ — open
+- crowd_3: Bengals vs. Colts → Bengals @ 78¢ — open
+- crowd_3: Spread: Nuggets (-4.5) → Warriors @ 54¢ — open
 - unanimous_2: Will Aston Villa FC win on 2026-12-26? → No @ 55¢ — open
 - crowd_3: Nuggets vs. Warriors → Nuggets @ 60¢ — open
 - conviction: Nuggets vs. Warriors: O/U 236.5 → Over @ 46¢ [keeptheblueflag] — open
@@ -122,16 +133,5 @@ By price paid (game W-L, ROI)
 - conviction: Rams vs. Seahawks → Rams @ 34¢ [keeptheblueflag] — open
 - pre:follow:BreakTheBank: Spread: Seahawks (-2.5) → Rams @ 40¢ [BreakTheBank] — open
 - follow:BreakTheBank: Spread: Seahawks (-2.5) → Rams @ 40¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Spread: Seahawks (-4.5) → Rams @ 52¢ [BreakTheBank] — open
-- follow:BreakTheBank: Spread: Seahawks (-4.5) → Rams @ 52¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Spread: Seahawks (-3.5) → Rams @ 48¢ [BreakTheBank] — open
-- follow:BreakTheBank: Spread: Seahawks (-3.5) → Rams @ 48¢ [BreakTheBank] — open
-- conviction: Thunder vs. Timberwolves: 1H O/U 114.5 → Under @ 67¢ [0xb14d2301f9efb07805f82c] — open
-- unanimous_2: Thunder vs. Timberwolves: O/U 224.5 → Under @ 52¢ — open
-- conviction: Thunder vs. Timberwolves: O/U 221.5 → Over @ 55¢ [HomeRunHazard] — open
-- conviction: Thunder vs. Timberwolves: 1H O/U 110.5 → Under @ 55¢ [0xb14d2301f9efb07805f82c] — open
-- pre:crowd_3: Thunder vs. Timberwolves: O/U 223.5 → Under @ 50¢ — open
-- pre:crowd_3: Thunder vs. Timberwolves → Timberwolves @ 62¢ — open
-- pre:follow:BreakTheBank: Spread: Timberwolves (-3.5) → Thunder @ 48¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
