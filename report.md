@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 17:50
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 18:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 18 | 16 | 9-7 | 56% | 67¢ | $-228 | -14.3% |
 | unanimous_2 | 300 | 156 | 80-76 | 51% | 55¢ | $-259 | -1.0% |
 | whale_100k | 64 | 49 | 25-24 | 51% | 55¢ | $-205 | -3.4% |
-| conviction | 422 | 206 | 108-98 | 52% | 59¢ | $-2,668 | -7.1% |
+| conviction | 425 | 206 | 108-98 | 52% | 59¢ | $-2,668 | -7.1% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 46 | 38 | 16-22 | 42% | 41¢ | $+284 | +6.5% |
 
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 205 | 9 | 6-3 | $+1,107 | +13.2% |
-| Multicoloured-Serf | 146 | 49 | 29-19 | $+1,099 | +8.5% |
-| nigiri99 | 600 | 243 | 144-99 | $+975 | +1.7% |
+| HomeRunHazard | 209 | 9 | 6-3 | $+1,107 | +13.2% |
+| Multicoloured-Serf | 148 | 49 | 29-19 | $+1,099 | +8.5% |
+| nigiri99 | 606 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | keeptheblueflag | 225 | 158 | 82-76 | $+920 | +4.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -86,11 +86,11 @@ By price paid (game W-L, ROI)
 | surfandturf | 34 | 27 | 12-15 | $-349 | -10.9% |
 | 0x492442EaB586F242B53bDa | 15 | 12 | 4-8 | $-432 | -30.8% |
 | chubbytoro | 36 | 21 | 10-11 | $-638 | -21.3% |
-| mooseborzoi | 75 | 1 | 0-1 | $-800 | -100.0% |
+| mooseborzoi | 76 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 156 | 111 | 54-57 | $-972 | -6.4% |
 | AnonymousUsername | 165 | 89 | 43-46 | $-1,173 | -8.3% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1252 | 564 | 285-277 | $-3,393 | -2.9% |
+| Flaznorp | 1253 | 565 | 286-277 | $-3,387 | -2.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -111,6 +111,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Pistons vs. Bulls: O/U 225.5 → Under @ 50¢ [Multicoloured-Serf] — open
+- conviction: Newcastle United FC vs. Manchester City FC: O/U 2.5 → Over @ 62¢ [Flaznorp] — open
+- conviction: Pelicans vs. Nets: O/U 225.5 → Over @ 48¢ [HomeRunHazard] — open
 - unanimous_2: Spread: James Madison (-8.5) → James Madison @ 54¢ — open
 - pre:crowd_3: Trail Blazers vs. Wizards → Wizards @ 28¢ — open
 - crowd_3: Grizzlies vs. Clippers: O/U 220.5 → Over @ 52¢ — open
@@ -133,8 +136,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Trail Blazers vs. Wizards: O/U 220.5 → Under @ 48¢ — open
 - conviction: Spread: James Madison (-10.5) → James Madison @ 47¢ [HomeRunHazard] — open
 - conviction: Spread: James Madison (-7.5) → James Madison @ 56¢ [HomeRunHazard] — open
-- conviction: Spread: Trail Blazers (-8.5) → Wizards @ 54¢ [HomeRunHazard] — open
-- unanimous_2: Will Hull City AFC vs. Liverpool FC end in a draw? → No @ 78¢ — open
-- unanimous_2: Bengals Team Total: O/U 30.5 → Over @ 57¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
