@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 22:20
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 22:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 26 | 21 | 11-10 | 52% | 60¢ | $-120 | -4.8% |
 | money_250k ⭐ | 7 | 7 | 4-3 | 57% | 59¢ | $+19 | +2.8% |
-| crowd_3 | 85 | 46 | 26-20 | 57% | 53¢ | $+816 | +10.3% |
+| crowd_3 | 85 | 47 | 26-21 | 55% | 53¢ | $+814 | +10.0% |
 | money_and_crowd ⭐ | 9 | 9 | 4-5 | 44% | 62¢ | $-105 | -11.6% |
 | whale_100k | 36 | 28 | 10-18 | 36% | 55¢ | $-1,077 | -30.8% |
 | follow:BreakTheBank ⭐ | 29 | 11 | 6-5 | 55% | 48¢ | $-41 | -1.4% |
@@ -21,7 +21,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|
 | money_100k | 1-0 (+160%) | 8-9 (-9%) | 3-2 (-23%) | — |
 | money_250k ⭐ | — | 3-3 (-2%) | 1-0 (+34%) | — |
-| crowd_3 | 5-4 (+71%) | 16-21 (+1%) | 8-1 (+14%) | — |
+| crowd_3 | 5-4 (+71%) | 16-22 (+1%) | 8-1 (+14%) | — |
 | money_and_crowd ⭐ | 1-0 (+160%) | 2-4 (-30%) | 1-1 (-43%) | — |
 | whale_100k | 1-3 (-35%) | 8-15 (-34%) | 3-1 (-4%) | — |
 | follow:BreakTheBank ⭐ | 0-5 (-100%) | 5-3 (+30%) | 1-0 (+34%) | — |
@@ -31,27 +31,27 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 46 | 39 | 22-17 | 56% | 59¢ | $+132 | +2.9% |
-| crowd_3 | 127 | 70 | 40-30 | 57% | 55¢ | $+1,097 | +9.8% |
+| money_100k | 47 | 39 | 22-17 | 56% | 59¢ | $+132 | +2.9% |
+| crowd_3 | 128 | 71 | 40-31 | 56% | 55¢ | $+1,074 | +9.4% |
 | money_250k | 11 | 11 | 7-4 | 64% | 60¢ | $+139 | +12.7% |
 | money_and_crowd | 18 | 17 | 10-7 | 59% | 67¢ | $-68 | -4.0% |
-| unanimous_2 | 316 | 163 | 82-81 | 50% | 55¢ | $-720 | -2.6% |
-| whale_100k | 65 | 52 | 27-25 | 52% | 55¢ | $-47 | -0.7% |
-| conviction | 437 | 215 | 111-104 | 52% | 59¢ | $-2,844 | -7.1% |
+| unanimous_2 | 318 | 164 | 82-82 | 50% | 55¢ | $-751 | -2.7% |
+| whale_100k | 66 | 52 | 27-25 | 52% | 55¢ | $-47 | -0.7% |
+| conviction | 438 | 216 | 112-104 | 52% | 59¢ | $-2,569 | -6.4% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
-| fade_money | 46 | 39 | 16-23 | 41% | 41¢ | $+184 | +4.1% |
+| fade_money | 47 | 39 | 16-23 | 41% | 41¢ | $+184 | +4.1% |
 
 By price paid (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 2-1 (+78%) | 14-14 (-0%) | 8-3 (-9%) | — |
-| crowd_3 | 6-4 (+90%) | 26-27 (+3%) | 13-4 (-3%) | — |
+| crowd_3 | 6-4 (+90%) | 26-28 (+3%) | 13-4 (-3%) | — |
 | money_250k | — | 5-3 (+22%) | 2-1 (-12%) | — |
 | money_and_crowd | 1-0 (+160%) | 4-5 (-16%) | 5-2 (-13%) | — |
-| unanimous_2 | 8-14 (+2%) | 65-67 (-3%) | 26-9 (-4%) | 5-0 (+6%) |
+| unanimous_2 | 8-14 (+2%) | 65-68 (-3%) | 26-9 (-4%) | 5-0 (+6%) |
 | whale_100k | 2-3 (+13%) | 22-20 (-2%) | 7-2 (-3%) | — |
-| conviction | 10-16 (-0%) | 75-89 (-10%) | 44-12 (+1%) | 28-3 (-3%) |
+| conviction | 10-16 (-0%) | 76-89 (-9%) | 44-12 (+1%) | 28-3 (-3%) |
 | follow:BreakTheBank | 0-7 (-100%) | 10-5 (+45%) | 2-0 (+27%) | — |
 | fade_money | 5-12 (+17%) | 12-13 (-5%) | 1-0 (+32%) | — |
 
@@ -59,15 +59,15 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 230 | 10 | 7-3 | $+1,526 | +15.6% |
-| Multicoloured-Serf | 155 | 54 | 31-22 | $+1,107 | +8.1% |
+| HomeRunHazard | 232 | 11 | 7-4 | $+1,500 | +14.1% |
+| Multicoloured-Serf | 156 | 55 | 31-23 | $+1,007 | +7.3% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| nigiri99 | 627 | 248 | 148-100 | $+923 | +1.6% |
+| nigiri99 | 628 | 249 | 148-101 | $+879 | +1.5% |
+| cigarettes | 54 | 33 | 18-15 | $+731 | +13.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 20 | 13-7 | $+658 | +32.9% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
-| keeptheblueflag | 233 | 167 | 85-82 | $+596 | +2.7% |
-| cigarettes | 54 | 32 | 17-15 | $+537 | +10.3% |
+| keeptheblueflag | 234 | 168 | 85-83 | $+496 | +2.2% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | CoffeeDespiser | 5 | 4 | 4-0 | $+225 | +56.2% |
@@ -83,15 +83,15 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | CUTJALENHURTS | 54 | 38 | 19-19 | $-416 | -7.8% |
-| 0xBc43c8bfBC4d77c2FC9011 | 72 | 45 | 24-21 | $-427 | -6.3% |
 | 0x492442EaB586F242B53bDa | 16 | 13 | 4-9 | $-532 | -35.5% |
 | surfandturf | 37 | 29 | 12-17 | $-549 | -16.1% |
-| mooseborzoi | 95 | 2 | 1-1 | $-598 | -54.4% |
+| 0xBc43c8bfBC4d77c2FC9011 | 72 | 47 | 24-23 | $-627 | -9.0% |
 | chubbytoro | 39 | 21 | 10-11 | $-638 | -21.3% |
+| AnonymousUsername | 168 | 95 | 47-48 | $-815 | -5.4% |
+| mooseborzoi | 96 | 3 | 1-2 | $-863 | -45.4% |
 | 0x2c33 | 158 | 113 | 56-57 | $-877 | -5.7% |
-| AnonymousUsername | 168 | 94 | 46-48 | $-892 | -6.0% |
 | Robloxlegend2008 | 173 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1272 | 583 | 294-287 | $-3,736 | -3.0% |
+| Flaznorp | 1272 | 584 | 295-287 | $-3,572 | -2.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -112,6 +112,13 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Pistons vs. Bulls: O/U 225.5 → Under @ 50¢ — open
+- conviction: Spread: Nets (-1.5) → Nets @ 52¢ [HomeRunHazard] — open
+- crowd_3: Pistons vs. Bulls → Pistons @ 62¢ — open
+- unanimous_2: Spread: Florida Panthers (-1.5) → Tampa Bay Lightning @ 72¢ — open
+- fade_money: Pelicans vs. Nets → Pelicans @ 44¢ — open
+- whale_100k: Pelicans vs. Nets → Nets @ 56¢ [robloxgamblemaster-2008-] — open
+- money_100k: Pelicans vs. Nets → Nets @ 56¢ — open
 - conviction: Pelicans vs. Nets → Nets @ 56¢ [chubbytoro] — open
 - conviction: Pacers vs. Jazz: O/U 232.5 → Over @ 50¢ [Multicoloured-Serf] — open
 - pre:crowd_3: Spread: Bengals (-9.5) → Bengals @ 50¢ — open
@@ -130,12 +137,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: UCF (-2.5) → Minnesota @ 44¢ — open
 - unanimous_2: Hornets vs. Hawks: O/U 211.5 → Under @ 50¢ — open
 - unanimous_2: 1H Spread: Bengals (-6.5) → Bengals @ 52¢ — open
-- conviction: Spread: Newcastle United FC (-2.5) → Manchester City FC @ 97¢ [Flaznorp] — won (+3)
-- unanimous_2: Spread: Detroit Red Wings (-1.5) → Detroit Red Wings @ 26¢ — open
-- unanimous_2: Marshall vs. Central Michigan: O/U 42.5 → Over @ 54¢ — open
-- pre:crowd_3: Will Manchester City FC win on 2026-12-26? → No @ 50¢ — lost (-100)
-- pre:whale_100k: Will Manchester City FC win on 2026-12-26? → Yes @ 50¢ [keeptheblueflag] — won (+98)
-- whale_100k: Will Manchester City FC win on 2026-12-26? → Yes @ 50¢ [keeptheblueflag] — won (+98)
-- conviction: Newcastle United FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ [Flaznorp] — won (+26)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
