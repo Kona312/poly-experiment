@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 19:50
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 20:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 125 | 68 | 39-29 | 57% | 55¢ | $+1,026 | +9.6% |
 | money_250k | 11 | 11 | 7-4 | 64% | 60¢ | $+139 | +12.7% |
 | money_and_crowd | 18 | 17 | 10-7 | 59% | 67¢ | $-68 | -4.0% |
-| unanimous_2 | 312 | 160 | 81-79 | 51% | 55¢ | $-521 | -2.0% |
+| unanimous_2 | 314 | 160 | 81-79 | 51% | 55¢ | $-521 | -2.0% |
 | whale_100k | 65 | 51 | 26-25 | 51% | 55¢ | $-145 | -2.3% |
 | conviction | 433 | 211 | 108-103 | 51% | 59¢ | $-3,140 | -8.1% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Multicoloured-Serf | 151 | 52 | 31-20 | $+1,230 | +9.3% |
-| nigiri99 | 622 | 245 | 146-99 | $+1,150 | +2.0% |
-| HomeRunHazard | 218 | 9 | 6-3 | $+1,107 | +13.2% |
-| keeptheblueflag | 229 | 163 | 85-78 | $+1,096 | +5.1% |
+| Multicoloured-Serf | 152 | 52 | 31-20 | $+1,230 | +9.3% |
+| nigiri99 | 624 | 245 | 146-99 | $+1,150 | +2.0% |
+| HomeRunHazard | 221 | 9 | 6-3 | $+1,107 | +13.2% |
+| keeptheblueflag | 230 | 163 | 85-78 | $+1,096 | +5.1% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
@@ -90,7 +90,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 157 | 113 | 56-57 | $-877 | -5.7% |
 | AnonymousUsername | 166 | 93 | 45-48 | $-1,022 | -7.0% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1270 | 573 | 289-282 | $-3,601 | -3.0% |
+| Flaznorp | 1271 | 573 | 289-282 | $-3,601 | -3.0% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -111,6 +111,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Chargers (-3.5) → Dolphins @ 48¢ — open
+- unanimous_2: Spread: UCF (-2.5) → Minnesota @ 44¢ — open
 - unanimous_2: Hornets vs. Hawks: O/U 211.5 → Under @ 50¢ — open
 - unanimous_2: 1H Spread: Bengals (-6.5) → Bengals @ 52¢ — open
 - conviction: Spread: Newcastle United FC (-2.5) → Manchester City FC @ 97¢ [Flaznorp] — open
@@ -134,7 +136,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Pelicans vs. Nets → Pelicans @ 44¢ — open
 - conviction: James Madison vs. Pittsburgh: O/U 47.5 → Over @ 52¢ [HomeRunHazard] — open
 - conviction: Hornets vs. Hawks → Hornets @ 34¢ [mooseborzoi] — open
-- unanimous_2: Spread: North Carolina (-6.5) → North Carolina @ 57¢ — open
-- conviction: Grizzlies vs. Clippers → Grizzlies @ 78¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
