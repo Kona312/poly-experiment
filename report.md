@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 14:27
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 14:43
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 44 | 37 | 21-16 | 57% | 59¢ | $+72 | +1.7% |
-| crowd_3 | 105 | 61 | 34-27 | 56% | 55¢ | $+528 | +5.4% |
-| money_250k | 10 | 10 | 7-3 | 70% | 61¢ | $+239 | +23.9% |
+| crowd_3 | 105 | 62 | 35-27 | 56% | 55¢ | $+639 | +6.5% |
+| money_250k | 11 | 10 | 7-3 | 70% | 60¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 280 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
+| unanimous_2 | 282 | 151 | 78-73 | 52% | 55¢ | $-310 | -1.2% |
 | whale_100k | 61 | 47 | 25-22 | 53% | 56¢ | $-58 | -1.0% |
-| conviction | 393 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
+| conviction | 394 | 203 | 106-97 | 52% | 59¢ | $-2,693 | -7.2% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 44 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -46,12 +46,12 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 1-1 (+37%) | 14-13 (+3%) | 8-3 (-9%) | — |
-| crowd_3 | 4-4 (+58%) | 22-23 (+2%) | 12-4 (-5%) | — |
+| crowd_3 | 4-4 (+58%) | 23-23 (+3%) | 12-4 (-5%) | — |
 | money_250k | — | 5-2 (+39%) | 2-1 (-12%) | — |
 | money_and_crowd | — | 4-5 (-16%) | 5-2 (-13%) | — |
-| unanimous_2 | 8-14 (+2%) | 60-60 (-2%) | 24-7 (-2%) | 4-0 (+7%) |
+| unanimous_2 | 8-14 (+2%) | 60-60 (-2%) | 25-7 (-1%) | 4-0 (+7%) |
 | whale_100k | 1-3 (-23%) | 21-17 (+1%) | 7-2 (-3%) | — |
-| conviction | 9-15 (-6%) | 72-81 (-9%) | 41-12 (-1%) | 26-2 (-1%) |
+| conviction | 9-15 (-6%) | 72-82 (-10%) | 41-12 (-1%) | 26-2 (-1%) |
 | follow:BreakTheBank | 0-7 (-100%) | 10-5 (+45%) | 2-0 (+27%) | — |
 | fade_money | 5-12 (+17%) | 11-12 (-7%) | 1-0 (+32%) | — |
 
@@ -59,22 +59,22 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 159 | 9 | 6-3 | $+1,107 | +13.2% |
-| keeptheblueflag | 211 | 154 | 81-73 | $+1,079 | +5.2% |
+| HomeRunHazard | 160 | 9 | 6-3 | $+1,107 | +13.2% |
+| keeptheblueflag | 211 | 155 | 81-74 | $+979 | +4.7% |
 | nigiri99 | 570 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
+| Multicoloured-Serf | 133 | 45 | 26-18 | $+808 | +6.5% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Multicoloured-Serf | 131 | 44 | 25-18 | $+693 | +5.6% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
 | cigarettes | 52 | 31 | 17-14 | $+616 | +12.3% |
 | justwins | 19 | 19 | 12-7 | $+564 | +29.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
+| skk1ch | 7 | 2 | 2-0 | $+161 | +80.5% |
 | juice-fruit | 5 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 5 | 3 | 3-0 | $+84 | +27.9% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
-| skk1ch | 7 | 1 | 1-0 | $+46 | +46.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | sinasinner | 14 | 13 | 7-6 | $-75 | -5.4% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
@@ -83,13 +83,13 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 53 | 37 | 19-18 | $-316 | -6.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 68 | 44 | 24-20 | $-327 | -4.9% |
 | 0x492442EaB586F242B53bDa | 15 | 12 | 4-8 | $-432 | -30.8% |
-| surfandturf | 32 | 26 | 11-15 | $-432 | -13.9% |
+| surfandturf | 33 | 26 | 11-15 | $-432 | -13.9% |
 | chubbytoro | 30 | 21 | 10-11 | $-638 | -21.3% |
 | mooseborzoi | 54 | 1 | 0-1 | $-800 | -100.0% |
-| 0x2c33 | 151 | 109 | 53-56 | $-1,069 | -7.2% |
-| AnonymousUsername | 157 | 85 | 41-44 | $-1,375 | -10.3% |
+| 0x2c33 | 153 | 109 | 53-56 | $-1,069 | -7.2% |
+| AnonymousUsername | 157 | 86 | 42-44 | $-1,299 | -9.6% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1205 | 517 | 255-260 | $-3,350 | -3.1% |
+| Flaznorp | 1220 | 523 | 257-264 | $-3,557 | -3.2% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -110,6 +110,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Manchester City FC win on 2026-12-26? → No @ 52¢ [Flaznorp] — open
+- unanimous_2: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 1.5 → Over @ 82¢ — open
+- money_250k: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5 → Over @ 58¢ — open
+- unanimous_2: Charlton Athletic FC vs. Southampton FC: O/U 2.5 → Over @ 62¢ — open
 - whale_100k: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 3.5 → Under @ 66¢ [0x2c33] — open
 - crowd_3: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5 → Under @ 44¢ — open
 - fade_money: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5 → Under @ 44¢ — open
@@ -127,13 +131,9 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Will Aston Villa FC win on 2026-12-26? → No @ 56¢ — open
 - unanimous_2: Sheffield United FC vs. Middlesbrough FC: O/U 2.5 → Under @ 46¢ — open
 - conviction: Hull City AFC vs. Liverpool FC: O/U 1.5 → Over @ 86¢ [Flaznorp] — open
-- crowd_3: Aston Villa FC vs. Leeds United FC: O/U 2.5 → Under @ 48¢ — open
-- conviction: Aston Villa FC vs. Leeds United FC: O/U 2.5 → Over @ 52¢ [keeptheblueflag] — open
+- crowd_3: Aston Villa FC vs. Leeds United FC: O/U 2.5 → Under @ 48¢ — won (+111)
+- conviction: Aston Villa FC vs. Leeds United FC: O/U 2.5 → Over @ 52¢ [keeptheblueflag] — lost (-100)
 - unanimous_2: Virginia vs. Northwestern: O/U 44.5 → Over @ 48¢ — open
 - conviction: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5 → Over @ 56¢ [skk1ch] — open
-- conviction: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 3.5 → Over @ 34¢ [skk1ch] — open
-- crowd_3: Everton FC vs. Sunderland AFC: O/U 2.5 → Under @ 55¢ — open
-- unanimous_2: Will Aston Villa FC vs. Leeds United FC end in a draw? → No @ 72¢ — open
-- conviction: Everton FC vs. Sunderland AFC: O/U 2.5 → Under @ 52¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
