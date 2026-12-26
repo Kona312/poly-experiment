@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 11:22
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 11:25
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
 | unanimous_2 | 274 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
-| conviction | 390 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
+| conviction | 391 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 43 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -70,7 +70,7 @@ By price paid (game W-L, ROI)
 | justwins | 19 | 19 | 12-7 | $+564 | +29.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| juice-fruit | 3 | 3 | 3-0 | $+128 | +42.7% |
+| juice-fruit | 4 | 3 | 3-0 | $+128 | +42.7% |
 | CoffeeDespiser | 5 | 3 | 3-0 | $+84 | +27.9% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -88,7 +88,7 @@ By price paid (game W-L, ROI)
 | mooseborzoi | 51 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 154 | 85 | 41-44 | $-1,375 | -10.3% |
-| Flaznorp | 1170 | 511 | 253-256 | $-3,007 | -2.8% |
+| Flaznorp | 1171 | 511 | 253-256 | $-3,007 | -2.8% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
 
 **Strategies**
@@ -110,6 +110,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Hull City AFC vs. Liverpool FC: O/U 1.5 → Over @ 86¢ [Flaznorp] — open
 - crowd_3: Aston Villa FC vs. Leeds United FC: O/U 2.5 → Under @ 48¢ — open
 - conviction: Aston Villa FC vs. Leeds United FC: O/U 2.5 → Over @ 52¢ [keeptheblueflag] — open
 - unanimous_2: Virginia vs. Northwestern: O/U 44.5 → Over @ 48¢ — open
@@ -134,6 +135,5 @@ By price paid (game W-L, ROI)
 - conviction: Titans vs. Raiders → Raiders @ 60¢ [mooseborzoi] — open
 - conviction: Spread: Jets (-2.5) → Jets @ 54¢ [mooseborzoi] — open
 - unanimous_2: Virginia vs. Northwestern → Northwestern @ 56¢ — open
-- crowd_3: Virginia vs. Northwestern → Northwestern @ 56¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
