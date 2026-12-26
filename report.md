@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 10:36
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 10:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
 | unanimous_2 | 273 | 150 | 77-73 | 51% | 55¢ | $-348 | -1.4% |
 | whale_100k | 58 | 47 | 25-22 | 53% | 55¢ | $-58 | -1.0% |
-| conviction | 388 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
+| conviction | 389 | 202 | 106-96 | 52% | 59¢ | $-2,593 | -7.0% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 43 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -74,7 +74,7 @@ By price paid (game W-L, ROI)
 | CoffeeDespiser | 5 | 3 | 3-0 | $+84 | +27.9% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
-| skk1ch | 6 | 1 | 1-0 | $+46 | +46.0% |
+| skk1ch | 7 | 1 | 1-0 | $+46 | +46.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | sinasinner | 14 | 13 | 7-6 | $-75 | -5.4% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
@@ -88,7 +88,7 @@ By price paid (game W-L, ROI)
 | mooseborzoi | 50 | 1 | 0-1 | $-800 | -100.0% |
 | 0x2c33 | 148 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 154 | 85 | 41-44 | $-1,375 | -10.3% |
-| Flaznorp | 1163 | 507 | 252-253 | $-3,093 | -2.9% |
+| Flaznorp | 1164 | 507 | 252-253 | $-3,093 | -2.9% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
 
 **Strategies**
@@ -110,6 +110,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5 → Over @ 56¢ [skk1ch] — open
 - conviction: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 3.5 → Over @ 34¢ [skk1ch] — open
 - crowd_3: Everton FC vs. Sunderland AFC: O/U 2.5 → Under @ 55¢ — open
 - unanimous_2: Will Aston Villa FC vs. Leeds United FC end in a draw? → No @ 72¢ — open
@@ -134,6 +135,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Ravens (-4.5) → Browns @ 58¢ [mooseborzoi] — open
 - conviction: Bengals vs. Colts → Bengals @ 80¢ [mooseborzoi] — open
 - unanimous_2: W35 Pune: Sahaja Yamalapalli vs Franziska Sziedat → Franziska Sziedat @ 24¢ — lost (-100)
-- crowd_3: Will Aston Villa FC win on 2026-12-26? → No @ 56¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
