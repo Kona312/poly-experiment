@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 16:37
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 16:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 24 | 19 | 10-9 | 53% | 60¢ | $-180 | -7.8% |
 | money_250k ⭐ | 7 | 6 | 4-2 | 67% | 59¢ | $+119 | +19.9% |
-| crowd_3 | 70 | 39 | 20-19 | 51% | 53¢ | $+102 | +1.5% |
+| crowd_3 | 72 | 39 | 20-19 | 51% | 53¢ | $+102 | +1.5% |
 | money_and_crowd ⭐ | 8 | 8 | 3-5 | 38% | 65¢ | $-264 | -33.0% |
 | whale_100k | 32 | 23 | 8-15 | 35% | 56¢ | $-935 | -32.2% |
 | follow:BreakTheBank ⭐ | 29 | 11 | 6-5 | 55% | 48¢ | $-41 | -1.4% |
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 44 | 37 | 21-16 | 57% | 59¢ | $+72 | +1.7% |
-| crowd_3 | 110 | 63 | 35-28 | 56% | 55¢ | $+539 | +5.4% |
+| crowd_3 | 111 | 63 | 35-28 | 56% | 55¢ | $+539 | +5.4% |
 | money_250k | 11 | 10 | 7-3 | 70% | 60¢ | $+239 | +23.9% |
 | money_and_crowd | 16 | 16 | 9-7 | 56% | 68¢ | $-228 | -14.3% |
-| unanimous_2 | 287 | 152 | 78-74 | 51% | 55¢ | $-291 | -1.1% |
-| whale_100k | 61 | 47 | 25-22 | 53% | 56¢ | $-58 | -1.0% |
-| conviction | 404 | 203 | 106-97 | 52% | 59¢ | $-2,693 | -7.2% |
+| unanimous_2 | 288 | 152 | 78-74 | 51% | 55¢ | $-291 | -1.1% |
+| whale_100k | 63 | 47 | 25-22 | 53% | 56¢ | $-58 | -1.0% |
+| conviction | 408 | 203 | 106-97 | 52% | 59¢ | $-2,693 | -7.2% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 44 | 37 | 15-22 | 41% | 41¢ | $+154 | +3.6% |
 
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 183 | 9 | 6-3 | $+1,107 | +13.2% |
+| HomeRunHazard | 186 | 9 | 6-3 | $+1,107 | +13.2% |
 | keeptheblueflag | 217 | 155 | 81-74 | $+979 | +4.7% |
-| nigiri99 | 581 | 243 | 144-99 | $+975 | +1.7% |
+| nigiri99 | 586 | 243 | 144-99 | $+975 | +1.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | Multicoloured-Serf | 137 | 47 | 27-19 | $+828 | +6.5% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -71,10 +71,10 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | CoffeeDespiser | 5 | 3 | 3-0 | $+84 | +27.9% |
-| skk1ch | 7 | 3 | 2-1 | $+61 | +20.3% |
+| skk1ch | 8 | 3 | 2-1 | $+61 | +20.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
-| juice-fruit | 5 | 4 | 3-1 | $+28 | +7.0% |
+| juice-fruit | 6 | 4 | 3-1 | $+28 | +7.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | sinasinner | 15 | 13 | 7-6 | $-75 | -5.4% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
@@ -84,12 +84,12 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 71 | 44 | 24-20 | $-327 | -4.9% |
 | 0x492442EaB586F242B53bDa | 15 | 12 | 4-8 | $-432 | -30.8% |
 | surfandturf | 34 | 26 | 11-15 | $-432 | -13.9% |
-| chubbytoro | 33 | 21 | 10-11 | $-638 | -21.3% |
-| mooseborzoi | 66 | 1 | 0-1 | $-800 | -100.0% |
-| 0x2c33 | 153 | 109 | 53-56 | $-1,069 | -7.2% |
+| chubbytoro | 34 | 21 | 10-11 | $-638 | -21.3% |
+| mooseborzoi | 68 | 1 | 0-1 | $-800 | -100.0% |
+| 0x2c33 | 155 | 109 | 53-56 | $-1,069 | -7.2% |
 | AnonymousUsername | 162 | 86 | 41-45 | $-1,399 | -10.2% |
 | Robloxlegend2008 | 171 | 74 | 30-44 | $-3,337 | -19.5% |
-| Flaznorp | 1235 | 532 | 263-267 | $-3,678 | -3.3% |
+| Flaznorp | 1239 | 532 | 263-267 | $-3,678 | -3.3% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -110,6 +110,16 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Patriots vs. Jets → Patriots @ 42¢ [mooseborzoi] — open
+- conviction: Spread: Grizzlies (-8.5) → Grizzlies @ 52¢ [HomeRunHazard] — open
+- unanimous_2: Will Liverpool FC win on 2026-12-26? → Yes @ 60¢ — open
+- conviction: Exact Score: Hull City AFC 1 - 0 Liverpool FC? → No @ 96¢ [Flaznorp] — open
+- conviction: Exact Score: Hull City AFC 0 - 0 Liverpool FC? → No @ 96¢ [Flaznorp] — open
+- pre:crowd_3: Virginia vs. Northwestern → Northwestern @ 50¢ — open
+- pre:crowd_3: Virginia vs. Northwestern: O/U 44.5 → Over @ 56¢ — open
+- whale_100k: Bengals vs. Colts → Bengals @ 80¢ [mooseborzoi] — open
+- crowd_3: Spread: Panthers (-2.5) → Steelers @ 46¢ — open
+- whale_100k: Hull City AFC vs. Liverpool FC: O/U 3.5 → Over @ 42¢ [skk1ch] — open
 - unanimous_2: Tampa Bay Lightning vs. Florida Panthers → Florida Panthers @ 50¢ — open
 - conviction: Exact Score: Hull City AFC 2 - 0 Liverpool FC? → No @ 98¢ [Flaznorp] — open
 - crowd_3: Toronto Maple Leafs vs. Montreal Canadiens → Montreal Canadiens @ 57¢ — open
@@ -125,15 +135,5 @@ By price paid (game W-L, ROI)
 - conviction: James Madison vs. Pittsburgh → James Madison @ 76¢ [mooseborzoi] — open
 - unanimous_2: Spread: Pacers (-2.5) → Pacers @ 50¢ — open
 - unanimous_2: James Madison vs. Pittsburgh → James Madison @ 74¢ — open
-- crowd_3: Virginia vs. Northwestern: O/U 44.5 → Over @ 50¢ — open
-- conviction: US Avellino 1912 vs. SS Juve Stabia: O/U 2.5 → Under @ 50¢ [keeptheblueflag] — open
-- unanimous_2: Pelicans vs. Nets → Pelicans @ 44¢ — open
-- pre:crowd_3: Will Brentford FC win on 2026-12-26? → No @ 44¢ — open
-- conviction: Exact Score: Newcastle United FC 1 - 3 Manchester City FC? → No @ 94¢ [Flaznorp] — open
-- pre:crowd_3: Everton FC vs. Sunderland AFC: O/U 2.5 → Under @ 55¢ — open
-- conviction: Will Everton FC win on 2026-12-26? → No @ 46¢ [0x2c33] — open
-- pre:whale_100k: Will Everton FC win on 2026-12-26? → Yes @ 54¢ [juice-fruit] — open
-- pre:whale_100k: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 3.5 → Over @ 36¢ [skk1ch] — open
-- pre:crowd_3: Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5 → Under @ 42¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
