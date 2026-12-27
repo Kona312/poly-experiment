@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 18:05
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 18:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 56 | 44 | 25-19 | 57% | 59¢ | $+62 | +1.2% |
-| crowd_3 | 162 | 86 | 51-35 | 59% | 54¢ | $+2,715 | +19.5% |
+| crowd_3 | 163 | 86 | 51-35 | 59% | 54¢ | $+2,715 | +19.5% |
 | money_250k | 13 | 12 | 8-4 | 67% | 62¢ | $+167 | +13.9% |
 | money_and_crowd | 23 | 19 | 11-8 | 58% | 64¢ | $-143 | -7.5% |
 | unanimous_2 | 361 | 186 | 88-98 | 47% | 55¢ | $-1,446 | -4.5% |
@@ -59,24 +59,24 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 334 | 34 | 21-13 | $+2,845 | +12.8% |
-| keeptheblueflag | 256 | 183 | 96-87 | $+1,245 | +5.1% |
+| HomeRunHazard | 336 | 34 | 21-13 | $+2,845 | +12.8% |
+| keeptheblueflag | 257 | 183 | 96-87 | $+1,245 | +5.1% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | Multicoloured-Serf | 188 | 70 | 38-30 | $+901 | +5.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| nigiri99 | 689 | 272 | 161-111 | $+689 | +1.1% |
+| nigiri99 | 691 | 272 | 161-111 | $+689 | +1.1% |
 | cigarettes | 59 | 34 | 18-16 | $+631 | +11.7% |
 | justwins | 22 | 21 | 13-8 | $+558 | +26.6% |
 | BreakTheBank | 55 | 19 | 11-8 | $+552 | +12.3% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
 | Sassy-Bucket | 13 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| CoffeeDespiser | 5 | 5 | 4-1 | $+125 | +24.9% |
+| CoffeeDespiser | 6 | 5 | 4-1 | $+125 | +24.9% |
 | skk1ch | 8 | 7 | 4-3 | $+72 | +9.1% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
-| AnonymousUsername | 194 | 112 | 58-54 | $-36 | -0.2% |
+| AnonymousUsername | 195 | 112 | 58-54 | $-36 | -0.2% |
 | sinasinner | 20 | 14 | 7-7 | $-85 | -5.3% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | juice-fruit | 8 | 7 | 4-3 | $-109 | -15.6% |
@@ -91,8 +91,8 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 20 | 17 | 5-12 | $-841 | -42.1% |
 | 0x2c33 | 167 | 117 | 56-61 | $-1,286 | -8.0% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
-| Flaznorp | 1390 | 633 | 328-303 | $-3,292 | -2.5% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
+| Flaznorp | 1391 | 634 | 328-304 | $-3,392 | -2.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,6 +113,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Cavaliers (-10.5) → Wizards @ 52¢ — open
 - conviction: Will Crystal Palace FC win on 2026-12-27? → No @ 88¢ [AnonymousUsername] — open
 - conviction: Spread: Crystal Palace FC (-1.5) → Arsenal FC @ 97¢ [Flaznorp] — open
 - conviction: Wizards vs. Cavaliers: O/U 228.5 → Over @ 48¢ [HomeRunHazard] — open
@@ -137,6 +138,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Arsenal FC (-1.5) → Crystal Palace FC @ 56¢ — open
 - pre:crowd_3: Spread: Panthers (-2.5) → Steelers @ 42¢ — open
 - pre:crowd_3: Spread: Jets (-2.5) → Patriots @ 48¢ — open
-- pre:crowd_3: Buccaneers vs. Falcons: O/U 40.5 → Under @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
