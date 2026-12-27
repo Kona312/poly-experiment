@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 07:07
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 07:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 275 | 34 | 21-13 | $+2,845 | +12.8% |
+| HomeRunHazard | 276 | 34 | 21-13 | $+2,845 | +12.8% |
 | keeptheblueflag | 239 | 180 | 94-86 | $+1,084 | +4.5% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | Multicoloured-Serf | 174 | 70 | 38-30 | $+901 | +5.4% |
@@ -67,7 +67,7 @@ By price paid (game W-L, ROI)
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 21 | 13-8 | $+558 | +26.6% |
 | BreakTheBank | 45 | 19 | 11-8 | $+552 | +12.3% |
-| nigiri99 | 651 | 270 | 159-111 | $+547 | +0.9% |
+| nigiri99 | 652 | 270 | 159-111 | $+547 | +0.9% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
