@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 19:06
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 19:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 163 | 88 | 51-37 | 58% | 54¢ | $+2,415 | +17.0% |
 | money_250k | 13 | 13 | 8-5 | 62% | 62¢ | $+67 | +5.1% |
 | money_and_crowd | 23 | 21 | 11-10 | 52% | 64¢ | $-343 | -16.3% |
-| unanimous_2 | 364 | 188 | 88-100 | 47% | 55¢ | $-1,806 | -5.5% |
+| unanimous_2 | 365 | 188 | 88-100 | 47% | 55¢ | $-1,806 | -5.5% |
 | whale_100k | 78 | 59 | 30-29 | 51% | 55¢ | $-227 | -3.1% |
 | conviction | 506 | 236 | 125-111 | 53% | 58¢ | $-816 | -1.8% |
 | follow:BreakTheBank | 55 | 20 | 12-8 | 60% | 48¢ | $+658 | +14.3% |
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 339 | 34 | 21-13 | $+2,845 | +12.8% |
+| HomeRunHazard | 340 | 34 | 21-13 | $+2,845 | +12.8% |
 | keeptheblueflag | 258 | 184 | 97-87 | $+1,292 | +5.3% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| Multicoloured-Serf | 188 | 71 | 38-31 | $+801 | +4.7% |
+| Multicoloured-Serf | 189 | 71 | 38-31 | $+801 | +4.7% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 55 | 20 | 12-8 | $+658 | +14.3% |
 | nigiri99 | 696 | 273 | 161-112 | $+589 | +0.9% |
@@ -92,7 +92,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 168 | 119 | 56-63 | $-1,426 | -8.7% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
-| Flaznorp | 1396 | 639 | 331-306 | $-3,466 | -2.6% |
+| Flaznorp | 1398 | 639 | 331-306 | $-3,466 | -2.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,6 +113,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Spurs (-5.5) → Hawks @ 52¢ — open
 - pre:crowd_3: Will Arsenal FC win on 2026-12-27? → Yes @ 68¢ — open
 - conviction: Spread: Cavaliers (-9.5) → Cavaliers @ 52¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Cavaliers (-9.5) → Cavaliers @ 52¢ — open
@@ -137,6 +138,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Cardinals vs. Saints → Saints @ 76¢ — open
 - pre:crowd_3: Spread: Saints (-4.5) → Saints @ 62¢ — open
 - crowd_3: Spread: Saints (-4.5) → Saints @ 62¢ — open
-- pre:crowd_3: Spread: Saints (-14.5) → Saints @ 30¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
