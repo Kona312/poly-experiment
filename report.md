@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 05:26
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 05:42
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 144 | 82 | 49-33 | 60% | 54¢ | $+2,731 | +20.7% |
 | money_250k | 12 | 11 | 7-4 | 64% | 62¢ | $+139 | +12.7% |
 | money_and_crowd | 19 | 19 | 11-8 | 58% | 66¢ | $-143 | -7.5% |
-| unanimous_2 | 336 | 178 | 88-90 | 49% | 55¢ | $-637 | -2.0% |
+| unanimous_2 | 337 | 178 | 88-90 | 49% | 55¢ | $-637 | -2.0% |
 | whale_100k | 70 | 56 | 29-27 | 52% | 56¢ | $-144 | -2.1% |
 | conviction | 462 | 229 | 121-108 | 53% | 58¢ | $-952 | -2.2% |
 | follow:BreakTheBank | 45 | 19 | 11-8 | 58% | 48¢ | $+552 | +12.3% |
@@ -68,7 +68,7 @@ By price paid (game W-L, ROI)
 | justwins | 21 | 21 | 13-8 | $+558 | +26.6% |
 | BreakTheBank | 45 | 19 | 11-8 | $+552 | +12.3% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
-| AnonymousUsername | 180 | 105 | 56-49 | $+436 | +2.7% |
+| AnonymousUsername | 181 | 105 | 56-49 | $+436 | +2.7% |
 | nigiri99 | 650 | 265 | 157-108 | $+416 | +0.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
@@ -91,7 +91,7 @@ By price paid (game W-L, ROI)
 | 0x2c33 | 162 | 115 | 56-59 | $-1,077 | -6.9% |
 | chubbytoro | 42 | 27 | 12-15 | $-1,126 | -28.2% |
 | mooseborzoi | 138 | 13 | 5-8 | $-1,218 | -16.7% |
-| Flaznorp | 1290 | 589 | 299-288 | $-3,281 | -2.6% |
+| Flaznorp | 1292 | 589 | 299-288 | $-3,281 | -2.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -113,6 +113,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Manchester United FC (-1.5) → Nottingham Forest FC @ 74¢ — open
 - crowd_3: Spread: Jets (-2.5) → Jets @ 52¢ — open
 - unanimous_2: Spread: Ravens (-3.5) → Browns @ 55¢ — open
 - unanimous_2: Spread: Ravens (-2.5) → Browns @ 44¢ — open
@@ -137,6 +138,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Calgary Flames (-1.5) → Calgary Flames @ 38¢ — open
 - crowd_3: Spread: Calgary Flames (-1.5) → Calgary Flames @ 38¢ — open
 - unanimous_2: Spread: Jaguars (-3.5) → Cowboys @ 52¢ — open
-- unanimous_2: Utah vs. Los Angeles Kings → Utah @ 54¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
