@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 15:20
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 15:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 52 | 44 | 25-19 | 57% | 59¢ | $+62 | +1.2% |
+| money_100k | 53 | 44 | 25-19 | 57% | 59¢ | $+62 | +1.2% |
 | crowd_3 | 152 | 86 | 51-35 | 59% | 54¢ | $+2,715 | +19.5% |
 | money_250k | 12 | 12 | 8-4 | 67% | 62¢ | $+167 | +13.9% |
-| money_and_crowd | 19 | 19 | 11-8 | 58% | 66¢ | $-143 | -7.5% |
-| unanimous_2 | 350 | 183 | 88-95 | 48% | 55¢ | $-1,146 | -3.6% |
-| whale_100k | 73 | 57 | 30-27 | 53% | 56¢ | $-27 | -0.4% |
-| conviction | 485 | 232 | 124-108 | 53% | 58¢ | $-456 | -1.0% |
+| money_and_crowd | 20 | 19 | 11-8 | 58% | 65¢ | $-143 | -7.5% |
+| unanimous_2 | 353 | 183 | 88-95 | 48% | 55¢ | $-1,146 | -3.6% |
+| whale_100k | 74 | 57 | 30-27 | 53% | 56¢ | $-27 | -0.4% |
+| conviction | 488 | 232 | 124-108 | 53% | 58¢ | $-456 | -1.0% |
 | follow:BreakTheBank | 52 | 19 | 11-8 | 58% | 48¢ | $+552 | +12.3% |
-| fade_money | 52 | 44 | 18-26 | 41% | 41¢ | $+222 | +4.4% |
+| fade_money | 53 | 44 | 18-26 | 41% | 41¢ | $+222 | +4.4% |
 
 By price paid (game W-L, ROI)
 
@@ -59,15 +59,15 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 308 | 34 | 21-13 | $+2,845 | +12.8% |
-| keeptheblueflag | 248 | 181 | 95-86 | $+1,225 | +5.1% |
+| HomeRunHazard | 311 | 34 | 21-13 | $+2,845 | +12.8% |
+| keeptheblueflag | 249 | 181 | 95-86 | $+1,225 | +5.1% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| Multicoloured-Serf | 178 | 70 | 38-30 | $+901 | +5.4% |
-| cigarettes | 55 | 33 | 18-15 | $+731 | +13.8% |
+| Multicoloured-Serf | 179 | 70 | 38-30 | $+901 | +5.4% |
+| cigarettes | 56 | 33 | 18-15 | $+731 | +13.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 21 | 13-8 | $+558 | +26.6% |
 | BreakTheBank | 52 | 19 | 11-8 | $+552 | +12.3% |
-| nigiri99 | 654 | 270 | 159-111 | $+547 | +0.9% |
+| nigiri99 | 656 | 270 | 159-111 | $+547 | +0.9% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
@@ -87,11 +87,11 @@ By price paid (game W-L, ROI)
 | robloxgamblemaster-2008- | 23 | 13 | 4-9 | $-476 | -25.1% |
 | surfandturf | 39 | 31 | 12-19 | $-723 | -18.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 82 | 48 | 24-24 | $-727 | -10.2% |
-| mooseborzoi | 158 | 14 | 6-8 | $-765 | -9.6% |
+| mooseborzoi | 159 | 14 | 6-8 | $-765 | -9.6% |
 | 0x492442EaB586F242B53bDa | 20 | 17 | 5-12 | $-841 | -42.1% |
-| 0x2c33 | 163 | 117 | 56-61 | $-1,286 | -8.0% |
+| 0x2c33 | 164 | 117 | 56-61 | $-1,286 | -8.0% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
-| Flaznorp | 1364 | 610 | 314-294 | $-2,833 | -2.2% |
+| Flaznorp | 1367 | 611 | 315-294 | $-2,812 | -2.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -113,6 +113,16 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: 49ers (-2.5) → Chiefs @ 48¢ [mooseborzoi] — open
+- unanimous_2: Hornets vs. Heat: O/U 220.5 → Under @ 55¢ — open
+- conviction: Spread: Panthers (-5.5) → Steelers @ 60¢ [HomeRunHazard] — open
+- unanimous_2: Thunder vs. Rockets: O/U 220.5 → Over @ 48¢ — open
+- conviction: Spread: Panthers (-4.5) → Steelers @ 57¢ [HomeRunHazard] — open
+- unanimous_2: Manchester United FC vs. Nottingham Forest FC: O/U 2.5 → Over @ 60¢ — open
+- fade_money: Will Manchester United FC win on 2026-12-27? → Yes @ 48¢ — open
+- whale_100k: Will Manchester United FC win on 2026-12-27? → No @ 52¢ [0x2c33] — open
+- money_and_crowd: Will Manchester United FC win on 2026-12-27? → No @ 52¢ — open
+- money_100k: Will Manchester United FC win on 2026-12-27? → No @ 52¢ — open
 - unanimous_2: Spread: Saints (-7.5) → Saints @ 48¢ — open
 - unanimous_2: Spread: Saints (-4.5) → Saints @ 60¢ — open
 - unanimous_2: Nets vs. Knicks → Knicks @ 82¢ — open
@@ -128,15 +138,5 @@ By price paid (game W-L, ROI)
 - conviction: Buccaneers vs. Falcons: O/U 40.5 → Under @ 48¢ [keeptheblueflag] — open
 - conviction: Will Manchester United FC win on 2026-12-27? → No @ 54¢ [Multicoloured-Serf] — open
 - crowd_3: Will Manchester United FC win on 2026-12-27? → No @ 54¢ — open
-- follow:BreakTheBank: Spread: Buccaneers (-4.5) → Buccaneers @ 44¢ [BreakTheBank] — open
-- follow:BreakTheBank: Spread: Buccaneers (-2.5) → Buccaneers @ 57¢ [BreakTheBank] — open
-- conviction: Spread: Manchester United FC (-1.5) → Nottingham Forest FC @ 76¢ [Flaznorp] — open
-- conviction: Chargers vs. Dolphins: O/U 40.5 → Over @ 57¢ [mooseborzoi] — open
-- conviction: Thunder vs. Rockets: O/U 218.5 → Over @ 52¢ [HomeRunHazard] — open
-- crowd_3: Chargers vs. Dolphins: O/U 42.5 → Under @ 50¢ — open
-- conviction: Chargers vs. Dolphins: O/U 42.5 → Over @ 50¢ [mooseborzoi] — open
-- conviction: Cardinals vs. Saints: O/U 46.5 → Over @ 44¢ [HomeRunHazard] — open
-- unanimous_2: Will Arsenal FC win on 2026-12-27? → No @ 30¢ — open
-- conviction: Spread: Buccaneers (-4.5) → Falcons @ 56¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
