@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 06:51
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 07:07
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 145 | 86 | 51-35 | 59% | 54¢ | $+2,715 | +19.5% |
 | money_250k | 12 | 12 | 8-4 | 67% | 62¢ | $+167 | +13.9% |
 | money_and_crowd | 19 | 19 | 11-8 | 58% | 66¢ | $-143 | -7.5% |
-| unanimous_2 | 340 | 182 | 88-94 | 48% | 55¢ | $-1,046 | -3.3% |
+| unanimous_2 | 341 | 182 | 88-94 | 48% | 55¢ | $-1,046 | -3.3% |
 | whale_100k | 70 | 57 | 30-27 | 53% | 56¢ | $-27 | -0.4% |
-| conviction | 462 | 232 | 124-108 | 53% | 58¢ | $-456 | -1.0% |
+| conviction | 464 | 232 | 124-108 | 53% | 58¢ | $-456 | -1.0% |
 | follow:BreakTheBank | 45 | 19 | 11-8 | 58% | 48¢ | $+552 | +12.3% |
 | fade_money | 50 | 44 | 18-26 | 41% | 41¢ | $+222 | +4.4% |
 
@@ -67,11 +67,11 @@ By price paid (game W-L, ROI)
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 21 | 13-8 | $+558 | +26.6% |
 | BreakTheBank | 45 | 19 | 11-8 | $+552 | +12.3% |
-| nigiri99 | 650 | 270 | 159-111 | $+547 | +0.9% |
+| nigiri99 | 651 | 270 | 159-111 | $+547 | +0.9% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| AnonymousUsername | 182 | 110 | 58-52 | $+264 | +1.6% |
+| AnonymousUsername | 183 | 110 | 58-52 | $+264 | +1.6% |
 | CoffeeDespiser | 5 | 5 | 4-1 | $+125 | +24.9% |
 | skk1ch | 8 | 7 | 4-3 | $+72 | +9.1% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
@@ -87,12 +87,12 @@ By price paid (game W-L, ROI)
 | robloxgamblemaster-2008- | 19 | 13 | 4-9 | $-476 | -25.1% |
 | surfandturf | 39 | 31 | 12-19 | $-723 | -18.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 73 | 48 | 24-24 | $-727 | -10.2% |
-| mooseborzoi | 139 | 14 | 6-8 | $-765 | -9.6% |
+| mooseborzoi | 140 | 14 | 6-8 | $-765 | -9.6% |
 | 0x492442EaB586F242B53bDa | 20 | 17 | 5-12 | $-841 | -42.1% |
 | 0x2c33 | 162 | 116 | 56-60 | $-1,086 | -6.8% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
-| Flaznorp | 1298 | 590 | 299-289 | $-3,363 | -2.7% |
+| Flaznorp | 1301 | 590 | 299-289 | $-3,363 | -2.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,6 +113,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: 1H Spread: Jets (-1.5) → Jets @ 48¢ [mooseborzoi] — open
+- unanimous_2: Steelers Team Total: O/U 20.5 → Under @ 54¢ — open
+- conviction: Coventry City FC vs. Chelsea FC: O/U 2.5 → Over @ 58¢ [nigiri99] — open
 - unanimous_2: Spread: Rockets (-8.5) → Rockets @ 72¢ — open
 - unanimous_2: Panthers vs. Steelers → Steelers @ 40¢ — open
 - crowd_3: Buccaneers vs. Falcons → Buccaneers @ 62¢ — open
@@ -135,8 +138,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Grizzlies vs. Clippers: O/U 222.5 → Over @ 50¢ — lost (-100)
 - pre:whale_100k: Spread: Grizzlies (-9.5) → Grizzlies @ 52¢ [0x492442EaB586F242B53bDa] — won (+90)
 - pre:crowd_3: Spread: Grizzlies (-9.5) → Grizzlies @ 52¢ — won (+90)
-- whale_100k: Spread: Grizzlies (-9.5) → Grizzlies @ 52¢ [0x492442EaB586F242B53bDa] — won (+90)
-- crowd_3: Spread: Jaguars (-3.5) → Cowboys @ 52¢ — open
-- pre:crowd_3: Vegas Golden Knights vs. San Jose Sharks → Vegas Golden Knights @ 60¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
