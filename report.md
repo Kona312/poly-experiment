@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 08:07
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 08:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 19 | 19 | 11-8 | 58% | 66¢ | $-143 | -7.5% |
 | unanimous_2 | 341 | 182 | 88-94 | 48% | 55¢ | $-1,046 | -3.3% |
 | whale_100k | 70 | 57 | 30-27 | 53% | 56¢ | $-27 | -0.4% |
-| conviction | 464 | 232 | 124-108 | 53% | 58¢ | $-456 | -1.0% |
+| conviction | 465 | 232 | 124-108 | 53% | 58¢ | $-456 | -1.0% |
 | follow:BreakTheBank | 45 | 19 | 11-8 | 58% | 48¢ | $+552 | +12.3% |
 | fade_money | 50 | 44 | 18-26 | 41% | 41¢ | $+222 | +4.4% |
 
@@ -87,12 +87,12 @@ By price paid (game W-L, ROI)
 | robloxgamblemaster-2008- | 19 | 13 | 4-9 | $-476 | -25.1% |
 | surfandturf | 39 | 31 | 12-19 | $-723 | -18.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 73 | 48 | 24-24 | $-727 | -10.2% |
-| mooseborzoi | 142 | 14 | 6-8 | $-765 | -9.6% |
+| mooseborzoi | 143 | 14 | 6-8 | $-765 | -9.6% |
 | 0x492442EaB586F242B53bDa | 20 | 17 | 5-12 | $-841 | -42.1% |
 | 0x2c33 | 162 | 116 | 56-60 | $-1,086 | -6.8% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
-| Flaznorp | 1301 | 590 | 299-289 | $-3,363 | -2.7% |
+| Flaznorp | 1305 | 590 | 299-289 | $-3,363 | -2.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,6 +113,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Browns vs. Ravens: O/U 42.5 → Over @ 50¢ [mooseborzoi] — open
 - conviction: 1H Spread: Jets (-1.5) → Jets @ 48¢ [mooseborzoi] — open
 - unanimous_2: Steelers Team Total: O/U 20.5 → Under @ 54¢ — open
 - conviction: Coventry City FC vs. Chelsea FC: O/U 2.5 → Over @ 58¢ [nigiri99] — open
@@ -137,6 +138,5 @@ By price paid (game W-L, ROI)
 - pre:money_100k: Grizzlies vs. Clippers → Grizzlies @ 78¢ — won (+27)
 - pre:crowd_3: Grizzlies vs. Clippers: O/U 222.5 → Over @ 50¢ — lost (-100)
 - pre:whale_100k: Spread: Grizzlies (-9.5) → Grizzlies @ 52¢ [0x492442EaB586F242B53bDa] — won (+90)
-- pre:crowd_3: Spread: Grizzlies (-9.5) → Grizzlies @ 52¢ — won (+90)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
