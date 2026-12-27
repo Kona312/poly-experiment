@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 26 23:50
+Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 27 00:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 135 | 72 | 41-31 | 57% | 54¢ | $+1,282 | +11.1% |
 | money_250k | 12 | 11 | 7-4 | 64% | 62¢ | $+139 | +12.7% |
 | money_and_crowd | 19 | 17 | 10-7 | 59% | 66¢ | $-68 | -4.0% |
-| unanimous_2 | 325 | 166 | 82-84 | 49% | 55¢ | $-1,031 | -3.7% |
+| unanimous_2 | 326 | 166 | 82-84 | 49% | 55¢ | $-1,031 | -3.7% |
 | whale_100k | 68 | 52 | 27-25 | 52% | 56¢ | $-47 | -0.7% |
 | conviction | 449 | 217 | 113-104 | 52% | 59¢ | $-2,471 | -6.1% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -59,14 +59,14 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 241 | 12 | 8-4 | $+1,729 | +14.8% |
+| HomeRunHazard | 243 | 12 | 8-4 | $+1,729 | +14.8% |
 | Multicoloured-Serf | 166 | 56 | 32-23 | $+1,335 | +9.5% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | cigarettes | 54 | 33 | 18-15 | $+731 | +13.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 20 | 13-7 | $+658 | +32.9% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
-| nigiri99 | 636 | 251 | 148-103 | $+612 | +1.0% |
+| nigiri99 | 637 | 251 | 148-103 | $+612 | +1.0% |
 | keeptheblueflag | 235 | 168 | 85-83 | $+496 | +2.2% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
@@ -112,6 +112,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Minnesota vs. UCF: O/U 41.5 → Over @ 52¢ — open
 - conviction: Spread: Minnesota Wild (-1.5) → Winnipeg Jets @ 55¢ [HomeRunHazard] — open
 - unanimous_2: Will Crystal Palace FC win on 2026-12-27? → No @ 88¢ — open
 - pre:crowd_3: Detroit Red Wings vs. Nashville Predators → Nashville Predators @ 54¢ — open
@@ -136,6 +137,5 @@ By price paid (game W-L, ROI)
 - conviction: Raptors vs. Magic: O/U 213.5 → Over @ 56¢ [HomeRunHazard] — open
 - conviction: Winnipeg Jets vs. Minnesota Wild → Winnipeg Jets @ 32¢ [CUTJALENHURTS] — open
 - crowd_3: Winnipeg Jets vs. Minnesota Wild → Winnipeg Jets @ 32¢ — open
-- conviction: Suns vs. Mavericks → Mavericks @ 57¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
