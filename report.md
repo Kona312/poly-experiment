@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 04:08
+Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 04:23
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 142 | 81 | 48-33 | 59% | 54¢ | $+2,205 | +17.1% |
 | money_250k | 12 | 11 | 7-4 | 64% | 62¢ | $+139 | +12.7% |
 | money_and_crowd | 19 | 19 | 11-8 | 58% | 66¢ | $-143 | -7.5% |
-| unanimous_2 | 332 | 177 | 88-89 | 50% | 55¢ | $-537 | -1.7% |
+| unanimous_2 | 334 | 177 | 88-89 | 50% | 55¢ | $-537 | -1.7% |
 | whale_100k | 70 | 55 | 29-26 | 53% | 56¢ | $-44 | -0.7% |
 | conviction | 462 | 228 | 120-108 | 53% | 58¢ | $-1,037 | -2.4% |
 | follow:BreakTheBank | 45 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 267 | 28 | 18-10 | $+3,401 | +17.8% |
+| HomeRunHazard | 268 | 28 | 18-10 | $+3,401 | +17.8% |
 | Multicoloured-Serf | 173 | 67 | 37-28 | $+1,084 | +6.9% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | keeptheblueflag | 239 | 176 | 91-85 | $+919 | +3.9% |
@@ -68,7 +68,7 @@ By price paid (game W-L, ROI)
 | BreakTheBank | 45 | 18 | 11-7 | $+652 | +14.8% |
 | justwins | 21 | 21 | 13-8 | $+558 | +26.6% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
-| nigiri99 | 644 | 265 | 157-108 | $+414 | +0.7% |
+| nigiri99 | 646 | 265 | 157-108 | $+414 | +0.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | AnonymousUsername | 180 | 104 | 55-49 | $+227 | +1.4% |
@@ -86,13 +86,13 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | surfandturf | 39 | 30 | 12-18 | $-651 | -17.6% |
-| mooseborzoi | 133 | 13 | 6-7 | $-689 | -10.8% |
+| mooseborzoi | 134 | 13 | 6-7 | $-689 | -10.8% |
 | 0xBc43c8bfBC4d77c2FC9011 | 73 | 48 | 24-24 | $-727 | -10.2% |
 | 0x492442EaB586F242B53bDa | 20 | 16 | 4-12 | $-932 | -49.0% |
-| 0x2c33 | 161 | 115 | 56-59 | $-1,077 | -6.9% |
+| 0x2c33 | 162 | 115 | 56-59 | $-1,077 | -6.9% |
 | chubbytoro | 42 | 27 | 12-15 | $-1,126 | -28.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
-| Flaznorp | 1285 | 588 | 298-288 | $-3,375 | -2.7% |
+| Flaznorp | 1286 | 588 | 298-288 | $-3,375 | -2.7% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,6 +113,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Jets (-7.5) → Patriots @ 74¢ — open
+- unanimous_2: Persib Bandung vs. Psim Yogyakarta: O/U 2.5 → Over @ 58¢ — open
 - conviction: 1H Spread: Jets (-2.5) → Jets @ 46¢ [mooseborzoi] — open
 - unanimous_2: Will Nottingham Forest FC win on 2026-12-27? → No @ 72¢ — open
 - conviction: Buccaneers vs. Falcons → Buccaneers @ 62¢ [mooseborzoi] — open
@@ -136,7 +138,5 @@ By price paid (game W-L, ROI)
 - conviction: Grizzlies vs. Clippers: O/U 225.5 → Under @ 57¢ [HomeRunHazard] — open
 - unanimous_2: Grizzlies vs. Clippers: O/U 222.5 → Over @ 50¢ — open
 - crowd_3: Grizzlies vs. Clippers: O/U 222.5 → Over @ 50¢ — open
-- conviction: Panthers vs. Steelers: O/U 42.5 → Over @ 52¢ [HomeRunHazard] — open
-- conviction: Browns vs. Ravens → Browns @ 40¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
