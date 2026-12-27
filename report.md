@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 03:36
+Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 03:52
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 19 | 19 | 11-8 | 58% | 66¢ | $-143 | -7.5% |
 | unanimous_2 | 331 | 175 | 86-89 | 49% | 55¢ | $-897 | -2.9% |
 | whale_100k | 70 | 55 | 29-26 | 53% | 56¢ | $-44 | -0.7% |
-| conviction | 460 | 226 | 118-108 | 52% | 58¢ | $-1,369 | -3.2% |
+| conviction | 461 | 226 | 118-108 | 52% | 58¢ | $-1,369 | -3.2% |
 | follow:BreakTheBank | 45 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 50 | 43 | 18-25 | 42% | 41¢ | $+322 | +6.6% |
 
@@ -61,7 +61,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | HomeRunHazard | 262 | 26 | 16-10 | $+3,269 | +18.7% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| Multicoloured-Serf | 172 | 65 | 36-28 | $+896 | +5.8% |
+| Multicoloured-Serf | 173 | 65 | 36-28 | $+896 | +5.8% |
 | keeptheblueflag | 239 | 175 | 90-85 | $+821 | +3.5% |
 | cigarettes | 54 | 33 | 18-15 | $+731 | +13.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -85,14 +85,14 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
-| mooseborzoi | 132 | 11 | 5-6 | $-640 | -11.4% |
+| mooseborzoi | 133 | 11 | 5-6 | $-640 | -11.4% |
 | surfandturf | 39 | 30 | 12-18 | $-651 | -17.6% |
 | 0xBc43c8bfBC4d77c2FC9011 | 73 | 48 | 24-24 | $-727 | -10.2% |
 | 0x492442EaB586F242B53bDa | 20 | 16 | 4-12 | $-932 | -49.0% |
 | 0x2c33 | 161 | 115 | 56-59 | $-1,077 | -6.9% |
 | chubbytoro | 42 | 26 | 11-15 | $-1,200 | -30.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
-| Flaznorp | 1285 | 586 | 296-288 | $-3,607 | -2.9% |
+| Flaznorp | 1285 | 587 | 297-288 | $-3,589 | -2.9% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,6 +113,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Buccaneers vs. Falcons → Buccaneers @ 62¢ [mooseborzoi] — open
 - conviction: Spread: Grizzlies (-10.5) → Grizzlies @ 48¢ [mooseborzoi] — open
 - pre:crowd_3: Grizzlies vs. Clippers → Clippers @ 22¢ — open
 - pre:whale_100k: Grizzlies vs. Clippers → Grizzlies @ 78¢ [robloxgamblemaster-2008-] — open
@@ -137,6 +138,5 @@ By price paid (game W-L, ROI)
 - conviction: Browns vs. Ravens → Browns @ 40¢ [mooseborzoi] — open
 - conviction: Grizzlies vs. Clippers: O/U 222.5 → Over @ 48¢ [HomeRunHazard] — open
 - pre:crowd_3: Commanders vs. Vikings → Commanders @ 24¢ — open
-- unanimous_2: Will Chelsea FC win on 2026-12-27? → No @ 42¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
