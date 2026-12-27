@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 01:23
+Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 01:39
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 50 | 40 | 23-17 | 58% | 59¢ | $+158 | +3.4% |
-| crowd_3 | 139 | 73 | 42-31 | 58% | 54¢ | $+1,609 | +13.5% |
+| crowd_3 | 140 | 73 | 42-31 | 58% | 54¢ | $+1,609 | +13.5% |
 | money_250k | 12 | 11 | 7-4 | 64% | 62¢ | $+139 | +12.7% |
 | money_and_crowd | 19 | 18 | 11-7 | 61% | 66¢ | $-43 | -2.4% |
-| unanimous_2 | 328 | 168 | 84-84 | 50% | 55¢ | $-366 | -1.2% |
+| unanimous_2 | 329 | 168 | 84-84 | 50% | 55¢ | $-366 | -1.2% |
 | whale_100k | 69 | 53 | 28-25 | 53% | 56¢ | $-21 | -0.3% |
-| conviction | 456 | 220 | 115-105 | 52% | 59¢ | $-1,526 | -3.7% |
+| conviction | 457 | 220 | 115-105 | 52% | 59¢ | $-1,526 | -3.7% |
 | follow:BreakTheBank | 45 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 50 | 40 | 16-24 | 40% | 41¢ | $+84 | +1.8% |
 
@@ -59,33 +59,33 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 249 | 15 | 11-4 | $+2,772 | +19.8% |
+| HomeRunHazard | 253 | 15 | 11-4 | $+2,772 | +19.8% |
 | nigiri99 | 639 | 253 | 151-102 | $+1,069 | +1.8% |
-| Multicoloured-Serf | 166 | 58 | 32-25 | $+935 | +6.5% |
+| Multicoloured-Serf | 168 | 58 | 32-25 | $+935 | +6.5% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | cigarettes | 54 | 33 | 18-15 | $+731 | +13.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 20 | 13-7 | $+658 | +32.9% |
 | BreakTheBank | 45 | 18 | 11-7 | $+652 | +14.8% |
-| keeptheblueflag | 236 | 169 | 86-83 | $+598 | +2.7% |
+| keeptheblueflag | 237 | 169 | 86-83 | $+598 | +2.7% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
 | S-Works | 3 | 1 | 1-0 | $+141 | +141.0% |
 | CoffeeDespiser | 5 | 5 | 4-1 | $+125 | +24.9% |
-| robloxgamblemaster-2008- | 14 | 1 | 1-0 | $+111 | +110.5% |
+| robloxgamblemaster-2008- | 19 | 1 | 1-0 | $+111 | +110.5% |
 | skk1ch | 8 | 7 | 4-3 | $+72 | +9.1% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | sinasinner | 17 | 13 | 7-6 | $-75 | -5.4% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
-| mooseborzoi | 116 | 7 | 4-3 | $-107 | -2.4% |
+| mooseborzoi | 119 | 7 | 4-3 | $-107 | -2.4% |
 | juice-fruit | 7 | 7 | 4-3 | $-109 | -15.6% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | CUTJALENHURTS | 57 | 38 | 19-19 | $-416 | -7.8% |
-| AnonymousUsername | 176 | 97 | 49-48 | $-462 | -3.0% |
+| AnonymousUsername | 177 | 97 | 49-48 | $-462 | -3.0% |
 | 0x492442EaB586F242B53bDa | 19 | 14 | 4-10 | $-632 | -39.5% |
 | chubbytoro | 41 | 21 | 10-11 | $-638 | -21.3% |
 | surfandturf | 37 | 30 | 12-18 | $-651 | -17.6% |
@@ -113,6 +113,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Grizzlies vs. Clippers: O/U 225.5 → Under @ 57¢ [HomeRunHazard] — open
+- unanimous_2: Grizzlies vs. Clippers: O/U 222.5 → Over @ 50¢ — open
+- crowd_3: Grizzlies vs. Clippers: O/U 222.5 → Over @ 50¢ — open
 - conviction: Panthers vs. Steelers: O/U 42.5 → Over @ 52¢ [HomeRunHazard] — open
 - conviction: Browns vs. Ravens → Browns @ 40¢ [mooseborzoi] — open
 - conviction: Grizzlies vs. Clippers: O/U 222.5 → Over @ 48¢ [HomeRunHazard] — open
@@ -135,8 +138,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Vikings (-7.5) → Commanders @ 54¢ [mooseborzoi] — open
 - conviction: Spread: Vikings (-6.5) → Vikings @ 54¢ [mooseborzoi] — open
 - pre:crowd_3: Minnesota vs. UCF → UCF @ 62¢ — open
-- conviction: Minnesota vs. UCF → UCF @ 62¢ [HomeRunHazard] — open
-- conviction: Minnesota vs. UCF: O/U 41.5 → Over @ 52¢ [nigiri99] — open
-- unanimous_2: Minnesota vs. UCF: O/U 41.5 → Over @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
