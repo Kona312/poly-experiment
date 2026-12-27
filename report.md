@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 01:07
+Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 01:23
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 19 | 18 | 11-7 | 61% | 66¢ | $-43 | -2.4% |
 | unanimous_2 | 328 | 168 | 84-84 | 50% | 55¢ | $-366 | -1.2% |
 | whale_100k | 69 | 53 | 28-25 | 53% | 56¢ | $-21 | -0.3% |
-| conviction | 455 | 220 | 115-105 | 52% | 59¢ | $-1,526 | -3.7% |
+| conviction | 456 | 220 | 115-105 | 52% | 59¢ | $-1,526 | -3.7% |
 | follow:BreakTheBank | 45 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 50 | 40 | 16-24 | 40% | 41¢ | $+84 | +1.8% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 248 | 15 | 11-4 | $+2,772 | +19.8% |
+| HomeRunHazard | 249 | 15 | 11-4 | $+2,772 | +19.8% |
 | nigiri99 | 639 | 253 | 151-102 | $+1,069 | +1.8% |
 | Multicoloured-Serf | 166 | 58 | 32-25 | $+935 | +6.5% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
@@ -113,6 +113,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Panthers vs. Steelers: O/U 42.5 → Over @ 52¢ [HomeRunHazard] — open
 - conviction: Browns vs. Ravens → Browns @ 40¢ [mooseborzoi] — open
 - conviction: Grizzlies vs. Clippers: O/U 222.5 → Over @ 48¢ [HomeRunHazard] — open
 - pre:crowd_3: Commanders vs. Vikings → Commanders @ 24¢ — open
@@ -137,6 +138,5 @@ By price paid (game W-L, ROI)
 - conviction: Minnesota vs. UCF → UCF @ 62¢ [HomeRunHazard] — open
 - conviction: Minnesota vs. UCF: O/U 41.5 → Over @ 52¢ [nigiri99] — open
 - unanimous_2: Minnesota vs. UCF: O/U 41.5 → Over @ 52¢ — open
-- conviction: Spread: Minnesota Wild (-1.5) → Winnipeg Jets @ 55¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
