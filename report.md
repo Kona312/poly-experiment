@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 107 traders watched · updated Dec 27 00:06
+Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 00:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 29 | 21 | 11-10 | 52% | 60¢ | $-120 | -4.8% |
 | money_250k ⭐ | 7 | 7 | 4-3 | 57% | 59¢ | $+19 | +2.8% |
-| crowd_3 | 90 | 48 | 27-21 | 56% | 53¢ | $+1,022 | +12.5% |
+| crowd_3 | 91 | 48 | 27-21 | 56% | 53¢ | $+1,022 | +12.5% |
 | money_and_crowd ⭐ | 10 | 9 | 4-5 | 44% | 61¢ | $-105 | -11.6% |
 | whale_100k | 38 | 28 | 10-18 | 36% | 56¢ | $-1,077 | -30.8% |
 | follow:BreakTheBank ⭐ | 29 | 11 | 6-5 | 55% | 48¢ | $-41 | -1.4% |
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 135 | 72 | 41-31 | 57% | 54¢ | $+1,282 | +11.1% |
 | money_250k | 12 | 11 | 7-4 | 64% | 62¢ | $+139 | +12.7% |
 | money_and_crowd | 19 | 17 | 10-7 | 59% | 66¢ | $-68 | -4.0% |
-| unanimous_2 | 326 | 166 | 82-84 | 49% | 55¢ | $-1,031 | -3.7% |
+| unanimous_2 | 326 | 166 | 82-84 | 49% | 55¢ | $-957 | -3.4% |
 | whale_100k | 68 | 52 | 27-25 | 52% | 56¢ | $-47 | -0.7% |
-| conviction | 449 | 217 | 113-104 | 52% | 59¢ | $-2,471 | -6.1% |
+| conviction | 453 | 217 | 113-104 | 52% | 59¢ | $-2,471 | -6.1% |
 | follow:BreakTheBank | 44 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
 | fade_money | 50 | 39 | 16-23 | 41% | 41¢ | $+184 | +4.1% |
 
@@ -64,9 +64,9 @@ By price paid (game W-L, ROI)
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | cigarettes | 54 | 33 | 18-15 | $+731 | +13.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
+| nigiri99 | 638 | 251 | 149-102 | $+686 | +1.2% |
 | justwins | 21 | 20 | 13-7 | $+658 | +32.9% |
 | BreakTheBank | 44 | 18 | 11-7 | $+652 | +14.8% |
-| nigiri99 | 637 | 251 | 148-103 | $+612 | +1.0% |
 | keeptheblueflag | 235 | 168 | 85-83 | $+496 | +2.2% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
@@ -84,11 +84,11 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | CUTJALENHURTS | 57 | 38 | 19-19 | $-416 | -7.8% |
 | surfandturf | 37 | 29 | 12-17 | $-549 | -16.1% |
-| AnonymousUsername | 175 | 96 | 48-48 | $-607 | -4.0% |
+| AnonymousUsername | 176 | 96 | 48-48 | $-607 | -4.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 72 | 47 | 24-23 | $-627 | -9.0% |
 | 0x492442EaB586F242B53bDa | 19 | 14 | 4-10 | $-632 | -39.5% |
 | chubbytoro | 41 | 21 | 10-11 | $-638 | -21.3% |
-| mooseborzoi | 106 | 5 | 1-4 | $-964 | -41.9% |
+| mooseborzoi | 109 | 5 | 1-4 | $-887 | -37.0% |
 | 0x2c33 | 160 | 114 | 56-58 | $-977 | -6.3% |
 | Robloxlegend2008 | 173 | 75 | 30-45 | $-3,437 | -20.0% |
 | Flaznorp | 1279 | 584 | 295-287 | $-3,572 | -2.9% |
@@ -112,6 +112,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Vikings (-7.5) → Commanders @ 54¢ [mooseborzoi] — open
+- conviction: Spread: Vikings (-6.5) → Vikings @ 54¢ [mooseborzoi] — open
+- pre:crowd_3: Minnesota vs. UCF → UCF @ 62¢ — open
+- conviction: Minnesota vs. UCF → UCF @ 62¢ [HomeRunHazard] — open
+- conviction: Minnesota vs. UCF: O/U 41.5 → Over @ 52¢ [nigiri99] — open
 - unanimous_2: Minnesota vs. UCF: O/U 41.5 → Over @ 52¢ — open
 - conviction: Spread: Minnesota Wild (-1.5) → Winnipeg Jets @ 55¢ [HomeRunHazard] — open
 - unanimous_2: Will Crystal Palace FC win on 2026-12-27? → No @ 88¢ — open
@@ -132,10 +137,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Magic (-4.5) → Raptors @ 52¢ — open
 - crowd_3: Commanders vs. Vikings → Commanders @ 24¢ — open
 - unanimous_2: Spread: Grizzlies (-8.5) → Grizzlies @ 52¢ — open
-- conviction: Pistons vs. Bulls → Pistons @ 62¢ [HomeRunHazard] — open
-- crowd_3: Spread: Grizzlies (-9.5) → Grizzlies @ 50¢ — open
-- conviction: Raptors vs. Magic: O/U 213.5 → Over @ 56¢ [HomeRunHazard] — open
-- conviction: Winnipeg Jets vs. Minnesota Wild → Winnipeg Jets @ 32¢ [CUTJALENHURTS] — open
-- crowd_3: Winnipeg Jets vs. Minnesota Wild → Winnipeg Jets @ 32¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
