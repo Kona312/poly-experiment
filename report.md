@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 13:50
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 14:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 51 | 44 | 25-19 | 57% | 59¢ | $+62 | +1.2% |
-| crowd_3 | 148 | 86 | 51-35 | 59% | 54¢ | $+2,715 | +19.5% |
+| crowd_3 | 149 | 86 | 51-35 | 59% | 54¢ | $+2,715 | +19.5% |
 | money_250k | 12 | 12 | 8-4 | 67% | 62¢ | $+167 | +13.9% |
 | money_and_crowd | 19 | 19 | 11-8 | 58% | 66¢ | $-143 | -7.5% |
 | unanimous_2 | 346 | 182 | 88-94 | 48% | 55¢ | $-1,046 | -3.3% |
 | whale_100k | 72 | 57 | 30-27 | 53% | 56¢ | $-27 | -0.4% |
-| conviction | 478 | 232 | 124-108 | 53% | 58¢ | $-456 | -1.0% |
+| conviction | 481 | 232 | 124-108 | 53% | 58¢ | $-456 | -1.0% |
 | follow:BreakTheBank | 48 | 19 | 11-8 | 58% | 48¢ | $+552 | +12.3% |
 | fade_money | 51 | 44 | 18-26 | 41% | 41¢ | $+222 | +4.4% |
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 296 | 34 | 21-13 | $+2,845 | +12.8% |
+| HomeRunHazard | 297 | 34 | 21-13 | $+2,845 | +12.8% |
 | keeptheblueflag | 241 | 180 | 94-86 | $+1,084 | +4.5% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| Multicoloured-Serf | 175 | 70 | 38-30 | $+901 | +5.4% |
+| Multicoloured-Serf | 176 | 70 | 38-30 | $+901 | +5.4% |
 | cigarettes | 55 | 33 | 18-15 | $+731 | +13.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 21 | 13-8 | $+558 | +26.6% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
-| AnonymousUsername | 190 | 110 | 58-52 | $+264 | +1.6% |
+| AnonymousUsername | 191 | 110 | 58-52 | $+264 | +1.6% |
 | CoffeeDespiser | 5 | 5 | 4-1 | $+125 | +24.9% |
 | skk1ch | 8 | 7 | 4-3 | $+72 | +9.1% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
@@ -86,12 +86,12 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | robloxgamblemaster-2008- | 23 | 13 | 4-9 | $-476 | -25.1% |
 | surfandturf | 39 | 31 | 12-19 | $-723 | -18.5% |
-| 0xBc43c8bfBC4d77c2FC9011 | 76 | 48 | 24-24 | $-727 | -10.2% |
-| mooseborzoi | 149 | 14 | 6-8 | $-765 | -9.6% |
+| 0xBc43c8bfBC4d77c2FC9011 | 77 | 48 | 24-24 | $-727 | -10.2% |
+| mooseborzoi | 151 | 14 | 6-8 | $-765 | -9.6% |
 | 0x492442EaB586F242B53bDa | 20 | 17 | 5-12 | $-841 | -42.1% |
 | 0x2c33 | 163 | 116 | 56-60 | $-1,086 | -6.8% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
-| Flaznorp | 1354 | 600 | 307-291 | $-3,118 | -2.5% |
+| Flaznorp | 1354 | 602 | 309-291 | $-3,071 | -2.4% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -113,6 +113,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Chargers vs. Dolphins: O/U 40.5 → Over @ 57¢ [mooseborzoi] — open
+- conviction: Thunder vs. Rockets: O/U 218.5 → Over @ 52¢ [HomeRunHazard] — open
+- crowd_3: Chargers vs. Dolphins: O/U 42.5 → Under @ 50¢ — open
+- conviction: Chargers vs. Dolphins: O/U 42.5 → Over @ 50¢ [mooseborzoi] — open
 - conviction: Cardinals vs. Saints: O/U 46.5 → Over @ 44¢ [HomeRunHazard] — open
 - unanimous_2: Will Arsenal FC win on 2026-12-27? → No @ 30¢ — open
 - conviction: Spread: Buccaneers (-4.5) → Falcons @ 56¢ [HomeRunHazard] — open
@@ -134,9 +138,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Army vs. Virginia Tech → Army @ 50¢ — open
 - unanimous_2: Jiangsu Dragons vs. Guangzhou Loong Lions → Jiangsu Dragons @ 57¢ — open
 - conviction: Spread: Manchester United FC (-2.5) → Nottingham Forest FC @ 90¢ [Flaznorp] — open
-- crowd_3: Buccaneers vs. Falcons: O/U 40.5 → Under @ 48¢ — open
-- conviction: Cardinals vs. Saints: O/U 44.5 → Under @ 50¢ [HomeRunHazard] — open
-- crowd_3: Cardinals vs. Saints: O/U 44.5 → Under @ 50¢ — open
-- conviction: Patriots vs. Jets: O/U 40.5 → Under @ 46¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
