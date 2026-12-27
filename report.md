@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 19:37
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 19:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 56 | 46 | 25-21 | 54% | 59¢ | $-138 | -2.7% |
-| crowd_3 | 163 | 88 | 51-37 | 58% | 54¢ | $+2,415 | +17.0% |
+| crowd_3 | 164 | 88 | 51-37 | 58% | 54¢ | $+2,415 | +17.0% |
 | money_250k | 13 | 13 | 8-5 | 62% | 62¢ | $+67 | +5.1% |
 | money_and_crowd | 23 | 21 | 11-10 | 52% | 64¢ | $-343 | -16.3% |
-| unanimous_2 | 365 | 188 | 88-100 | 47% | 55¢ | $-1,806 | -5.5% |
+| unanimous_2 | 366 | 188 | 88-100 | 47% | 55¢ | $-1,806 | -5.5% |
 | whale_100k | 78 | 59 | 30-29 | 51% | 55¢ | $-227 | -3.1% |
-| conviction | 507 | 236 | 125-111 | 53% | 58¢ | $-816 | -1.8% |
+| conviction | 507 | 237 | 126-111 | 53% | 58¢ | $-706 | -1.5% |
 | follow:BreakTheBank | 55 | 20 | 12-8 | 60% | 48¢ | $+658 | +14.3% |
 | fade_money | 56 | 46 | 20-26 | 43% | 41¢ | $+486 | +9.3% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | 1-0 (+160%) | 4-8 (-37%) | 6-2 (-8%) | — |
 | unanimous_2 | 9-16 (+3%) | 71-85 (-7%) | 29-11 (-6%) | 5-0 (+6%) |
 | whale_100k | 2-3 (+13%) | 24-24 (-6%) | 9-2 (+3%) | — |
-| conviction | 13-17 (+18%) | 87-97 (-4%) | 48-13 (+2%) | 30-3 (-3%) |
+| conviction | 13-17 (+18%) | 88-97 (-4%) | 48-13 (+2%) | 30-3 (-3%) |
 | follow:BreakTheBank | 0-7 (-100%) | 11-6 (+43%) | 2-0 (+27%) | — |
 | fade_money | 7-14 (+22%) | 14-14 (-0%) | 1-0 (+32%) | — |
 
@@ -59,13 +59,13 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 341 | 34 | 21-13 | $+2,845 | +12.8% |
+| HomeRunHazard | 343 | 34 | 21-13 | $+2,845 | +12.8% |
 | keeptheblueflag | 258 | 184 | 97-87 | $+1,292 | +5.3% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| Multicoloured-Serf | 190 | 71 | 38-31 | $+801 | +4.7% |
+| Multicoloured-Serf | 191 | 71 | 38-31 | $+801 | +4.7% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | BreakTheBank | 55 | 20 | 12-8 | $+658 | +14.3% |
-| nigiri99 | 697 | 273 | 161-112 | $+589 | +0.9% |
+| nigiri99 | 699 | 273 | 161-112 | $+589 | +0.9% |
 | justwins | 22 | 21 | 13-8 | $+558 | +26.6% |
 | cigarettes | 59 | 36 | 18-18 | $+493 | +8.5% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
@@ -85,14 +85,14 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | AnonymousUsername | 195 | 114 | 58-56 | $-297 | -1.7% |
 | robloxgamblemaster-2008- | 23 | 13 | 4-9 | $-476 | -25.1% |
+| mooseborzoi | 166 | 15 | 7-8 | $-652 | -8.1% |
 | surfandturf | 42 | 31 | 12-19 | $-723 | -18.5% |
-| mooseborzoi | 166 | 14 | 6-8 | $-765 | -9.6% |
 | 0xBc43c8bfBC4d77c2FC9011 | 83 | 49 | 24-25 | $-827 | -11.5% |
 | 0x492442EaB586F242B53bDa | 20 | 17 | 5-12 | $-841 | -42.1% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 168 | 119 | 56-63 | $-1,426 | -8.7% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
-| Flaznorp | 1399 | 639 | 331-306 | $-3,466 | -2.6% |
+| Flaznorp | 1400 | 639 | 331-306 | $-3,466 | -2.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,6 +113,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Timberwolves vs. Warriors → Warriors @ 48¢ — open
+- crowd_3: Thunder vs. Rockets → Rockets @ 92¢ — open
 - conviction: 49ers vs. Chiefs → Chiefs @ 42¢ [BreakTheBank] — open
 - unanimous_2: Spread: Spurs (-5.5) → Hawks @ 52¢ — open
 - pre:crowd_3: Will Arsenal FC win on 2026-12-27? → Yes @ 68¢ — open
@@ -136,7 +138,5 @@ By price paid (game W-L, ROI)
 - pre:money_and_crowd: Spread: Ravens (-3.5) → Browns @ 56¢ — open
 - pre:crowd_3: Spread: Ravens (-3.5) → Browns @ 56¢ — open
 - pre:money_100k: Spread: Ravens (-3.5) → Browns @ 56¢ — open
-- pre:crowd_3: Cardinals vs. Saints → Saints @ 76¢ — open
-- pre:crowd_3: Spread: Saints (-4.5) → Saints @ 62¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
