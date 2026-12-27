@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 27 23:20
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 27 23:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,8 +37,8 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 24 | 22 | 11-11 | 50% | 63¢ | $-362 | -15.8% |
 | unanimous_2 | 382 | 197 | 94-103 | 48% | 55¢ | $-1,062 | -3.0% |
 | whale_100k | 82 | 63 | 32-31 | 51% | 55¢ | $-152 | -2.0% |
-| conviction | 533 | 245 | 129-116 | 53% | 58¢ | $-1,022 | -2.1% |
-| follow:BreakTheBank | 58 | 23 | 14-9 | 61% | 48¢ | $+948 | +18.6% |
+| conviction | 534 | 245 | 129-116 | 53% | 58¢ | $-1,022 | -2.1% |
+| follow:BreakTheBank | 59 | 23 | 14-9 | 61% | 48¢ | $+948 | +18.6% |
 | fade_money | 58 | 48 | 20-28 | 42% | 42¢ | $+351 | +6.4% |
 
 By price paid (game W-L, ROI)
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 374 | 41 | 23-18 | $+2,151 | +7.9% |
+| HomeRunHazard | 376 | 41 | 23-18 | $+2,151 | +7.9% |
 | keeptheblueflag | 267 | 189 | 99-90 | $+1,244 | +4.9% |
-| BreakTheBank | 58 | 23 | 14-9 | $+948 | +18.6% |
+| BreakTheBank | 59 | 23 | 14-9 | $+948 | +18.6% |
 | VirIntrepidus | 49 | 23 | 12-11 | $+825 | +17.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
@@ -88,7 +88,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | AnonymousUsername | 203 | 121 | 63-58 | $-264 | -1.4% |
-| robloxgamblemaster-2008- | 30 | 17 | 6-11 | $-480 | -20.9% |
+| robloxgamblemaster-2008- | 33 | 17 | 6-11 | $-480 | -20.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 85 | 53 | 26-27 | $-525 | -6.5% |
 | 0x492442EaB586F242B53bDa | 26 | 18 | 6-12 | $-535 | -23.3% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
@@ -115,6 +115,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- follow:BreakTheBank: Trail Blazers vs. Pistons → Pistons @ 52¢ [BreakTheBank] — open
+- conviction: Trail Blazers vs. Pistons → Pistons @ 52¢ [mooseborzoi] — open
 - unanimous_2: Timberwolves vs. Warriors: O/U 228.5 → Over @ 54¢ — open
 - unanimous_2: Grizzlies vs. Lakers → Lakers @ 54¢ — open
 - crowd_3: Spread: Spurs (-3.5) → Spurs @ 55¢ — open
@@ -138,7 +140,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Heat (-9.5) → Heat @ 54¢ — open
 - crowd_3: Duke vs. Arizona → Arizona @ 74¢ — open
 - unanimous_2: Spread: Pistons (-1.5) → Pistons @ 50¢ — open
-- conviction: Wizards vs. Cavaliers → Wizards @ 22¢ [mooseborzoi] — open
-- crowd_3: Nets vs. Knicks → Knicks @ 78¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
