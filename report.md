@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 16:20
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 16:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 320 | 34 | 21-13 | $+2,845 | +12.8% |
+| HomeRunHazard | 322 | 34 | 21-13 | $+2,845 | +12.8% |
 | keeptheblueflag | 253 | 181 | 95-86 | $+1,225 | +5.1% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| Multicoloured-Serf | 179 | 70 | 38-30 | $+901 | +5.4% |
+| Multicoloured-Serf | 180 | 70 | 38-30 | $+901 | +5.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| nigiri99 | 665 | 272 | 161-111 | $+689 | +1.1% |
+| nigiri99 | 666 | 272 | 161-111 | $+689 | +1.1% |
 | cigarettes | 59 | 34 | 18-16 | $+631 | +11.7% |
 | justwins | 21 | 21 | 13-8 | $+558 | +26.6% |
 | BreakTheBank | 54 | 19 | 11-8 | $+552 | +12.3% |
@@ -85,13 +85,13 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | robloxgamblemaster-2008- | 23 | 13 | 4-9 | $-476 | -25.1% |
-| surfandturf | 39 | 31 | 12-19 | $-723 | -18.5% |
-| 0xBc43c8bfBC4d77c2FC9011 | 82 | 48 | 24-24 | $-727 | -10.2% |
+| surfandturf | 40 | 31 | 12-19 | $-723 | -18.5% |
+| 0xBc43c8bfBC4d77c2FC9011 | 83 | 48 | 24-24 | $-727 | -10.2% |
 | mooseborzoi | 166 | 14 | 6-8 | $-765 | -9.6% |
 | 0x492442EaB586F242B53bDa | 20 | 17 | 5-12 | $-841 | -42.1% |
 | 0x2c33 | 166 | 117 | 56-61 | $-1,286 | -8.0% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
-| Flaznorp | 1374 | 616 | 317-297 | $-3,074 | -2.4% |
+| Flaznorp | 1375 | 626 | 324-300 | $-3,180 | -2.4% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
