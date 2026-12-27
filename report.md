@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 27 22:49
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 27 23:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 58 | 48 | 26-22 | 54% | 58¢ | $-74 | -1.3% |
-| crowd_3 | 187 | 95 | 55-40 | 58% | 54¢ | $+3,061 | +19.3% |
+| crowd_3 | 188 | 95 | 55-40 | 58% | 54¢ | $+3,061 | +19.3% |
 | money_250k | 14 | 13 | 8-5 | 62% | 61¢ | $+67 | +5.1% |
 | money_and_crowd | 24 | 22 | 11-11 | 50% | 63¢ | $-362 | -15.8% |
-| unanimous_2 | 379 | 196 | 93-103 | 47% | 55¢ | $-1,067 | -3.1% |
+| unanimous_2 | 381 | 196 | 93-103 | 47% | 55¢ | $-1,067 | -3.1% |
 | whale_100k | 82 | 62 | 32-30 | 52% | 55¢ | $-52 | -0.7% |
-| conviction | 532 | 244 | 129-115 | 53% | 58¢ | $-1,011 | -2.1% |
+| conviction | 533 | 244 | 129-115 | 53% | 58¢ | $-1,011 | -2.1% |
 | follow:BreakTheBank | 58 | 23 | 14-9 | 61% | 48¢ | $+948 | +18.6% |
 | fade_money | 58 | 48 | 20-28 | 42% | 42¢ | $+351 | +6.4% |
 
@@ -59,20 +59,20 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 369 | 40 | 23-17 | $+2,192 | +8.3% |
+| HomeRunHazard | 373 | 40 | 23-17 | $+2,192 | +8.3% |
 | keeptheblueflag | 266 | 189 | 99-90 | $+1,244 | +4.9% |
 | BreakTheBank | 58 | 23 | 14-9 | $+948 | +18.6% |
 | VirIntrepidus | 49 | 22 | 12-10 | $+925 | +20.1% |
-| mooseborzoi | 190 | 20 | 12-8 | $+771 | +6.0% |
+| mooseborzoi | 195 | 20 | 12-8 | $+771 | +6.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| nigiri99 | 714 | 281 | 165-116 | $+712 | +1.1% |
+| nigiri99 | 715 | 281 | 165-116 | $+712 | +1.1% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
 | cigarettes | 59 | 36 | 18-18 | $+493 | +8.5% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
-| Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
+| Po1yamory | 9 | 1 | 1-0 | $+284 | +94.8% |
 | sinasinner | 20 | 18 | 11-7 | $+266 | +13.3% |
-| Multicoloured-Serf | 207 | 76 | 39-35 | $+218 | +1.2% |
-| Sassy-Bucket | 13 | 13 | 8-5 | $+208 | +16.0% |
+| Multicoloured-Serf | 208 | 76 | 39-35 | $+218 | +1.2% |
+| Sassy-Bucket | 14 | 13 | 8-5 | $+208 | +16.0% |
 | CoffeeDespiser | 6 | 5 | 4-1 | $+125 | +24.9% |
 | R2D2RS | 3 | 1 | 1-0 | $+80 | +80.2% |
 | skk1ch | 8 | 7 | 4-3 | $+72 | +9.1% |
@@ -86,7 +86,7 @@ By price paid (game W-L, ROI)
 | juice-fruit | 9 | 8 | 4-4 | $-209 | -26.2% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
-| AnonymousUsername | 202 | 121 | 63-58 | $-264 | -1.4% |
+| AnonymousUsername | 203 | 121 | 63-58 | $-264 | -1.4% |
 | robloxgamblemaster-2008- | 30 | 17 | 6-11 | $-480 | -20.9% |
 | 0xBc43c8bfBC4d77c2FC9011 | 84 | 53 | 26-27 | $-525 | -6.5% |
 | surfandturf | 44 | 33 | 14-19 | $-633 | -15.4% |
@@ -94,7 +94,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 171 | 122 | 57-65 | $-1,558 | -9.3% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
-| Flaznorp | 1409 | 647 | 338-307 | $-3,487 | -2.6% |
+| Flaznorp | 1410 | 647 | 338-307 | $-3,487 | -2.6% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -115,6 +115,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Grizzlies vs. Lakers → Lakers @ 54¢ — open
+- crowd_3: Spread: Spurs (-3.5) → Spurs @ 55¢ — open
+- conviction: Spread: Spurs (-6.5) → Hawks @ 55¢ [HomeRunHazard] — open
+- unanimous_2: Timberwolves vs. Warriors: O/U 229.5 → Over @ 50¢ — open
 - conviction: Hornets vs. Heat: O/U 216.5 → Over @ 50¢ [mooseborzoi] — open
 - pre:crowd_3: Jazz vs. Kings: O/U 235.5 → Over @ 48¢ — open
 - crowd_3: Jazz vs. Kings: O/U 235.5 → Over @ 48¢ — open
@@ -136,9 +140,5 @@ By price paid (game W-L, ROI)
 - conviction: Wizards vs. Cavaliers → Wizards @ 22¢ [mooseborzoi] — open
 - crowd_3: Nets vs. Knicks → Knicks @ 78¢ — open
 - conviction: Nets vs. Knicks → Nets @ 22¢ [mooseborzoi] — open
-- unanimous_2: Jazz vs. Kings: O/U 235.5 → Over @ 48¢ — open
-- unanimous_2: Spread: Spurs (-3.5) → Spurs @ 52¢ — open
-- crowd_3: Spread: Nuggets (-9.5) → Nuggets @ 60¢ — open
-- unanimous_2: Spread: 76ers (-8.5) → 76ers @ 55¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
