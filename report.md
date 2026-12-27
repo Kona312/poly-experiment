@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 22:02
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 27 22:18
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 58 | 48 | 26-22 | 54% | 58¢ | $-74 | -1.3% |
-| crowd_3 | 179 | 95 | 55-40 | 58% | 54¢ | $+3,061 | +19.3% |
+| crowd_3 | 180 | 95 | 55-40 | 58% | 54¢ | $+3,061 | +19.3% |
 | money_250k | 14 | 13 | 8-5 | 62% | 61¢ | $+67 | +5.1% |
 | money_and_crowd | 24 | 22 | 11-11 | 50% | 63¢ | $-362 | -15.8% |
-| unanimous_2 | 375 | 196 | 93-103 | 47% | 55¢ | $-1,067 | -3.1% |
+| unanimous_2 | 378 | 196 | 93-103 | 47% | 55¢ | $-1,067 | -3.1% |
 | whale_100k | 82 | 62 | 32-30 | 52% | 55¢ | $-52 | -0.7% |
 | conviction | 526 | 244 | 129-115 | 53% | 58¢ | $-1,011 | -2.1% |
 | follow:BreakTheBank | 58 | 23 | 14-9 | 61% | 48¢ | $+948 | +18.6% |
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 360 | 40 | 23-17 | $+2,192 | +8.3% |
+| HomeRunHazard | 363 | 40 | 23-17 | $+2,192 | +8.3% |
 | keeptheblueflag | 264 | 189 | 99-90 | $+1,244 | +4.9% |
 | BreakTheBank | 58 | 23 | 14-9 | $+948 | +18.6% |
 | VirIntrepidus | 49 | 22 | 12-10 | $+925 | +20.1% |
-| mooseborzoi | 180 | 20 | 12-8 | $+771 | +6.0% |
+| mooseborzoi | 182 | 20 | 12-8 | $+771 | +6.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
 | nigiri99 | 713 | 280 | 164-116 | $+605 | +0.9% |
@@ -115,6 +115,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Jazz vs. Kings: O/U 235.5 → Over @ 48¢ — open
+- unanimous_2: Spread: Spurs (-3.5) → Spurs @ 52¢ — open
+- crowd_3: Spread: Nuggets (-9.5) → Nuggets @ 60¢ — open
+- unanimous_2: Spread: 76ers (-8.5) → 76ers @ 55¢ — open
 - conviction: Spread: Knicks (-10.5) → Knicks @ 50¢ [mooseborzoi] — open
 - unanimous_2: Jaguars vs. Cowboys: O/U 52.5 → Over @ 62¢ — open
 - conviction: Spread: 76ers (-9.5) → 76ers @ 50¢ [Multicoloured-Serf] — open
@@ -136,9 +140,5 @@ By price paid (game W-L, ROI)
 - pre:whale_100k: 49ers vs. Chiefs: O/U 46.5 → Over @ 52¢ [mooseborzoi] — open
 - pre:follow:BreakTheBank: 49ers vs. Chiefs: O/U 48.5 → Under @ 55¢ [BreakTheBank] — open
 - pre:whale_100k: 49ers vs. Chiefs: O/U 48.5 → Under @ 55¢ [BreakTheBank] — open
-- pre:money_100k: 49ers vs. Chiefs: O/U 48.5 → Under @ 55¢ — open
-- pre:crowd_3: 49ers vs. Chiefs: O/U 48.5 → Over @ 46¢ — open
-- pre:follow:BreakTheBank: 49ers vs. Chiefs → Chiefs @ 48¢ [BreakTheBank] — open
-- pre:money_250k: 49ers vs. Chiefs → Chiefs @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
