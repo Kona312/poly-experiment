@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 15:06
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 15:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 302 | 34 | 21-13 | $+2,845 | +12.8% |
+| HomeRunHazard | 308 | 34 | 21-13 | $+2,845 | +12.8% |
 | keeptheblueflag | 248 | 181 | 95-86 | $+1,225 | +5.1% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
 | Multicoloured-Serf | 178 | 70 | 38-30 | $+901 | +5.4% |
@@ -67,7 +67,7 @@ By price paid (game W-L, ROI)
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 21 | 13-8 | $+558 | +26.6% |
 | BreakTheBank | 52 | 19 | 11-8 | $+552 | +12.3% |
-| nigiri99 | 653 | 270 | 159-111 | $+547 | +0.9% |
+| nigiri99 | 654 | 270 | 159-111 | $+547 | +0.9% |
 | S-Works | 3 | 3 | 3-0 | $+456 | +151.9% |
 | Sassy-Bucket | 11 | 11 | 8-3 | $+408 | +37.1% |
 | Po1yamory | 3 | 1 | 1-0 | $+284 | +94.8% |
@@ -87,11 +87,11 @@ By price paid (game W-L, ROI)
 | robloxgamblemaster-2008- | 23 | 13 | 4-9 | $-476 | -25.1% |
 | surfandturf | 39 | 31 | 12-19 | $-723 | -18.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 82 | 48 | 24-24 | $-727 | -10.2% |
-| mooseborzoi | 157 | 14 | 6-8 | $-765 | -9.6% |
+| mooseborzoi | 158 | 14 | 6-8 | $-765 | -9.6% |
 | 0x492442EaB586F242B53bDa | 20 | 17 | 5-12 | $-841 | -42.1% |
 | 0x2c33 | 163 | 117 | 56-61 | $-1,286 | -8.0% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
-| Flaznorp | 1360 | 609 | 314-293 | $-2,798 | -2.2% |
+| Flaznorp | 1364 | 610 | 314-294 | $-2,833 | -2.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
