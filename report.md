@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 02:10
+Started Dec 14, 2026 · day 13 of 30 · 108 traders watched · updated Dec 27 02:26
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 140 | 75 | 42-33 | 56% | 54¢ | $+1,409 | +11.6% |
 | money_250k | 12 | 11 | 7-4 | 64% | 62¢ | $+139 | +12.7% |
 | money_and_crowd | 19 | 19 | 11-8 | 58% | 66¢ | $-143 | -7.5% |
-| unanimous_2 | 329 | 171 | 84-87 | 49% | 55¢ | $-868 | -2.9% |
+| unanimous_2 | 331 | 171 | 84-87 | 49% | 55¢ | $-868 | -2.9% |
 | whale_100k | 69 | 54 | 29-25 | 54% | 56¢ | $+56 | +0.8% |
 | conviction | 458 | 222 | 116-106 | 52% | 58¢ | $-1,555 | -3.7% |
 | follow:BreakTheBank | 45 | 18 | 11-7 | 61% | 48¢ | $+652 | +14.8% |
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 254 | 18 | 11-7 | $+2,460 | +16.0% |
+| HomeRunHazard | 256 | 18 | 11-7 | $+2,460 | +16.0% |
 | VirIntrepidus | 46 | 22 | 12-10 | $+925 | +20.1% |
-| Multicoloured-Serf | 168 | 61 | 33-27 | $+823 | +5.5% |
+| Multicoloured-Serf | 169 | 61 | 33-27 | $+823 | +5.5% |
 | cigarettes | 54 | 33 | 18-15 | $+731 | +13.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 21 | 20 | 13-7 | $+658 | +32.9% |
@@ -81,12 +81,12 @@ By price paid (game W-L, ROI)
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | juice-fruit | 7 | 7 | 4-3 | $-109 | -15.6% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| AnonymousUsername | 177 | 100 | 51-49 | $-200 | -1.3% |
+| AnonymousUsername | 178 | 100 | 51-49 | $-200 | -1.3% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
 | CUTJALENHURTS | 57 | 38 | 19-19 | $-416 | -7.8% |
 | chubbytoro | 41 | 22 | 11-11 | $-557 | -18.0% |
-| mooseborzoi | 121 | 9 | 4-5 | $-620 | -11.9% |
+| mooseborzoi | 122 | 9 | 4-5 | $-620 | -11.9% |
 | surfandturf | 37 | 30 | 12-18 | $-651 | -17.6% |
 | 0xBc43c8bfBC4d77c2FC9011 | 72 | 48 | 24-24 | $-727 | -10.2% |
 | 0x492442EaB586F242B53bDa | 19 | 15 | 4-11 | $-732 | -43.0% |
@@ -113,6 +113,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Jaguars (-3.5) → Cowboys @ 52¢ — open
+- unanimous_2: Utah vs. Los Angeles Kings → Utah @ 54¢ — open
 - conviction: Real Madrid CF vs. Getafe CF: Getafe CF O/U 3.5 Corners → Over @ 34¢ [0x2c33] — open
 - conviction: Grizzlies vs. Clippers: O/U 225.5 → Under @ 57¢ [HomeRunHazard] — open
 - unanimous_2: Grizzlies vs. Clippers: O/U 222.5 → Over @ 50¢ — open
@@ -136,7 +138,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Vegas Golden Knights vs. San Jose Sharks → Vegas Golden Knights @ 60¢ — open
 - crowd_3: Spread: Pistons (-4.5) → Pistons @ 50¢ — open
 - crowd_3: Spread: Vikings (-6.5) → Commanders @ 46¢ — open
-- conviction: Spread: Vikings (-7.5) → Commanders @ 54¢ [mooseborzoi] — open
-- conviction: Spread: Vikings (-6.5) → Vikings @ 54¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
