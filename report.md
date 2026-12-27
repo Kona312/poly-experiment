@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 20:20
+Started Dec 14, 2026 · day 14 of 30 · 108 traders watched · updated Dec 27 20:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 57 | 46 | 25-21 | 54% | 59¢ | $-138 | -2.7% |
-| crowd_3 | 167 | 88 | 51-37 | 58% | 54¢ | $+2,415 | +17.0% |
+| crowd_3 | 168 | 88 | 51-37 | 58% | 54¢ | $+2,415 | +17.0% |
 | money_250k | 13 | 13 | 8-5 | 62% | 62¢ | $+67 | +5.1% |
 | money_and_crowd | 24 | 21 | 11-10 | 52% | 63¢ | $-343 | -16.3% |
-| unanimous_2 | 369 | 189 | 89-100 | 47% | 55¢ | $-1,738 | -5.3% |
+| unanimous_2 | 372 | 189 | 89-100 | 47% | 55¢ | $-1,738 | -5.3% |
 | whale_100k | 82 | 59 | 30-29 | 51% | 55¢ | $-227 | -3.1% |
-| conviction | 515 | 237 | 126-111 | 53% | 58¢ | $-591 | -1.3% |
+| conviction | 517 | 237 | 126-111 | 53% | 58¢ | $-591 | -1.3% |
 | follow:BreakTheBank | 56 | 20 | 12-8 | 60% | 48¢ | $+658 | +14.3% |
 | fade_money | 57 | 46 | 20-26 | 43% | 41¢ | $+486 | +9.3% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 347 | 34 | 21-13 | $+2,845 | +12.8% |
-| keeptheblueflag | 261 | 184 | 97-87 | $+1,292 | +5.3% |
+| HomeRunHazard | 351 | 35 | 22-13 | $+2,922 | +13.0% |
+| keeptheblueflag | 262 | 184 | 97-87 | $+1,292 | +5.3% |
 | VirIntrepidus | 49 | 22 | 12-10 | $+925 | +20.1% |
 | Multicoloured-Serf | 194 | 71 | 38-31 | $+801 | +4.7% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| nigiri99 | 701 | 274 | 162-112 | $+704 | +1.1% |
+| nigiri99 | 704 | 274 | 162-112 | $+704 | +1.1% |
 | BreakTheBank | 56 | 20 | 12-8 | $+658 | +14.3% |
 | justwins | 22 | 21 | 13-8 | $+558 | +26.6% |
 | cigarettes | 59 | 36 | 18-18 | $+493 | +8.5% |
@@ -80,11 +80,11 @@ By price paid (game W-L, ROI)
 | sinasinner | 20 | 14 | 7-7 | $-85 | -5.3% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| mooseborzoi | 172 | 16 | 8-8 | $-192 | -2.2% |
+| mooseborzoi | 176 | 16 | 8-8 | $-192 | -2.2% |
 | juice-fruit | 8 | 8 | 4-4 | $-209 | -26.2% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 13 | 2 | 1-1 | $-236 | -18.1% |
-| AnonymousUsername | 196 | 114 | 58-56 | $-297 | -1.7% |
+| AnonymousUsername | 197 | 114 | 58-56 | $-297 | -1.7% |
 | robloxgamblemaster-2008- | 23 | 13 | 4-9 | $-476 | -25.1% |
 | surfandturf | 44 | 31 | 12-19 | $-723 | -18.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 84 | 49 | 24-25 | $-827 | -11.5% |
@@ -92,7 +92,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 169 | 120 | 57-63 | $-1,358 | -8.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
-| Flaznorp | 1402 | 641 | 333-306 | $-3,360 | -2.5% |
+| Flaznorp | 1403 | 642 | 334-306 | $-3,359 | -2.5% |
 
 **Strategies**
 - `money_100k`: Side has >= $100K more watched-trader money than the other side
@@ -113,6 +113,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Chiefs (-3.5) → Chiefs @ 30¢ — open
+- unanimous_2: Spread: Raiders (-5.5) → Titans @ 64¢ — open
+- unanimous_2: Jaguars vs. Cowboys: O/U 56.5 → Over @ 50¢ — open
+- conviction: 49ers vs. Chiefs: O/U 50.5 → Over @ 40¢ [nigiri99] — open
+- conviction: Spread: 49ers (-3.5) → 49ers @ 40¢ [keeptheblueflag] — open
+- crowd_3: 49ers vs. Chiefs: O/U 48.5 → Over @ 46¢ — open
 - unanimous_2: Spread: Nuggets (-9.5) → Nuggets @ 58¢ — open
 - conviction: Thunder vs. Rockets: O/U 220.5 → Under @ 52¢ [HomeRunHazard] — open
 - pre:crowd_3: Spread: Rockets (-17.5) → Thunder @ 50¢ — open
@@ -132,11 +138,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Nuggets (-11.5) → Pacers @ 48¢ — open
 - crowd_3: Thunder vs. Rockets: O/U 220.5 → Over @ 48¢ — open
 - crowd_3: Spread: Rockets (-17.5) → Thunder @ 50¢ — open
-- whale_100k: Spread: Rockets (-17.5) → Rockets @ 50¢ [VirIntrepidus] — open
-- whale_100k: Spread: Raiders (-3.5) → Titans @ 56¢ [R2D2RS] — open
-- conviction: Spread: Raiders (-3.5) → Raiders @ 44¢ [VirIntrepidus] — open
-- conviction: Spread: 49ers (-1.5) → 49ers @ 54¢ [keeptheblueflag] — open
-- conviction: Spread: Nuggets (-10.5) → Nuggets @ 55¢ [keeptheblueflag] — open
-- follow:BreakTheBank: Spread: 49ers (-2.5) → Chiefs @ 50¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
