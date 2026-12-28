@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 22:38
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 22:53
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 213 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 28 | 24 | 12-12 | 50% | 63¢ | $-472 | -18.1% |
-| unanimous_2 | 419 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
+| unanimous_2 | 420 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
 | whale_100k | 87 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
 | conviction | 572 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 282 | 203 | 107-96 | $+1,646 | +5.9% |
 | Multicoloured-Serf | 231 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 459 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 461 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
@@ -73,7 +73,7 @@ By price paid (game W-L, ROI)
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | mooseborzoi | 264 | 35 | 15-19 | $+338 | +1.6% |
 | Venusian | 23 | 8 | 4-4 | $+302 | +16.8% |
-| AnonymousUsername | 215 | 129 | 68-61 | $+299 | +1.5% |
+| AnonymousUsername | 216 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 46 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Edmonton Oilers vs. Washington Capitals → Washington Capitals @ 60¢ — open
 - crowd_3: Spread: Lions (-9.5) → Giants @ 57¢ — open
 - conviction: Duke vs. Arizona: O/U 49.5 → Over @ 52¢ [mooseborzoi] — open
 - pre:money_and_crowd: Duke vs. Arizona → Arizona @ 80¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Will Leeds United FC win on 2026-12-29? → No @ 48¢ — open
 - conviction: Spread: Suns (-9.5) → Warriors @ 52¢ [justwins] — open
 - crowd_3: Spread: Raptors (-4.5) → Raptors @ 48¢ — open
-- conviction: Cavaliers vs. Celtics: O/U 222.5 → Over @ 50¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
