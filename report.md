@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 20:08
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 20:23
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 212 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 27 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 413 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
+| unanimous_2 | 416 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
 | whale_100k | 86 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
 | conviction | 565 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 280 | 200 | 106-94 | $+1,766 | +6.4% |
 | Multicoloured-Serf | 230 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 451 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 452 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 18 | 15 | 10-5 | $+608 | +35.8% |
@@ -71,9 +71,9 @@ By price paid (game W-L, ROI)
 | hewhodoesit | 20 | 10 | 5-5 | $+504 | +28.0% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 259 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 260 | 35 | 15-19 | $+338 | +1.6% |
 | Venusian | 22 | 8 | 4-4 | $+302 | +16.8% |
-| AnonymousUsername | 213 | 129 | 68-61 | $+299 | +1.5% |
+| AnonymousUsername | 214 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
@@ -117,6 +117,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Warriors vs. Suns: O/U 217.5 → Over @ 56¢ — open
+- unanimous_2: Will Manchester City FC win on 2026-12-29? → No @ 40¢ — open
+- unanimous_2: Will Leeds United FC win on 2026-12-29? → No @ 48¢ — open
 - conviction: Spread: Suns (-9.5) → Warriors @ 52¢ [justwins] — open
 - crowd_3: Spread: Raptors (-4.5) → Raptors @ 48¢ — open
 - conviction: Cavaliers vs. Celtics: O/U 222.5 → Over @ 50¢ [mooseborzoi] — open
@@ -139,8 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Celtics (-12.5) → Cavaliers @ 58¢ — open
 - conviction: Army vs. Virginia Tech: O/U 37.5 → Over @ 57¢ [HomeRunHazard] — open
 - conviction: Will SC Braga win on 2026-12-28? → Yes @ 60¢ [nigiri99] — open
-- pre:crowd_3: CS Marítimo vs. SC Braga: O/U 2.5 → Over @ 52¢ — open
-- crowd_3: CS Marítimo vs. SC Braga: O/U 2.5 → Over @ 52¢ — open
-- unanimous_2: San Jose Sharks vs. Winnipeg Jets → Winnipeg Jets @ 56¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
