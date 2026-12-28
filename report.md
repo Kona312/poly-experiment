@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 15:50
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 16:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 60 | 51 | 28-23 | 55% | 58¢ | $+9 | +0.2% |
-| crowd_3 | 207 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
+| crowd_3 | 208 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
 | unanimous_2 | 406 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | cigarettes | 63 | 38 | 19-19 | $+433 | +7.2% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 238 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 239 | 35 | 15-19 | $+338 | +1.6% |
 | AnonymousUsername | 210 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
@@ -89,7 +89,7 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | CUTJALENHURTS | 68 | 50 | 27-23 | $-305 | -4.5% |
-| 0xBc43c8bfBC4d77c2FC9011 | 86 | 55 | 27-28 | $-427 | -5.0% |
+| 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
 | nigiri99 | 730 | 295 | 168-127 | $-920 | -1.3% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Lions (-7.5) → Lions @ 46¢ — open
 - unanimous_2: Spread: Lions (-7.5) → Lions @ 46¢ — open
 - crowd_3: Spread: Lions (-6.5) → Giants @ 46¢ — open
 - conviction: Giants vs. Lions: O/U 48.5 → Over @ 57¢ [mooseborzoi] — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Lakers (-1.5) → Lakers @ 50¢ — won (+98)
 - pre:crowd_3: Grizzlies vs. Lakers: O/U 220.5 → Over @ 57¢ — lost (-100)
 - pre:crowd_3: Grizzlies vs. Lakers: O/U 222.5 → Under @ 48¢ — won (+111)
-- pre:crowd_3: Spread: 76ers (-8.5) → 76ers @ 60¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
