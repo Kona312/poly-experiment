@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 23:24
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 23:40
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 28 | 24 | 12-12 | 50% | 63¢ | $-472 | -18.1% |
 | unanimous_2 | 420 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
 | whale_100k | 87 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
-| conviction | 572 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
+| conviction | 573 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 62 | 51 | 21-30 | 41% | 41¢ | $+241 | +4.0% |
 
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 282 | 203 | 107-96 | $+1,646 | +5.9% |
 | Multicoloured-Serf | 231 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 465 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 466 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Lions (-7.5) → Giants @ 52¢ [mooseborzoi] — open
 - crowd_3: Pelicans vs. Raptors → Raptors @ 62¢ — open
 - crowd_3: Giants vs. Lions: O/U 50.5 → Under @ 50¢ — open
 - unanimous_2: Edmonton Oilers vs. Washington Capitals → Washington Capitals @ 60¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Lions (-9.5) → Giants @ 57¢ — open
 - unanimous_2: Warriors vs. Suns: O/U 217.5 → Over @ 56¢ — open
 - unanimous_2: Will Manchester City FC win on 2026-12-29? → No @ 40¢ — open
-- unanimous_2: Will Leeds United FC win on 2026-12-29? → No @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
