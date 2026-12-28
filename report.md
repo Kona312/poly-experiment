@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 15:35
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 15:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 207 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 405 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
+| unanimous_2 | 406 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
 | whale_100k | 84 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
 | conviction | 555 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | BreakTheBank | 59 | 25 | 16-9 | $+1,957 | +33.2% |
-| keeptheblueflag | 276 | 198 | 105-93 | $+1,736 | +6.4% |
+| keeptheblueflag | 276 | 199 | 106-93 | $+1,866 | +6.8% |
 | Multicoloured-Serf | 225 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | HomeRunHazard | 425 | 55 | 28-27 | $+831 | +2.2% |
@@ -95,7 +95,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | chubbytoro | 44 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 125 | 59-66 | $-1,467 | -8.5% |
-| Flaznorp | 1470 | 667 | 351-314 | $-1,525 | -1.1% |
+| Flaznorp | 1471 | 668 | 351-315 | $-1,567 | -1.1% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Lions (-7.5) → Lions @ 46¢ — open
 - crowd_3: Spread: Lions (-6.5) → Giants @ 46¢ — open
 - conviction: Giants vs. Lions: O/U 48.5 → Over @ 57¢ [mooseborzoi] — open
 - unanimous_2: Spread: Army (-3.5) → Virginia Tech @ 48¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Grizzlies vs. Lakers: O/U 220.5 → Over @ 57¢ — lost (-100)
 - pre:crowd_3: Grizzlies vs. Lakers: O/U 222.5 → Under @ 48¢ — won (+111)
 - pre:crowd_3: Spread: 76ers (-8.5) → 76ers @ 60¢ — lost (-100)
-- pre:crowd_3: Spread: 76ers (-11.5) → Clippers @ 50¢ — won (+98)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
