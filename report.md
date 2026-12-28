@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 05:21
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 05:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -60,8 +60,8 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | BreakTheBank | 59 | 25 | 16-9 | $+1,957 | +33.2% |
-| keeptheblueflag | 273 | 198 | 105-93 | $+1,736 | +6.4% |
-| Multicoloured-Serf | 224 | 89 | 48-39 | $+1,094 | +4.9% |
+| keeptheblueflag | 274 | 198 | 105-93 | $+1,736 | +6.4% |
+| Multicoloured-Serf | 225 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | HomeRunHazard | 401 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | cigarettes | 59 | 36 | 18-18 | $+493 | +8.5% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 221 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 222 | 35 | 15-19 | $+338 | +1.6% |
 | AnonymousUsername | 206 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
@@ -91,11 +91,11 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 68 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 86 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
-| nigiri99 | 729 | 295 | 168-127 | $-920 | -1.3% |
+| nigiri99 | 730 | 295 | 168-127 | $-920 | -1.3% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 125 | 59-66 | $-1,467 | -8.5% |
-| Flaznorp | 1430 | 656 | 344-310 | $-1,974 | -1.4% |
+| Flaznorp | 1435 | 656 | 344-310 | $-1,974 | -1.4% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
