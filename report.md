@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 02:06
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 02:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -61,7 +61,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | BreakTheBank | 59 | 24 | 15-9 | $+1,866 | +32.2% |
 | keeptheblueflag | 273 | 193 | 101-92 | $+1,348 | +5.1% |
-| HomeRunHazard | 395 | 48 | 25-23 | $+1,305 | +4.1% |
+| HomeRunHazard | 397 | 48 | 25-23 | $+1,305 | +4.1% |
 | VirIntrepidus | 51 | 24 | 13-11 | $+1,045 | +21.3% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | hewhodoesit | 18 | 4 | 3-1 | $+657 | +93.8% |
@@ -77,7 +77,7 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 17 | 13 | 8-5 | $+208 | +16.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | skk1ch | 10 | 7 | 4-3 | $+72 | +9.1% |
-| nigiri99 | 725 | 288 | 167-121 | $+72 | +0.1% |
+| nigiri99 | 726 | 288 | 167-121 | $+72 | +0.1% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
