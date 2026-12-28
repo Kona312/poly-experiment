@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 19:05
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 19:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 27 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
 | unanimous_2 | 413 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
 | whale_100k | 86 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
-| conviction | 563 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
+| conviction | 564 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 61 | 51 | 21-30 | 41% | 42¢ | $+241 | +4.0% |
 
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 280 | 200 | 106-94 | $+1,766 | +6.4% |
 | Multicoloured-Serf | 230 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 447 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 449 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 24 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 18 | 15 | 10-5 | $+608 | +35.8% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | hewhodoesit | 20 | 10 | 5-5 | $+504 | +28.0% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 257 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 258 | 35 | 15-19 | $+338 | +1.6% |
 | Venusian | 22 | 8 | 4-4 | $+302 | +16.8% |
 | AnonymousUsername | 213 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Cavaliers vs. Celtics: O/U 222.5 → Over @ 50¢ [mooseborzoi] — open
 - pre:whale_100k: Spread: Minnesota Wild (-1.5) → Vegas Golden Knights @ 64¢ [juice-fruit] — open
 - pre:crowd_3: Spread: Army (-4.5) → Virginia Tech @ 48¢ — open
 - crowd_3: Spread: Army (-4.5) → Virginia Tech @ 48¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: San Jose Sharks vs. Winnipeg Jets → Winnipeg Jets @ 56¢ — open
 - unanimous_2: Will SC Braga win on 2026-12-28? → Yes @ 60¢ — open
 - unanimous_2: CS Marítimo vs. SC Braga: O/U 2.5 → Over @ 54¢ — open
-- conviction: Texas vs. Wake Forest: O/U 49.5 → Under @ 52¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
