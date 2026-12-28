@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 13:55
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 14:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 206 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 404 | 211 | 101-110 | 48% | 55¢ | $-1,150 | -2.9% |
+| unanimous_2 | 405 | 211 | 101-110 | 48% | 55¢ | $-1,150 | -2.9% |
 | whale_100k | 84 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
 | conviction | 554 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
@@ -95,7 +95,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | chubbytoro | 43 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 125 | 59-66 | $-1,467 | -8.5% |
-| Flaznorp | 1462 | 660 | 347-311 | $-1,857 | -1.3% |
+| Flaznorp | 1464 | 660 | 347-311 | $-1,857 | -1.3% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Army (-3.5) → Virginia Tech @ 48¢ — open
 - unanimous_2: Pelicans vs. Raptors → Pelicans @ 36¢ — open
 - unanimous_2: Spread: Army (-4.5) → Virginia Tech @ 52¢ — open
 - unanimous_2: Spread: Arizona (-6.5) → Arizona @ 62¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: 76ers (-11.5) → Clippers @ 50¢ — won (+98)
 - crowd_3: Spread: 76ers (-11.5) → Clippers @ 50¢ — won (+98)
 - pre:whale_100k: Spread: 76ers (-11.5) → 76ers @ 50¢ [0x492442EaB586F242B53bDa] — lost (-100)
-- conviction: Spread: 76ers (-11.5) → 76ers @ 50¢ [0x492442EaB586F242B53bDa] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
