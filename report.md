@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 21:22
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 21:38
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 212 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 27 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 418 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
+| unanimous_2 | 419 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
 | whale_100k | 86 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
 | conviction | 570 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
@@ -74,7 +74,7 @@ By price paid (game W-L, ROI)
 | mooseborzoi | 261 | 35 | 15-19 | $+338 | +1.6% |
 | Venusian | 23 | 8 | 4-4 | $+302 | +16.8% |
 | AnonymousUsername | 215 | 129 | 68-61 | $+299 | +1.5% |
-| surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
+| surfandturf | 46 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
@@ -90,7 +90,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | CUTJALENHURTS | 68 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
-| Flaznorp | 1500 | 686 | 362-322 | $-788 | -0.5% |
+| Flaznorp | 1500 | 687 | 363-322 | $-787 | -0.5% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | nigiri99 | 744 | 297 | 169-128 | $-1,052 | -1.4% |
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Arizona (-14.5) → Duke @ 56¢ — open
 - conviction: Spread: Arizona (-14.5) → Duke @ 56¢ [mooseborzoi] — open
 - conviction: Spread: Nuggets (-5.5) → Timberwolves @ 48¢ [HomeRunHazard] — open
 - unanimous_2: Spread: Nuggets (-5.5) → Timberwolves @ 48¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - whale_100k: Army vs. Virginia Tech → Army @ 66¢ [0x2c33] — open
 - money_and_crowd: Army vs. Virginia Tech → Army @ 66¢ — open
 - crowd_3: Army vs. Virginia Tech → Army @ 66¢ — open
-- money_100k: Army vs. Virginia Tech → Army @ 66¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
