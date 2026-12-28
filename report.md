@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 01:10
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 01:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 40 | 32 | 17-15 | 53% | 58¢ | $-47 | -1.2% |
 | money_250k ⭐ | 10 | 10 | 6-4 | 60% | 60¢ | $+53 | +5.3% |
-| crowd_3 | 151 | 73 | 41-32 | 56% | 52¢ | $+1,966 | +15.2% |
+| crowd_3 | 154 | 73 | 41-32 | 56% | 52¢ | $+1,966 | +15.2% |
 | money_and_crowd ⭐ | 17 | 14 | 5-9 | 36% | 57¢ | $-326 | -21.8% |
 | whale_100k | 54 | 41 | 14-27 | 34% | 55¢ | $-1,486 | -28.0% |
 | follow:BreakTheBank ⭐ | 44 | 17 | 9-8 | 53% | 48¢ | $+911 | +21.2% |
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 60 | 50 | 28-22 | 56% | 58¢ | $+209 | +3.6% |
-| crowd_3 | 201 | 98 | 57-41 | 58% | 54¢ | $+3,511 | +20.9% |
+| crowd_3 | 205 | 98 | 57-41 | 58% | 54¢ | $+3,511 | +20.9% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 23 | 12-11 | 52% | 62¢ | $-272 | -11.3% |
-| unanimous_2 | 391 | 199 | 95-104 | 48% | 55¢ | $-833 | -2.4% |
+| unanimous_2 | 393 | 199 | 95-104 | 48% | 55¢ | $-833 | -2.4% |
 | whale_100k | 83 | 65 | 32-33 | 49% | 55¢ | $-275 | -3.4% |
 | conviction | 547 | 247 | 130-117 | 53% | 58¢ | $-839 | -1.7% |
 | follow:BreakTheBank | 59 | 24 | 15-9 | 62% | 48¢ | $+1,866 | +32.2% |
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 385 | 43 | 24-19 | $+2,451 | +8.6% |
+| HomeRunHazard | 389 | 43 | 24-19 | $+2,451 | +8.6% |
 | BreakTheBank | 59 | 24 | 15-9 | $+1,866 | +32.2% |
 | VirIntrepidus | 51 | 24 | 13-11 | $+1,045 | +21.3% |
-| mooseborzoi | 211 | 23 | 13-10 | $+972 | +6.6% |
+| mooseborzoi | 212 | 23 | 13-10 | $+972 | +6.6% |
 | keeptheblueflag | 272 | 190 | 99-91 | $+844 | +3.3% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
@@ -71,8 +71,8 @@ By price paid (game W-L, ROI)
 | surfandturf | 45 | 36 | 16-20 | $+345 | +7.8% |
 | Po1yamory | 9 | 1 | 1-0 | $+284 | +94.8% |
 | sinasinner | 21 | 18 | 11-7 | $+266 | +13.3% |
-| nigiri99 | 722 | 283 | 165-118 | $+254 | +0.4% |
-| Multicoloured-Serf | 219 | 79 | 41-36 | $+226 | +1.2% |
+| nigiri99 | 724 | 283 | 165-118 | $+254 | +0.4% |
+| Multicoloured-Serf | 221 | 79 | 41-36 | $+226 | +1.2% |
 | Sassy-Bucket | 14 | 13 | 8-5 | $+208 | +16.0% |
 | CoffeeDespiser | 6 | 5 | 4-1 | $+125 | +24.9% |
 | skk1ch | 10 | 7 | 4-3 | $+72 | +9.1% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 26 | 18 | 6-12 | $-535 | -23.3% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 172 | 123 | 58-65 | $-1,465 | -8.6% |
-| Flaznorp | 1414 | 649 | 339-308 | $-2,785 | -2.0% |
+| Flaznorp | 1420 | 649 | 339-308 | $-2,785 | -2.0% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -115,6 +115,15 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Timberwolves vs. Warriors: O/U 230.5 → Over @ 48¢ — open
+- unanimous_2: Spread: Grizzlies (-1.5) → Grizzlies @ 44¢ — open
+- crowd_3: Spread: Grizzlies (-1.5) → Grizzlies @ 44¢ — open
+- crowd_3: Spread: Lakers (-2.5) → Lakers @ 48¢ — open
+- unanimous_2: Grizzlies vs. Lakers: O/U 224.5 → Over @ 48¢ — open
+- crowd_3: Spread: Lakers (-1.5) → Lakers @ 52¢ — open
+- pre:crowd_3: Timberwolves vs. Warriors → Warriors @ 52¢ — open
+- crowd_3: Grizzlies vs. Lakers: O/U 222.5 → Under @ 48¢ — open
+- pre:crowd_3: Timberwolves vs. Warriors: O/U 229.5 → Over @ 50¢ — open
 - unanimous_2: 76ers vs. Clippers: O/U 221.5 → Under @ 52¢ — open
 - pre:crowd_3: Jaguars vs. Cowboys: O/U 56.5 → Over @ 52¢ — open
 - pre:crowd_3: Spread: Cowboys (-3.5) → Cowboys @ 28¢ — open
@@ -131,14 +140,5 @@ By price paid (game W-L, ROI)
 - money_100k: Jaguars vs. Cowboys → Cowboys @ 40¢ — open
 - unanimous_2: Timberwolves vs. Warriors: O/U 230.5 → Over @ 48¢ — open
 - crowd_3: Timberwolves vs. Warriors: O/U 230.5 → Over @ 48¢ — open
-- conviction: Spread: Jaguars (-4.5) → Cowboys @ 58¢ [HomeRunHazard] — open
-- unanimous_2: Will Brighton & Hove Albion FC win on 2026-12-29? → No @ 62¢ — open
-- unanimous_2: Spread: Cowboys (-3.5) → Cowboys @ 26¢ — open
-- crowd_3: Spread: Cowboys (-3.5) → Cowboys @ 26¢ — open
-- crowd_3: Spread: Jaguars (-2.5) → Cowboys @ 44¢ — open
-- fade_money: Spread: Jaguars (-3.5) → Jaguars @ 44¢ — open
-- money_and_crowd: Spread: Jaguars (-3.5) → Cowboys @ 56¢ — open
-- money_100k: Spread: Jaguars (-3.5) → Cowboys @ 56¢ — open
-- pre:crowd_3: Spread: Nuggets (-9.5) → Nuggets @ 60¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
