@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 23:09
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 23:24
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 62 | 51 | 28-23 | 55% | 59¢ | $+9 | +0.2% |
-| crowd_3 | 213 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
+| crowd_3 | 215 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 28 | 24 | 12-12 | 50% | 63¢ | $-472 | -18.1% |
 | unanimous_2 | 420 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 282 | 203 | 107-96 | $+1,646 | +5.9% |
 | Multicoloured-Serf | 231 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 461 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 465 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
@@ -75,7 +75,7 @@ By price paid (game W-L, ROI)
 | Venusian | 23 | 8 | 4-4 | $+302 | +16.8% |
 | AnonymousUsername | 216 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 46 | 37 | 16-21 | $+245 | +5.4% |
-| skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
+| skk1ch | 11 | 9 | 6-3 | $+232 | +23.2% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
@@ -91,9 +91,9 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 69 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
-| Flaznorp | 1503 | 687 | 362-323 | $-857 | -0.6% |
-| nigiri99 | 744 | 299 | 171-128 | $-868 | -1.2% |
+| nigiri99 | 746 | 299 | 171-128 | $-868 | -1.2% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
+| Flaznorp | 1503 | 690 | 364-324 | $-1,134 | -0.8% |
 | chubbytoro | 46 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 175 | 125 | 59-66 | $-1,467 | -8.5% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -117,6 +117,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Pelicans vs. Raptors → Raptors @ 62¢ — open
+- crowd_3: Giants vs. Lions: O/U 50.5 → Under @ 50¢ — open
 - unanimous_2: Edmonton Oilers vs. Washington Capitals → Washington Capitals @ 60¢ — open
 - crowd_3: Spread: Lions (-9.5) → Giants @ 57¢ — open
 - conviction: Duke vs. Arizona: O/U 49.5 → Over @ 52¢ [mooseborzoi] — open
@@ -140,7 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Warriors vs. Suns: O/U 217.5 → Over @ 56¢ — open
 - unanimous_2: Will Manchester City FC win on 2026-12-29? → No @ 40¢ — open
 - unanimous_2: Will Leeds United FC win on 2026-12-29? → No @ 48¢ — open
-- conviction: Spread: Suns (-9.5) → Warriors @ 52¢ [justwins] — open
-- crowd_3: Spread: Raptors (-4.5) → Raptors @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
