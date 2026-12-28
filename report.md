@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 21:38
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 21:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,11 +8,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 41 | 33 | 17-16 | 52% | 58¢ | $-247 | -6.2% |
+| money_100k | 42 | 33 | 17-16 | 52% | 59¢ | $-247 | -6.2% |
 | money_250k ⭐ | 10 | 10 | 6-4 | 60% | 60¢ | $+53 | +5.3% |
-| crowd_3 | 166 | 85 | 47-38 | 55% | 53¢ | $+2,152 | +13.1% |
-| money_and_crowd ⭐ | 18 | 15 | 5-10 | 33% | 57¢ | $-526 | -31.0% |
-| whale_100k | 57 | 43 | 14-29 | 33% | 55¢ | $-1,686 | -30.7% |
+| crowd_3 | 167 | 85 | 47-38 | 55% | 53¢ | $+2,152 | +13.1% |
+| money_and_crowd ⭐ | 19 | 15 | 5-10 | 33% | 58¢ | $-526 | -31.0% |
+| whale_100k | 58 | 43 | 14-29 | 33% | 55¢ | $-1,686 | -30.7% |
 | follow:BreakTheBank ⭐ | 44 | 18 | 10-8 | 56% | 48¢ | $+998 | +22.7% |
 
 By price paid (game W-L, ROI)
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 61 | 51 | 28-23 | 55% | 58¢ | $+9 | +0.2% |
+| money_100k | 62 | 51 | 28-23 | 55% | 59¢ | $+9 | +0.2% |
 | crowd_3 | 212 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
-| money_and_crowd | 27 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
+| money_and_crowd | 28 | 24 | 12-12 | 50% | 63¢ | $-472 | -18.1% |
 | unanimous_2 | 419 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
-| whale_100k | 86 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
-| conviction | 570 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
+| whale_100k | 87 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
+| conviction | 572 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
-| fade_money | 61 | 51 | 21-30 | 41% | 42¢ | $+241 | +4.0% |
+| fade_money | 62 | 51 | 21-30 | 41% | 41¢ | $+241 | +4.0% |
 
 By price paid (game W-L, ROI)
 
@@ -63,12 +63,12 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 280 | 202 | 107-95 | $+1,746 | +6.3% |
 | Multicoloured-Serf | 231 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 458 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 459 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
-| Sassy-Bucket | 18 | 15 | 10-5 | $+608 | +35.8% |
+| Sassy-Bucket | 19 | 15 | 10-5 | $+608 | +35.8% |
 | cigarettes | 63 | 39 | 20-19 | $+586 | +9.6% |
-| hewhodoesit | 20 | 10 | 5-5 | $+504 | +28.0% |
+| hewhodoesit | 21 | 10 | 5-5 | $+504 | +28.0% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | mooseborzoi | 261 | 35 | 15-19 | $+338 | +1.6% |
@@ -88,14 +88,14 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| CUTJALENHURTS | 68 | 50 | 27-23 | $-305 | -4.5% |
+| CUTJALENHURTS | 69 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
-| Flaznorp | 1500 | 687 | 363-322 | $-787 | -0.5% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
+| Flaznorp | 1501 | 687 | 362-323 | $-872 | -0.6% |
+| nigiri99 | 744 | 298 | 170-128 | $-899 | -1.2% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
-| nigiri99 | 744 | 297 | 169-128 | $-1,052 | -1.4% |
 | chubbytoro | 46 | 29 | 12-17 | $-1,326 | -31.6% |
-| 0x2c33 | 174 | 125 | 59-66 | $-1,467 | -8.5% |
+| 0x2c33 | 175 | 125 | 59-66 | $-1,467 | -8.5% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -117,6 +117,16 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Duke vs. Arizona: O/U 49.5 → Over @ 52¢ [mooseborzoi] — open
+- pre:money_and_crowd: Duke vs. Arizona → Arizona @ 80¢ — open
+- pre:crowd_3: Duke vs. Arizona → Arizona @ 80¢ — open
+- pre:money_100k: Duke vs. Arizona → Arizona @ 80¢ — open
+- fade_money: Duke vs. Arizona → Duke @ 20¢ — open
+- conviction: Duke vs. Arizona → Arizona @ 80¢ [0x2c33] — open
+- money_and_crowd: Duke vs. Arizona → Arizona @ 80¢ — open
+- money_100k: Duke vs. Arizona → Arizona @ 80¢ — open
+- pre:whale_100k: Duke vs. Arizona → Duke @ 20¢ [Sassy-Bucket] — open
+- whale_100k: Duke vs. Arizona → Duke @ 20¢ [Sassy-Bucket] — open
 - unanimous_2: Spread: Arizona (-14.5) → Duke @ 56¢ — open
 - conviction: Spread: Arizona (-14.5) → Duke @ 56¢ [mooseborzoi] — open
 - conviction: Spread: Nuggets (-5.5) → Timberwolves @ 48¢ [HomeRunHazard] — open
@@ -132,15 +142,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Raptors (-4.5) → Raptors @ 48¢ — open
 - conviction: Cavaliers vs. Celtics: O/U 222.5 → Over @ 50¢ [mooseborzoi] — open
 - pre:whale_100k: Spread: Minnesota Wild (-1.5) → Vegas Golden Knights @ 64¢ [juice-fruit] — open
-- pre:crowd_3: Spread: Army (-4.5) → Virginia Tech @ 48¢ — open
-- crowd_3: Spread: Army (-4.5) → Virginia Tech @ 48¢ — open
-- pre:whale_100k: Army vs. Virginia Tech → Army @ 66¢ [0x2c33] — open
-- pre:money_and_crowd: Army vs. Virginia Tech → Army @ 66¢ — open
-- pre:crowd_3: Army vs. Virginia Tech → Army @ 66¢ — open
-- pre:money_100k: Army vs. Virginia Tech → Army @ 66¢ — open
-- fade_money: Army vs. Virginia Tech → Virginia Tech @ 34¢ — open
-- whale_100k: Army vs. Virginia Tech → Army @ 66¢ [0x2c33] — open
-- money_and_crowd: Army vs. Virginia Tech → Army @ 66¢ — open
-- crowd_3: Army vs. Virginia Tech → Army @ 66¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
