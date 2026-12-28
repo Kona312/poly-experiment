@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 03:09
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 03:25
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 26 | 23 | 12-11 | 52% | 62¢ | $-272 | -11.3% |
 | unanimous_2 | 396 | 206 | 99-107 | 48% | 55¢ | $-627 | -1.7% |
 | whale_100k | 84 | 65 | 32-33 | 49% | 55¢ | $-275 | -3.4% |
-| conviction | 551 | 252 | 132-119 | 53% | 58¢ | $-820 | -1.6% |
+| conviction | 551 | 253 | 133-119 | 53% | 58¢ | $-718 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 60 | 50 | 20-30 | 40% | 42¢ | $+51 | +0.9% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | 1-1 (+30%) | 6-8 (-19%) | 6-2 (-8%) | — |
 | unanimous_2 | 12-16 (+27%) | 79-92 (-3%) | 31-13 (-10%) | 5-0 (+6%) |
 | whale_100k | 2-4 (-5%) | 27-27 (-4%) | 9-2 (+3%) | — |
-| conviction | 14-22 (+8%) | 96-103 (-2%) | 48-16 (-2%) | 31-3 (-3%) |
+| conviction | 14-22 (+8%) | 97-103 (-2%) | 48-16 (-2%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 15-6 (+58%) | 2-0 (+27%) | — |
 | fade_money | 7-14 (+22%) | 14-18 (-12%) | 1-0 (+32%) | — |
 
@@ -64,21 +64,21 @@ By price paid (game W-L, ROI)
 | HomeRunHazard | 398 | 50 | 26-24 | $+1,329 | +4.0% |
 | VirIntrepidus | 51 | 24 | 13-11 | $+1,045 | +21.3% |
 | hewhodoesit | 18 | 6 | 5-1 | $+844 | +76.7% |
-| Multicoloured-Serf | 224 | 84 | 45-37 | $+745 | +3.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
+| Multicoloured-Serf | 224 | 85 | 45-38 | $+645 | +3.3% |
 | cigarettes | 59 | 36 | 18-18 | $+493 | +8.5% |
 | S-Works | 4 | 3 | 3-0 | $+456 | +151.9% |
+| mooseborzoi | 216 | 31 | 15-16 | $+453 | +2.6% |
 | AnonymousUsername | 206 | 127 | 67-60 | $+404 | +2.0% |
+| nigiri99 | 726 | 292 | 170-122 | $+349 | +0.5% |
 | surfandturf | 45 | 36 | 16-20 | $+345 | +7.8% |
 | sinasinner | 21 | 18 | 11-7 | $+266 | +13.3% |
 | Sassy-Bucket | 17 | 14 | 9-5 | $+265 | +19.0% |
-| mooseborzoi | 216 | 30 | 14-16 | $+236 | +1.4% |
-| nigiri99 | 726 | 291 | 169-122 | $+175 | +0.3% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | skk1ch | 10 | 8 | 5-3 | $+130 | +14.4% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
-| Venusian | 17 | 3 | 1-2 | $+54 | +10.8% |
+| Venusian | 17 | 4 | 2-2 | $+59 | +9.8% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
