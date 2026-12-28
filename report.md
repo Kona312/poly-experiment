@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 20:23
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 20:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 41 | 33 | 17-16 | 52% | 58¢ | $-247 | -6.2% |
 | money_250k ⭐ | 10 | 10 | 6-4 | 60% | 60¢ | $+53 | +5.3% |
-| crowd_3 | 166 | 84 | 47-37 | 56% | 53¢ | $+2,252 | +13.8% |
+| crowd_3 | 166 | 85 | 47-38 | 55% | 53¢ | $+2,152 | +13.1% |
 | money_and_crowd ⭐ | 18 | 15 | 5-10 | 33% | 57¢ | $-526 | -31.0% |
 | whale_100k | 57 | 43 | 14-29 | 33% | 55¢ | $-1,686 | -30.7% |
 | follow:BreakTheBank ⭐ | 44 | 18 | 10-8 | 56% | 48¢ | $+998 | +22.7% |
@@ -21,7 +21,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|
 | money_100k | 1-1 (+30%) | 12-15 (-8%) | 5-2 (-9%) | — |
 | money_250k ⭐ | — | 4-4 (-1%) | 2-0 (+31%) | — |
-| crowd_3 | 11-7 (+95%) | 32-40 (+3%) | 13-2 (+11%) | 0-1 (-100%) |
+| crowd_3 | 11-7 (+95%) | 32-41 (+2%) | 13-2 (+11%) | 0-1 (-100%) |
 | money_and_crowd ⭐ | 1-1 (+30%) | 3-9 (-38%) | 1-1 (-43%) | — |
 | whale_100k | 1-4 (-48%) | 11-25 (-34%) | 5-1 (+6%) | — |
 | follow:BreakTheBank ⭐ | 1-5 (-62%) | 9-6 (+42%) | 1-0 (+34%) | — |
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 61 | 51 | 28-23 | 55% | 58¢ | $+9 | +0.2% |
-| crowd_3 | 212 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
+| crowd_3 | 212 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 27 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 416 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
+| unanimous_2 | 417 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
 | whale_100k | 86 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
-| conviction | 565 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
+| conviction | 566 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 61 | 51 | 21-30 | 41% | 42¢ | $+241 | +4.0% |
 
@@ -46,12 +46,12 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 2-3 (+7%) | 19-19 (+0%) | 10-3 (-3%) | — |
-| crowd_3 | 12-6 (+115%) | 45-44 (+10%) | 20-5 (+2%) | 0-1 (-100%) |
+| crowd_3 | 12-6 (+115%) | 45-45 (+9%) | 20-5 (+2%) | 0-1 (-100%) |
 | money_250k | — | 6-4 (+18%) | 3-1 (-2%) | — |
 | money_and_crowd | 1-2 (-13%) | 6-9 (-25%) | 6-2 (-8%) | — |
-| unanimous_2 | 13-17 (+27%) | 80-97 (-6%) | 34-13 (-8%) | 5-0 (+6%) |
+| unanimous_2 | 13-17 (+27%) | 81-98 (-6%) | 34-13 (-8%) | 5-0 (+6%) |
 | whale_100k | 2-5 (-19%) | 27-28 (-6%) | 9-2 (+3%) | — |
-| conviction | 14-22 (+8%) | 97-107 (-2%) | 50-16 (-1%) | 31-3 (-3%) |
+| conviction | 14-22 (+8%) | 98-107 (-2%) | 50-16 (-1%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 15-6 (+58%) | 2-0 (+27%) | — |
 | fade_money | 7-14 (+22%) | 15-18 (-7%) | 1-0 (+32%) | — |
 
@@ -60,10 +60,10 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | BreakTheBank | 59 | 25 | 16-9 | $+1,957 | +33.2% |
-| keeptheblueflag | 280 | 200 | 106-94 | $+1,766 | +6.4% |
+| keeptheblueflag | 280 | 201 | 106-95 | $+1,666 | +6.0% |
 | Multicoloured-Serf | 230 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 452 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 453 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 18 | 15 | 10-5 | $+608 | +35.8% |
@@ -73,7 +73,7 @@ By price paid (game W-L, ROI)
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | mooseborzoi | 260 | 35 | 15-19 | $+338 | +1.6% |
 | Venusian | 22 | 8 | 4-4 | $+302 | +16.8% |
-| AnonymousUsername | 214 | 129 | 68-61 | $+299 | +1.5% |
+| AnonymousUsername | 215 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
@@ -91,10 +91,10 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 68 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
-| nigiri99 | 743 | 295 | 168-127 | $-920 | -1.3% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
+| nigiri99 | 744 | 297 | 169-128 | $-1,052 | -1.4% |
+| Flaznorp | 1498 | 682 | 361-319 | $-1,133 | -0.8% |
 | chubbytoro | 46 | 29 | 12-17 | $-1,326 | -31.6% |
-| Flaznorp | 1496 | 677 | 357-318 | $-1,446 | -1.0% |
 | 0x2c33 | 174 | 125 | 59-66 | $-1,467 | -8.5% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -117,6 +117,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Lions (-9.5) → Giants @ 57¢ [HomeRunHazard] — open
+- unanimous_2: Spread: Lions (-9.5) → Giants @ 57¢ — open
 - unanimous_2: Warriors vs. Suns: O/U 217.5 → Over @ 56¢ — open
 - unanimous_2: Will Manchester City FC win on 2026-12-29? → No @ 40¢ — open
 - unanimous_2: Will Leeds United FC win on 2026-12-29? → No @ 48¢ — open
@@ -140,7 +142,5 @@ By price paid (game W-L, ROI)
 - conviction: Army vs. Virginia Tech: O/U 39.5 → Over @ 50¢ [mooseborzoi] — open
 - conviction: Spread: Minnesota Wild (-1.5) → Minnesota Wild @ 36¢ [chubbytoro] — open
 - unanimous_2: Spread: Celtics (-12.5) → Cavaliers @ 58¢ — open
-- conviction: Army vs. Virginia Tech: O/U 37.5 → Over @ 57¢ [HomeRunHazard] — open
-- conviction: Will SC Braga win on 2026-12-28? → Yes @ 60¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
