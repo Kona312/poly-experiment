@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 13:39
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 13:55
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -63,15 +63,15 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 275 | 198 | 105-93 | $+1,736 | +6.4% |
 | Multicoloured-Serf | 225 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 416 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 417 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 17 | 15 | 10-5 | $+608 | +35.8% |
 | hewhodoesit | 18 | 10 | 5-5 | $+504 | +28.0% |
-| cigarettes | 61 | 36 | 18-18 | $+493 | +8.5% |
+| cigarettes | 62 | 36 | 18-18 | $+493 | +8.5% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 233 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 235 | 35 | 15-19 | $+338 | +1.6% |
 | AnonymousUsername | 209 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
