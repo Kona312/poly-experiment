@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 21:06
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 21:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 212 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 27 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 417 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
+| unanimous_2 | 418 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
 | whale_100k | 86 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
-| conviction | 568 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
+| conviction | 570 | 258 | 134-123 | 52% | 58¢ | $-708 | -1.3% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 61 | 51 | 21-30 | 41% | 42¢ | $+241 | +4.0% |
 
@@ -60,10 +60,10 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | BreakTheBank | 59 | 25 | 16-9 | $+1,957 | +33.2% |
-| keeptheblueflag | 280 | 201 | 106-95 | $+1,666 | +6.0% |
-| Multicoloured-Serf | 230 | 89 | 48-39 | $+1,094 | +4.9% |
+| keeptheblueflag | 280 | 202 | 107-95 | $+1,746 | +6.3% |
+| Multicoloured-Serf | 231 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 456 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 458 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 18 | 15 | 10-5 | $+608 | +35.8% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | hewhodoesit | 20 | 10 | 5-5 | $+504 | +28.0% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 260 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 261 | 35 | 15-19 | $+338 | +1.6% |
 | Venusian | 23 | 8 | 4-4 | $+302 | +16.8% |
 | AnonymousUsername | 215 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
@@ -90,11 +90,11 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | CUTJALENHURTS | 68 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
+| Flaznorp | 1500 | 686 | 362-322 | $-788 | -0.5% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | nigiri99 | 744 | 297 | 169-128 | $-1,052 | -1.4% |
 | chubbytoro | 46 | 29 | 12-17 | $-1,326 | -31.6% |
-| Flaznorp | 1500 | 685 | 361-322 | $-1,378 | -1.0% |
 | 0x2c33 | 174 | 125 | 59-66 | $-1,467 | -8.5% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -117,6 +117,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Arizona (-14.5) → Duke @ 56¢ [mooseborzoi] — open
+- conviction: Spread: Nuggets (-5.5) → Timberwolves @ 48¢ [HomeRunHazard] — open
+- unanimous_2: Spread: Nuggets (-5.5) → Timberwolves @ 48¢ — open
 - conviction: Warriors vs. Suns: O/U 220.5 → Over @ 48¢ [HomeRunHazard] — open
 - conviction: Warriors vs. Suns: O/U 218.5 → Over @ 54¢ [HomeRunHazard] — open
 - conviction: Spread: Lions (-9.5) → Giants @ 57¢ [HomeRunHazard] — open
@@ -139,8 +142,5 @@ By price paid (game W-L, ROI)
 - money_and_crowd: Army vs. Virginia Tech → Army @ 66¢ — open
 - crowd_3: Army vs. Virginia Tech → Army @ 66¢ — open
 - money_100k: Army vs. Virginia Tech → Army @ 66¢ — open
-- whale_100k: Spread: Minnesota Wild (-1.5) → Vegas Golden Knights @ 66¢ [juice-fruit] — open
-- unanimous_2: Pelicans vs. Raptors: O/U 226.5 → Under @ 58¢ — open
-- conviction: Army vs. Virginia Tech: O/U 39.5 → Over @ 50¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
