@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 02:54
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 03:09
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -73,12 +73,12 @@ By price paid (game W-L, ROI)
 | surfandturf | 45 | 36 | 16-20 | $+345 | +7.8% |
 | sinasinner | 21 | 18 | 11-7 | $+266 | +13.3% |
 | Sassy-Bucket | 17 | 14 | 9-5 | $+265 | +19.0% |
-| mooseborzoi | 215 | 30 | 14-16 | $+236 | +1.4% |
+| mooseborzoi | 216 | 30 | 14-16 | $+236 | +1.4% |
 | nigiri99 | 726 | 291 | 169-122 | $+175 | +0.3% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
-| Venusian | 17 | 2 | 1-1 | $+154 | +38.5% |
 | skk1ch | 10 | 8 | 5-3 | $+130 | +14.4% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
+| Venusian | 17 | 3 | 1-2 | $+54 | +10.8% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
@@ -87,15 +87,15 @@ By price paid (game W-L, ROI)
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 9 | 9 | 5-4 | $-99 | -11.0% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
+| 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 86 | 54 | 27-27 | $-127 | -1.5% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| 0xb14d2301f9efb07805f82c | 14 | 2 | 1-1 | $-236 | -18.1% |
 | robloxgamblemaster-2008- | 42 | 22 | 7-15 | $-581 | -17.1% |
 | 0x492442EaB586F242B53bDa | 28 | 20 | 6-14 | $-835 | -32.1% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 123 | 58-65 | $-1,465 | -8.6% |
-| Flaznorp | 1422 | 652 | 341-309 | $-2,661 | -1.9% |
+| Flaznorp | 1423 | 652 | 341-309 | $-2,661 | -1.9% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
