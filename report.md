@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 14:21
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 14:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 26 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
 | unanimous_2 | 405 | 211 | 101-110 | 48% | 55¢ | $-1,150 | -2.9% |
 | whale_100k | 84 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
-| conviction | 554 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
+| conviction | 555 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 60 | 51 | 21-30 | 41% | 42¢ | $+241 | +4.0% |
 
@@ -63,15 +63,15 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 275 | 198 | 105-93 | $+1,736 | +6.4% |
 | Multicoloured-Serf | 225 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 418 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 419 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 17 | 15 | 10-5 | $+608 | +35.8% |
 | hewhodoesit | 18 | 10 | 5-5 | $+504 | +28.0% |
-| cigarettes | 62 | 36 | 18-18 | $+493 | +8.5% |
+| cigarettes | 63 | 36 | 18-18 | $+493 | +8.5% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 235 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 237 | 35 | 15-19 | $+338 | +1.6% |
 | AnonymousUsername | 209 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
@@ -95,7 +95,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | chubbytoro | 43 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 125 | 59-66 | $-1,467 | -8.5% |
-| Flaznorp | 1465 | 661 | 347-312 | $-1,957 | -1.4% |
+| Flaznorp | 1467 | 663 | 349-312 | $-1,600 | -1.1% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Giants vs. Lions: O/U 48.5 → Over @ 57¢ [mooseborzoi] — open
 - unanimous_2: Spread: Army (-3.5) → Virginia Tech @ 48¢ — open
 - unanimous_2: Pelicans vs. Raptors → Pelicans @ 36¢ — open
 - unanimous_2: Spread: Army (-4.5) → Virginia Tech @ 52¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: 76ers (-8.5) → 76ers @ 60¢ — lost (-100)
 - pre:crowd_3: Spread: 76ers (-11.5) → Clippers @ 50¢ — won (+98)
 - crowd_3: Spread: 76ers (-11.5) → Clippers @ 50¢ — won (+98)
-- pre:whale_100k: Spread: 76ers (-11.5) → 76ers @ 50¢ [0x492442EaB586F242B53bDa] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
