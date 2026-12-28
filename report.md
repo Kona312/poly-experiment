@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 18:06
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 18:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 209 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 412 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
+| unanimous_2 | 413 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
 | whale_100k | 84 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
-| conviction | 561 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
+| conviction | 563 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 60 | 51 | 21-30 | 41% | 42¢ | $+241 | +4.0% |
 
@@ -60,10 +60,10 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | BreakTheBank | 59 | 25 | 16-9 | $+1,957 | +33.2% |
-| keeptheblueflag | 280 | 199 | 106-93 | $+1,866 | +6.8% |
+| keeptheblueflag | 280 | 200 | 106-94 | $+1,766 | +6.4% |
 | Multicoloured-Serf | 228 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 441 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 444 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 24 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 17 | 15 | 10-5 | $+608 | +35.8% |
@@ -71,9 +71,9 @@ By price paid (game W-L, ROI)
 | hewhodoesit | 20 | 10 | 5-5 | $+504 | +28.0% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 251 | 35 | 15-19 | $+338 | +1.6% |
-| Venusian | 20 | 8 | 4-4 | $+302 | +16.8% |
-| AnonymousUsername | 212 | 129 | 68-61 | $+299 | +1.5% |
+| mooseborzoi | 256 | 35 | 15-19 | $+338 | +1.6% |
+| Venusian | 21 | 8 | 4-4 | $+302 | +16.8% |
+| AnonymousUsername | 213 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
@@ -91,7 +91,7 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 68 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
-| nigiri99 | 737 | 295 | 168-127 | $-920 | -1.3% |
+| nigiri99 | 738 | 295 | 168-127 | $-920 | -1.3% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | chubbytoro | 45 | 29 | 12-17 | $-1,326 | -31.6% |
 | Flaznorp | 1490 | 676 | 357-317 | $-1,346 | -0.9% |
@@ -117,6 +117,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Pelicans vs. Raptors: O/U 226.5 → Under @ 58¢ — open
+- conviction: Army vs. Virginia Tech: O/U 39.5 → Over @ 50¢ [mooseborzoi] — open
+- conviction: Spread: Minnesota Wild (-1.5) → Minnesota Wild @ 36¢ [chubbytoro] — open
 - unanimous_2: Spread: Celtics (-12.5) → Cavaliers @ 58¢ — open
 - conviction: Army vs. Virginia Tech: O/U 37.5 → Over @ 57¢ [HomeRunHazard] — open
 - conviction: Will SC Braga win on 2026-12-28? → Yes @ 60¢ [nigiri99] — open
@@ -139,8 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Pelicans vs. Raptors → Pelicans @ 36¢ — open
 - unanimous_2: Spread: Army (-4.5) → Virginia Tech @ 52¢ — open
 - unanimous_2: Spread: Arizona (-6.5) → Arizona @ 62¢ — open
-- unanimous_2: Beijing Royal Fighters vs. Guangdong Southern Tigers → Beijing Royal Fighters @ 72¢ — won (+40)
-- unanimous_2: Shandong Hi-Speed Kirin vs. Liaoning Flying Leopards → Shandong Hi-Speed Kirin @ 43¢ — lost (-100)
-- unanimous_2: Warriors vs. Suns → Suns @ 76¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
