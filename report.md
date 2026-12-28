@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 16:22
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 16:38
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -61,7 +61,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | BreakTheBank | 59 | 25 | 16-9 | $+1,957 | +33.2% |
 | keeptheblueflag | 277 | 199 | 106-93 | $+1,866 | +6.8% |
-| Multicoloured-Serf | 225 | 89 | 48-39 | $+1,094 | +4.9% |
+| Multicoloured-Serf | 226 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | HomeRunHazard | 427 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | cigarettes | 63 | 38 | 19-19 | $+433 | +7.2% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 240 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 242 | 35 | 15-19 | $+338 | +1.6% |
 | AnonymousUsername | 210 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
@@ -95,7 +95,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | chubbytoro | 44 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 125 | 59-66 | $-1,467 | -8.5% |
-| Flaznorp | 1472 | 668 | 351-315 | $-1,567 | -1.1% |
+| Flaznorp | 1475 | 668 | 351-315 | $-1,567 | -1.1% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
