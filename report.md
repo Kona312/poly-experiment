@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 00:06
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 00:07
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 58 | 48 | 26-22 | 54% | 58¢ | $-74 | -1.3% |
-| crowd_3 | 192 | 96 | 56-40 | 58% | 54¢ | $+3,174 | +19.6% |
+| crowd_3 | 193 | 96 | 56-40 | 58% | 54¢ | $+3,174 | +19.6% |
 | money_250k | 14 | 13 | 8-5 | 62% | 61¢ | $+67 | +5.1% |
 | money_and_crowd | 24 | 22 | 11-11 | 50% | 63¢ | $-362 | -15.8% |
 | unanimous_2 | 383 | 197 | 94-103 | 48% | 55¢ | $-1,062 | -3.0% |
@@ -115,6 +115,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Grizzlies vs. Lakers → Grizzlies @ 52¢ — open
 - crowd_3: Jaguars vs. Cowboys: O/U 56.5 → Over @ 50¢ — open
 - conviction: Spread: Lakers (-2.5) → Grizzlies @ 58¢ [HomeRunHazard] — open
 - conviction: Timberwolves vs. Warriors → Timberwolves @ 50¢ [CUTJALENHURTS] — open
@@ -139,6 +140,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Timberwolves vs. Warriors: O/U 229.5 → Over @ 50¢ — open
 - conviction: Hornets vs. Heat: O/U 216.5 → Over @ 50¢ [mooseborzoi] — open
 - pre:crowd_3: Jazz vs. Kings: O/U 235.5 → Over @ 48¢ — open
-- crowd_3: Jazz vs. Kings: O/U 235.5 → Over @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
