@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 01:20
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 01:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 205 | 98 | 57-41 | 58% | 54¢ | $+3,511 | +20.9% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 23 | 12-11 | 52% | 62¢ | $-272 | -11.3% |
-| unanimous_2 | 393 | 199 | 95-104 | 48% | 55¢ | $-833 | -2.4% |
+| unanimous_2 | 394 | 199 | 95-104 | 48% | 55¢ | $-833 | -2.4% |
 | whale_100k | 83 | 65 | 32-33 | 49% | 55¢ | $-275 | -3.4% |
-| conviction | 547 | 247 | 130-117 | 53% | 58¢ | $-839 | -1.7% |
+| conviction | 548 | 247 | 130-117 | 53% | 58¢ | $-839 | -1.7% |
 | follow:BreakTheBank | 59 | 24 | 15-9 | 62% | 48¢ | $+1,866 | +32.2% |
 | fade_money | 60 | 50 | 20-30 | 40% | 42¢ | $+51 | +0.9% |
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 389 | 43 | 24-19 | $+2,451 | +8.6% |
+| HomeRunHazard | 392 | 43 | 24-19 | $+2,451 | +8.6% |
 | BreakTheBank | 59 | 24 | 15-9 | $+1,866 | +32.2% |
 | VirIntrepidus | 51 | 24 | 13-11 | $+1,045 | +21.3% |
-| mooseborzoi | 212 | 23 | 13-10 | $+972 | +6.6% |
+| mooseborzoi | 214 | 23 | 13-10 | $+972 | +6.6% |
 | keeptheblueflag | 272 | 190 | 99-91 | $+844 | +3.3% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
@@ -72,7 +72,7 @@ By price paid (game W-L, ROI)
 | Po1yamory | 9 | 1 | 1-0 | $+284 | +94.8% |
 | sinasinner | 21 | 18 | 11-7 | $+266 | +13.3% |
 | nigiri99 | 724 | 283 | 165-118 | $+254 | +0.4% |
-| Multicoloured-Serf | 221 | 79 | 41-36 | $+226 | +1.2% |
+| Multicoloured-Serf | 222 | 79 | 41-36 | $+226 | +1.2% |
 | Sassy-Bucket | 14 | 13 | 8-5 | $+208 | +16.0% |
 | CoffeeDespiser | 6 | 5 | 4-1 | $+125 | +24.9% |
 | skk1ch | 10 | 7 | 4-3 | $+72 | +9.1% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 26 | 18 | 6-12 | $-535 | -23.3% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 172 | 123 | 58-65 | $-1,465 | -8.6% |
-| Flaznorp | 1420 | 649 | 339-308 | $-2,785 | -2.0% |
+| Flaznorp | 1421 | 649 | 339-308 | $-2,785 | -2.0% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -115,6 +115,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Giants vs. Lions: O/U 50.5 → Under @ 50¢ [Multicoloured-Serf] — open
+- unanimous_2: Giants vs. Lions: O/U 50.5 → Under @ 50¢ — open
 - pre:crowd_3: Timberwolves vs. Warriors: O/U 230.5 → Over @ 48¢ — open
 - unanimous_2: Spread: Grizzlies (-1.5) → Grizzlies @ 44¢ — open
 - crowd_3: Spread: Grizzlies (-1.5) → Grizzlies @ 44¢ — open
@@ -138,7 +140,5 @@ By price paid (game W-L, ROI)
 - fade_money: Jaguars vs. Cowboys → Jaguars @ 60¢ — open
 - money_and_crowd: Jaguars vs. Cowboys → Cowboys @ 40¢ — open
 - money_100k: Jaguars vs. Cowboys → Cowboys @ 40¢ — open
-- unanimous_2: Timberwolves vs. Warriors: O/U 230.5 → Over @ 48¢ — open
-- crowd_3: Timberwolves vs. Warriors: O/U 230.5 → Over @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
