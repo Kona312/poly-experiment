@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 17:07
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 17:23
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 208 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 408 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
+| unanimous_2 | 410 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
 | whale_100k | 84 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
 | conviction | 559 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
@@ -67,11 +67,11 @@ By price paid (game W-L, ROI)
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 17 | 15 | 10-5 | $+608 | +35.8% |
+| cigarettes | 63 | 39 | 20-19 | $+586 | +9.6% |
 | hewhodoesit | 20 | 10 | 5-5 | $+504 | +28.0% |
-| cigarettes | 63 | 38 | 19-19 | $+433 | +7.2% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| mooseborzoi | 246 | 35 | 15-19 | $+338 | +1.6% |
+| mooseborzoi | 248 | 35 | 15-19 | $+338 | +1.6% |
 | AnonymousUsername | 210 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
@@ -91,11 +91,11 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 68 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
-| nigiri99 | 731 | 295 | 168-127 | $-920 | -1.3% |
+| nigiri99 | 733 | 295 | 168-127 | $-920 | -1.3% |
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
-| chubbytoro | 44 | 29 | 12-17 | $-1,326 | -31.6% |
+| chubbytoro | 45 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 125 | 59-66 | $-1,467 | -8.5% |
-| Flaznorp | 1476 | 668 | 351-315 | $-1,567 | -1.1% |
+| Flaznorp | 1480 | 668 | 351-315 | $-1,567 | -1.1% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -117,6 +117,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will SC Braga win on 2026-12-28? → Yes @ 60¢ — open
+- unanimous_2: CS Marítimo vs. SC Braga: O/U 2.5 → Over @ 54¢ — open
 - conviction: Texas vs. Wake Forest: O/U 49.5 → Under @ 52¢ [mooseborzoi] — open
 - unanimous_2: Spread: Arizona (-10.5) → Arizona @ 50¢ — open
 - unanimous_2: Army vs. Virginia Tech: O/U 43.5 → Over @ 42¢ — open
@@ -140,7 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Timberwolves vs. Nuggets → Timberwolves @ 36¢ — open
 - conviction: Army vs. Virginia Tech → Army @ 62¢ [mooseborzoi] — open
 - unanimous_2: Spread: Lions (-6.5) → Lions @ 50¢ — open
-- pre:crowd_3: Spread: Lakers (-2.5) → Lakers @ 48¢ — won (+111)
-- conviction: Grizzlies vs. Lakers: O/U 224.5 → Over @ 48¢ [mooseborzoi] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
