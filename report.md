@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 01:06
+Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 01:10
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,11 +8,11 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 38 | 32 | 17-15 | 53% | 59¢ | $-47 | -1.2% |
+| money_100k | 40 | 32 | 17-15 | 53% | 58¢ | $-47 | -1.2% |
 | money_250k ⭐ | 10 | 10 | 6-4 | 60% | 60¢ | $+53 | +5.3% |
-| crowd_3 | 146 | 73 | 41-32 | 56% | 53¢ | $+1,966 | +15.2% |
-| money_and_crowd ⭐ | 15 | 14 | 5-9 | 36% | 58¢ | $-326 | -21.8% |
-| whale_100k | 53 | 41 | 14-27 | 34% | 55¢ | $-1,486 | -28.0% |
+| crowd_3 | 151 | 73 | 41-32 | 56% | 52¢ | $+1,966 | +15.2% |
+| money_and_crowd ⭐ | 17 | 14 | 5-9 | 36% | 57¢ | $-326 | -21.8% |
+| whale_100k | 54 | 41 | 14-27 | 34% | 55¢ | $-1,486 | -28.0% |
 | follow:BreakTheBank ⭐ | 44 | 17 | 9-8 | 53% | 48¢ | $+911 | +21.2% |
 
 By price paid (game W-L, ROI)
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 59 | 50 | 28-22 | 56% | 58¢ | $+209 | +3.6% |
+| money_100k | 60 | 50 | 28-22 | 56% | 58¢ | $+209 | +3.6% |
 | crowd_3 | 201 | 98 | 57-41 | 58% | 54¢ | $+3,511 | +20.9% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
-| money_and_crowd | 25 | 23 | 12-11 | 52% | 63¢ | $-272 | -11.3% |
-| unanimous_2 | 390 | 199 | 95-104 | 48% | 55¢ | $-833 | -2.4% |
+| money_and_crowd | 26 | 23 | 12-11 | 52% | 62¢ | $-272 | -11.3% |
+| unanimous_2 | 391 | 199 | 95-104 | 48% | 55¢ | $-833 | -2.4% |
 | whale_100k | 83 | 65 | 32-33 | 49% | 55¢ | $-275 | -3.4% |
 | conviction | 547 | 247 | 130-117 | 53% | 58¢ | $-839 | -1.7% |
 | follow:BreakTheBank | 59 | 24 | 15-9 | 62% | 48¢ | $+1,866 | +32.2% |
-| fade_money | 59 | 50 | 20-30 | 40% | 42¢ | $+51 | +0.9% |
+| fade_money | 60 | 50 | 20-30 | 40% | 42¢ | $+51 | +0.9% |
 
 By price paid (game W-L, ROI)
 
@@ -62,8 +62,8 @@ By price paid (game W-L, ROI)
 | HomeRunHazard | 385 | 43 | 24-19 | $+2,451 | +8.6% |
 | BreakTheBank | 59 | 24 | 15-9 | $+1,866 | +32.2% |
 | VirIntrepidus | 51 | 24 | 13-11 | $+1,045 | +21.3% |
-| mooseborzoi | 209 | 23 | 13-10 | $+972 | +6.6% |
-| keeptheblueflag | 271 | 190 | 99-91 | $+844 | +3.3% |
+| mooseborzoi | 211 | 23 | 13-10 | $+972 | +6.6% |
+| keeptheblueflag | 272 | 190 | 99-91 | $+844 | +3.3% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
 | cigarettes | 59 | 36 | 18-18 | $+493 | +8.5% |
@@ -89,7 +89,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 2 | 1-1 | $-236 | -18.1% |
 | AnonymousUsername | 206 | 123 | 64-59 | $-274 | -1.4% |
-| robloxgamblemaster-2008- | 37 | 17 | 6-11 | $-480 | -20.9% |
+| robloxgamblemaster-2008- | 38 | 17 | 6-11 | $-480 | -20.9% |
 | 0x492442EaB586F242B53bDa | 26 | 18 | 6-12 | $-535 | -23.3% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 172 | 123 | 58-65 | $-1,465 | -8.6% |
@@ -115,6 +115,20 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: 76ers vs. Clippers: O/U 221.5 → Under @ 52¢ — open
+- pre:crowd_3: Jaguars vs. Cowboys: O/U 56.5 → Over @ 52¢ — open
+- pre:crowd_3: Spread: Cowboys (-3.5) → Cowboys @ 28¢ — open
+- pre:crowd_3: Spread: Jaguars (-2.5) → Cowboys @ 44¢ — open
+- pre:money_and_crowd: Spread: Jaguars (-3.5) → Cowboys @ 56¢ — open
+- pre:crowd_3: Spread: Jaguars (-3.5) → Cowboys @ 56¢ — open
+- pre:money_100k: Spread: Jaguars (-3.5) → Cowboys @ 56¢ — open
+- pre:whale_100k: Jaguars vs. Cowboys → Cowboys @ 40¢ [surfandturf] — open
+- pre:money_and_crowd: Jaguars vs. Cowboys → Cowboys @ 40¢ — open
+- pre:crowd_3: Jaguars vs. Cowboys → Cowboys @ 40¢ — open
+- pre:money_100k: Jaguars vs. Cowboys → Cowboys @ 40¢ — open
+- fade_money: Jaguars vs. Cowboys → Jaguars @ 60¢ — open
+- money_and_crowd: Jaguars vs. Cowboys → Cowboys @ 40¢ — open
+- money_100k: Jaguars vs. Cowboys → Cowboys @ 40¢ — open
 - unanimous_2: Timberwolves vs. Warriors: O/U 230.5 → Over @ 48¢ — open
 - crowd_3: Timberwolves vs. Warriors: O/U 230.5 → Over @ 48¢ — open
 - conviction: Spread: Jaguars (-4.5) → Cowboys @ 58¢ [HomeRunHazard] — open
@@ -126,19 +140,5 @@ By price paid (game W-L, ROI)
 - money_and_crowd: Spread: Jaguars (-3.5) → Cowboys @ 56¢ — open
 - money_100k: Spread: Jaguars (-3.5) → Cowboys @ 56¢ — open
 - pre:crowd_3: Spread: Nuggets (-9.5) → Nuggets @ 60¢ — open
-- pre:crowd_3: Spread: Nuggets (-12.5) → Nuggets @ 48¢ — open
-- pre:crowd_3: Pacers vs. Nuggets: O/U 232.5 → Under @ 52¢ — open
-- conviction: Pacers vs. Nuggets: O/U 231.5 → Under @ 50¢ [Multicoloured-Serf] — open
-- pre:crowd_3: Pacers vs. Nuggets → Nuggets @ 82¢ — open
-- pre:crowd_3: Spread: Nuggets (-10.5) → Nuggets @ 56¢ — open
-- unanimous_2: Spread: 76ers (-7.5) → Clippers @ 40¢ — open
-- conviction: Jaguars vs. Cowboys: O/U 58.5 → Over @ 44¢ [HomeRunHazard] — open
-- unanimous_2: Spread: 76ers (-10.5) → 76ers @ 50¢ — open
-- conviction: Pacers vs. Nuggets: O/U 232.5 → Under @ 52¢ [HomeRunHazard] — open
-- crowd_3: Pacers vs. Nuggets: O/U 232.5 → Under @ 52¢ — open
-- conviction: Pacers vs. Nuggets: O/U 233.5 → Under @ 54¢ [HomeRunHazard] — open
-- crowd_3: Timberwolves vs. Warriors: O/U 229.5 → Over @ 52¢ — open
-- crowd_3: Spread: 76ers (-8.5) → 76ers @ 58¢ — open
-- conviction: 1H Spread: Jaguars (-1.5) → Jaguars @ 50¢ [nigiri99] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
