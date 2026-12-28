@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 15:22
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 15:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 60 | 51 | 28-23 | 55% | 58¢ | $+9 | +0.2% |
-| crowd_3 | 206 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
+| crowd_3 | 207 | 109 | 63-46 | 58% | 54¢ | $+3,732 | +18.2% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 24 | 12-12 | 50% | 62¢ | $-472 | -18.1% |
-| unanimous_2 | 405 | 211 | 101-110 | 48% | 55¢ | $-1,150 | -2.9% |
+| unanimous_2 | 405 | 213 | 102-111 | 48% | 55¢ | $-1,210 | -3.1% |
 | whale_100k | 84 | 67 | 32-35 | 48% | 55¢ | $-475 | -5.7% |
 | conviction | 555 | 257 | 133-123 | 52% | 58¢ | $-776 | -1.4% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-6 (+115%) | 45-44 (+10%) | 20-5 (+2%) | 0-1 (-100%) |
 | money_250k | — | 6-4 (+18%) | 3-1 (-2%) | — |
 | money_and_crowd | 1-2 (-13%) | 6-9 (-25%) | 6-2 (-8%) | — |
-| unanimous_2 | 13-17 (+27%) | 80-96 (-5%) | 33-13 (-9%) | 5-0 (+6%) |
+| unanimous_2 | 13-17 (+27%) | 80-97 (-6%) | 34-13 (-8%) | 5-0 (+6%) |
 | whale_100k | 2-5 (-19%) | 27-28 (-6%) | 9-2 (+3%) | — |
 | conviction | 14-22 (+8%) | 97-107 (-2%) | 50-16 (-1%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 15-6 (+58%) | 2-0 (+27%) | — |
@@ -63,16 +63,16 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 276 | 198 | 105-93 | $+1,736 | +6.4% |
 | Multicoloured-Serf | 225 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 423 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 425 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 17 | 15 | 10-5 | $+608 | +35.8% |
-| hewhodoesit | 18 | 10 | 5-5 | $+504 | +28.0% |
-| cigarettes | 63 | 36 | 18-18 | $+493 | +8.5% |
+| hewhodoesit | 19 | 10 | 5-5 | $+504 | +28.0% |
+| cigarettes | 63 | 38 | 19-19 | $+433 | +7.2% |
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | mooseborzoi | 238 | 35 | 15-19 | $+338 | +1.6% |
-| AnonymousUsername | 209 | 129 | 68-61 | $+299 | +1.5% |
+| AnonymousUsername | 210 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 45 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
 | Venusian | 20 | 7 | 3-4 | $+204 | +12.0% |
@@ -95,7 +95,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 28 | 21 | 6-15 | $-1,035 | -37.0% |
 | chubbytoro | 44 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 125 | 59-66 | $-1,467 | -8.5% |
-| Flaznorp | 1470 | 663 | 349-312 | $-1,600 | -1.1% |
+| Flaznorp | 1470 | 667 | 351-314 | $-1,525 | -1.1% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -117,13 +117,14 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Lions (-6.5) → Giants @ 46¢ — open
 - conviction: Giants vs. Lions: O/U 48.5 → Over @ 57¢ [mooseborzoi] — open
 - unanimous_2: Spread: Army (-3.5) → Virginia Tech @ 48¢ — open
 - unanimous_2: Pelicans vs. Raptors → Pelicans @ 36¢ — open
 - unanimous_2: Spread: Army (-4.5) → Virginia Tech @ 52¢ — open
 - unanimous_2: Spread: Arizona (-6.5) → Arizona @ 62¢ — open
-- unanimous_2: Beijing Royal Fighters vs. Guangdong Southern Tigers → Beijing Royal Fighters @ 72¢ — open
-- unanimous_2: Shandong Hi-Speed Kirin vs. Liaoning Flying Leopards → Shandong Hi-Speed Kirin @ 43¢ — open
+- unanimous_2: Beijing Royal Fighters vs. Guangdong Southern Tigers → Beijing Royal Fighters @ 72¢ — won (+40)
+- unanimous_2: Shandong Hi-Speed Kirin vs. Liaoning Flying Leopards → Shandong Hi-Speed Kirin @ 43¢ — lost (-100)
 - unanimous_2: Warriors vs. Suns → Suns @ 76¢ — open
 - conviction: Spread: Lions (-6.5) → Giants @ 48¢ [HomeRunHazard] — open
 - unanimous_2: Warriors vs. Suns: O/U 219.5 → Under @ 50¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Grizzlies vs. Lakers: O/U 222.5 → Under @ 48¢ — won (+111)
 - pre:crowd_3: Spread: 76ers (-8.5) → 76ers @ 60¢ — lost (-100)
 - pre:crowd_3: Spread: 76ers (-11.5) → Clippers @ 50¢ — won (+98)
-- crowd_3: Spread: 76ers (-11.5) → Clippers @ 50¢ — won (+98)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
