@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 14 of 30 · 110 traders watched · updated Dec 28 04:28
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 04:44
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 206 | 106 | 62-44 | 58% | 54¢ | $+4,390 | +23.2% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 26 | 23 | 12-11 | 52% | 62¢ | $-272 | -11.3% |
-| unanimous_2 | 396 | 208 | 100-108 | 48% | 55¢ | $-904 | -2.4% |
+| unanimous_2 | 396 | 209 | 100-109 | 48% | 55¢ | $-1,004 | -2.7% |
 | whale_100k | 84 | 65 | 32-33 | 49% | 55¢ | $-275 | -3.4% |
-| conviction | 551 | 255 | 134-120 | 53% | 58¢ | $-247 | -0.5% |
+| conviction | 552 | 255 | 134-120 | 53% | 58¢ | $-247 | -0.5% |
 | follow:BreakTheBank | 59 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 60 | 50 | 20-30 | 40% | 42¢ | $+51 | +0.9% |
 
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-5 (+141%) | 44-42 (+14%) | 19-5 (+1%) | 0-1 (-100%) |
 | money_250k | — | 6-4 (+18%) | 3-1 (-2%) | — |
 | money_and_crowd | 1-1 (+30%) | 6-8 (-19%) | 6-2 (-8%) | — |
-| unanimous_2 | 12-16 (+27%) | 79-94 (-4%) | 32-13 (-9%) | 5-0 (+6%) |
+| unanimous_2 | 12-16 (+27%) | 79-95 (-5%) | 32-13 (-9%) | 5-0 (+6%) |
 | whale_100k | 2-4 (-5%) | 27-27 (-4%) | 9-2 (+3%) | — |
 | conviction | 14-22 (+8%) | 98-104 (-1%) | 49-16 (-2%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 15-6 (+58%) | 2-0 (+27%) | — |
@@ -62,17 +62,17 @@ By price paid (game W-L, ROI)
 | BreakTheBank | 59 | 25 | 16-9 | $+1,957 | +33.2% |
 | keeptheblueflag | 273 | 195 | 103-92 | $+1,491 | +5.6% |
 | VirIntrepidus | 51 | 24 | 13-11 | $+1,045 | +21.3% |
-| HomeRunHazard | 398 | 52 | 27-25 | $+950 | +2.7% |
 | hewhodoesit | 18 | 7 | 5-2 | $+838 | +64.5% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| mooseborzoi | 218 | 33 | 16-17 | $+671 | +3.7% |
 | justwins | 22 | 22 | 14-8 | $+656 | +29.8% |
+| HomeRunHazard | 399 | 53 | 27-26 | $+648 | +1.8% |
+| mooseborzoi | 218 | 34 | 16-18 | $+571 | +3.1% |
 | AnonymousUsername | 206 | 128 | 68-60 | $+499 | +2.5% |
 | cigarettes | 59 | 36 | 18-18 | $+493 | +8.5% |
-| Multicoloured-Serf | 224 | 87 | 46-39 | $+470 | +2.3% |
+| Venusian | 17 | 6 | 4-2 | $+372 | +33.8% |
+| Multicoloured-Serf | 224 | 88 | 46-40 | $+370 | +1.8% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | surfandturf | 45 | 36 | 16-20 | $+345 | +7.8% |
-| Venusian | 17 | 5 | 3-2 | $+274 | +27.4% |
 | sinasinner | 21 | 18 | 11-7 | $+266 | +13.3% |
 | Sassy-Bucket | 17 | 14 | 9-5 | $+265 | +19.0% |
 | skk1ch | 10 | 9 | 6-3 | $+232 | +23.2% |
@@ -87,15 +87,15 @@ By price paid (game W-L, ROI)
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | CUTJALENHURTS | 68 | 48 | 26-22 | $-113 | -1.7% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
+| nigiri99 | 727 | 294 | 170-124 | $-127 | -0.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 86 | 54 | 27-27 | $-127 | -1.5% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| nigiri99 | 726 | 293 | 169-124 | $-217 | -0.3% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
+| robloxgamblemaster-2008- | 42 | 24 | 8-16 | $-625 | -16.0% |
 | 0x492442EaB586F242B53bDa | 28 | 20 | 6-14 | $-835 | -32.1% |
-| robloxgamblemaster-2008- | 42 | 23 | 7-16 | $-881 | -23.8% |
 | chubbytoro | 42 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 173 | 123 | 58-65 | $-1,465 | -8.6% |
-| Flaznorp | 1427 | 654 | 343-309 | $-2,356 | -1.7% |
+| Flaznorp | 1428 | 654 | 343-309 | $-2,356 | -1.7% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Army vs. Virginia Tech → Army @ 62¢ [mooseborzoi] — open
 - unanimous_2: Spread: Lions (-6.5) → Lions @ 50¢ — open
 - pre:crowd_3: Spread: Lakers (-2.5) → Lakers @ 48¢ — open
 - conviction: Grizzlies vs. Lakers: O/U 224.5 → Over @ 48¢ [mooseborzoi] — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Grizzlies (-1.5) → Grizzlies @ 44¢ — open
 - crowd_3: Spread: Lakers (-2.5) → Lakers @ 48¢ — open
 - unanimous_2: Grizzlies vs. Lakers: O/U 224.5 → Over @ 48¢ — open
-- crowd_3: Spread: Lakers (-1.5) → Lakers @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
