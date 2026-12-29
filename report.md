@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 11:10
+Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 11:25
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 65 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 226 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
+| crowd_3 | 227 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
 | unanimous_2 | 430 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
 | whale_100k | 91 | 72 | 35-37 | 49% | 54¢ | $-226 | -2.5% |
-| conviction | 589 | 268 | 138-129 | 52% | 58¢ | $-867 | -1.5% |
+| conviction | 589 | 269 | 138-130 | 51% | 58¢ | $-967 | -1.7% |
 | follow:BreakTheBank | 64 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | 1-2 (-13%) | 8-10 (-18%) | 7-2 (-4%) | — |
 | unanimous_2 | 14-19 (+24%) | 88-101 (-4%) | 35-13 (-7%) | 5-0 (+6%) |
 | whale_100k | 3-7 (-12%) | 30-28 (-2%) | 9-2 (+3%) | — |
-| conviction | 14-22 (+8%) | 101-113 (-2%) | 54-17 (-1%) | 31-3 (-3%) |
+| conviction | 14-22 (+8%) | 101-114 (-3%) | 54-17 (-1%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 18-7 (+58%) | 3-0 (+29%) | — |
 | fade_money | 8-17 (+15%) | 15-19 (-9%) | 1-0 (+32%) | — |
 
@@ -81,7 +81,7 @@ By price paid (game W-L, ROI)
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
-| AnonymousUsername | 225 | 138 | 72-66 | $+45 | +0.2% |
+| AnonymousUsername | 226 | 138 | 72-66 | $+45 | +0.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 10 | 9 | 5-4 | $-99 | -11.0% |
@@ -94,10 +94,10 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 56 | 27-29 | $-453 | -5.2% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
-| Flaznorp | 1556 | 695 | 367-326 | $-735 | -0.5% |
+| Flaznorp | 1559 | 697 | 368-327 | $-814 | -0.6% |
 | chubbytoro | 46 | 32 | 15-17 | $-900 | -20.0% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
-| 0x2c33 | 179 | 131 | 63-68 | $-1,448 | -8.1% |
+| 0x2c33 | 181 | 131 | 63-68 | $-1,448 | -8.1% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -119,11 +119,12 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Everton FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ — open
 - conviction: Everton FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ [Flaznorp] — open
 - unanimous_2: Everton FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ — open
 - unanimous_2: Nets vs. Trail Blazers → Trail Blazers @ 70¢ — open
 - unanimous_2: Oklahoma State vs. Clemson → Clemson @ 58¢ — open
-- conviction: Will Wellington Phoenix FC win on 2026-12-29? → No @ 68¢ [Flaznorp] — open
+- conviction: Will Wellington Phoenix FC win on 2026-12-29? → No @ 68¢ [Flaznorp] — lost (-100)
 - crowd_3: Melbourne Victory FC vs. Wellington Phoenix FC: O/U 2.5 → Under @ 48¢ — lost (-100)
 - unanimous_2: Melbourne Victory FC vs. Wellington Phoenix FC: O/U 2.5 → Under @ 46¢ — lost (-100)
 - conviction: Spread: Miami (FL) (-1.5) → Utah @ 52¢ [HomeRunHazard] — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - money_100k: Timberwolves vs. Nuggets → Nuggets @ 68¢ — lost (-100)
 - pre:whale_100k: Timberwolves vs. Nuggets → Timberwolves @ 32¢ [Sassy-Bucket] — won (+217)
 - whale_100k: Timberwolves vs. Nuggets → Timberwolves @ 32¢ [Sassy-Bucket] — won (+217)
-- crowd_3: Bucks vs. Thunder → Thunder @ 82¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
