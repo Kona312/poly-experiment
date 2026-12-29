@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 114 traders watched · updated Dec 29 23:36
+Started Dec 14, 2026 · day 16 of 30 · 114 traders watched · updated Dec 29 23:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,12 +8,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 46 | 38 | 21-17 | 55% | 59¢ | $-140 | -3.1% |
+| money_100k | 47 | 38 | 21-17 | 55% | 59¢ | $-140 | -3.1% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 190 | 95 | 55-40 | 58% | 53¢ | $+2,651 | +14.3% |
-| money_and_crowd ⭐ | 22 | 19 | 8-11 | 42% | 58¢ | $-454 | -21.6% |
-| whale_100k | 63 | 50 | 18-32 | 36% | 54¢ | $-1,479 | -23.5% |
-| follow:BreakTheBank ⭐ | 52 | 23 | 13-10 | 57% | 49¢ | $+1,051 | +20.2% |
+| crowd_3 | 197 | 95 | 55-40 | 58% | 53¢ | $+2,651 | +14.3% |
+| money_and_crowd ⭐ | 23 | 19 | 8-11 | 42% | 58¢ | $-454 | -21.6% |
+| whale_100k | 64 | 50 | 18-32 | 36% | 54¢ | $-1,479 | -23.5% |
+| follow:BreakTheBank ⭐ | 54 | 23 | 13-10 | 57% | 49¢ | $+1,051 | +20.2% |
 
 By price paid (game W-L, ROI)
 
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 66 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 255 | 122 | 70-52 | 57% | 54¢ | $+3,763 | +16.4% |
+| money_100k | 67 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
+| crowd_3 | 256 | 122 | 70-52 | 57% | 54¢ | $+3,763 | +16.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
-| money_and_crowd | 31 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 474 | 232 | 115-117 | 50% | 55¢ | $-575 | -1.3% |
-| whale_100k | 92 | 74 | 36-38 | 49% | 54¢ | $-273 | -3.0% |
-| conviction | 633 | 277 | 141-135 | 51% | 58¢ | $-1,188 | -2.0% |
-| follow:BreakTheBank | 67 | 30 | 19-11 | 63% | 49¢ | $+2,014 | +30.1% |
-| fade_money | 66 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
+| money_and_crowd | 32 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
+| unanimous_2 | 475 | 232 | 115-117 | 50% | 55¢ | $-575 | -1.3% |
+| whale_100k | 93 | 74 | 36-38 | 49% | 54¢ | $-273 | -3.0% |
+| conviction | 639 | 277 | 141-135 | 51% | 58¢ | $-1,188 | -2.0% |
+| follow:BreakTheBank | 69 | 30 | 19-11 | 63% | 49¢ | $+2,014 | +30.1% |
+| fade_money | 67 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
 By price paid (game W-L, ROI)
 
@@ -59,18 +59,18 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 302 | 214 | 113-101 | $+2,746 | +9.5% |
-| BreakTheBank | 67 | 30 | 19-11 | $+2,014 | +30.1% |
+| keeptheblueflag | 304 | 214 | 113-101 | $+2,746 | +9.5% |
+| BreakTheBank | 69 | 30 | 19-11 | $+2,014 | +30.1% |
 | Multicoloured-Serf | 257 | 105 | 58-45 | $+1,728 | +7.1% |
-| Flaznorp | 1682 | 775 | 420-353 | $+1,186 | +0.7% |
-| HomeRunHazard | 644 | 81 | 41-39 | $+1,026 | +2.1% |
+| Flaznorp | 1685 | 775 | 420-353 | $+1,186 | +0.7% |
+| HomeRunHazard | 648 | 81 | 41-39 | $+1,026 | +2.1% |
 | mooseborzoi | 344 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | Sassy-Bucket | 21 | 18 | 11-7 | $+626 | +31.3% |
-| 0xf5592765133941c40C77e5 | 11 | 3 | 3-0 | $+462 | +115.5% |
+| 0xf5592765133941c40C77e5 | 13 | 3 | 3-0 | $+462 | +115.5% |
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | hewhodoesit | 30 | 15 | 8-7 | $+364 | +14.0% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
@@ -92,12 +92,12 @@ By price paid (game W-L, ROI)
 | ax2026 | 6 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 57 | 28-29 | $-331 | -3.7% |
-| CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
-| nigiri99 | 799 | 314 | 179-135 | $-536 | -0.7% |
-| 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
+| CUTJALENHURTS | 71 | 52 | 28-24 | $-381 | -5.4% |
+| nigiri99 | 801 | 314 | 179-135 | $-536 | -0.7% |
+| 0x492442EaB586F242B53bDa | 33 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
 | 0x2c33 | 183 | 134 | 65-69 | $-1,363 | -7.5% |
-| robloxgamblemaster-2008- | 53 | 29 | 9-20 | $-1,390 | -27.8% |
+| robloxgamblemaster-2008- | 57 | 29 | 9-20 | $-1,390 | -27.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -119,30 +119,30 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
-- crowd_3: Houston vs. Oregon → Oregon @ 68¢ — open
-- unanimous_2: Bulls vs. Hawks → Hawks @ 66¢ — open
-- conviction: Clippers vs. Pacers: O/U 218.5 → Over @ 54¢ [HomeRunHazard] — open
-- crowd_3: Spread: Pacers (-9.5) → Pacers @ 48¢ — open
-- crowd_3: Clippers vs. Pacers: O/U 220.5 → Under @ 50¢ — open
-- crowd_3: Rockets vs. Lakers → Rockets @ 56¢ — open
-- conviction: Spread: Rockets (-1.5) → Rockets @ 56¢ [HomeRunHazard] — open
-- crowd_3: Spread: Rockets (-1.5) → Rockets @ 56¢ — open
-- crowd_3: Dallas Stars vs. Ottawa Senators → Dallas Stars @ 40¢ — open
-- conviction: Spread: Heat (-1.5) → Mavericks @ 48¢ [HomeRunHazard] — open
-- conviction: Clippers vs. Pacers: O/U 221.5 → Under @ 52¢ [HomeRunHazard] — open
-- conviction: Spread: Ottawa Senators (-1.5) → Dallas Stars @ 64¢ [keeptheblueflag] — open
-- unanimous_2: Spread: Ottawa Senators (-1.5) → Dallas Stars @ 64¢ — open
-- conviction: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 50¢ [nigiri99] — open
-- unanimous_2: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 50¢ — open
-- crowd_3: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 50¢ — open
-- crowd_3: Spread: Pacers (-7.5) → Clippers @ 42¢ — open
-- conviction: Spread: Oregon (-7.5) → Houston @ 56¢ [HomeRunHazard] — open
-- conviction: Spread: Clemson (-5.5) → Oklahoma State @ 48¢ [HomeRunHazard] — open
-- unanimous_2: Heat vs. Mavericks → Mavericks @ 46¢ — open
-- crowd_3: Heat vs. Mavericks → Mavericks @ 46¢ — open
-- pre:crowd_3: Spread: Clemson (-3.5) → Clemson @ 56¢ — open
-- pre:money_and_crowd: Oklahoma State vs. Clemson: O/U 49.5 → Under @ 52¢ — open
-- pre:crowd_3: Oklahoma State vs. Clemson: O/U 49.5 → Under @ 52¢ — open
-- pre:money_100k: Oklahoma State vs. Clemson: O/U 49.5 → Under @ 52¢ — open
+- conviction: Magic vs. Hornets: O/U 205.5 → Under @ 54¢ [HomeRunHazard] — open
+- conviction: Spread: Pacers (-10.5) → Pacers @ 44¢ [HomeRunHazard] — open
+- pre:crowd_3: Magic vs. Hornets: O/U 204.5 → Over @ 48¢ — open
+- conviction: Magic vs. Hornets: O/U 204.5 → Over @ 48¢ [HomeRunHazard] — open
+- crowd_3: Magic vs. Hornets: O/U 204.5 → Over @ 48¢ — open
+- conviction: Spread: Spurs (-4.5) → Spurs @ 48¢ [HomeRunHazard] — open
+- unanimous_2: Dallas Stars vs. Ottawa Senators: O/U 5.5 → Under @ 56¢ — open
+- pre:crowd_3: Clippers vs. Pacers: O/U 220.5 → Under @ 50¢ — open
+- pre:crowd_3: Spread: Pacers (-7.5) → Clippers @ 44¢ — open
+- pre:crowd_3: Dallas Stars vs. Ottawa Senators → Dallas Stars @ 42¢ — open
+- pre:crowd_3: Magic vs. Hornets: O/U 203.5 → Under @ 50¢ — open
+- conviction: Magic vs. Hornets: O/U 203.5 → Over @ 50¢ [0xf5592765133941c40C77e5] — open
+- pre:follow:BreakTheBank: Spread: Pacers (-9.5) → Clippers @ 52¢ [BreakTheBank] — open
+- follow:BreakTheBank: Spread: Pacers (-9.5) → Clippers @ 52¢ [BreakTheBank] — open
+- pre:crowd_3: Spread: Pacers (-9.5) → Pacers @ 48¢ — open
+- conviction: Spread: Pacers (-9.5) → Pacers @ 48¢ [keeptheblueflag] — open
+- pre:follow:BreakTheBank: Magic vs. Hornets → Hornets @ 50¢ [BreakTheBank] — open
+- follow:BreakTheBank: Magic vs. Hornets → Hornets @ 50¢ [BreakTheBank] — open
+- pre:whale_100k: Magic vs. Hornets → Magic @ 50¢ [0x492442EaB586F242B53bDa] — open
+- pre:money_and_crowd: Magic vs. Hornets → Magic @ 50¢ — open
+- pre:crowd_3: Magic vs. Hornets → Magic @ 50¢ — open
+- pre:money_100k: Magic vs. Hornets → Magic @ 50¢ — open
+- fade_money: Magic vs. Hornets → Hornets @ 50¢ — open
+- whale_100k: Magic vs. Hornets → Magic @ 50¢ [0x492442EaB586F242B53bDa] — open
+- money_and_crowd: Magic vs. Hornets → Magic @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
