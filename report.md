@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 18:21
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 18:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,13 +32,13 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 65 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 234 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
+| crowd_3 | 235 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 454 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
+| unanimous_2 | 459 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
 | whale_100k | 91 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
-| conviction | 605 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
-| follow:BreakTheBank | 64 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
+| conviction | 609 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
+| follow:BreakTheBank | 67 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
 By price paid (game W-L, ROI)
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 292 | 210 | 110-100 | $+2,537 | +8.9% |
-| BreakTheBank | 64 | 29 | 19-10 | $+2,185 | +34.1% |
-| Multicoloured-Serf | 248 | 97 | 54-41 | $+1,757 | +7.5% |
-| HomeRunHazard | 593 | 77 | 38-38 | $+1,038 | +2.2% |
-| mooseborzoi | 320 | 42 | 19-22 | $+946 | +3.5% |
+| keeptheblueflag | 293 | 210 | 110-100 | $+2,537 | +8.9% |
+| BreakTheBank | 67 | 29 | 19-10 | $+2,185 | +34.1% |
+| Multicoloured-Serf | 249 | 97 | 54-41 | $+1,757 | +7.5% |
+| HomeRunHazard | 595 | 77 | 38-38 | $+1,038 | +2.2% |
+| mooseborzoi | 325 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -73,7 +73,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | hewhodoesit | 26 | 15 | 8-7 | $+364 | +14.0% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| Venusian | 41 | 14 | 7-7 | $+241 | +8.9% |
+| Venusian | 45 | 14 | 7-7 | $+241 | +8.9% |
 | skk1ch | 14 | 11 | 7-4 | $+192 | +16.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 48 | 40 | 17-23 | $+81 | +1.7% |
@@ -84,18 +84,18 @@ By price paid (game W-L, ROI)
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 11 | 10 | 6-4 | $-46 | -4.6% |
-| AnonymousUsername | 231 | 139 | 72-67 | $-55 | -0.3% |
+| AnonymousUsername | 232 | 139 | 72-67 | $-55 | -0.3% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | ax2026 | 5 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| nigiri99 | 763 | 308 | 177-131 | $-374 | -0.5% |
+| nigiri99 | 769 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 56 | 27-29 | $-453 | -5.2% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
-| Flaznorp | 1623 | 709 | 373-334 | $-1,160 | -0.8% |
+| Flaznorp | 1629 | 709 | 373-334 | $-1,160 | -0.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 181 | 132 | 63-69 | $-1,548 | -8.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -119,6 +119,19 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spurs vs. Grizzlies: O/U 219.5 → Under @ 52¢ — open
+- unanimous_2: Spread: Rockets (-4.5) → Lakers @ 60¢ — open
+- unanimous_2: Will Hull City AFC vs. Leeds United FC end in a draw? → No @ 72¢ — open
+- conviction: Exact Score: Tottenham Hotspur FC 3 - 2 Brighton & Hove Albion FC? → No @ 98¢ [Flaznorp] — open
+- conviction: Spread: Spurs (-3.5) → Spurs @ 50¢ [mooseborzoi] — open
+- unanimous_2: Spread: Spurs (-3.5) → Spurs @ 50¢ — open
+- conviction: Spread: South Carolina (-14.5) → South Carolina @ 50¢ [mooseborzoi] — open
+- unanimous_2: Spread: South Carolina (-14.5) → South Carolina @ 50¢ — open
+- crowd_3: Spread: South Carolina (-14.5) → South Carolina @ 50¢ — open
+- follow:BreakTheBank: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 → Over @ 54¢ [BreakTheBank] — open
+- conviction: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 3.5 → Under @ 70¢ [Venusian] — open
+- follow:BreakTheBank: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 3.5 → Over @ 30¢ [BreakTheBank] — open
+- follow:BreakTheBank: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 1.5 → Over @ 78¢ [BreakTheBank] — open
 - unanimous_2: Fairleigh Dickinson Knights vs. Villanova Wildcats: O/U 145.5 → Over @ 52¢ — open
 - unanimous_2: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 → Under @ 46¢ — open
 - unanimous_2: Clippers vs. Pacers: O/U 222.5 → Under @ 54¢ — open
@@ -131,18 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Dallas Stars vs. Ottawa Senators → Ottawa Senators @ 60¢ [chubbytoro] — open
 - conviction: Spread: 76ers (-9.5) → 76ers @ 46¢ [Multicoloured-Serf] — open
 - conviction: Spread: 76ers (-7.5) → 76ers @ 52¢ [HomeRunHazard] — open
-- conviction: 76ers vs. Kings → 76ers @ 74¢ [Multicoloured-Serf] — open
-- crowd_3: 76ers vs. Kings → 76ers @ 74¢ — open
-- crowd_3: Spread: Trail Blazers (-8.5) → Trail Blazers @ 52¢ — open
-- conviction: Nets vs. Trail Blazers → Trail Blazers @ 76¢ [HomeRunHazard] — open
-- conviction: Spread: Rockets (-2.5) → Lakers @ 48¢ [mooseborzoi] — open
-- unanimous_2: Clippers vs. Pacers → Pacers @ 76¢ — open
-- crowd_3: Hull City AFC vs. Leeds United FC: O/U 2.5 → Under @ 52¢ — open
-- unanimous_2: Spread: Trail Blazers (-8.5) → Trail Blazers @ 50¢ — open
-- conviction: Spread: Pacers (-7.5) → Pacers @ 56¢ [mooseborzoi] — open
-- unanimous_2: Will Maccabi Haifa FC win on 2026-12-29? → Yes @ 68¢ — open
-- unanimous_2: Spread: Rockets (-2.5) → Rockets @ 55¢ — open
-- unanimous_2: East Carolina vs. South Carolina → South Carolina @ 84¢ — open
-- unanimous_2: Magic vs. Hornets: O/U 204.5 → Over @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
