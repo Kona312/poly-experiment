@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 01:50
+Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 02:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 29 | 25 | 13-12 | 52% | 62¢ | $-422 | -15.6% |
 | unanimous_2 | 424 | 216 | 104-112 | 48% | 55¢ | $-1,199 | -3.0% |
 | whale_100k | 90 | 68 | 33-35 | 49% | 55¢ | $-425 | -5.0% |
-| conviction | 583 | 259 | 135-123 | 52% | 58¢ | $-572 | -1.0% |
+| conviction | 584 | 259 | 135-123 | 52% | 58¢ | $-572 | -1.0% |
 | follow:BreakTheBank | 63 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 64 | 52 | 21-31 | 40% | 41¢ | $+141 | +2.3% |
 
@@ -64,7 +64,7 @@ By price paid (game W-L, ROI)
 | Multicoloured-Serf | 235 | 90 | 49-39 | $+1,144 | +5.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | mooseborzoi | 273 | 36 | 16-19 | $+764 | +3.5% |
-| HomeRunHazard | 486 | 56 | 28-28 | $+738 | +1.9% |
+| HomeRunHazard | 487 | 57 | 29-28 | $+755 | +1.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
@@ -88,7 +88,7 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| CUTJALENHURTS | 69 | 50 | 27-23 | $-305 | -4.5% |
+| CUTJALENHURTS | 70 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 88 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 47 | 26 | 8-18 | $-801 | -19.1% |
 | 0x492442EaB586F242B53bDa | 32 | 21 | 6-15 | $-1,035 | -37.0% |
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Counter-Strike: 5star vs Lynn Vision (BO3) - VOID Masters Playoffs → Lynn Vision @ 80¢ [CUTJALENHURTS] — open
 - conviction: Warriors vs. Suns: O/U 219.5 → Over @ 50¢ [mooseborzoi] — open
 - pre:crowd_3: Warriors vs. Suns → Suns @ 74¢ — open
 - crowd_3: Spread: Nuggets (-5.5) → Timberwolves @ 44¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - conviction: Cavaliers vs. Celtics → Celtics @ 76¢ [HomeRunHazard] — open
 - whale_100k: Spread: Lions (-6.5) → Lions @ 55¢ [sinasinner] — open
 - pre:crowd_3: Spread: Celtics (-10.5) → Celtics @ 46¢ — open
-- crowd_3: Spread: Celtics (-10.5) → Celtics @ 46¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
