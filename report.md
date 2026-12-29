@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 00:50
+Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 01:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,12 +8,12 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 43 | 34 | 18-16 | 53% | 59¢ | $-196 | -4.8% |
-| money_250k ⭐ | 11 | 10 | 6-4 | 60% | 59¢ | $+53 | +5.3% |
-| crowd_3 | 174 | 86 | 47-39 | 55% | 53¢ | $+2,103 | +12.7% |
+| money_100k | 44 | 34 | 18-16 | 53% | 59¢ | $-196 | -4.8% |
+| money_250k ⭐ | 12 | 10 | 6-4 | 60% | 60¢ | $+53 | +5.3% |
+| crowd_3 | 179 | 86 | 47-39 | 55% | 53¢ | $+2,103 | +12.7% |
 | money_and_crowd ⭐ | 20 | 16 | 6-10 | 38% | 58¢ | $-476 | -26.4% |
-| whale_100k | 59 | 44 | 15-29 | 34% | 54¢ | $-1,636 | -29.2% |
-| follow:BreakTheBank ⭐ | 46 | 18 | 10-8 | 56% | 48¢ | $+998 | +22.7% |
+| whale_100k | 61 | 44 | 15-29 | 34% | 54¢ | $-1,636 | -29.2% |
+| follow:BreakTheBank ⭐ | 48 | 18 | 10-8 | 56% | 49¢ | $+998 | +22.7% |
 
 By price paid (game W-L, ROI)
 
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 63 | 52 | 29-23 | 56% | 58¢ | $+60 | +1.0% |
-| crowd_3 | 221 | 111 | 63-48 | 57% | 54¢ | $+3,583 | +17.2% |
-| money_250k | 15 | 14 | 9-5 | 64% | 60¢ | $+173 | +12.4% |
+| money_100k | 64 | 52 | 29-23 | 56% | 59¢ | $+60 | +1.0% |
+| crowd_3 | 222 | 111 | 63-48 | 57% | 54¢ | $+3,583 | +17.2% |
+| money_250k | 16 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 29 | 25 | 13-12 | 52% | 62¢ | $-422 | -15.6% |
 | unanimous_2 | 424 | 216 | 104-112 | 48% | 55¢ | $-1,199 | -3.0% |
-| whale_100k | 89 | 68 | 33-35 | 49% | 55¢ | $-425 | -5.0% |
+| whale_100k | 90 | 68 | 33-35 | 49% | 55¢ | $-425 | -5.0% |
 | conviction | 582 | 259 | 135-123 | 52% | 58¢ | $-572 | -1.0% |
-| follow:BreakTheBank | 62 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
-| fade_money | 63 | 52 | 21-31 | 40% | 42¢ | $+141 | +2.3% |
+| follow:BreakTheBank | 63 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
+| fade_money | 64 | 52 | 21-31 | 40% | 41¢ | $+141 | +2.3% |
 
 By price paid (game W-L, ROI)
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 282 | 204 | 108-96 | $+2,880 | +10.3% |
-| BreakTheBank | 62 | 25 | 16-9 | $+1,957 | +33.2% |
+| keeptheblueflag | 283 | 204 | 108-96 | $+2,880 | +10.3% |
+| BreakTheBank | 63 | 25 | 16-9 | $+1,957 | +33.2% |
 | Multicoloured-Serf | 234 | 90 | 49-39 | $+1,144 | +5.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| mooseborzoi | 270 | 36 | 16-19 | $+764 | +3.5% |
-| HomeRunHazard | 482 | 56 | 28-28 | $+738 | +1.9% |
+| mooseborzoi | 273 | 36 | 16-19 | $+764 | +3.5% |
+| HomeRunHazard | 484 | 56 | 28-28 | $+738 | +1.9% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
@@ -95,7 +95,7 @@ By price paid (game W-L, ROI)
 | Flaznorp | 1505 | 690 | 364-324 | $-1,134 | -0.8% |
 | nigiri99 | 749 | 300 | 171-129 | $-1,168 | -1.6% |
 | chubbytoro | 46 | 29 | 12-17 | $-1,326 | -31.6% |
-| 0x2c33 | 177 | 126 | 60-66 | $-1,417 | -8.2% |
+| 0x2c33 | 178 | 126 | 60-66 | $-1,417 | -8.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -117,6 +117,23 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Spread: Lions (-9.5) → Giants @ 57¢ — open
+- pre:crowd_3: Spread: Lions (-7.5) → Giants @ 52¢ — open
+- pre:crowd_3: Spread: Lions (-6.5) → Giants @ 46¢ — open
+- pre:whale_100k: Spread: Lions (-6.5) → Lions @ 55¢ [sinasinner] — open
+- pre:follow:BreakTheBank: Giants vs. Lions: O/U 50.5 → Under @ 50¢ [BreakTheBank] — open
+- pre:crowd_3: Giants vs. Lions: O/U 50.5 → Under @ 50¢ — open
+- pre:follow:BreakTheBank: Giants vs. Lions → Lions @ 74¢ [BreakTheBank] — open
+- pre:money_250k: Giants vs. Lions → Lions @ 74¢ — open
+- pre:money_100k: Giants vs. Lions → Lions @ 74¢ — open
+- follow:BreakTheBank: Giants vs. Lions → Lions @ 74¢ [BreakTheBank] — open
+- fade_money: Giants vs. Lions → Giants @ 26¢ — open
+- money_250k: Giants vs. Lions → Lions @ 74¢ — open
+- money_100k: Giants vs. Lions → Lions @ 74¢ — open
+- pre:whale_100k: Giants vs. Lions → Giants @ 26¢ [surfandturf] — open
+- pre:crowd_3: Giants vs. Lions → Giants @ 26¢ — open
+- whale_100k: Giants vs. Lions → Giants @ 26¢ [surfandturf] — open
+- crowd_3: Giants vs. Lions → Giants @ 26¢ — open
 - unanimous_2: Spread: Celtics (-13.5) → Cavaliers @ 62¢ — open
 - conviction: Cavaliers vs. Celtics → Celtics @ 76¢ [HomeRunHazard] — open
 - whale_100k: Spread: Lions (-6.5) → Lions @ 55¢ [sinasinner] — open
@@ -125,22 +142,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: 1H Spread: Lions (-4.5) → Lions @ 50¢ — open
 - unanimous_2: Spread: Lions (-14.5) → Lions @ 28¢ — open
 - pre:follow:BreakTheBank: Spread: Celtics (-9.5) → Celtics @ 50¢ [BreakTheBank] — open
-- pre:whale_100k: Spread: Celtics (-9.5) → Celtics @ 50¢ [BreakTheBank] — open
-- pre:money_and_crowd: Spread: Celtics (-9.5) → Celtics @ 50¢ — open
-- pre:crowd_3: Spread: Celtics (-9.5) → Celtics @ 50¢ — open
-- pre:money_250k: Spread: Celtics (-9.5) → Celtics @ 50¢ — open
-- pre:money_100k: Spread: Celtics (-9.5) → Celtics @ 50¢ — open
-- follow:BreakTheBank: Spread: Celtics (-9.5) → Celtics @ 50¢ [BreakTheBank] — open
-- fade_money: Spread: Celtics (-9.5) → Cavaliers @ 50¢ — open
-- conviction: Spread: Celtics (-9.5) → Celtics @ 50¢ [BreakTheBank] — open
-- whale_100k: Spread: Celtics (-9.5) → Celtics @ 50¢ [BreakTheBank] — open
-- money_and_crowd: Spread: Celtics (-9.5) → Celtics @ 50¢ — open
-- crowd_3: Spread: Celtics (-9.5) → Celtics @ 50¢ — open
-- money_250k: Spread: Celtics (-9.5) → Celtics @ 50¢ — open
-- money_100k: Spread: Celtics (-9.5) → Celtics @ 50¢ — open
-- conviction: Spread: Celtics (-10.5) → Cavaliers @ 52¢ [mooseborzoi] — open
-- follow:BreakTheBank: Giants vs. Lions: O/U 50.5 → Under @ 50¢ [BreakTheBank] — open
-- unanimous_2: Spread: Raptors (-1.5) → Raptors @ 60¢ — open
-- conviction: Giants vs. Lions → Lions @ 74¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
