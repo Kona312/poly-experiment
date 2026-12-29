@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 00:20
+Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 00:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,8 +37,8 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 28 | 25 | 13-12 | 52% | 63¢ | $-422 | -15.6% |
 | unanimous_2 | 421 | 216 | 104-112 | 48% | 55¢ | $-1,140 | -2.9% |
 | whale_100k | 87 | 68 | 33-35 | 49% | 55¢ | $-425 | -5.0% |
-| conviction | 579 | 259 | 135-123 | 52% | 58¢ | $-648 | -1.2% |
-| follow:BreakTheBank | 60 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
+| conviction | 580 | 259 | 135-123 | 52% | 58¢ | $-648 | -1.2% |
+| follow:BreakTheBank | 61 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
 | fade_money | 62 | 52 | 21-31 | 40% | 41¢ | $+141 | +2.3% |
 
 By price paid (game W-L, ROI)
@@ -59,23 +59,23 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| BreakTheBank | 60 | 25 | 16-9 | $+1,957 | +33.2% |
+| BreakTheBank | 61 | 25 | 16-9 | $+1,957 | +33.2% |
 | keeptheblueflag | 282 | 203 | 107-96 | $+1,646 | +5.9% |
 | Multicoloured-Serf | 233 | 90 | 49-39 | $+1,144 | +5.1% |
-| HomeRunHazard | 477 | 56 | 29-27 | $+934 | +2.4% |
+| HomeRunHazard | 479 | 56 | 29-27 | $+934 | +2.4% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 19 | 16 | 10-6 | $+508 | +28.2% |
 | hewhodoesit | 22 | 10 | 5-5 | $+504 | +28.0% |
-| mooseborzoi | 268 | 36 | 16-19 | $+440 | +2.1% |
-| sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
-| AnonymousUsername | 220 | 130 | 69-61 | $+361 | +1.8% |
+| mooseborzoi | 269 | 36 | 16-19 | $+440 | +2.1% |
+| sinasinner | 23 | 19 | 12-7 | $+386 | +18.4% |
+| AnonymousUsername | 221 | 130 | 69-61 | $+361 | +1.8% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | surfandturf | 46 | 37 | 16-21 | $+245 | +5.4% |
 | skk1ch | 12 | 9 | 6-3 | $+232 | +23.2% |
-| Venusian | 25 | 9 | 4-5 | $+202 | +10.6% |
+| Venusian | 26 | 9 | 4-5 | $+202 | +10.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
@@ -91,7 +91,7 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 69 | 50 | 27-23 | $-305 | -4.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 87 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 42 | 26 | 8-18 | $-801 | -19.1% |
-| nigiri99 | 748 | 299 | 171-128 | $-868 | -1.2% |
+| nigiri99 | 749 | 299 | 171-128 | $-868 | -1.2% |
 | 0x492442EaB586F242B53bDa | 32 | 21 | 6-15 | $-1,035 | -37.0% |
 | Flaznorp | 1503 | 690 | 364-324 | $-1,134 | -0.8% |
 | chubbytoro | 46 | 29 | 12-17 | $-1,326 | -31.6% |
@@ -117,6 +117,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Celtics (-10.5) → Cavaliers @ 52¢ [mooseborzoi] — open
+- follow:BreakTheBank: Giants vs. Lions: O/U 50.5 → Under @ 50¢ [BreakTheBank] — open
 - unanimous_2: Spread: Raptors (-1.5) → Raptors @ 60¢ — open
 - conviction: Giants vs. Lions → Lions @ 74¢ [HomeRunHazard] — open
 - pre:crowd_3: Spread: Raptors (-3.5) → Raptors @ 56¢ — open
@@ -140,7 +142,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Giants vs. Lions: O/U 50.5 → Under @ 50¢ — open
 - unanimous_2: Edmonton Oilers vs. Washington Capitals → Washington Capitals @ 60¢ — open
 - crowd_3: Spread: Lions (-9.5) → Giants @ 57¢ — open
-- conviction: Duke vs. Arizona: O/U 49.5 → Over @ 52¢ [mooseborzoi] — open
-- pre:money_and_crowd: Duke vs. Arizona → Arizona @ 80¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
