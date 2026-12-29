@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 114 traders watched · updated Dec 29 22:50
+Started Dec 14, 2026 · day 16 of 30 · 114 traders watched · updated Dec 29 23:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 66 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 249 | 122 | 70-52 | 57% | 54¢ | $+3,763 | +16.4% |
+| crowd_3 | 250 | 122 | 70-52 | 57% | 54¢ | $+3,763 | +16.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 31 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
 | unanimous_2 | 473 | 232 | 115-117 | 50% | 55¢ | $-575 | -1.3% |
@@ -62,8 +62,8 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 299 | 214 | 113-101 | $+2,746 | +9.5% |
 | BreakTheBank | 67 | 30 | 19-11 | $+2,014 | +30.1% |
 | Multicoloured-Serf | 257 | 105 | 58-45 | $+1,728 | +7.1% |
-| Flaznorp | 1678 | 773 | 419-352 | $+1,138 | +0.7% |
-| HomeRunHazard | 635 | 80 | 40-39 | $+1,020 | +2.1% |
+| Flaznorp | 1679 | 773 | 419-352 | $+1,138 | +0.7% |
+| HomeRunHazard | 636 | 80 | 40-39 | $+1,020 | +2.1% |
 | mooseborzoi | 344 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 90 | 57 | 28-29 | $-331 | -3.7% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
-| nigiri99 | 796 | 313 | 179-134 | $-436 | -0.6% |
+| nigiri99 | 797 | 313 | 179-134 | $-436 | -0.6% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
 | 0x2c33 | 183 | 134 | 65-69 | $-1,363 | -7.5% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Dallas Stars vs. Ottawa Senators → Dallas Stars @ 40¢ — open
 - conviction: Spread: Heat (-1.5) → Mavericks @ 48¢ [HomeRunHazard] — open
 - conviction: Clippers vs. Pacers: O/U 221.5 → Under @ 52¢ [HomeRunHazard] — open
 - conviction: Spread: Ottawa Senators (-1.5) → Dallas Stars @ 64¢ [keeptheblueflag] — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Oklahoma State vs. Clemson: O/U 51.5 → Over @ 40¢ [HomeRunHazard] — open
 - conviction: Spread: Clemson (-6.5) → Oklahoma State @ 52¢ [HomeRunHazard] — open
 - unanimous_2: Spread: Clemson (-6.5) → Oklahoma State @ 52¢ — open
-- conviction: Magic vs. Hornets: O/U 201.5 → Under @ 44¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
