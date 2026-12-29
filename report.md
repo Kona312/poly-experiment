@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 13:01
+Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 13:17
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -12,7 +12,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
 | crowd_3 | 182 | 93 | 54-39 | 58% | 53¢ | $+2,667 | +14.7% |
 | money_and_crowd ⭐ | 21 | 19 | 8-11 | 42% | 58¢ | $-454 | -21.6% |
-| whale_100k | 62 | 48 | 17-31 | 35% | 54¢ | $-1,437 | -23.6% |
+| whale_100k | 62 | 49 | 18-31 | 37% | 54¢ | $-1,379 | -22.2% |
 | follow:BreakTheBank ⭐ | 49 | 22 | 13-9 | 59% | 49¢ | $+1,222 | +24.9% |
 
 By price paid (game W-L, ROI)
@@ -23,7 +23,7 @@ By price paid (game W-L, ROI)
 | money_250k ⭐ | — | 5-5 (-1%) | 3-0 (+32%) | — |
 | crowd_3 | 11-8 (+85%) | 37-42 (+6%) | 15-2 (+13%) | 0-1 (-100%) |
 | money_and_crowd ⭐ | 1-1 (+30%) | 5-10 (-28%) | 2-1 (-20%) | — |
-| whale_100k | 2-6 (-28%) | 14-25 (-27%) | 5-1 (+6%) | — |
+| whale_100k | 2-6 (-28%) | 15-25 (-25%) | 5-1 (+6%) | — |
 | follow:BreakTheBank ⭐ | 1-5 (-62%) | 12-7 (+42%) | 2-0 (+34%) | — |
 
 ## Background: first-signal versions — bet recorded the first time the rule was met (can be hours early)
@@ -36,8 +36,8 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
 | unanimous_2 | 433 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
-| whale_100k | 91 | 72 | 35-37 | 49% | 54¢ | $-226 | -2.5% |
-| conviction | 590 | 269 | 138-130 | 51% | 58¢ | $-967 | -1.7% |
+| whale_100k | 91 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
+| conviction | 590 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
 | follow:BreakTheBank | 64 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -50,8 +50,8 @@ By price paid (game W-L, ROI)
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-10 (-18%) | 7-2 (-4%) | — |
 | unanimous_2 | 14-19 (+24%) | 88-101 (-4%) | 35-13 (-7%) | 5-0 (+6%) |
-| whale_100k | 3-7 (-12%) | 30-28 (-2%) | 9-2 (+3%) | — |
-| conviction | 14-22 (+8%) | 101-114 (-3%) | 54-17 (-1%) | 31-3 (-3%) |
+| whale_100k | 3-7 (-12%) | 31-28 (-1%) | 9-2 (+3%) | — |
+| conviction | 14-23 (+6%) | 101-114 (-3%) | 54-17 (-1%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 18-7 (+58%) | 3-0 (+29%) | — |
 | fade_money | 8-17 (+15%) | 15-19 (-9%) | 1-0 (+32%) | — |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 287 | 208 | 108-100 | $+2,380 | +8.4% |
+| keeptheblueflag | 287 | 209 | 109-100 | $+2,453 | +8.6% |
 | BreakTheBank | 64 | 29 | 19-10 | $+2,185 | +34.1% |
 | Multicoloured-Serf | 235 | 97 | 54-41 | $+1,757 | +7.5% |
-| HomeRunHazard | 534 | 76 | 38-37 | $+1,238 | +2.6% |
-| mooseborzoi | 291 | 42 | 19-22 | $+946 | +3.5% |
+| HomeRunHazard | 536 | 77 | 38-38 | $+1,038 | +2.2% |
+| mooseborzoi | 292 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -81,10 +81,10 @@ By price paid (game W-L, ROI)
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
-| AnonymousUsername | 226 | 138 | 72-66 | $+45 | +0.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
-| juice-fruit | 10 | 9 | 5-4 | $-99 | -11.0% |
+| juice-fruit | 10 | 10 | 6-4 | $-46 | -4.6% |
+| AnonymousUsername | 226 | 139 | 72-67 | $-55 | -0.3% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
@@ -94,8 +94,8 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 56 | 27-29 | $-453 | -5.2% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
-| Flaznorp | 1567 | 697 | 368-327 | $-814 | -0.6% |
-| chubbytoro | 47 | 32 | 15-17 | $-900 | -20.0% |
+| Flaznorp | 1568 | 697 | 368-327 | $-814 | -0.6% |
+| chubbytoro | 47 | 33 | 15-18 | $-1,000 | -21.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 181 | 131 | 63-68 | $-1,448 | -8.1% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
