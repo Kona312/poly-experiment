@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 01:05
+Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 01:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 64 | 52 | 29-23 | 56% | 59¢ | $+60 | +1.0% |
-| crowd_3 | 222 | 111 | 63-48 | 57% | 54¢ | $+3,583 | +17.2% |
+| crowd_3 | 223 | 111 | 63-48 | 57% | 54¢ | $+3,583 | +17.2% |
 | money_250k | 16 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 29 | 25 | 13-12 | 52% | 62¢ | $-422 | -15.6% |
 | unanimous_2 | 424 | 216 | 104-112 | 48% | 55¢ | $-1,199 | -3.0% |
@@ -61,7 +61,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | keeptheblueflag | 283 | 204 | 108-96 | $+2,880 | +10.3% |
 | BreakTheBank | 63 | 25 | 16-9 | $+1,957 | +33.2% |
-| Multicoloured-Serf | 234 | 90 | 49-39 | $+1,144 | +5.1% |
+| Multicoloured-Serf | 235 | 90 | 49-39 | $+1,144 | +5.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | mooseborzoi | 273 | 36 | 16-19 | $+764 | +3.5% |
 | HomeRunHazard | 484 | 56 | 28-28 | $+738 | +1.9% |
@@ -92,8 +92,8 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 88 | 55 | 27-28 | $-427 | -5.0% |
 | robloxgamblemaster-2008- | 43 | 26 | 8-18 | $-801 | -19.1% |
 | 0x492442EaB586F242B53bDa | 32 | 21 | 6-15 | $-1,035 | -37.0% |
-| Flaznorp | 1505 | 690 | 364-324 | $-1,134 | -0.8% |
-| nigiri99 | 749 | 300 | 171-129 | $-1,168 | -1.6% |
+| Flaznorp | 1506 | 690 | 364-324 | $-1,134 | -0.8% |
+| nigiri99 | 750 | 300 | 171-129 | $-1,168 | -1.6% |
 | chubbytoro | 46 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 178 | 126 | 60-66 | $-1,417 | -8.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Nuggets (-5.5) → Timberwolves @ 44¢ — open
 - pre:crowd_3: Spread: Lions (-9.5) → Giants @ 57¢ — open
 - pre:crowd_3: Spread: Lions (-7.5) → Giants @ 52¢ — open
 - pre:crowd_3: Spread: Lions (-6.5) → Giants @ 46¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Celtics (-10.5) → Celtics @ 46¢ — open
 - unanimous_2: 1H Spread: Lions (-4.5) → Lions @ 50¢ — open
 - unanimous_2: Spread: Lions (-14.5) → Lions @ 28¢ — open
-- pre:follow:BreakTheBank: Spread: Celtics (-9.5) → Celtics @ 50¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
