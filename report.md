@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 20:05
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 20:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 240 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 466 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
+| unanimous_2 | 466 | 226 | 111-115 | 49% | 55¢ | $-883 | -2.1% |
 | whale_100k | 92 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
-| conviction | 618 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
+| conviction | 619 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
 | follow:BreakTheBank | 67 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-7 (+105%) | 49-48 (+10%) | 22-5 (+4%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-10 (-18%) | 7-2 (-4%) | — |
-| unanimous_2 | 14-19 (+24%) | 88-101 (-4%) | 35-13 (-7%) | 5-0 (+6%) |
+| unanimous_2 | 14-19 (+24%) | 89-101 (-4%) | 35-13 (-7%) | 5-0 (+6%) |
 | whale_100k | 3-7 (-12%) | 31-28 (-1%) | 9-2 (+3%) | — |
 | conviction | 14-23 (+6%) | 101-114 (-3%) | 54-17 (-1%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 18-7 (+58%) | 3-0 (+29%) | — |
@@ -62,8 +62,8 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 296 | 210 | 110-100 | $+2,537 | +8.9% |
 | BreakTheBank | 67 | 29 | 19-10 | $+2,185 | +34.1% |
 | Multicoloured-Serf | 256 | 97 | 54-41 | $+1,757 | +7.5% |
-| HomeRunHazard | 604 | 77 | 38-38 | $+1,038 | +2.2% |
-| mooseborzoi | 331 | 42 | 19-22 | $+946 | +3.5% |
+| HomeRunHazard | 605 | 77 | 38-38 | $+1,038 | +2.2% |
+| mooseborzoi | 333 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -73,7 +73,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | hewhodoesit | 27 | 15 | 8-7 | $+364 | +14.0% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| Venusian | 47 | 14 | 7-7 | $+241 | +8.9% |
+| Venusian | 47 | 15 | 8-7 | $+287 | +10.3% |
 | skk1ch | 15 | 11 | 7-4 | $+192 | +16.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 48 | 40 | 17-23 | $+81 | +1.7% |
@@ -91,11 +91,11 @@ By price paid (game W-L, ROI)
 | ax2026 | 6 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 57 | 28-29 | $-331 | -3.7% |
-| nigiri99 | 780 | 308 | 177-131 | $-374 | -0.5% |
+| nigiri99 | 782 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
-| Flaznorp | 1666 | 712 | 374-336 | $-1,205 | -0.8% |
+| Flaznorp | 1668 | 714 | 376-336 | $-1,041 | -0.7% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 182 | 132 | 63-69 | $-1,548 | -8.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Oregon (-4.5) → Oregon @ 50¢ [mooseborzoi] — open
 - conviction: Oklahoma State vs. Clemson: O/U 49.5 → Under @ 48¢ [HomeRunHazard] — open
 - pre:crowd_3: Spread: Manchester City FC (-1.5) → Everton FC @ 64¢ — open
 - crowd_3: Spread: Oregon (-4.5) → Oregon @ 50¢ — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Pacers (-9.5) → Pacers @ 50¢ — open
 - conviction: Will Manchester City FC win on 2026-12-29? → Yes @ 62¢ [Venusian] — open
 - unanimous_2: 76ers vs. Kings: O/U 229.5 → Under @ 52¢ — open
-- unanimous_2: Philadelphia Flyers vs. Seattle Kraken: O/U 6.5 → Over @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
