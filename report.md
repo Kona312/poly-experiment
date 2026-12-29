@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 04:23
+Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 04:39
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 30 | 27 | 15-12 | 56% | 62¢ | $-299 | -10.3% |
 | unanimous_2 | 426 | 222 | 108-114 | 49% | 55¢ | $-1,112 | -2.7% |
 | whale_100k | 91 | 70 | 34-36 | 49% | 54¢ | $-427 | -4.9% |
-| conviction | 585 | 264 | 138-125 | 52% | 58¢ | $-498 | -0.9% |
+| conviction | 586 | 264 | 138-125 | 52% | 58¢ | $-498 | -0.9% |
 | follow:BreakTheBank | 64 | 27 | 18-9 | 67% | 49¢ | $+2,149 | +35.2% |
 | fade_money | 65 | 54 | 21-33 | 39% | 41¢ | $-59 | -0.9% |
 
@@ -62,7 +62,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 284 | 205 | 108-97 | $+2,780 | +9.9% |
 | BreakTheBank | 64 | 27 | 18-9 | $+2,149 | +35.2% |
 | Multicoloured-Serf | 235 | 94 | 52-40 | $+1,618 | +7.0% |
-| HomeRunHazard | 505 | 66 | 34-32 | $+1,393 | +3.2% |
+| HomeRunHazard | 508 | 67 | 35-32 | $+1,529 | +3.5% |
 | mooseborzoi | 280 | 40 | 18-21 | $+950 | +3.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | justwins | 26 | 25 | 16-9 | $+782 | +31.3% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 88 | 55 | 27-28 | $-427 | -5.0% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | robloxgamblemaster-2008- | 50 | 27 | 9-18 | $-690 | -16.1% |
-| nigiri99 | 751 | 305 | 174-131 | $-850 | -1.1% |
+| nigiri99 | 751 | 306 | 175-131 | $-846 | -1.1% |
 | chubbytoro | 46 | 32 | 15-17 | $-900 | -20.0% |
 | Flaznorp | 1510 | 692 | 365-325 | $-963 | -0.7% |
 | 0x2c33 | 179 | 129 | 63-66 | $-1,248 | -7.1% |
@@ -118,6 +118,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Bucks vs. Thunder → Thunder @ 82¢ [mooseborzoi] — open
 - conviction: Spread: Nuggets (-6.5) → Nuggets @ 52¢ [mooseborzoi] — open
 - unanimous_2: Timberwolves vs. Nuggets: O/U 229.5 → Over @ 50¢ — open
 - pre:crowd_3: Spread: Nuggets (-5.5) → Timberwolves @ 44¢ — open
@@ -142,6 +143,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Nuggets (-5.5) → Timberwolves @ 44¢ — open
 - pre:crowd_3: Spread: Lions (-9.5) → Giants @ 57¢ — open
 - pre:crowd_3: Spread: Lions (-7.5) → Giants @ 52¢ — open
-- pre:crowd_3: Spread: Lions (-6.5) → Giants @ 46¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
