@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 14:38
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 14:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
 | unanimous_2 | 436 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
 | whale_100k | 91 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
-| conviction | 590 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
+| conviction | 591 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
 | follow:BreakTheBank | 64 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -73,7 +73,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | hewhodoesit | 26 | 15 | 8-7 | $+364 | +14.0% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| Venusian | 32 | 14 | 7-7 | $+241 | +8.9% |
+| Venusian | 33 | 14 | 7-7 | $+241 | +8.9% |
 | skk1ch | 12 | 11 | 7-4 | $+192 | +16.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 48 | 40 | 17-23 | $+81 | +1.7% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | nigiri99 | 751 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 56 | 27-29 | $-453 | -5.2% |
-| Flaznorp | 1574 | 701 | 371-328 | $-533 | -0.4% |
+| Flaznorp | 1576 | 701 | 371-328 | $-533 | -0.4% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 48 | 33 | 15-18 | $-1,000 | -21.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Everton FC (-2.5) → Manchester City FC @ 98¢ [Flaznorp] — open
 - unanimous_2: Magic vs. Hornets: O/U 205.5 → Under @ 56¢ — open
 - unanimous_2: 76ers vs. Kings → 76ers @ 78¢ — open
 - unanimous_2: Vegas Golden Knights vs. Chicago Blackhawks → Vegas Golden Knights @ 62¢ — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - pre:money_and_crowd: Timberwolves vs. Nuggets → Nuggets @ 68¢ — lost (-100)
 - pre:crowd_3: Timberwolves vs. Nuggets → Nuggets @ 68¢ — lost (-100)
 - pre:money_250k: Timberwolves vs. Nuggets → Nuggets @ 68¢ — lost (-100)
-- pre:money_100k: Timberwolves vs. Nuggets → Nuggets @ 68¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
