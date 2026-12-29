@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 06:28
+Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 06:43
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 225 | 118 | 69-49 | 58% | 54¢ | $+3,980 | +17.8% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 426 | 224 | 110-114 | 49% | 55¢ | $-829 | -2.0% |
+| unanimous_2 | 427 | 224 | 110-114 | 49% | 55¢ | $-829 | -2.0% |
 | whale_100k | 91 | 72 | 35-37 | 49% | 54¢ | $-226 | -2.5% |
 | conviction | 587 | 268 | 138-129 | 52% | 58¢ | $-867 | -1.5% |
 | follow:BreakTheBank | 64 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
@@ -62,7 +62,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 284 | 207 | 108-99 | $+2,480 | +8.8% |
 | BreakTheBank | 64 | 29 | 19-10 | $+2,185 | +34.1% |
 | Multicoloured-Serf | 235 | 97 | 54-41 | $+1,757 | +7.5% |
-| HomeRunHazard | 518 | 74 | 38-36 | $+1,338 | +2.8% |
+| HomeRunHazard | 519 | 75 | 38-37 | $+1,238 | +2.6% |
 | mooseborzoi | 283 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
@@ -94,7 +94,7 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 88 | 56 | 27-29 | $-453 | -5.2% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
-| Flaznorp | 1517 | 693 | 366-325 | $-795 | -0.5% |
+| Flaznorp | 1518 | 693 | 366-325 | $-795 | -0.5% |
 | chubbytoro | 46 | 32 | 15-17 | $-900 | -20.0% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 179 | 131 | 63-68 | $-1,448 | -8.1% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Melbourne Victory FC vs. Wellington Phoenix FC: O/U 2.5 → Under @ 46¢ — open
 - conviction: Spread: Miami (FL) (-1.5) → Utah @ 52¢ [HomeRunHazard] — open
 - conviction: Bucks vs. Thunder → Thunder @ 82¢ [mooseborzoi] — open
 - conviction: Spread: Nuggets (-6.5) → Nuggets @ 52¢ [mooseborzoi] — lost (-100)
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Warriors vs. Suns: O/U 219.5 → Over @ 50¢ [mooseborzoi] — lost (-100)
 - pre:crowd_3: Warriors vs. Suns → Suns @ 74¢ — won (+36)
 - crowd_3: Spread: Nuggets (-5.5) → Timberwolves @ 44¢ — won (+125)
-- pre:crowd_3: Spread: Lions (-9.5) → Giants @ 57¢ — won (+74)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
