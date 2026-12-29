@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 05:57
+Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 06:12
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 30 | 27 | 15-12 | 56% | 62¢ | $-299 | -10.3% |
 | unanimous_2 | 426 | 223 | 109-114 | 49% | 55¢ | $-1,009 | -2.4% |
 | whale_100k | 91 | 71 | 34-37 | 48% | 54¢ | $-443 | -5.0% |
-| conviction | 587 | 266 | 138-127 | 52% | 58¢ | $-673 | -1.2% |
+| conviction | 587 | 267 | 138-128 | 52% | 58¢ | $-773 | -1.3% |
 | follow:BreakTheBank | 64 | 28 | 19-9 | 68% | 49¢ | $+2,285 | +36.3% |
 | fade_money | 65 | 55 | 21-34 | 38% | 41¢ | $-159 | -2.5% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | 1-2 (-13%) | 8-9 (-13%) | 7-2 (-4%) | — |
 | unanimous_2 | 13-19 (+19%) | 87-100 (-4%) | 35-13 (-7%) | 5-0 (+6%) |
 | whale_100k | 2-7 (-37%) | 30-28 (-2%) | 9-2 (+3%) | — |
-| conviction | 14-22 (+8%) | 101-112 (-2%) | 54-16 (+0%) | 31-3 (-3%) |
+| conviction | 14-22 (+8%) | 101-112 (-2%) | 54-17 (-1%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 18-6 (+61%) | 3-0 (+29%) | — |
 | fade_money | 7-17 (+7%) | 15-19 (-9%) | 1-0 (+32%) | — |
 
@@ -90,12 +90,12 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| CUTJALENHURTS | 70 | 51 | 28-23 | $-281 | -4.1% |
+| CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 88 | 56 | 27-29 | $-453 | -5.2% |
 | nigiri99 | 751 | 307 | 176-131 | $-548 | -0.7% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 46 | 32 | 15-17 | $-900 | -20.0% |
-| Flaznorp | 1512 | 692 | 365-325 | $-963 | -0.7% |
+| Flaznorp | 1514 | 692 | 365-325 | $-963 | -0.7% |
 | robloxgamblemaster-2008- | 50 | 28 | 9-19 | $-1,090 | -23.2% |
 | 0x2c33 | 179 | 130 | 63-67 | $-1,348 | -7.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -139,7 +139,7 @@ By price paid (game W-L, ROI)
 - crowd_3: Bucks vs. Thunder → Thunder @ 82¢ — open
 - crowd_3: Timberwolves vs. Nuggets → Nuggets @ 68¢ — open
 - unanimous_2: Bucks vs. Thunder → Thunder @ 82¢ — open
-- conviction: Counter-Strike: 5star vs Lynn Vision (BO3) - VOID Masters Playoffs → Lynn Vision @ 80¢ [CUTJALENHURTS] — open
+- conviction: Counter-Strike: 5star vs Lynn Vision (BO3) - VOID Masters Playoffs → Lynn Vision @ 80¢ [CUTJALENHURTS] — lost (-100)
 - conviction: Warriors vs. Suns: O/U 219.5 → Over @ 50¢ [mooseborzoi] — lost (-100)
 - pre:crowd_3: Warriors vs. Suns → Suns @ 74¢ — won (+36)
 - crowd_3: Spread: Nuggets (-5.5) → Timberwolves @ 44¢ — open
