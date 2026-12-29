@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 28 23:50
+Started Dec 14, 2026 · day 15 of 30 · 110 traders watched · updated Dec 29 00:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 62 | 51 | 28-23 | 55% | 59¢ | $+9 | +0.2% |
-| crowd_3 | 216 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
+| crowd_3 | 217 | 110 | 63-47 | 57% | 54¢ | $+3,632 | +17.6% |
 | money_250k | 14 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 28 | 24 | 12-12 | 50% | 63¢ | $-472 | -18.1% |
 | unanimous_2 | 420 | 215 | 103-112 | 48% | 55¢ | $-1,242 | -3.2% |
@@ -61,9 +61,9 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | BreakTheBank | 59 | 25 | 16-9 | $+1,957 | +33.2% |
 | keeptheblueflag | 282 | 203 | 107-96 | $+1,646 | +5.9% |
-| Multicoloured-Serf | 232 | 89 | 48-39 | $+1,094 | +4.9% |
+| Multicoloured-Serf | 233 | 89 | 48-39 | $+1,094 | +4.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 468 | 55 | 28-27 | $+831 | +2.2% |
+| HomeRunHazard | 469 | 55 | 28-27 | $+831 | +2.2% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
@@ -72,10 +72,10 @@ By price paid (game W-L, ROI)
 | sinasinner | 21 | 19 | 12-7 | $+386 | +18.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | mooseborzoi | 265 | 35 | 15-19 | $+338 | +1.6% |
-| Venusian | 23 | 8 | 4-4 | $+302 | +16.8% |
+| Venusian | 24 | 8 | 4-4 | $+302 | +16.8% |
 | AnonymousUsername | 220 | 129 | 68-61 | $+299 | +1.5% |
 | surfandturf | 46 | 37 | 16-21 | $+245 | +5.4% |
-| skk1ch | 11 | 9 | 6-3 | $+232 | +23.2% |
+| skk1ch | 12 | 9 | 6-3 | $+232 | +23.2% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
@@ -117,6 +117,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Warriors vs. Suns → Suns @ 76¢ — open
 - pre:crowd_3: Edmonton Oilers vs. Washington Capitals → Washington Capitals @ 60¢ — open
 - conviction: Edmonton Oilers vs. Washington Capitals → Washington Capitals @ 60¢ [Multicoloured-Serf] — open
 - crowd_3: Edmonton Oilers vs. Washington Capitals → Washington Capitals @ 60¢ — open
@@ -141,6 +142,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Nuggets (-5.5) → Timberwolves @ 48¢ [HomeRunHazard] — open
 - unanimous_2: Spread: Nuggets (-5.5) → Timberwolves @ 48¢ — open
 - conviction: Warriors vs. Suns: O/U 220.5 → Over @ 48¢ [HomeRunHazard] — open
-- conviction: Warriors vs. Suns: O/U 218.5 → Over @ 54¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
