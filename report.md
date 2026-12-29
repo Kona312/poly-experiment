@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 19:20
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 19:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 65 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 236 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
+| crowd_3 | 238 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
 | unanimous_2 | 465 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
@@ -62,8 +62,8 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 296 | 210 | 110-100 | $+2,537 | +8.9% |
 | BreakTheBank | 67 | 29 | 19-10 | $+2,185 | +34.1% |
 | Multicoloured-Serf | 253 | 97 | 54-41 | $+1,757 | +7.5% |
-| HomeRunHazard | 600 | 77 | 38-38 | $+1,038 | +2.2% |
-| mooseborzoi | 327 | 42 | 19-22 | $+946 | +3.5% |
+| HomeRunHazard | 602 | 77 | 38-38 | $+1,038 | +2.2% |
+| mooseborzoi | 328 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -84,20 +84,20 @@ By price paid (game W-L, ROI)
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 11 | 10 | 6-4 | $-46 | -4.6% |
-| AnonymousUsername | 233 | 139 | 72-67 | $-55 | -0.3% |
+| AnonymousUsername | 234 | 139 | 72-67 | $-55 | -0.3% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | ax2026 | 6 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 57 | 28-29 | $-331 | -3.7% |
-| nigiri99 | 773 | 308 | 177-131 | $-374 | -0.5% |
+| nigiri99 | 775 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
-| Flaznorp | 1660 | 710 | 373-335 | $-1,260 | -0.8% |
+| Flaznorp | 1664 | 710 | 373-335 | $-1,260 | -0.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
-| 0x2c33 | 181 | 132 | 63-69 | $-1,548 | -8.6% |
+| 0x2c33 | 182 | 132 | 63-69 | $-1,548 | -8.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -119,6 +119,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Spurs (-3.5) → Spurs @ 50¢ — open
+- crowd_3: Will Manchester City FC win on 2026-12-29? → Yes @ 62¢ — open
 - conviction: Penn State vs. Kentucky: O/U 44.5 → Over @ 50¢ [mooseborzoi] — open
 - conviction: Spread: Columbus Blue Jackets (-1.5) → Montreal Canadiens @ 74¢ [HomeRunHazard] — open
 - unanimous_2: Birmingham City FC vs. Cardiff City FC: O/U 3.5 → Under @ 50¢ — open
@@ -142,7 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Burnley FC vs. Lincoln City FC: O/U 2.5 → Over @ 46¢ [Multicoloured-Serf] — open
 - unanimous_2: Spurs vs. Grizzlies: O/U 219.5 → Under @ 52¢ — open
 - unanimous_2: Spread: Rockets (-4.5) → Lakers @ 60¢ — open
-- unanimous_2: Will Hull City AFC vs. Leeds United FC end in a draw? → No @ 72¢ — open
-- conviction: Exact Score: Tottenham Hotspur FC 3 - 2 Brighton & Hove Albion FC? → No @ 98¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
