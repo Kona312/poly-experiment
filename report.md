@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 08:20
+Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 08:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 285 | 207 | 108-99 | $+2,480 | +8.8% |
+| keeptheblueflag | 286 | 207 | 108-99 | $+2,480 | +8.8% |
 | BreakTheBank | 64 | 29 | 19-10 | $+2,185 | +34.1% |
 | Multicoloured-Serf | 235 | 97 | 54-41 | $+1,757 | +7.5% |
 | HomeRunHazard | 522 | 76 | 38-37 | $+1,238 | +2.6% |
-| mooseborzoi | 288 | 42 | 19-22 | $+946 | +3.5% |
+| mooseborzoi | 289 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -81,7 +81,7 @@ By price paid (game W-L, ROI)
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
-| AnonymousUsername | 224 | 138 | 72-66 | $+45 | +0.2% |
+| AnonymousUsername | 225 | 138 | 72-66 | $+45 | +0.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 10 | 9 | 5-4 | $-99 | -11.0% |
@@ -92,8 +92,8 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | nigiri99 | 751 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
-| 0xBc43c8bfBC4d77c2FC9011 | 88 | 56 | 27-29 | $-453 | -5.2% |
-| Flaznorp | 1535 | 694 | 367-325 | $-649 | -0.4% |
+| 0xBc43c8bfBC4d77c2FC9011 | 89 | 56 | 27-29 | $-453 | -5.2% |
+| Flaznorp | 1539 | 694 | 367-325 | $-649 | -0.4% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 46 | 32 | 15-17 | $-900 | -20.0% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
