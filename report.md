@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 16:50
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 17:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 228 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 444 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
+| unanimous_2 | 445 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
 | whale_100k | 91 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
 | conviction | 597 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
 | follow:BreakTheBank | 64 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
@@ -61,9 +61,9 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | keeptheblueflag | 288 | 210 | 110-100 | $+2,537 | +8.9% |
 | BreakTheBank | 64 | 29 | 19-10 | $+2,185 | +34.1% |
-| Multicoloured-Serf | 240 | 97 | 54-41 | $+1,757 | +7.5% |
-| HomeRunHazard | 573 | 77 | 38-38 | $+1,038 | +2.2% |
-| mooseborzoi | 305 | 42 | 19-22 | $+946 | +3.5% |
+| Multicoloured-Serf | 241 | 97 | 54-41 | $+1,757 | +7.5% |
+| HomeRunHazard | 574 | 77 | 38-38 | $+1,038 | +2.2% |
+| mooseborzoi | 308 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -84,7 +84,7 @@ By price paid (game W-L, ROI)
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 11 | 10 | 6-4 | $-46 | -4.6% |
-| AnonymousUsername | 229 | 139 | 72-67 | $-55 | -0.3% |
+| AnonymousUsername | 230 | 139 | 72-67 | $-55 | -0.3% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
@@ -94,7 +94,7 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 56 | 27-29 | $-453 | -5.2% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
-| Flaznorp | 1595 | 705 | 371-332 | $-995 | -0.7% |
+| Flaznorp | 1597 | 706 | 372-332 | $-928 | -0.6% |
 | chubbytoro | 48 | 33 | 15-18 | $-1,000 | -21.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 181 | 132 | 63-69 | $-1,548 | -8.6% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: East Carolina vs. South Carolina → South Carolina @ 84¢ — open
 - unanimous_2: Magic vs. Hornets: O/U 204.5 → Over @ 48¢ — open
 - unanimous_2: Heat vs. Mavericks: O/U 232.5 → Under @ 56¢ — open
 - conviction: Spread: South Carolina (-13.5) → South Carolina @ 52¢ [mooseborzoi] — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Syracuse Orange vs. Florida State Seminoles: O/U 154.5 → Under @ 50¢ — open
 - conviction: Spread: Manchester City FC (-1.5) → Everton FC @ 64¢ [Flaznorp] — open
 - crowd_3: Everton FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ — open
-- conviction: Everton FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
