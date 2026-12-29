@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 20:51
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 21:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
 | unanimous_2 | 469 | 226 | 111-115 | 49% | 55¢ | $-883 | -2.1% |
 | whale_100k | 92 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
-| conviction | 620 | 271 | 139-131 | 51% | 58¢ | $-947 | -1.6% |
+| conviction | 621 | 271 | 139-131 | 51% | 58¢ | $-947 | -1.6% |
 | follow:BreakTheBank | 67 | 30 | 20-10 | 67% | 49¢ | $+2,214 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | BreakTheBank | 67 | 30 | 20-10 | $+2,214 | +34.1% |
 | Multicoloured-Serf | 256 | 97 | 54-41 | $+1,757 | +7.5% |
 | HomeRunHazard | 608 | 77 | 38-38 | $+1,038 | +2.2% |
-| mooseborzoi | 336 | 42 | 19-22 | $+946 | +3.5% |
+| mooseborzoi | 337 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -91,10 +91,10 @@ By price paid (game W-L, ROI)
 | ax2026 | 6 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 57 | 28-29 | $-331 | -3.7% |
-| nigiri99 | 786 | 308 | 177-131 | $-374 | -0.5% |
+| nigiri99 | 788 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
+| Flaznorp | 1672 | 729 | 388-339 | $-453 | -0.3% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
-| Flaznorp | 1671 | 725 | 384-339 | $-712 | -0.5% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 182 | 132 | 63-69 | $-1,548 | -8.6% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Houston vs. Oregon: O/U 59.5 → Over @ 48¢ [HomeRunHazard] — open
 - unanimous_2: Bucks vs. Thunder: O/U 224.5 → Over @ 56¢ — open
 - conviction: Houston vs. Oregon → Oregon @ 66¢ [mooseborzoi] — open
 - crowd_3: Spread: 76ers (-9.5) → 76ers @ 50¢ — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Birmingham City FC vs. Cardiff City FC: O/U 3.5 → Under @ 50¢ — open
 - conviction: Will Oxford United FC win on 2026-12-29? → Yes @ 60¢ [Flaznorp] — open
 - unanimous_2: Will Tottenham Hotspur FC win on 2026-12-29? → No @ 72¢ — open
-- conviction: Spread: Utah (-1.5) → New Jersey Devils @ 68¢ [keeptheblueflag] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
