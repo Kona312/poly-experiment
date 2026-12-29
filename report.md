@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 17:20
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 17:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 228 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 445 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
+| unanimous_2 | 448 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
 | whale_100k | 91 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
-| conviction | 597 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
+| conviction | 598 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
 | follow:BreakTheBank | 64 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -62,8 +62,8 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 288 | 210 | 110-100 | $+2,537 | +8.9% |
 | BreakTheBank | 64 | 29 | 19-10 | $+2,185 | +34.1% |
 | Multicoloured-Serf | 244 | 97 | 54-41 | $+1,757 | +7.5% |
-| HomeRunHazard | 576 | 77 | 38-38 | $+1,038 | +2.2% |
-| mooseborzoi | 308 | 42 | 19-22 | $+946 | +3.5% |
+| HomeRunHazard | 580 | 77 | 38-38 | $+1,038 | +2.2% |
+| mooseborzoi | 311 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -73,7 +73,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | hewhodoesit | 26 | 15 | 8-7 | $+364 | +14.0% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| Venusian | 36 | 14 | 7-7 | $+241 | +8.9% |
+| Venusian | 37 | 14 | 7-7 | $+241 | +8.9% |
 | skk1ch | 14 | 11 | 7-4 | $+192 | +16.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 48 | 40 | 17-23 | $+81 | +1.7% |
@@ -90,12 +90,12 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | ax2026 | 4 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| nigiri99 | 752 | 308 | 177-131 | $-374 | -0.5% |
+| nigiri99 | 754 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 56 | 27-29 | $-453 | -5.2% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
-| Flaznorp | 1606 | 706 | 372-332 | $-928 | -0.6% |
 | chubbytoro | 48 | 33 | 15-18 | $-1,000 | -21.8% |
+| Flaznorp | 1608 | 709 | 373-334 | $-1,160 | -0.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 181 | 132 | 63-69 | $-1,548 | -8.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -119,6 +119,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Trail Blazers (-8.5) → Trail Blazers @ 50¢ — open
+- conviction: Spread: Pacers (-7.5) → Pacers @ 56¢ [mooseborzoi] — open
+- unanimous_2: Will Maccabi Haifa FC win on 2026-12-29? → Yes @ 68¢ — open
+- unanimous_2: Spread: Rockets (-2.5) → Rockets @ 55¢ — open
 - unanimous_2: East Carolina vs. South Carolina → South Carolina @ 84¢ — open
 - unanimous_2: Magic vs. Hornets: O/U 204.5 → Over @ 48¢ — open
 - unanimous_2: Heat vs. Mavericks: O/U 232.5 → Under @ 56¢ — open
@@ -140,9 +144,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: 76ers vs. Kings → 76ers @ 78¢ — open
 - unanimous_2: Vegas Golden Knights vs. Chicago Blackhawks → Vegas Golden Knights @ 62¢ — open
 - unanimous_2: Spread: Manchester City FC (-1.5) → Everton FC @ 66¢ — open
-- unanimous_2: Heat vs. Mavericks: O/U 230.5 → Over @ 56¢ — open
-- unanimous_2: Syracuse Orange vs. Florida State Seminoles: O/U 154.5 → Under @ 50¢ — open
-- conviction: Spread: Manchester City FC (-1.5) → Everton FC @ 64¢ [Flaznorp] — open
-- crowd_3: Everton FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
