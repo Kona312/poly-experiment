@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 02:36
+Started Dec 14, 2026 · day 15 of 30 · 112 traders watched · updated Dec 29 02:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 64 | 52 | 29-23 | 56% | 59¢ | $+60 | +1.0% |
-| crowd_3 | 223 | 111 | 63-48 | 57% | 54¢ | $+3,583 | +17.2% |
+| crowd_3 | 224 | 111 | 63-48 | 57% | 54¢ | $+3,583 | +17.2% |
 | money_250k | 16 | 14 | 9-5 | 64% | 61¢ | $+173 | +12.4% |
 | money_and_crowd | 29 | 25 | 13-12 | 52% | 62¢ | $-422 | -15.6% |
-| unanimous_2 | 424 | 216 | 104-112 | 48% | 55¢ | $-1,199 | -3.0% |
+| unanimous_2 | 425 | 216 | 104-112 | 48% | 55¢ | $-1,199 | -3.0% |
 | whale_100k | 90 | 68 | 33-35 | 49% | 55¢ | $-425 | -5.0% |
 | conviction | 584 | 259 | 135-123 | 52% | 58¢ | $-572 | -1.0% |
 | follow:BreakTheBank | 63 | 25 | 16-9 | 64% | 48¢ | $+1,957 | +33.2% |
@@ -62,14 +62,14 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 283 | 204 | 108-96 | $+2,880 | +10.3% |
 | BreakTheBank | 63 | 25 | 16-9 | $+1,957 | +33.2% |
 | Multicoloured-Serf | 235 | 90 | 49-39 | $+1,144 | +5.1% |
-| HomeRunHazard | 489 | 58 | 30-28 | $+887 | +2.2% |
+| HomeRunHazard | 491 | 58 | 30-28 | $+887 | +2.2% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| mooseborzoi | 275 | 36 | 16-19 | $+764 | +3.5% |
+| mooseborzoi | 276 | 36 | 16-19 | $+764 | +3.5% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | justwins | 26 | 22 | 14-8 | $+656 | +29.8% |
 | Sassy-Bucket | 19 | 16 | 10-6 | $+508 | +28.2% |
-| hewhodoesit | 24 | 10 | 5-5 | $+504 | +28.0% |
+| hewhodoesit | 25 | 10 | 5-5 | $+504 | +28.0% |
 | sinasinner | 23 | 19 | 12-7 | $+386 | +18.4% |
 | AnonymousUsername | 222 | 130 | 69-61 | $+361 | +1.8% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | robloxgamblemaster-2008- | 47 | 26 | 8-18 | $-801 | -19.1% |
 | 0x492442EaB586F242B53bDa | 32 | 21 | 6-15 | $-1,035 | -37.0% |
 | Flaznorp | 1506 | 690 | 364-324 | $-1,134 | -0.8% |
-| nigiri99 | 750 | 300 | 171-129 | $-1,168 | -1.6% |
+| nigiri99 | 751 | 300 | 171-129 | $-1,168 | -1.6% |
 | chubbytoro | 46 | 29 | 12-17 | $-1,326 | -31.6% |
 | 0x2c33 | 178 | 126 | 60-66 | $-1,417 | -8.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -117,6 +117,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Timberwolves vs. Nuggets → Nuggets @ 68¢ — open
+- unanimous_2: Bucks vs. Thunder → Thunder @ 82¢ — open
 - conviction: Counter-Strike: 5star vs Lynn Vision (BO3) - VOID Masters Playoffs → Lynn Vision @ 80¢ [CUTJALENHURTS] — open
 - conviction: Warriors vs. Suns: O/U 219.5 → Over @ 50¢ [mooseborzoi] — open
 - pre:crowd_3: Warriors vs. Suns → Suns @ 74¢ — open
@@ -140,7 +142,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Giants vs. Lions → Giants @ 26¢ — open
 - unanimous_2: Spread: Celtics (-13.5) → Cavaliers @ 62¢ — open
 - conviction: Cavaliers vs. Celtics → Celtics @ 76¢ [HomeRunHazard] — open
-- whale_100k: Spread: Lions (-6.5) → Lions @ 55¢ [sinasinner] — open
-- pre:crowd_3: Spread: Celtics (-10.5) → Celtics @ 46¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
