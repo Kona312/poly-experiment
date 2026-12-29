@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 114 traders watched · updated Dec 29 22:36
+Started Dec 14, 2026 · day 16 of 30 · 114 traders watched · updated Dec 29 22:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 66 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 248 | 122 | 70-52 | 57% | 54¢ | $+3,763 | +16.4% |
+| crowd_3 | 249 | 122 | 70-52 | 57% | 54¢ | $+3,763 | +16.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 31 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 471 | 232 | 115-117 | 50% | 55¢ | $-575 | -1.3% |
+| unanimous_2 | 473 | 232 | 115-117 | 50% | 55¢ | $-575 | -1.3% |
 | whale_100k | 92 | 74 | 36-38 | 49% | 54¢ | $-273 | -3.0% |
-| conviction | 627 | 277 | 141-135 | 51% | 58¢ | $-1,188 | -2.0% |
+| conviction | 631 | 277 | 141-135 | 51% | 58¢ | $-1,188 | -2.0% |
 | follow:BreakTheBank | 67 | 30 | 19-11 | 63% | 49¢ | $+2,014 | +30.1% |
 | fade_money | 66 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 297 | 214 | 113-101 | $+2,746 | +9.5% |
+| keeptheblueflag | 299 | 214 | 113-101 | $+2,746 | +9.5% |
 | BreakTheBank | 67 | 30 | 19-11 | $+2,014 | +30.1% |
-| Multicoloured-Serf | 257 | 104 | 57-45 | $+1,668 | +6.9% |
-| Flaznorp | 1677 | 772 | 419-351 | $+1,238 | +0.8% |
-| HomeRunHazard | 628 | 79 | 40-38 | $+1,120 | +2.3% |
+| Multicoloured-Serf | 257 | 105 | 58-45 | $+1,728 | +7.1% |
+| Flaznorp | 1678 | 773 | 419-352 | $+1,138 | +0.7% |
+| HomeRunHazard | 635 | 80 | 40-39 | $+1,020 | +2.1% |
 | mooseborzoi | 344 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
@@ -86,14 +86,14 @@ By price paid (game W-L, ROI)
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
-| AnonymousUsername | 236 | 144 | 74-70 | $-141 | -0.6% |
+| AnonymousUsername | 239 | 144 | 74-70 | $-141 | -0.6% |
 | juice-fruit | 11 | 11 | 6-5 | $-146 | -13.3% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | ax2026 | 6 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 90 | 57 | 28-29 | $-331 | -3.7% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
-| nigiri99 | 792 | 313 | 179-134 | $-436 | -0.6% |
+| nigiri99 | 796 | 313 | 179-134 | $-436 | -0.6% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
 | 0x2c33 | 183 | 134 | 65-69 | $-1,363 | -7.5% |
@@ -119,6 +119,13 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Heat (-1.5) → Mavericks @ 48¢ [HomeRunHazard] — open
+- conviction: Clippers vs. Pacers: O/U 221.5 → Under @ 52¢ [HomeRunHazard] — open
+- conviction: Spread: Ottawa Senators (-1.5) → Dallas Stars @ 64¢ [keeptheblueflag] — open
+- unanimous_2: Spread: Ottawa Senators (-1.5) → Dallas Stars @ 64¢ — open
+- conviction: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 50¢ [nigiri99] — open
+- unanimous_2: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 50¢ — open
+- crowd_3: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 50¢ — open
 - crowd_3: Spread: Pacers (-7.5) → Clippers @ 42¢ — open
 - conviction: Spread: Oregon (-7.5) → Houston @ 56¢ [HomeRunHazard] — open
 - conviction: Spread: Clemson (-5.5) → Oklahoma State @ 48¢ [HomeRunHazard] — open
@@ -137,12 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Clemson (-6.5) → Oklahoma State @ 52¢ [HomeRunHazard] — open
 - unanimous_2: Spread: Clemson (-6.5) → Oklahoma State @ 52¢ — open
 - conviction: Magic vs. Hornets: O/U 201.5 → Under @ 44¢ [HomeRunHazard] — open
-- crowd_3: Oklahoma State vs. Clemson → Clemson @ 66¢ — open
-- crowd_3: Oklahoma State vs. Clemson: O/U 49.5 → Under @ 50¢ — open
-- conviction: Houston vs. Oregon: O/U 59.5 → Over @ 48¢ [HomeRunHazard] — open
-- unanimous_2: Bucks vs. Thunder: O/U 224.5 → Over @ 56¢ — open
-- conviction: Houston vs. Oregon → Oregon @ 66¢ [mooseborzoi] — open
-- crowd_3: Spread: 76ers (-9.5) → 76ers @ 50¢ — open
-- crowd_3: Spurs vs. Grizzlies: O/U 219.5 → Under @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
