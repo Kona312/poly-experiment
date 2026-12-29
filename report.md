@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 20:35
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 20:51
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 65 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 242 | 120 | 69-51 | 58% | 54¢ | $+3,780 | +16.7% |
+| crowd_3 | 244 | 120 | 69-51 | 58% | 54¢ | $+3,780 | +16.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 468 | 226 | 111-115 | 49% | 55¢ | $-883 | -2.1% |
+| unanimous_2 | 469 | 226 | 111-115 | 49% | 55¢ | $-883 | -2.1% |
 | whale_100k | 92 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
-| conviction | 619 | 271 | 139-131 | 51% | 58¢ | $-947 | -1.6% |
+| conviction | 620 | 271 | 139-131 | 51% | 58¢ | $-947 | -1.6% |
 | follow:BreakTheBank | 67 | 30 | 20-10 | 67% | 49¢ | $+2,214 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -62,8 +62,8 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 296 | 212 | 111-101 | $+2,557 | +8.9% |
 | BreakTheBank | 67 | 30 | 20-10 | $+2,214 | +34.1% |
 | Multicoloured-Serf | 256 | 97 | 54-41 | $+1,757 | +7.5% |
-| HomeRunHazard | 607 | 77 | 38-38 | $+1,038 | +2.2% |
-| mooseborzoi | 334 | 42 | 19-22 | $+946 | +3.5% |
+| HomeRunHazard | 608 | 77 | 38-38 | $+1,038 | +2.2% |
+| mooseborzoi | 336 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -86,15 +86,15 @@ By price paid (game W-L, ROI)
 | juice-fruit | 11 | 10 | 6-4 | $-46 | -4.6% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
-| AnonymousUsername | 235 | 140 | 72-68 | $-155 | -0.7% |
+| AnonymousUsername | 236 | 140 | 72-68 | $-155 | -0.7% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | ax2026 | 6 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 57 | 28-29 | $-331 | -3.7% |
-| nigiri99 | 784 | 308 | 177-131 | $-374 | -0.5% |
+| nigiri99 | 786 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
-| Flaznorp | 1671 | 723 | 383-338 | $-687 | -0.5% |
+| Flaznorp | 1671 | 725 | 384-339 | $-712 | -0.5% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 182 | 132 | 63-69 | $-1,548 | -8.6% |
@@ -119,6 +119,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Bucks vs. Thunder: O/U 224.5 → Over @ 56¢ — open
+- conviction: Houston vs. Oregon → Oregon @ 66¢ [mooseborzoi] — open
+- crowd_3: Spread: 76ers (-9.5) → 76ers @ 50¢ — open
+- crowd_3: Spurs vs. Grizzlies: O/U 219.5 → Under @ 52¢ — open
 - unanimous_2: Heat vs. Mavericks: O/U 229.5 → Over @ 52¢ — open
 - unanimous_2: Spread: Thunder (-11.5) → Thunder @ 54¢ — open
 - crowd_3: Spread: Thunder (-11.5) → Thunder @ 54¢ — open
@@ -140,9 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Will Oxford United FC win on 2026-12-29? → Yes @ 60¢ [Flaznorp] — open
 - unanimous_2: Will Tottenham Hotspur FC win on 2026-12-29? → No @ 72¢ — open
 - conviction: Spread: Utah (-1.5) → New Jersey Devils @ 68¢ [keeptheblueflag] — open
-- pre:crowd_3: Hull City AFC vs. Leeds United FC: O/U 2.5 → Under @ 52¢ — lost (-100)
-- pre:follow:BreakTheBank: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 3.5 → Over @ 30¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 → Over @ 52¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 1.5 → Over @ 78¢ [BreakTheBank] — won (+29)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
