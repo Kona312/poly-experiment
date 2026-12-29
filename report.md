@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 10:23
+Started Dec 14, 2026 · day 16 of 30 · 112 traders watched · updated Dec 29 10:39
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 65 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 226 | 118 | 69-49 | 58% | 54¢ | $+3,980 | +17.8% |
+| crowd_3 | 226 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 429 | 224 | 110-114 | 49% | 55¢ | $-829 | -2.0% |
+| unanimous_2 | 429 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
 | whale_100k | 91 | 72 | 35-37 | 49% | 54¢ | $-226 | -2.5% |
 | conviction | 588 | 268 | 138-129 | 52% | 58¢ | $-867 | -1.5% |
 | follow:BreakTheBank | 64 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
@@ -46,10 +46,10 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 2-3 (+7%) | 21-20 (+2%) | 12-3 (+1%) | — |
-| crowd_3 | 12-7 (+105%) | 49-47 (+11%) | 22-5 (+4%) | 0-1 (-100%) |
+| crowd_3 | 12-7 (+105%) | 49-48 (+10%) | 22-5 (+4%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-10 (-18%) | 7-2 (-4%) | — |
-| unanimous_2 | 14-19 (+24%) | 88-100 (-4%) | 35-13 (-7%) | 5-0 (+6%) |
+| unanimous_2 | 14-19 (+24%) | 88-101 (-4%) | 35-13 (-7%) | 5-0 (+6%) |
 | whale_100k | 3-7 (-12%) | 30-28 (-2%) | 9-2 (+3%) | — |
 | conviction | 14-22 (+8%) | 101-113 (-2%) | 54-17 (-1%) | 31-3 (-3%) |
 | follow:BreakTheBank | 1-8 (-71%) | 18-7 (+58%) | 3-0 (+29%) | — |
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 286 | 207 | 108-99 | $+2,480 | +8.8% |
+| keeptheblueflag | 286 | 208 | 108-100 | $+2,380 | +8.4% |
 | BreakTheBank | 64 | 29 | 19-10 | $+2,185 | +34.1% |
 | Multicoloured-Serf | 235 | 97 | 54-41 | $+1,757 | +7.5% |
 | HomeRunHazard | 525 | 76 | 38-37 | $+1,238 | +2.6% |
@@ -85,16 +85,16 @@ By price paid (game W-L, ROI)
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 10 | 9 | 5-4 | $-99 | -11.0% |
-| ax2026 | 4 | 1 | 0-1 | $-100 | -100.0% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
+| ax2026 | 4 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | nigiri99 | 751 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 56 | 27-29 | $-453 | -5.2% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
-| Flaznorp | 1550 | 695 | 367-326 | $-829 | -0.6% |
+| Flaznorp | 1552 | 695 | 367-326 | $-735 | -0.5% |
 | chubbytoro | 46 | 32 | 15-17 | $-900 | -20.0% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 179 | 131 | 63-68 | $-1,448 | -8.1% |
@@ -122,8 +122,8 @@ By price paid (game W-L, ROI)
 - unanimous_2: Nets vs. Trail Blazers → Trail Blazers @ 70¢ — open
 - unanimous_2: Oklahoma State vs. Clemson → Clemson @ 58¢ — open
 - conviction: Will Wellington Phoenix FC win on 2026-12-29? → No @ 68¢ [Flaznorp] — open
-- crowd_3: Melbourne Victory FC vs. Wellington Phoenix FC: O/U 2.5 → Under @ 48¢ — open
-- unanimous_2: Melbourne Victory FC vs. Wellington Phoenix FC: O/U 2.5 → Under @ 46¢ — open
+- crowd_3: Melbourne Victory FC vs. Wellington Phoenix FC: O/U 2.5 → Under @ 48¢ — lost (-100)
+- unanimous_2: Melbourne Victory FC vs. Wellington Phoenix FC: O/U 2.5 → Under @ 46¢ — lost (-100)
 - conviction: Spread: Miami (FL) (-1.5) → Utah @ 52¢ [HomeRunHazard] — open
 - conviction: Bucks vs. Thunder → Thunder @ 82¢ [mooseborzoi] — open
 - conviction: Spread: Nuggets (-6.5) → Nuggets @ 52¢ [mooseborzoi] — lost (-100)
