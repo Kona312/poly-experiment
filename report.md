@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 19:50
+Started Dec 14, 2026 · day 16 of 30 · 113 traders watched · updated Dec 29 20:05
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,9 +10,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 45 | 38 | 21-17 | 55% | 59¢ | $-140 | -3.1% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 185 | 93 | 54-39 | 58% | 53¢ | $+2,667 | +14.7% |
+| crowd_3 | 187 | 93 | 54-39 | 58% | 53¢ | $+2,667 | +14.7% |
 | money_and_crowd ⭐ | 21 | 19 | 8-11 | 42% | 58¢ | $-454 | -21.6% |
-| whale_100k | 62 | 49 | 18-31 | 37% | 54¢ | $-1,379 | -22.2% |
+| whale_100k | 63 | 49 | 18-31 | 37% | 54¢ | $-1,379 | -22.2% |
 | follow:BreakTheBank ⭐ | 52 | 22 | 13-9 | 59% | 49¢ | $+1,222 | +24.9% |
 
 By price paid (game W-L, ROI)
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 65 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 239 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
+| crowd_3 | 240 | 119 | 69-50 | 58% | 54¢ | $+3,880 | +17.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 30 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
 | unanimous_2 | 466 | 225 | 110-115 | 49% | 55¢ | $-929 | -2.2% |
 | whale_100k | 92 | 73 | 36-37 | 49% | 54¢ | $-173 | -1.9% |
-| conviction | 617 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
+| conviction | 618 | 270 | 138-131 | 51% | 58¢ | $-1,067 | -1.8% |
 | follow:BreakTheBank | 67 | 29 | 19-10 | 66% | 49¢ | $+2,185 | +34.1% |
 | fade_money | 65 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | BreakTheBank | 67 | 29 | 19-10 | $+2,185 | +34.1% |
 | Multicoloured-Serf | 256 | 97 | 54-41 | $+1,757 | +7.5% |
 | HomeRunHazard | 604 | 77 | 38-38 | $+1,038 | +2.2% |
-| mooseborzoi | 329 | 42 | 19-22 | $+946 | +3.5% |
+| mooseborzoi | 331 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 21 | 18 | 11-7 | $+626 | +31.3% |
 | 0xf5592765133941c40C77e5 | 4 | 3 | 3-0 | $+462 | +115.5% |
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
-| hewhodoesit | 26 | 15 | 8-7 | $+364 | +14.0% |
+| hewhodoesit | 27 | 15 | 8-7 | $+364 | +14.0% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | Venusian | 47 | 14 | 7-7 | $+241 | +8.9% |
 | skk1ch | 15 | 11 | 7-4 | $+192 | +16.0% |
@@ -91,11 +91,11 @@ By price paid (game W-L, ROI)
 | ax2026 | 6 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 89 | 57 | 28-29 | $-331 | -3.7% |
-| nigiri99 | 779 | 308 | 177-131 | $-374 | -0.5% |
+| nigiri99 | 780 | 308 | 177-131 | $-374 | -0.5% |
 | CUTJALENHURTS | 70 | 52 | 28-24 | $-381 | -5.4% |
 | 0x492442EaB586F242B53bDa | 32 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
-| Flaznorp | 1665 | 711 | 374-335 | $-1,176 | -0.8% |
+| Flaznorp | 1666 | 712 | 374-336 | $-1,205 | -0.8% |
 | robloxgamblemaster-2008- | 50 | 29 | 9-20 | $-1,390 | -27.8% |
 | 0x2c33 | 182 | 132 | 63-69 | $-1,548 | -8.6% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -119,6 +119,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Oklahoma State vs. Clemson: O/U 49.5 → Under @ 48¢ [HomeRunHazard] — open
+- pre:crowd_3: Spread: Manchester City FC (-1.5) → Everton FC @ 64¢ — open
+- crowd_3: Spread: Oregon (-4.5) → Oregon @ 50¢ — open
+- pre:whale_100k: Will Manchester City FC win on 2026-12-29? → Yes @ 62¢ [juice-fruit] — open
+- pre:crowd_3: Everton FC vs. Manchester City FC: O/U 4.5 → Under @ 80¢ — open
 - unanimous_2: Spread: Oregon (-4.5) → Oregon @ 50¢ — open
 - crowd_3: Spread: Manchester City FC (-1.5) → Everton FC @ 64¢ — open
 - whale_100k: Will Manchester City FC win on 2026-12-29? → Yes @ 62¢ [juice-fruit] — open
@@ -139,10 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Will Manchester City FC win on 2026-12-29? → Yes @ 62¢ [Venusian] — open
 - unanimous_2: 76ers vs. Kings: O/U 229.5 → Under @ 52¢ — open
 - unanimous_2: Philadelphia Flyers vs. Seattle Kraken: O/U 6.5 → Over @ 48¢ — open
-- unanimous_2: Spread: Spurs (-4.5) → Spurs @ 48¢ — open
-- conviction: Rockets vs. Lakers → Lakers @ 46¢ [mooseborzoi] — open
-- pre:crowd_3: Spread: South Carolina (-13.5) → South Carolina @ 56¢ — open
-- crowd_3: Spread: South Carolina (-13.5) → South Carolina @ 56¢ — open
-- pre:crowd_3: Spread: South Carolina (-14.5) → South Carolina @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
