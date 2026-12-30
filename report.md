@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 13:01
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 13:03
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 271 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 491 | 250 | 125-125 | 50% | 55¢ | $+212 | +0.4% |
+| unanimous_2 | 492 | 250 | 125-125 | 50% | 55¢ | $+212 | +0.4% |
 | whale_100k | 95 | 77 | 38-39 | 49% | 54¢ | $-185 | -1.9% |
 | conviction | 651 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
 | follow:BreakTheBank | 70 | 33 | 21-12 | 64% | 49¢ | $+2,106 | +30.1% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Washington Capitals vs. New York Islanders → Washington Capitals @ 57¢ — open
 - unanimous_2: Rockets vs. Warriors: O/U 220.5 → Over @ 55¢ — open
 - crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
 - conviction: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Under @ 55¢ [keeptheblueflag] — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 52¢ — won (+94)
 - pre:follow:BreakTheBank: Spread: 76ers (-10.5) → Kings @ 48¢ [BreakTheBank] — lost (-100)
 - pre:whale_100k: Spread: 76ers (-10.5) → 76ers @ 52¢ [0x492442EaB586F242B53bDa] — won (+94)
-- pre:crowd_3: Spread: 76ers (-10.5) → 76ers @ 52¢ — won (+94)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
