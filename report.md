@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 15:50
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 16:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 67 | 58 | 32-26 | 55% | 59¢ | $-84 | -1.2% |
-| crowd_3 | 275 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
+| crowd_3 | 276 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 501 | 251 | 125-126 | 50% | 55¢ | $+112 | +0.2% |
+| unanimous_2 | 502 | 251 | 125-126 | 50% | 55¢ | $+112 | +0.2% |
 | whale_100k | 95 | 77 | 38-39 | 49% | 54¢ | $-185 | -1.9% |
-| conviction | 654 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
+| conviction | 656 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
 | follow:BreakTheBank | 70 | 33 | 21-12 | 64% | 49¢ | $+2,106 | +30.1% |
 | fade_money | 67 | 58 | 24-34 | 41% | 41¢ | $+267 | +4.0% |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 313 | 224 | 117-107 | $+2,350 | +7.7% |
+| keeptheblueflag | 314 | 224 | 117-107 | $+2,350 | +7.7% |
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
-| Multicoloured-Serf | 265 | 115 | 63-50 | $+1,802 | +6.9% |
-| mooseborzoi | 372 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 726 | 128 | 68-59 | $+1,729 | +2.7% |
+| Multicoloured-Serf | 266 | 115 | 63-50 | $+1,802 | +6.9% |
+| mooseborzoi | 373 | 54 | 25-28 | $+1,799 | +5.4% |
+| HomeRunHazard | 727 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -77,7 +77,7 @@ By price paid (game W-L, ROI)
 | surfandturf | 50 | 42 | 19-23 | $+205 | +4.1% |
 | 0xf5592765133941c40C77e5 | 18 | 9 | 6-3 | $+200 | +11.1% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
-| skk1ch | 15 | 14 | 8-6 | $+145 | +9.7% |
+| skk1ch | 16 | 14 | 8-6 | $+145 | +9.7% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -91,9 +91,9 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 74 | 55 | 30-25 | $-208 | -2.8% |
 | ax2026 | 6 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| AnonymousUsername | 252 | 151 | 77-74 | $-291 | -1.2% |
+| AnonymousUsername | 253 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 853 | 337 | 189-148 | $-512 | -0.6% |
+| nigiri99 | 854 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 51 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 186 | 137 | 66-71 | $-1,464 | -7.9% |
@@ -119,6 +119,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Arsenal FC (-1.5) → Fulham FC @ 64¢ — open
+- conviction: Exact Score: Manchester United FC 0 - 2 Sunderland AFC? → No @ 98¢ [Flaznorp] — open
+- conviction: Exact Score: Manchester United FC 1 - 3 Sunderland AFC? → No @ 99¢ [Flaznorp] — open
+- unanimous_2: Spread: Rockets (-6.5) → Rockets @ 56¢ — open
 - unanimous_2: Manchester United FC vs. Sunderland AFC: O/U 2.5 → Under @ 44¢ — open
 - unanimous_2: Pelicans vs. Pistons → Pistons @ 76¢ — open
 - unanimous_2: Six Kings Slam: Carlos Alcaraz vs. Alexander Zverev → Carlos Alcaraz @ 71¢ — open
@@ -140,9 +144,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
 - conviction: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Under @ 55¢ [keeptheblueflag] — open
 - crowd_3: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Over @ 48¢ — open
-- unanimous_2: Qingdao Eagles vs. Shanghai Sharks → Qingdao Eagles @ 55¢ — lost (-100)
-- unanimous_2: Will Manchester United FC win on 2026-12-30? → No @ 38¢ — open
-- unanimous_2: Will Aston Villa FC vs. Liverpool FC end in a draw? → No @ 76¢ — open
-- unanimous_2: 76ers vs. Suns → 76ers @ 44¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
