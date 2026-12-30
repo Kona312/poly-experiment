@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 20:37
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 20:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 58 | 32-26 | 55% | 59¢ | $-84 | -1.2% |
-| crowd_3 | 291 | 136 | 78-58 | 57% | 54¢ | $+4,174 | +15.5% |
+| crowd_3 | 293 | 136 | 78-58 | 57% | 54¢ | $+4,174 | +15.5% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 524 | 253 | 126-127 | 50% | 55¢ | $+53 | +0.1% |
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 328 | 226 | 117-109 | $+2,150 | +7.0% |
+| keeptheblueflag | 329 | 226 | 117-109 | $+2,150 | +7.0% |
 | BreakTheBank | 77 | 33 | 21-12 | $+2,106 | +30.1% |
 | Multicoloured-Serf | 285 | 116 | 64-50 | $+1,904 | +7.3% |
 | mooseborzoi | 395 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 775 | 128 | 68-59 | $+1,729 | +2.7% |
+| HomeRunHazard | 777 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -77,25 +77,25 @@ By price paid (game W-L, ROI)
 | surfandturf | 51 | 42 | 19-23 | $+205 | +4.1% |
 | 0xf5592765133941c40C77e5 | 21 | 9 | 6-3 | $+200 | +11.1% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
-| Flaznorp | 1834 | 822 | 445-375 | $+132 | +0.1% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
+| Flaznorp | 1837 | 825 | 446-377 | $-98 | -0.1% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | juice-fruit | 12 | 11 | 6-5 | $-146 | -13.3% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | ax2026 | 9 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| CUTJALENHURTS | 79 | 56 | 30-26 | $-308 | -4.1% |
+| CUTJALENHURTS | 80 | 56 | 30-26 | $-308 | -4.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | AnonymousUsername | 262 | 152 | 77-75 | $-391 | -1.6% |
-| nigiri99 | 879 | 338 | 190-148 | $-406 | -0.5% |
+| nigiri99 | 880 | 338 | 190-148 | $-406 | -0.5% |
 | 0x492442EaB586F242B53bDa | 38 | 26 | 9-17 | $-686 | -19.0% |
-| chubbytoro | 51 | 35 | 16-19 | $-946 | -19.3% |
+| chubbytoro | 53 | 35 | 16-19 | $-946 | -19.3% |
 | robloxgamblemaster-2008- | 57 | 33 | 11-22 | $-1,495 | -26.2% |
 | 0x2c33 | 189 | 138 | 66-72 | $-1,564 | -8.4% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -119,6 +119,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Rockets (-8.5) → Rockets @ 48¢ — open
+- crowd_3: Rockets vs. Warriors → Rockets @ 72¢ — open
 - unanimous_2: Spread: Rockets (-8.5) → Rockets @ 48¢ — open
 - unanimous_2: Washington Capitals vs. New York Islanders: O/U 5.5 → Under @ 46¢ — open
 - crowd_3: 76ers vs. Suns: O/U 223.5 → Under @ 55¢ — open
@@ -142,7 +144,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Kentucky (-3.5) → Kentucky @ 44¢ — open
 - conviction: Spread: Kentucky (-5.5) → Penn State @ 60¢ [HomeRunHazard] — open
 - unanimous_2: Spread: Kentucky (-5.5) → Penn State @ 60¢ — open
-- conviction: Exact Score: Aston Villa FC 3 - 2 Liverpool FC? → No @ 96¢ [Flaznorp] — open
-- unanimous_2: Paris Basketball vs. KK Crvena Zvezda → Paris Basketball @ 60¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
