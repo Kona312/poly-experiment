@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 21:37
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 21:52
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,93 +8,94 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 51 | 42 | 22-20 | 52% | 59¢ | $-424 | -8.7% |
+| money_100k | 51 | 44 | 24-20 | 55% | 59¢ | $-216 | -4.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 228 | 109 | 62-47 | 57% | 53¢ | $+2,887 | +13.1% |
+| crowd_3 | 228 | 112 | 64-48 | 57% | 53¢ | $+2,932 | +13.1% |
 | money_and_crowd ⭐ | 23 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
-| whale_100k | 73 | 56 | 22-34 | 39% | 54¢ | $-1,377 | -20.0% |
-| follow:BreakTheBank ⭐ | 62 | 27 | 16-11 | 59% | 50¢ | $+1,159 | +20.7% |
+| whale_100k | 73 | 59 | 25-34 | 42% | 54¢ | $-1,114 | -15.5% |
+| follow:BreakTheBank ⭐ | 62 | 30 | 18-12 | 60% | 50¢ | $+1,296 | +21.2% |
 
 By price paid (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
-| money_100k | 1-1 (+30%) | 14-19 (-13%) | 8-2 (+1%) | — |
+| money_100k | 1-1 (+30%) | 16-19 (-7%) | 8-2 (+1%) | — |
 | money_250k ⭐ | — | 5-5 (-1%) | 3-0 (+32%) | — |
-| crowd_3 | 11-9 (+76%) | 44-50 (+6%) | 19-2 (+15%) | 0-1 (-100%) |
+| crowd_3 | 11-9 (+76%) | 45-51 (+6%) | 20-2 (+16%) | 0-1 (-100%) |
 | money_and_crowd ⭐ | 1-1 (+30%) | 5-12 (-36%) | 2-1 (-20%) | — |
-| whale_100k | 2-6 (-28%) | 18-28 (-22%) | 6-1 (+7%) | — |
-| follow:BreakTheBank ⭐ | 1-6 (-66%) | 14-9 (+38%) | 4-0 (+28%) | — |
+| whale_100k | 2-6 (-28%) | 21-28 (-17%) | 6-1 (+7%) | — |
+| follow:BreakTheBank ⭐ | 1-7 (-69%) | 17-9 (+40%) | 5-0 (+30%) | — |
 
 ## Background: first-signal versions — bet recorded the first time the rule was met (can be hours early)
 Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 71 | 60 | 33-27 | 55% | 59¢ | $-168 | -2.4% |
-| crowd_3 | 297 | 137 | 78-59 | 57% | 54¢ | $+4,074 | +15.0% |
+| money_100k | 71 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
+| crowd_3 | 297 | 140 | 79-61 | 56% | 54¢ | $+4,022 | +14.6% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 527 | 253 | 126-127 | 50% | 55¢ | $+53 | +0.1% |
-| whale_100k | 102 | 80 | 40-40 | 50% | 55¢ | $-171 | -1.7% |
-| conviction | 698 | 295 | 152-142 | 52% | 58¢ | $-504 | -0.8% |
-| follow:BreakTheBank | 77 | 34 | 22-12 | 65% | 50¢ | $+2,121 | +29.9% |
-| fade_money | 71 | 60 | 25-35 | 42% | 41¢ | $+385 | +5.6% |
+| unanimous_2 | 527 | 259 | 129-130 | 50% | 55¢ | $-94 | -0.2% |
+| whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+95 | +0.9% |
+| conviction | 700 | 302 | 156-145 | 52% | 58¢ | $-540 | -0.8% |
+| follow:BreakTheBank | 77 | 37 | 24-13 | 65% | 50¢ | $+2,260 | +29.7% |
+| fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
 By price paid (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
-| money_100k | 2-3 (+7%) | 21-23 (-5%) | 13-3 (+2%) | — |
-| crowd_3 | 12-9 (+86%) | 57-57 (+9%) | 26-5 (+7%) | 0-1 (-100%) |
+| money_100k | 2-3 (+7%) | 23-23 (-0%) | 13-3 (+2%) | — |
+| crowd_3 | 12-9 (+86%) | 58-59 (+9%) | 27-5 (+8%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-19 (+27%) | 101-114 (-2%) | 45-13 (-2%) | 5-0 (+6%) |
-| whale_100k | 3-7 (-12%) | 34-31 (-1%) | 10-2 (+4%) | — |
-| conviction | 15-23 (+11%) | 111-126 (-2%) | 61-17 (+1%) | 34-3 (-2%) |
-| follow:BreakTheBank | 1-9 (-74%) | 20-9 (+53%) | 5-0 (+26%) | — |
-| fade_money | 9-18 (+19%) | 17-19 (-4%) | 1-0 (+32%) | — |
+| unanimous_2 | 15-21 (+18%) | 104-115 (-2%) | 47-13 (-1%) | 5-0 (+6%) |
+| whale_100k | 3-7 (-12%) | 37-31 (+2%) | 10-2 (+4%) | — |
+| conviction | 15-25 (+6%) | 115-128 (-2%) | 63-17 (+2%) | 37-3 (-2%) |
+| follow:BreakTheBank | 1-10 (-76%) | 23-9 (+54%) | 6-0 (+28%) | — |
+| fade_money | 9-18 (+19%) | 17-21 (-8%) | 1-0 (+32%) | — |
 
 ## Per trader (background: copying each watched trader's pre-game bets, first-signal timing)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
+| BreakTheBank | 77 | 37 | 24-13 | $+2,260 | +29.7% |
 | keeptheblueflag | 331 | 227 | 118-109 | $+2,234 | +7.2% |
-| BreakTheBank | 77 | 34 | 22-12 | $+2,121 | +29.9% |
-| Multicoloured-Serf | 289 | 117 | 64-51 | $+1,804 | +6.9% |
 | mooseborzoi | 400 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 789 | 128 | 68-59 | $+1,729 | +2.7% |
+| Multicoloured-Serf | 289 | 120 | 65-53 | $+1,760 | +6.6% |
+| HomeRunHazard | 789 | 129 | 68-60 | $+1,629 | +2.5% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 68 | 43 | 22-21 | $+493 | +7.6% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
-| Sassy-Bucket | 23 | 20 | 11-9 | $+426 | +19.4% |
 | sinasinner | 24 | 20 | 12-8 | $+370 | +16.1% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| skk1ch | 17 | 15 | 9-6 | $+243 | +15.2% |
-| Venusian | 85 | 34 | 18-16 | $+225 | +3.5% |
+| Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
+| Flaznorp | 1849 | 838 | 454-382 | $+312 | +0.2% |
+| 0xf5592765133941c40C77e5 | 21 | 12 | 8-4 | $+251 | +12.0% |
 | surfandturf | 51 | 42 | 19-23 | $+205 | +4.1% |
-| 0xf5592765133941c40C77e5 | 21 | 9 | 6-3 | $+200 | +11.1% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
-| Flaznorp | 1848 | 829 | 449-378 | $+88 | +0.1% |
+| skk1ch | 17 | 16 | 9-7 | $+143 | +8.4% |
+| Venusian | 85 | 39 | 21-18 | $+139 | +1.9% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
+| ax2026 | 9 | 9 | 4-5 | $-88 | -9.7% |
+| plonker2026 | 2 | 1 | 0-1 | $-100 | -100.0% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| ax2026 | 9 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
+| CUTJALENHURTS | 82 | 58 | 31-27 | $-351 | -4.6% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 885 | 339 | 191-148 | $-391 | -0.5% |
-| AnonymousUsername | 264 | 152 | 77-75 | $-391 | -1.6% |
-| CUTJALENHURTS | 82 | 57 | 30-27 | $-408 | -5.4% |
-| 0x492442EaB586F242B53bDa | 38 | 26 | 9-17 | $-686 | -19.0% |
+| AnonymousUsername | 264 | 159 | 81-78 | $-441 | -1.8% |
+| nigiri99 | 886 | 343 | 193-150 | $-478 | -0.6% |
+| 0x492442EaB586F242B53bDa | 38 | 27 | 10-17 | $-575 | -15.5% |
 | chubbytoro | 53 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 189 | 139 | 67-72 | $-1,347 | -7.2% |
 | robloxgamblemaster-2008- | 57 | 33 | 11-22 | $-1,495 | -26.2% |
@@ -119,6 +120,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Bengals (-9.5) → Ravens @ 44¢ [HomeRunHazard] — open
+- conviction: Pelicans vs. Pistons → Pistons @ 76¢ [HomeRunHazard] — open
 - conviction: Spread: Rockets (-8.5) → Warriors @ 62¢ [CUTJALENHURTS] — open
 - crowd_3: Spread: Rockets (-5.5) → Rockets @ 45¢ — open
 - crowd_3: Spread: Rockets (-4.5) → Warriors @ 50¢ — open
@@ -141,8 +144,6 @@ By price paid (game W-L, ROI)
 - conviction: Will Liverpool FC win on 2026-12-30? → No @ 62¢ [Flaznorp] — open
 - pre:crowd_3: Ipswich Town FC vs. Chelsea FC: O/U 2.5 → Over @ 52¢ — open
 - crowd_3: Ipswich Town FC vs. Chelsea FC: O/U 2.5 → Over @ 52¢ — open
-- pre:follow:BreakTheBank: Aston Villa FC vs. Liverpool FC: O/U 2.5 → Over @ 68¢ [BreakTheBank] — open
-- pre:crowd_3: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Under @ 54¢ — open
-- pre:follow:BreakTheBank: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Over @ 46¢ [BreakTheBank] — open
+- pre:follow:BreakTheBank: Aston Villa FC vs. Liverpool FC: O/U 2.5 → Over @ 68¢ [BreakTheBank] — won (+46)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
