@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 19:35
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 19:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 50 | 40 | 21-19 | 52% | 59¢ | $-340 | -7.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 223 | 107 | 62-45 | 58% | 54¢ | $+3,087 | +14.2% |
+| crowd_3 | 225 | 107 | 62-45 | 58% | 54¢ | $+3,087 | +14.2% |
 | money_and_crowd ⭐ | 23 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
 | whale_100k | 71 | 53 | 20-33 | 38% | 54¢ | $-1,391 | -21.1% |
 | follow:BreakTheBank ⭐ | 59 | 26 | 15-11 | 58% | 50¢ | $+1,144 | +20.8% |
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 287 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 521 | 253 | 126-127 | 50% | 55¢ | $+53 | +0.1% |
+| unanimous_2 | 522 | 253 | 126-127 | 50% | 55¢ | $+53 | +0.1% |
 | whale_100k | 102 | 77 | 38-39 | 49% | 55¢ | $-185 | -1.9% |
-| conviction | 691 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
+| conviction | 692 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
 | follow:BreakTheBank | 77 | 33 | 21-12 | 64% | 50¢ | $+2,106 | +30.1% |
 | fade_money | 71 | 58 | 24-34 | 41% | 41¢ | $+267 | +4.0% |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 326 | 225 | 117-108 | $+2,250 | +7.3% |
+| keeptheblueflag | 328 | 225 | 117-108 | $+2,250 | +7.3% |
 | BreakTheBank | 77 | 33 | 21-12 | $+2,106 | +30.1% |
 | Multicoloured-Serf | 282 | 115 | 63-50 | $+1,802 | +6.9% |
-| mooseborzoi | 392 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 761 | 128 | 68-59 | $+1,729 | +2.7% |
+| mooseborzoi | 393 | 54 | 25-28 | $+1,799 | +5.4% |
+| HomeRunHazard | 764 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -72,7 +72,7 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 23 | 20 | 11-9 | $+426 | +19.4% |
 | Venusian | 80 | 32 | 17-15 | $+421 | +6.9% |
 | sinasinner | 24 | 20 | 12-8 | $+370 | +16.1% |
-| Flaznorp | 1827 | 818 | 443-373 | $+359 | +0.2% |
+| Flaznorp | 1828 | 818 | 443-373 | $+359 | +0.2% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | surfandturf | 51 | 42 | 19-23 | $+205 | +4.1% |
 | 0xf5592765133941c40C77e5 | 21 | 9 | 6-3 | $+200 | +11.1% |
@@ -88,12 +88,12 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | juice-fruit | 12 | 11 | 6-5 | $-146 | -13.3% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| CUTJALENHURTS | 78 | 55 | 30-25 | $-208 | -2.8% |
+| CUTJALENHURTS | 79 | 55 | 30-25 | $-208 | -2.8% |
 | ax2026 | 9 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | AnonymousUsername | 262 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 874 | 337 | 189-148 | $-512 | -0.6% |
+| nigiri99 | 875 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 38 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 51 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 189 | 137 | 66-71 | $-1,464 | -7.9% |
@@ -119,6 +119,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Browns (-5.5) → Colts @ 48¢ [HomeRunHazard] — open
+- unanimous_2: 76ers vs. Suns: O/U 223.5 → Under @ 54¢ — open
+- pre:crowd_3: Penn State vs. Kentucky: O/U 42.5 → Over @ 58¢ — open
+- pre:crowd_3: Spread: Kentucky (-3.5) → Kentucky @ 44¢ — open
 - conviction: Spread: Kentucky (-5.5) → Penn State @ 60¢ [HomeRunHazard] — open
 - unanimous_2: Spread: Kentucky (-5.5) → Penn State @ 60¢ — open
 - conviction: Exact Score: Aston Villa FC 3 - 2 Liverpool FC? → No @ 96¢ [Flaznorp] — open
@@ -140,9 +144,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Fulham FC vs. Arsenal FC: O/U 2.5 → Under @ 50¢ — open
 - pre:whale_100k: Fulham FC vs. Arsenal FC: O/U 2.5 → Over @ 50¢ [skk1ch] — open
 - whale_100k: Fulham FC vs. Arsenal FC: O/U 2.5 → Over @ 50¢ [skk1ch] — open
-- conviction: Ipswich Town FC vs. Chelsea FC: O/U 2.5 → Over @ 55¢ [keeptheblueflag] — open
-- pre:crowd_3: Will Nottingham Forest FC win on 2026-12-30? → No @ 76¢ — open
-- pre:follow:BreakTheBank: Will Nottingham Forest FC win on 2026-12-30? → Yes @ 24¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Will Crystal Palace FC win on 2026-12-30? → No @ 72¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
