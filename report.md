@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 05:51
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 06:07
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 47 | 40 | 21-19 | 52% | 59¢ | $-340 | -7.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 218 | 105 | 60-45 | 57% | 53¢ | $+2,773 | +13.0% |
+| crowd_3 | 218 | 106 | 61-45 | 58% | 53¢ | $+2,867 | +13.3% |
 | money_and_crowd ⭐ | 23 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
 | whale_100k | 66 | 53 | 20-33 | 38% | 54¢ | $-1,391 | -21.1% |
 | follow:BreakTheBank ⭐ | 55 | 26 | 15-11 | 58% | 49¢ | $+1,144 | +20.8% |
@@ -21,7 +21,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|
 | money_100k | 1-1 (+30%) | 14-18 (-11%) | 7-2 (-1%) | — |
 | money_250k ⭐ | — | 5-5 (-1%) | 3-0 (+32%) | — |
-| crowd_3 | 11-8 (+85%) | 42-49 (+5%) | 19-2 (+15%) | 0-1 (-100%) |
+| crowd_3 | 11-8 (+85%) | 43-49 (+5%) | 19-2 (+15%) | 0-1 (-100%) |
 | money_and_crowd ⭐ | 1-1 (+30%) | 5-12 (-36%) | 2-1 (-20%) | — |
 | whale_100k | 2-6 (-28%) | 17-27 (-23%) | 5-1 (+6%) | — |
 | follow:BreakTheBank ⭐ | 1-6 (-66%) | 14-9 (+38%) | 3-0 (+32%) | — |
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 67 | 58 | 32-26 | 55% | 59¢ | $-84 | -1.2% |
-| crowd_3 | 269 | 132 | 75-57 | 57% | 54¢ | $+3,851 | +14.8% |
+| crowd_3 | 269 | 133 | 76-57 | 57% | 54¢ | $+3,949 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 486 | 247 | 124-123 | 50% | 55¢ | $+198 | +0.4% |
+| unanimous_2 | 486 | 248 | 125-123 | 50% | 55¢ | $+296 | +0.6% |
 | whale_100k | 95 | 77 | 38-39 | 49% | 54¢ | $-185 | -1.9% |
-| conviction | 649 | 289 | 148-140 | 51% | 58¢ | $-936 | -1.5% |
+| conviction | 649 | 290 | 149-140 | 52% | 58¢ | $-838 | -1.3% |
 | follow:BreakTheBank | 70 | 33 | 21-12 | 64% | 49¢ | $+2,106 | +30.1% |
 | fade_money | 67 | 58 | 24-34 | 41% | 41¢ | $+267 | +4.0% |
 
@@ -46,12 +46,12 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 2-3 (+7%) | 21-22 (-3%) | 12-3 (+1%) | — |
-| crowd_3 | 12-8 (+95%) | 54-56 (+8%) | 26-5 (+7%) | 0-1 (-100%) |
+| crowd_3 | 12-8 (+95%) | 55-56 (+9%) | 26-5 (+7%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-19 (+27%) | 100-110 (-2%) | 44-13 (-2%) | 5-0 (+6%) |
+| unanimous_2 | 15-19 (+27%) | 101-110 (-2%) | 44-13 (-2%) | 5-0 (+6%) |
 | whale_100k | 3-7 (-12%) | 33-30 (-1%) | 9-2 (+3%) | — |
-| conviction | 14-23 (+6%) | 108-124 (-2%) | 60-17 (+1%) | 34-3 (-2%) |
+| conviction | 14-23 (+6%) | 109-124 (-2%) | 60-17 (+1%) | 34-3 (-2%) |
 | follow:BreakTheBank | 1-9 (-74%) | 20-9 (+53%) | 4-0 (+29%) | — |
 | fade_money | 8-17 (+15%) | 17-19 (-4%) | 1-0 (+32%) | — |
 
@@ -59,13 +59,13 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 306 | 221 | 115-106 | $+2,355 | +7.8% |
-| HomeRunHazard | 674 | 118 | 64-53 | $+2,109 | +3.4% |
+| keeptheblueflag | 306 | 222 | 116-106 | $+2,453 | +8.1% |
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
-| Multicoloured-Serf | 261 | 113 | 62-49 | $+1,800 | +7.0% |
+| HomeRunHazard | 674 | 121 | 65-55 | $+1,914 | +3.1% |
+| Multicoloured-Serf | 261 | 114 | 63-49 | $+1,902 | +7.3% |
 | Flaznorp | 1721 | 791 | 430-359 | $+1,210 | +0.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
-| mooseborzoi | 348 | 52 | 23-28 | $+925 | +2.9% |
+| mooseborzoi | 349 | 52 | 23-28 | $+925 | +2.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
@@ -73,7 +73,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | hewhodoesit | 33 | 19 | 11-8 | $+334 | +10.4% |
-| Venusian | 62 | 29 | 14-15 | $+312 | +5.6% |
+| Venusian | 63 | 29 | 14-15 | $+312 | +5.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | skk1ch | 15 | 14 | 8-6 | $+145 | +9.7% |
 | 0xf5592765133941c40C77e5 | 18 | 8 | 5-3 | $+114 | +7.6% |
@@ -88,12 +88,12 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | juice-fruit | 11 | 11 | 6-5 | $-146 | -13.3% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
+| CUTJALENHURTS | 74 | 54 | 30-24 | $-188 | -2.6% |
 | AnonymousUsername | 244 | 150 | 77-73 | $-191 | -0.8% |
 | ax2026 | 6 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| CUTJALENHURTS | 74 | 53 | 29-24 | $-283 | -4.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 58 | 28-30 | $-431 | -4.8% |
-| nigiri99 | 828 | 332 | 187-145 | $-460 | -0.6% |
+| nigiri99 | 828 | 334 | 188-146 | $-462 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 49 | 35 | 16-19 | $-946 | -19.3% |
 | robloxgamblemaster-2008- | 57 | 33 | 11-22 | $-1,495 | -26.2% |
@@ -131,7 +131,7 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: 76ers (-8.5) → 76ers @ 58¢ — won (+71)
 - pre:crowd_3: 76ers vs. Kings: O/U 228.5 → Over @ 48¢ — lost (-100)
 - pre:crowd_3: 76ers vs. Kings → 76ers @ 80¢ — won (+24)
-- pre:crowd_3: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 52¢ — open
+- pre:crowd_3: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 52¢ — won (+94)
 - pre:follow:BreakTheBank: Spread: 76ers (-10.5) → Kings @ 48¢ [BreakTheBank] — lost (-100)
 - pre:whale_100k: Spread: 76ers (-10.5) → 76ers @ 52¢ [0x492442EaB586F242B53bDa] — won (+94)
 - pre:crowd_3: Spread: 76ers (-10.5) → 76ers @ 52¢ — won (+94)
