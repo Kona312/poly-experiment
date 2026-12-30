@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 13:50
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 14:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 67 | 58 | 32-26 | 55% | 59¢ | $-84 | -1.2% |
-| crowd_3 | 271 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
+| crowd_3 | 272 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 496 | 250 | 125-125 | 50% | 55¢ | $+212 | +0.4% |
@@ -62,13 +62,13 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 309 | 224 | 117-107 | $+2,350 | +7.7% |
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
 | Multicoloured-Serf | 261 | 115 | 63-50 | $+1,802 | +6.9% |
-| mooseborzoi | 359 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 690 | 128 | 68-59 | $+1,729 | +2.7% |
+| mooseborzoi | 360 | 54 | 25-28 | $+1,799 | +5.4% |
+| HomeRunHazard | 696 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
+| Flaznorp | 1771 | 807 | 440-365 | $+693 | +0.4% |
 | cigarettes | 65 | 40 | 21-19 | $+676 | +10.9% |
-| Flaznorp | 1769 | 806 | 439-365 | $+619 | +0.4% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
 | Sassy-Bucket | 22 | 20 | 11-9 | $+426 | +19.4% |
 | Venusian | 66 | 31 | 16-15 | $+381 | +6.3% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: 76ers vs. Suns → 76ers @ 42¢ — open
 - unanimous_2: Spread: Knicks (-6.5) → Jazz @ 56¢ — open
 - unanimous_2: Spread: Arsenal FC (-1.5) → Fulham FC @ 64¢ — open
 - unanimous_2: Celtics vs. Bulls → Celtics @ 84¢ — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: 76ers (-9.5) → 76ers @ 56¢ — won (+80)
 - pre:crowd_3: Spread: 76ers (-7.5) → 76ers @ 62¢ — won (+63)
 - pre:crowd_3: Spread: 76ers (-8.5) → 76ers @ 58¢ — won (+71)
-- pre:crowd_3: 76ers vs. Kings: O/U 228.5 → Over @ 48¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
