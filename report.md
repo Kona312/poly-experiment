@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 05:20
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 05:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 269 | 130 | 73-57 | 56% | 54¢ | $+3,318 | +13.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 483 | 244 | 122-122 | 50% | 55¢ | $-204 | -0.4% |
+| unanimous_2 | 484 | 244 | 122-122 | 50% | 55¢ | $-204 | -0.4% |
 | whale_100k | 95 | 76 | 37-39 | 49% | 54¢ | $-279 | -3.0% |
 | conviction | 649 | 287 | 146-140 | 51% | 58¢ | $-1,111 | -1.8% |
 | follow:BreakTheBank | 70 | 32 | 21-11 | 66% | 49¢ | $+2,206 | +32.0% |
@@ -59,23 +59,23 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 674 | 113 | 63-49 | $+2,620 | +4.4% |
+| HomeRunHazard | 674 | 116 | 64-51 | $+2,420 | +4.0% |
 | keeptheblueflag | 306 | 221 | 115-106 | $+2,355 | +7.8% |
 | BreakTheBank | 70 | 32 | 21-11 | $+2,206 | +32.0% |
 | Multicoloured-Serf | 261 | 111 | 60-49 | $+1,396 | +5.6% |
-| Flaznorp | 1718 | 790 | 429-359 | $+1,071 | +0.6% |
+| Flaznorp | 1719 | 790 | 429-359 | $+1,071 | +0.6% |
 | justwins | 29 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | Sassy-Bucket | 22 | 20 | 11-9 | $+426 | +19.4% |
+| mooseborzoi | 346 | 51 | 22-28 | $+409 | +1.3% |
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | hewhodoesit | 33 | 19 | 11-8 | $+334 | +10.4% |
 | 0xf5592765133941c40C77e5 | 18 | 6 | 5-1 | $+333 | +37.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | skk1ch | 15 | 14 | 8-6 | $+145 | +9.7% |
-| mooseborzoi | 346 | 50 | 21-28 | $+110 | +0.4% |
 | surfandturf | 50 | 40 | 17-23 | $+81 | +1.7% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Arsenal FC win on 2026-12-30? → No @ 36¢ — open
 - unanimous_2: Spread: Kentucky (-1.5) → Kentucky @ 50¢ — open
 - pre:crowd_3: Nets vs. Trail Blazers → Trail Blazers @ 76¢ — open
 - pre:crowd_3: Spread: Trail Blazers (-8.5) → Trail Blazers @ 54¢ — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Rockets (-3.5) → Lakers @ 56¢ [CUTJALENHURTS] — open
 - crowd_3: 76ers vs. Kings: O/U 228.5 → Over @ 46¢ — open
 - crowd_3: Spread: 76ers (-10.5) → 76ers @ 48¢ — open
-- crowd_3: Nets vs. Trail Blazers → Trail Blazers @ 76¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
