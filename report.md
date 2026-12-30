@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 116 traders watched · updated Dec 30 01:20
+Started Dec 14, 2026 · day 16 of 30 · 116 traders watched · updated Dec 30 01:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -62,15 +62,15 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 306 | 215 | 114-101 | $+2,761 | +9.5% |
 | BreakTheBank | 69 | 30 | 19-11 | $+2,014 | +30.1% |
 | Multicoloured-Serf | 260 | 105 | 58-45 | $+1,728 | +7.1% |
+| HomeRunHazard | 674 | 83 | 43-39 | $+1,222 | +2.5% |
 | Flaznorp | 1700 | 775 | 420-353 | $+1,186 | +0.7% |
-| HomeRunHazard | 672 | 82 | 42-39 | $+1,120 | +2.3% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | mooseborzoi | 345 | 43 | 19-23 | $+855 | +3.2% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | Sassy-Bucket | 22 | 19 | 11-8 | $+526 | +25.0% |
-| 0xf5592765133941c40C77e5 | 13 | 3 | 3-0 | $+462 | +115.5% |
+| 0xf5592765133941c40C77e5 | 15 | 3 | 3-0 | $+462 | +115.5% |
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | hewhodoesit | 32 | 15 | 8-7 | $+364 | +14.0% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 57 | 28-29 | $-331 | -3.7% |
 | CUTJALENHURTS | 71 | 52 | 28-24 | $-381 | -5.4% |
-| nigiri99 | 815 | 315 | 180-135 | $-526 | -0.7% |
+| nigiri99 | 816 | 315 | 180-135 | $-526 | -0.7% |
 | 0x492442EaB586F242B53bDa | 35 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
 | 0x2c33 | 185 | 134 | 65-69 | $-1,363 | -7.5% |
