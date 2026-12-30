@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 23:37
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 23:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 51 | 44 | 24-20 | 55% | 59¢ | $-216 | -4.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 228 | 113 | 65-48 | 58% | 53¢ | $+2,923 | +12.9% |
+| crowd_3 | 234 | 113 | 65-48 | 58% | 54¢ | $+2,923 | +12.9% |
 | money_and_crowd ⭐ | 23 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
 | whale_100k | 73 | 59 | 25-34 | 42% | 54¢ | $-999 | -13.7% |
 | follow:BreakTheBank ⭐ | 62 | 30 | 18-12 | 60% | 50¢ | $+1,411 | +22.8% |
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 531 | 261 | 130-131 | 50% | 55¢ | $-162 | -0.3% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
-| conviction | 708 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
+| conviction | 710 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
 | follow:BreakTheBank | 77 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -61,10 +61,10 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | Flaznorp | 1856 | 856 | 465-389 | $+2,400 | +1.3% |
 | BreakTheBank | 77 | 37 | 24-13 | $+2,375 | +30.8% |
-| keeptheblueflag | 334 | 233 | 121-112 | $+2,256 | +7.1% |
+| keeptheblueflag | 335 | 233 | 121-112 | $+2,256 | +7.1% |
+| HomeRunHazard | 806 | 135 | 71-62 | $+1,930 | +2.9% |
 | mooseborzoi | 403 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 802 | 134 | 70-62 | $+1,789 | +2.7% |
-| Multicoloured-Serf | 292 | 121 | 65-54 | $+1,660 | +6.2% |
+| Multicoloured-Serf | 293 | 121 | 65-54 | $+1,660 | +6.2% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -95,7 +95,7 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 82 | 59 | 32-27 | $-264 | -3.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | 0x492442EaB586F242B53bDa | 38 | 28 | 11-17 | $-455 | -12.0% |
-| nigiri99 | 895 | 349 | 196-153 | $-510 | -0.6% |
+| nigiri99 | 901 | 349 | 196-153 | $-510 | -0.6% |
 | chubbytoro | 54 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 189 | 139 | 67-72 | $-1,347 | -7.2% |
 | robloxgamblemaster-2008- | 57 | 33 | 11-22 | $-1,495 | -26.2% |
@@ -120,6 +120,14 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Bears (-5.5) → Lions @ 50¢ [HomeRunHazard] — open
+- conviction: Pelicans vs. Pistons: O/U 214.5 → Over @ 56¢ [HomeRunHazard] — open
+- pre:crowd_3: Spread: Pistons (-11.5) → Pelicans @ 55¢ — open
+- pre:crowd_3: Spread: Pistons (-9.5) → Pistons @ 52¢ — open
+- pre:crowd_3: Pelicans vs. Pistons: O/U 219.5 → Under @ 55¢ — open
+- pre:crowd_3: Spread: Pistons (-8.5) → Pistons @ 56¢ — open
+- pre:crowd_3: Pelicans vs. Pistons → Pistons @ 80¢ — open
+- pre:crowd_3: Spread: Pistons (-10.5) → Pistons @ 48¢ — open
 - conviction: Wizards vs. Raptors: O/U 219.5 → Over @ 48¢ [HomeRunHazard] — open
 - crowd_3: Spread: Miami (FL) (-1.5) → Miami (FL) @ 48¢ — open
 - conviction: Spread: Pistons (-11.5) → Pelicans @ 55¢ [0xf5592765133941c40C77e5] — open
@@ -137,13 +145,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Pistons (-10.5) → Pistons @ 50¢ [mooseborzoi] — open
 - unanimous_2: Pelicans vs. Pistons: O/U 219.5 → Under @ 57¢ — open
 - crowd_3: Pelicans vs. Pistons: O/U 219.5 → Under @ 57¢ — open
-- crowd_3: Spread: Pistons (-9.5) → Pistons @ 52¢ — open
-- conviction: Spread: Pistons (-8.5) → Pistons @ 56¢ [mooseborzoi] — open
-- conviction: Spread: Bengals (-9.5) → Ravens @ 44¢ [HomeRunHazard] — open
-- conviction: Pelicans vs. Pistons → Pistons @ 76¢ [HomeRunHazard] — open
-- conviction: Spread: Rockets (-8.5) → Warriors @ 62¢ [CUTJALENHURTS] — open
-- crowd_3: Spread: Rockets (-5.5) → Rockets @ 45¢ — open
-- crowd_3: Spread: Rockets (-4.5) → Warriors @ 50¢ — open
-- conviction: Rockets vs. Warriors: O/U 220.5 → Over @ 48¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
