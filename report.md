@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 16:06
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 16:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 502 | 251 | 125-126 | 50% | 55¢ | $+112 | +0.2% |
 | whale_100k | 95 | 77 | 38-39 | 49% | 54¢ | $-185 | -1.9% |
-| conviction | 656 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
+| conviction | 657 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
 | follow:BreakTheBank | 70 | 33 | 21-12 | 64% | 49¢ | $+2,106 | +30.1% |
 | fade_money | 67 | 58 | 24-34 | 41% | 41¢ | $+267 | +4.0% |
 
@@ -61,13 +61,13 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | keeptheblueflag | 314 | 224 | 117-107 | $+2,350 | +7.7% |
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
-| Multicoloured-Serf | 266 | 115 | 63-50 | $+1,802 | +6.9% |
-| mooseborzoi | 373 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 727 | 128 | 68-59 | $+1,729 | +2.7% |
+| Multicoloured-Serf | 268 | 115 | 63-50 | $+1,802 | +6.9% |
+| mooseborzoi | 374 | 54 | 25-28 | $+1,799 | +5.4% |
+| HomeRunHazard | 732 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Flaznorp | 1789 | 812 | 441-369 | $+611 | +0.4% |
+| Flaznorp | 1791 | 812 | 441-369 | $+611 | +0.4% |
 | cigarettes | 65 | 41 | 21-20 | $+576 | +9.1% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
 | Sassy-Bucket | 22 | 20 | 11-9 | $+426 | +19.4% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | AnonymousUsername | 253 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 854 | 337 | 189-148 | $-512 | -0.6% |
+| nigiri99 | 855 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 51 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 186 | 137 | 66-71 | $-1,464 | -7.9% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Miami (FL) vs. Utah → Utah @ 50¢ [mooseborzoi] — open
 - crowd_3: Spread: Arsenal FC (-1.5) → Fulham FC @ 64¢ — open
 - conviction: Exact Score: Manchester United FC 0 - 2 Sunderland AFC? → No @ 98¢ [Flaznorp] — open
 - conviction: Exact Score: Manchester United FC 1 - 3 Sunderland AFC? → No @ 99¢ [Flaznorp] — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Rockets vs. Warriors: O/U 220.5 → Over @ 55¢ — open
 - crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
 - conviction: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Under @ 55¢ [keeptheblueflag] — open
-- crowd_3: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Over @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
