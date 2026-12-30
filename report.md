@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 13:35
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 13:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -63,12 +63,12 @@ By price paid (game W-L, ROI)
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
 | Multicoloured-Serf | 261 | 115 | 63-50 | $+1,802 | +6.9% |
 | mooseborzoi | 359 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 689 | 128 | 68-59 | $+1,729 | +2.7% |
+| HomeRunHazard | 690 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 65 | 40 | 21-19 | $+676 | +10.9% |
-| Flaznorp | 1768 | 806 | 439-365 | $+619 | +0.4% |
+| Flaznorp | 1769 | 806 | 439-365 | $+619 | +0.4% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
 | Sassy-Bucket | 22 | 20 | 11-9 | $+426 | +19.4% |
 | Venusian | 66 | 31 | 16-15 | $+381 | +6.3% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | AnonymousUsername | 250 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 836 | 337 | 189-148 | $-512 | -0.6% |
+| nigiri99 | 837 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 50 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 186 | 137 | 66-71 | $-1,464 | -7.9% |
