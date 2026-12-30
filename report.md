@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 22:50
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 23:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
-| crowd_3 | 299 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
+| crowd_3 | 302 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 529 | 261 | 130-131 | 50% | 55¢ | $-162 | -0.3% |
+| unanimous_2 | 531 | 261 | 130-131 | 50% | 55¢ | $-162 | -0.3% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
 | conviction | 705 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
 | follow:BreakTheBank | 77 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
@@ -59,22 +59,22 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1853 | 856 | 465-389 | $+2,400 | +1.3% |
+| Flaznorp | 1855 | 856 | 465-389 | $+2,400 | +1.3% |
 | BreakTheBank | 77 | 37 | 24-13 | $+2,375 | +30.8% |
-| keeptheblueflag | 332 | 233 | 121-112 | $+2,256 | +7.1% |
+| keeptheblueflag | 334 | 233 | 121-112 | $+2,256 | +7.1% |
 | mooseborzoi | 403 | 54 | 25-28 | $+1,799 | +5.4% |
-| Multicoloured-Serf | 290 | 121 | 65-54 | $+1,660 | +6.2% |
-| HomeRunHazard | 795 | 131 | 69-61 | $+1,540 | +2.4% |
+| HomeRunHazard | 799 | 134 | 70-62 | $+1,789 | +2.7% |
+| Multicoloured-Serf | 291 | 121 | 65-54 | $+1,660 | +6.2% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 68 | 44 | 23-21 | $+608 | +9.2% |
-| hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
+| hewhodoesit | 34 | 20 | 12-8 | $+436 | +13.2% |
 | sinasinner | 24 | 20 | 12-8 | $+370 | +16.1% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
-| 0xf5592765133941c40C77e5 | 25 | 12 | 8-4 | $+251 | +12.0% |
-| Venusian | 87 | 42 | 24-18 | $+199 | +2.6% |
+| Venusian | 89 | 43 | 25-18 | $+282 | +3.6% |
+| 0xf5592765133941c40C77e5 | 26 | 12 | 8-4 | $+251 | +12.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | skk1ch | 17 | 16 | 9-7 | $+143 | +8.4% |
 | surfandturf | 51 | 43 | 19-24 | $+105 | +2.1% |
@@ -93,9 +93,9 @@ By price paid (game W-L, ROI)
 | AnonymousUsername | 264 | 163 | 84-79 | $-231 | -0.9% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
 | CUTJALENHURTS | 82 | 59 | 32-27 | $-264 | -3.4% |
-| nigiri99 | 892 | 347 | 196-151 | $-310 | -0.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | 0x492442EaB586F242B53bDa | 38 | 28 | 11-17 | $-455 | -12.0% |
+| nigiri99 | 894 | 349 | 196-153 | $-510 | -0.6% |
 | chubbytoro | 54 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 189 | 139 | 67-72 | $-1,347 | -7.2% |
 | robloxgamblemaster-2008- | 57 | 33 | 11-22 | $-1,495 | -26.2% |
@@ -120,6 +120,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Utah (-1.5) → Utah @ 48¢ — open
+- unanimous_2: Wizards vs. Raptors: O/U 218.5 → Under @ 50¢ — open
+- crowd_3: Spread: Raptors (-8.5) → Wizards @ 54¢ — open
+- crowd_3: Spread: Pistons (-10.5) → Pistons @ 52¢ — open
+- crowd_3: Spread: Raptors (-7.5) → Wizards @ 48¢ — open
 - conviction: Knicks vs. Jazz → Knicks @ 66¢ [chubbytoro] — open
 - unanimous_2: Pelicans vs. Pistons: O/U 216.5 → Under @ 48¢ — open
 - conviction: Buffalo Sabres vs. Florida Panthers → Florida Panthers @ 64¢ [chubbytoro] — open
@@ -140,10 +145,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Rockets vs. Warriors: O/U 222.5 → Over @ 42¢ — open
 - conviction: Spread: Rockets (-5.5) → Rockets @ 48¢ [HomeRunHazard] — open
 - conviction: Spread: Rockets (-7.5) → Warriors @ 58¢ [keeptheblueflag] — open
-- crowd_3: Spread: Rockets (-7.5) → Rockets @ 42¢ — open
-- unanimous_2: Will Coventry City FC win on 2027-01-02? → No @ 92¢ — open
-- crowd_3: Spread: Rockets (-8.5) → Rockets @ 48¢ — open
-- crowd_3: Rockets vs. Warriors → Rockets @ 72¢ — open
-- unanimous_2: Spread: Rockets (-8.5) → Rockets @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
