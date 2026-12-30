@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 117 traders watched · updated Dec 30 04:32
+Started Dec 14, 2026 · day 17 of 30 · 117 traders watched · updated Dec 30 04:48
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
+| HomeRunHazard | 674 | 104 | 57-46 | $+2,501 | +4.3% |
 | keeptheblueflag | 306 | 220 | 115-105 | $+2,455 | +8.2% |
-| HomeRunHazard | 674 | 103 | 56-46 | $+2,421 | +4.2% |
 | BreakTheBank | 70 | 32 | 21-11 | $+2,206 | +32.0% |
 | Multicoloured-Serf | 261 | 111 | 60-49 | $+1,396 | +5.6% |
-| Flaznorp | 1712 | 788 | 427-359 | $+1,042 | +0.6% |
+| Flaznorp | 1713 | 789 | 428-359 | $+1,044 | +0.6% |
 | justwins | 29 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -75,7 +75,6 @@ By price paid (game W-L, ROI)
 | 0xf5592765133941c40C77e5 | 18 | 6 | 5-1 | $+333 | +37.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | skk1ch | 15 | 14 | 8-6 | $+145 | +9.7% |
-| Venusian | 61 | 26 | 12-14 | $+131 | +2.6% |
 | mooseborzoi | 345 | 50 | 21-28 | $+110 | +0.4% |
 | surfandturf | 50 | 40 | 17-23 | $+81 | +1.7% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
@@ -83,6 +82,7 @@ By price paid (game W-L, ROI)
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
+| Venusian | 61 | 27 | 12-15 | $+31 | +0.6% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
@@ -92,7 +92,7 @@ By price paid (game W-L, ROI)
 | ax2026 | 6 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | CUTJALENHURTS | 74 | 53 | 29-24 | $-283 | -4.0% |
-| nigiri99 | 828 | 327 | 184-143 | $-425 | -0.5% |
+| nigiri99 | 828 | 328 | 185-143 | $-360 | -0.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 58 | 28-30 | $-431 | -4.8% |
 | 0x492442EaB586F242B53bDa | 36 | 25 | 8-17 | $-780 | -22.3% |
 | chubbytoro | 49 | 35 | 16-19 | $-946 | -19.3% |
