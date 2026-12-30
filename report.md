@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 13:03
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 13:19
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 271 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 492 | 250 | 125-125 | 50% | 55¢ | $+212 | +0.4% |
+| unanimous_2 | 493 | 250 | 125-125 | 50% | 55¢ | $+212 | +0.4% |
 | whale_100k | 95 | 77 | 38-39 | 49% | 54¢ | $-185 | -1.9% |
 | conviction | 651 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
 | follow:BreakTheBank | 70 | 33 | 21-12 | 64% | 49¢ | $+2,106 | +30.1% |
@@ -59,19 +59,19 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 308 | 224 | 117-107 | $+2,350 | +7.7% |
+| keeptheblueflag | 309 | 224 | 117-107 | $+2,350 | +7.7% |
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
 | Multicoloured-Serf | 261 | 115 | 63-50 | $+1,802 | +6.9% |
-| mooseborzoi | 355 | 54 | 25-28 | $+1,799 | +5.4% |
+| mooseborzoi | 357 | 54 | 25-28 | $+1,799 | +5.4% |
 | HomeRunHazard | 689 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| Flaznorp | 1764 | 802 | 437-363 | $+745 | +0.4% |
+| Flaznorp | 1765 | 802 | 437-363 | $+745 | +0.4% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 65 | 40 | 21-19 | $+676 | +10.9% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
 | Sassy-Bucket | 22 | 20 | 11-9 | $+426 | +19.4% |
-| Venusian | 65 | 31 | 16-15 | $+381 | +6.3% |
+| Venusian | 66 | 31 | 16-15 | $+381 | +6.3% |
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | surfandturf | 50 | 42 | 19-23 | $+205 | +4.1% |
@@ -91,11 +91,11 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 74 | 55 | 30-25 | $-208 | -2.8% |
 | ax2026 | 6 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| AnonymousUsername | 249 | 151 | 77-74 | $-291 | -1.2% |
+| AnonymousUsername | 250 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | nigiri99 | 835 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 26 | 9-17 | $-686 | -19.0% |
-| chubbytoro | 49 | 35 | 16-19 | $-946 | -19.3% |
+| chubbytoro | 50 | 35 | 16-19 | $-946 | -19.3% |
 | robloxgamblemaster-2008- | 57 | 33 | 11-22 | $-1,495 | -26.2% |
 | 0x2c33 | 186 | 136 | 65-71 | $-1,663 | -9.0% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: PDC World Championship: Alan Soutar vs Cameron Crabtree → Cameron Crabtree @ 49¢ — open
 - unanimous_2: Washington Capitals vs. New York Islanders → Washington Capitals @ 57¢ — open
 - unanimous_2: Rockets vs. Warriors: O/U 220.5 → Over @ 55¢ — open
 - crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: 76ers vs. Kings → 76ers @ 80¢ — won (+24)
 - pre:crowd_3: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 52¢ — won (+94)
 - pre:follow:BreakTheBank: Spread: 76ers (-10.5) → Kings @ 48¢ [BreakTheBank] — lost (-100)
-- pre:whale_100k: Spread: 76ers (-10.5) → 76ers @ 52¢ [0x492442EaB586F242B53bDa] — won (+94)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
