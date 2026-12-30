@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 15:25
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 15:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 275 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 499 | 250 | 125-125 | 50% | 55¢ | $+212 | +0.4% |
+| unanimous_2 | 499 | 251 | 125-126 | 50% | 55¢ | $+112 | +0.2% |
 | whale_100k | 95 | 77 | 38-39 | 49% | 54¢ | $-185 | -1.9% |
 | conviction | 654 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
 | follow:BreakTheBank | 70 | 33 | 21-12 | 64% | 49¢ | $+2,106 | +30.1% |
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-8 (+95%) | 56-57 (+9%) | 26-5 (+7%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-19 (+27%) | 101-112 (-2%) | 44-13 (-2%) | 5-0 (+6%) |
+| unanimous_2 | 15-19 (+27%) | 101-113 (-2%) | 44-13 (-2%) | 5-0 (+6%) |
 | whale_100k | 3-7 (-12%) | 33-30 (-1%) | 9-2 (+3%) | — |
 | conviction | 14-23 (+6%) | 110-125 (-2%) | 60-17 (+1%) | 34-3 (-2%) |
 | follow:BreakTheBank | 1-9 (-74%) | 20-9 (+53%) | 4-0 (+29%) | — |
@@ -62,13 +62,13 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 311 | 224 | 117-107 | $+2,350 | +7.7% |
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
 | Multicoloured-Serf | 265 | 115 | 63-50 | $+1,802 | +6.9% |
-| mooseborzoi | 364 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 713 | 128 | 68-59 | $+1,729 | +2.7% |
+| mooseborzoi | 367 | 54 | 25-28 | $+1,799 | +5.4% |
+| HomeRunHazard | 718 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| cigarettes | 65 | 40 | 21-19 | $+676 | +10.9% |
-| Flaznorp | 1781 | 809 | 440-367 | $+545 | +0.3% |
+| cigarettes | 65 | 41 | 21-20 | $+576 | +9.1% |
+| Flaznorp | 1784 | 810 | 440-368 | $+538 | +0.3% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
 | Sassy-Bucket | 22 | 20 | 11-9 | $+426 | +19.4% |
 | Venusian | 68 | 31 | 16-15 | $+381 | +6.3% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | AnonymousUsername | 251 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 844 | 337 | 189-148 | $-512 | -0.6% |
+| nigiri99 | 848 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 50 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 186 | 137 | 66-71 | $-1,464 | -7.9% |
@@ -138,7 +138,7 @@ By price paid (game W-L, ROI)
 - crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
 - conviction: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Under @ 55¢ [keeptheblueflag] — open
 - crowd_3: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Over @ 48¢ — open
-- unanimous_2: Qingdao Eagles vs. Shanghai Sharks → Qingdao Eagles @ 55¢ — open
+- unanimous_2: Qingdao Eagles vs. Shanghai Sharks → Qingdao Eagles @ 55¢ — lost (-100)
 - unanimous_2: Will Manchester United FC win on 2026-12-30? → No @ 38¢ — open
 - unanimous_2: Will Aston Villa FC vs. Liverpool FC end in a draw? → No @ 76¢ — open
 - unanimous_2: 76ers vs. Suns → 76ers @ 44¢ — open
