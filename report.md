@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 12:12
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 12:28
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 67 | 58 | 32-26 | 55% | 59¢ | $-84 | -1.2% |
-| crowd_3 | 270 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
+| crowd_3 | 271 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 490 | 250 | 125-125 | 50% | 55¢ | $+212 | +0.4% |
@@ -63,10 +63,10 @@ By price paid (game W-L, ROI)
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
 | Multicoloured-Serf | 261 | 115 | 63-50 | $+1,802 | +6.9% |
 | mooseborzoi | 354 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 682 | 128 | 68-59 | $+1,729 | +2.7% |
+| HomeRunHazard | 684 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| Flaznorp | 1757 | 801 | 437-362 | $+845 | +0.5% |
+| Flaznorp | 1759 | 801 | 437-362 | $+845 | +0.5% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 64 | 40 | 21-19 | $+676 | +10.9% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | AnonymousUsername | 249 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 833 | 337 | 189-148 | $-512 | -0.6% |
+| nigiri99 | 834 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 49 | 35 | 16-19 | $-946 | -19.3% |
 | robloxgamblemaster-2008- | 57 | 33 | 11-22 | $-1,495 | -26.2% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
 - conviction: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Under @ 55¢ [keeptheblueflag] — open
 - crowd_3: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Over @ 48¢ — open
 - unanimous_2: Qingdao Eagles vs. Shanghai Sharks → Qingdao Eagles @ 55¢ — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - pre:whale_100k: Spread: 76ers (-10.5) → 76ers @ 52¢ [0x492442EaB586F242B53bDa] — won (+94)
 - pre:crowd_3: Spread: 76ers (-10.5) → 76ers @ 52¢ — won (+94)
 - follow:BreakTheBank: Spread: 76ers (-10.5) → Kings @ 48¢ [BreakTheBank] — lost (-100)
-- conviction: Spread: 76ers (-10.5) → Kings @ 48¢ [BreakTheBank] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
