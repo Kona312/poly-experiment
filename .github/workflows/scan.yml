@@ -29,11 +29,11 @@ jobs:
           end=$(( $(date +%s) + 345*60 ))
           while :; do
             rm -f .next_wake
-            python experiment.py run || echo "scan failed; retrying next cycle"
+            timeout 600 python experiment.py run || echo "scan failed; retrying next cycle"
             git add experiment.db report.md
             if ! git diff --cached --quiet; then
               git commit -q -m "scan $(date -u +%Y-%m-%dT%H:%MZ)"
-              git pull -q --rebase && git push -q || echo "push failed; will retry next cycle"
+              timeout 120 git pull -q --rebase && timeout 120 git push -q || echo "push failed; will retry next cycle"
             fi
             # next check: 15 min from now, or ~10 min before the next kickoff if sooner (written by the script)
             now=$(date +%s); wake=$(cat .next_wake 2>/dev/null || echo $((now + 900)))
