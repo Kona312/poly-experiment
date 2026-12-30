@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 116 traders watched · updated Dec 30 02:46
+Started Dec 14, 2026 · day 16 of 30 · 116 traders watched · updated Dec 30 02:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,10 +10,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 47 | 38 | 21-17 | 55% | 59¢ | $-140 | -3.1% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 208 | 96 | 55-41 | 57% | 53¢ | $+2,451 | +13.1% |
+| crowd_3 | 218 | 96 | 55-41 | 57% | 53¢ | $+2,451 | +13.1% |
 | money_and_crowd ⭐ | 23 | 19 | 8-11 | 42% | 58¢ | $-454 | -21.6% |
-| whale_100k | 65 | 50 | 18-32 | 36% | 54¢ | $-1,479 | -23.5% |
-| follow:BreakTheBank ⭐ | 54 | 23 | 13-10 | 57% | 49¢ | $+1,051 | +20.2% |
+| whale_100k | 66 | 50 | 18-32 | 36% | 54¢ | $-1,479 | -23.5% |
+| follow:BreakTheBank ⭐ | 55 | 23 | 13-10 | 57% | 49¢ | $+1,051 | +20.2% |
 
 By price paid (game W-L, ROI)
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 269 | 123 | 70-53 | 57% | 54¢ | $+3,563 | +15.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 482 | 234 | 115-119 | 49% | 55¢ | $-757 | -1.7% |
+| unanimous_2 | 482 | 236 | 116-120 | 49% | 55¢ | $-777 | -1.8% |
 | whale_100k | 95 | 74 | 36-38 | 49% | 54¢ | $-273 | -3.0% |
-| conviction | 649 | 279 | 142-136 | 51% | 58¢ | $-1,401 | -2.3% |
+| conviction | 649 | 280 | 142-137 | 51% | 58¢ | $-1,414 | -2.4% |
 | follow:BreakTheBank | 70 | 30 | 19-11 | 63% | 49¢ | $+2,014 | +30.1% |
 | fade_money | 67 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -49,9 +49,9 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-7 (+105%) | 50-51 (+8%) | 23-5 (+5%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-10 (-18%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-19 (+27%) | 92-105 (-5%) | 40-13 (-4%) | 5-0 (+6%) |
+| unanimous_2 | 15-19 (+27%) | 93-106 (-5%) | 40-13 (-4%) | 5-0 (+6%) |
 | whale_100k | 3-7 (-12%) | 31-29 (-3%) | 9-2 (+3%) | — |
-| conviction | 14-23 (+6%) | 104-119 (-3%) | 56-17 (-0%) | 34-3 (-2%) |
+| conviction | 14-23 (+6%) | 104-120 (-3%) | 56-17 (-0%) | 34-3 (-2%) |
 | follow:BreakTheBank | 1-9 (-74%) | 18-8 (+54%) | 4-0 (+29%) | — |
 | fade_money | 8-17 (+15%) | 15-19 (-9%) | 1-0 (+32%) | — |
 
@@ -61,18 +61,18 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | keeptheblueflag | 306 | 215 | 114-101 | $+2,761 | +9.5% |
 | BreakTheBank | 70 | 30 | 19-11 | $+2,014 | +30.1% |
-| Multicoloured-Serf | 261 | 105 | 58-45 | $+1,728 | +7.1% |
-| Flaznorp | 1705 | 778 | 423-353 | $+1,274 | +0.8% |
-| HomeRunHazard | 674 | 85 | 44-40 | $+1,209 | +2.5% |
+| Multicoloured-Serf | 261 | 106 | 58-46 | $+1,628 | +6.7% |
+| HomeRunHazard | 674 | 87 | 44-42 | $+1,363 | +2.7% |
+| Flaznorp | 1706 | 779 | 424-353 | $+1,333 | +0.8% |
 | justwins | 29 | 26 | 17-9 | $+876 | +33.7% |
-| mooseborzoi | 345 | 43 | 19-23 | $+855 | +3.2% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
+| mooseborzoi | 345 | 45 | 20-24 | $+835 | +3.1% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 63 | 40 | 21-19 | $+676 | +10.9% |
 | Sassy-Bucket | 22 | 19 | 11-8 | $+526 | +25.0% |
-| 0xf5592765133941c40C77e5 | 18 | 3 | 3-0 | $+462 | +115.5% |
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | hewhodoesit | 33 | 15 | 8-7 | $+364 | +14.0% |
+| 0xf5592765133941c40C77e5 | 18 | 4 | 3-1 | $+362 | +72.4% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | Venusian | 61 | 21 | 10-11 | $+158 | +4.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
@@ -91,13 +91,13 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | ax2026 | 6 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
+| CUTJALENHURTS | 74 | 53 | 29-24 | $-283 | -4.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 57 | 28-29 | $-331 | -3.7% |
-| CUTJALENHURTS | 74 | 52 | 28-24 | $-381 | -5.4% |
-| nigiri99 | 827 | 317 | 181-136 | $-381 | -0.5% |
+| nigiri99 | 827 | 318 | 181-137 | $-481 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 23 | 8-15 | $-674 | -21.1% |
-| chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
+| chubbytoro | 49 | 34 | 16-18 | $-917 | -19.5% |
 | 0x2c33 | 185 | 134 | 65-69 | $-1,363 | -7.5% |
-| robloxgamblemaster-2008- | 57 | 30 | 9-21 | $-1,590 | -30.6% |
+| robloxgamblemaster-2008- | 57 | 31 | 10-21 | $-1,480 | -27.9% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -119,6 +119,18 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Nets vs. Trail Blazers → Trail Blazers @ 76¢ — open
+- pre:crowd_3: Spread: Trail Blazers (-8.5) → Trail Blazers @ 54¢ — open
+- pre:crowd_3: Spread: Trail Blazers (-9.5) → Trail Blazers @ 50¢ — open
+- pre:crowd_3: Spread: 76ers (-9.5) → 76ers @ 56¢ — open
+- pre:crowd_3: Spread: 76ers (-7.5) → 76ers @ 62¢ — open
+- pre:crowd_3: Spread: 76ers (-8.5) → 76ers @ 58¢ — open
+- pre:crowd_3: 76ers vs. Kings: O/U 228.5 → Over @ 48¢ — open
+- pre:crowd_3: 76ers vs. Kings → 76ers @ 80¢ — open
+- pre:crowd_3: Toronto Maple Leafs vs. Anaheim Ducks → Toronto Maple Leafs @ 52¢ — open
+- pre:follow:BreakTheBank: Spread: 76ers (-10.5) → Kings @ 48¢ [BreakTheBank] — open
+- pre:whale_100k: Spread: 76ers (-10.5) → 76ers @ 52¢ [0x492442EaB586F242B53bDa] — open
+- pre:crowd_3: Spread: 76ers (-10.5) → 76ers @ 52¢ — open
 - follow:BreakTheBank: Spread: 76ers (-10.5) → Kings @ 48¢ [BreakTheBank] — open
 - conviction: Spread: 76ers (-10.5) → Kings @ 48¢ [BreakTheBank] — open
 - whale_100k: Spread: 76ers (-10.5) → 76ers @ 52¢ [0x492442EaB586F242B53bDa] — open
@@ -132,17 +144,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: 76ers (-10.5) → 76ers @ 48¢ — open
 - crowd_3: Nets vs. Trail Blazers → Trail Blazers @ 76¢ — open
 - unanimous_2: Spread: Trail Blazers (-9.5) → Trail Blazers @ 50¢ — open
-- crowd_3: Spread: 76ers (-8.5) → 76ers @ 52¢ — open
-- conviction: 76ers vs. Kings: O/U 227.5 → Over @ 50¢ [nigiri99] — open
-- crowd_3: Spread: Rockets (-3.5) → Rockets @ 44¢ — open
-- unanimous_2: Houston vs. Oregon: O/U 57.5 → Over @ 56¢ — open
-- pre:crowd_3: Houston vs. Oregon → Oregon @ 68¢ — open
-- unanimous_2: Houston vs. Oregon → Oregon @ 68¢ — open
-- pre:crowd_3: Spread: Oregon (-4.5) → Oregon @ 56¢ — open
-- pre:crowd_3: Spread: Oregon (-6.5) → Oregon @ 52¢ — open
-- crowd_3: Spread: Oregon (-6.5) → Oregon @ 52¢ — open
-- conviction: Spread: Seahawks (-3.5) → Panthers @ 50¢ [HomeRunHazard] — open
-- pre:crowd_3: Spread: Thunder (-11.5) → Thunder @ 52¢ — open
-- conviction: Spread: Thunder (-11.5) → Thunder @ 52¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
