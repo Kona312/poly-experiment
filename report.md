@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 16 of 30 · 114 traders watched · updated Dec 29 23:50
+Started Dec 14, 2026 · day 16 of 30 · 114 traders watched · updated Dec 30 00:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 67 | 56 | 32-24 | 57% | 59¢ | $+116 | +1.8% |
-| crowd_3 | 256 | 122 | 70-52 | 57% | 54¢ | $+3,763 | +16.4% |
+| crowd_3 | 258 | 122 | 70-52 | 57% | 54¢ | $+3,763 | +16.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 28 | 15-13 | 54% | 62¢ | $-399 | -13.3% |
-| unanimous_2 | 475 | 232 | 115-117 | 50% | 55¢ | $-575 | -1.3% |
+| unanimous_2 | 479 | 232 | 115-117 | 50% | 55¢ | $-575 | -1.3% |
 | whale_100k | 93 | 74 | 36-38 | 49% | 54¢ | $-273 | -3.0% |
-| conviction | 639 | 277 | 141-135 | 51% | 58¢ | $-1,188 | -2.0% |
+| conviction | 640 | 277 | 141-135 | 51% | 58¢ | $-1,188 | -2.0% |
 | follow:BreakTheBank | 69 | 30 | 19-11 | 63% | 49¢ | $+2,014 | +30.1% |
 | fade_money | 67 | 56 | 22-34 | 39% | 41¢ | $+59 | +0.9% |
 
@@ -61,9 +61,9 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | keeptheblueflag | 304 | 214 | 113-101 | $+2,746 | +9.5% |
 | BreakTheBank | 69 | 30 | 19-11 | $+2,014 | +30.1% |
-| Multicoloured-Serf | 257 | 105 | 58-45 | $+1,728 | +7.1% |
-| Flaznorp | 1685 | 775 | 420-353 | $+1,186 | +0.7% |
-| HomeRunHazard | 648 | 81 | 41-39 | $+1,026 | +2.1% |
+| Multicoloured-Serf | 259 | 105 | 58-45 | $+1,728 | +7.1% |
+| Flaznorp | 1691 | 775 | 420-353 | $+1,186 | +0.7% |
+| HomeRunHazard | 659 | 81 | 41-39 | $+1,026 | +2.1% |
 | mooseborzoi | 344 | 42 | 19-22 | $+946 | +3.5% |
 | justwins | 26 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
@@ -74,7 +74,7 @@ By price paid (game W-L, ROI)
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | hewhodoesit | 30 | 15 | 8-7 | $+364 | +14.0% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
-| Venusian | 52 | 21 | 10-11 | $+158 | +4.0% |
+| Venusian | 57 | 21 | 10-11 | $+158 | +4.0% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | skk1ch | 15 | 14 | 8-6 | $+145 | +9.7% |
 | surfandturf | 48 | 40 | 17-23 | $+81 | +1.7% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 57 | 28-29 | $-331 | -3.7% |
 | CUTJALENHURTS | 71 | 52 | 28-24 | $-381 | -5.4% |
-| nigiri99 | 801 | 314 | 179-135 | $-536 | -0.7% |
+| nigiri99 | 809 | 314 | 179-135 | $-536 | -0.7% |
 | 0x492442EaB586F242B53bDa | 33 | 23 | 8-15 | $-674 | -21.1% |
 | chubbytoro | 49 | 33 | 15-18 | $-1,000 | -21.8% |
 | 0x2c33 | 183 | 134 | 65-69 | $-1,363 | -7.5% |
@@ -119,6 +119,13 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Grizzlies (-4.5) → Spurs @ 78¢ — open
+- unanimous_2: Spread: Spurs (-6.5) → Spurs @ 50¢ — open
+- crowd_3: Spread: Spurs (-6.5) → Spurs @ 50¢ — open
+- unanimous_2: Spread: Oregon (-7.5) → Houston @ 56¢ — open
+- unanimous_2: Spread: Spurs (-5.5) → Spurs @ 54¢ — open
+- crowd_3: Spread: Spurs (-5.5) → Spurs @ 54¢ — open
+- conviction: Spurs vs. Grizzlies → Spurs @ 70¢ [nigiri99] — open
 - conviction: Magic vs. Hornets: O/U 205.5 → Under @ 54¢ [HomeRunHazard] — open
 - conviction: Spread: Pacers (-10.5) → Pacers @ 44¢ [HomeRunHazard] — open
 - pre:crowd_3: Magic vs. Hornets: O/U 204.5 → Over @ 48¢ — open
@@ -137,12 +144,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Pacers (-9.5) → Pacers @ 48¢ [keeptheblueflag] — open
 - pre:follow:BreakTheBank: Magic vs. Hornets → Hornets @ 50¢ [BreakTheBank] — open
 - follow:BreakTheBank: Magic vs. Hornets → Hornets @ 50¢ [BreakTheBank] — open
-- pre:whale_100k: Magic vs. Hornets → Magic @ 50¢ [0x492442EaB586F242B53bDa] — open
-- pre:money_and_crowd: Magic vs. Hornets → Magic @ 50¢ — open
-- pre:crowd_3: Magic vs. Hornets → Magic @ 50¢ — open
-- pre:money_100k: Magic vs. Hornets → Magic @ 50¢ — open
-- fade_money: Magic vs. Hornets → Hornets @ 50¢ — open
-- whale_100k: Magic vs. Hornets → Magic @ 50¢ [0x492442EaB586F242B53bDa] — open
-- money_and_crowd: Magic vs. Hornets → Magic @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
