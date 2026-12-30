@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 16:36
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 16:51
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 67 | 58 | 32-26 | 55% | 59¢ | $-84 | -1.2% |
-| crowd_3 | 276 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
+| crowd_3 | 277 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 502 | 251 | 125-126 | 50% | 55¢ | $+112 | +0.2% |
+| unanimous_2 | 505 | 251 | 125-126 | 50% | 55¢ | $+112 | +0.2% |
 | whale_100k | 95 | 77 | 38-39 | 49% | 54¢ | $-185 | -1.9% |
-| conviction | 657 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
+| conviction | 658 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
 | follow:BreakTheBank | 70 | 33 | 21-12 | 64% | 49¢ | $+2,106 | +30.1% |
 | fade_money | 67 | 58 | 24-34 | 41% | 41¢ | $+267 | +4.0% |
 
@@ -59,19 +59,19 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 314 | 224 | 117-107 | $+2,350 | +7.7% |
+| keeptheblueflag | 317 | 224 | 117-107 | $+2,350 | +7.7% |
 | BreakTheBank | 70 | 33 | 21-12 | $+2,106 | +30.1% |
-| Multicoloured-Serf | 269 | 115 | 63-50 | $+1,802 | +6.9% |
-| mooseborzoi | 377 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 735 | 128 | 68-59 | $+1,729 | +2.7% |
+| Multicoloured-Serf | 271 | 115 | 63-50 | $+1,802 | +6.9% |
+| mooseborzoi | 379 | 54 | 25-28 | $+1,799 | +5.4% |
+| HomeRunHazard | 736 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| cigarettes | 65 | 41 | 21-20 | $+576 | +9.1% |
-| Flaznorp | 1792 | 813 | 441-370 | $+555 | +0.3% |
+| cigarettes | 67 | 41 | 21-20 | $+576 | +9.1% |
+| Flaznorp | 1794 | 813 | 441-370 | $+555 | +0.3% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
 | Sassy-Bucket | 22 | 20 | 11-9 | $+426 | +19.4% |
-| Venusian | 68 | 31 | 16-15 | $+381 | +6.3% |
+| Venusian | 69 | 31 | 16-15 | $+381 | +6.3% |
 | sinasinner | 23 | 20 | 12-8 | $+370 | +16.1% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | surfandturf | 50 | 42 | 19-23 | $+205 | +4.1% |
@@ -119,6 +119,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Rockets vs. Warriors: O/U 221.5 → Under @ 48¢ — open
+- conviction: Will Newcastle United FC win on 2026-12-30? → Yes @ 48¢ [Venusian] — open
+- unanimous_2: Will Newcastle United FC win on 2026-12-30? → Yes @ 48¢ — open
+- crowd_3: Will Newcastle United FC win on 2026-12-30? → Yes @ 48¢ — open
+- unanimous_2: Central Coast Mariners FC vs. Melbourne City FC: O/U 2.5 → Over @ 62¢ — open
 - conviction: Miami (FL) vs. Utah → Utah @ 50¢ [mooseborzoi] — open
 - crowd_3: Spread: Arsenal FC (-1.5) → Fulham FC @ 64¢ — open
 - conviction: Exact Score: Manchester United FC 0 - 2 Sunderland AFC? → No @ 98¢ [Flaznorp] — open
@@ -139,10 +144,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Knicks (-6.5) → Jazz @ 56¢ — open
 - unanimous_2: Spread: Arsenal FC (-1.5) → Fulham FC @ 64¢ — open
 - unanimous_2: Celtics vs. Bulls → Celtics @ 84¢ — open
-- unanimous_2: PDC World Championship: Alan Soutar vs Cameron Crabtree → Cameron Crabtree @ 49¢ — open
-- unanimous_2: Washington Capitals vs. New York Islanders → Washington Capitals @ 57¢ — open
-- unanimous_2: Rockets vs. Warriors: O/U 220.5 → Over @ 55¢ — open
-- crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
-- conviction: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Under @ 55¢ [keeptheblueflag] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
