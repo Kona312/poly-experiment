@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 20:05
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 20:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 58 | 32-26 | 55% | 59¢ | $-84 | -1.2% |
-| crowd_3 | 288 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
+| crowd_3 | 289 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 522 | 253 | 126-127 | 50% | 55¢ | $+53 | +0.1% |
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | BreakTheBank | 77 | 33 | 21-12 | $+2,106 | +30.1% |
 | Multicoloured-Serf | 283 | 115 | 63-50 | $+1,802 | +6.9% |
 | mooseborzoi | 394 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 765 | 128 | 68-59 | $+1,729 | +2.7% |
+| HomeRunHazard | 769 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -72,10 +72,10 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 23 | 20 | 11-9 | $+426 | +19.4% |
 | Venusian | 81 | 33 | 18-15 | $+425 | +6.9% |
 | sinasinner | 24 | 20 | 12-8 | $+370 | +16.1% |
-| Flaznorp | 1831 | 818 | 443-373 | $+359 | +0.2% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | surfandturf | 51 | 42 | 19-23 | $+205 | +4.1% |
 | 0xf5592765133941c40C77e5 | 21 | 9 | 6-3 | $+200 | +11.1% |
+| Flaznorp | 1832 | 820 | 443-375 | $+159 | +0.1% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | skk1ch | 17 | 14 | 8-6 | $+145 | +9.7% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | AnonymousUsername | 262 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 877 | 337 | 189-148 | $-512 | -0.6% |
+| nigiri99 | 878 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 38 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 51 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 189 | 137 | 66-71 | $-1,464 | -7.9% |
@@ -119,6 +119,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Celtics (-12.5) → Bulls @ 50¢ — open
 - conviction: Spread: Suns (-3.5) → 76ers @ 48¢ [Multicoloured-Serf] — open
 - conviction: Will Liverpool FC win on 2026-12-30? → No @ 62¢ [Flaznorp] — open
 - pre:crowd_3: Ipswich Town FC vs. Chelsea FC: O/U 2.5 → Over @ 52¢ — open
@@ -143,6 +144,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Aston Villa FC vs. Liverpool FC: O/U 6.5 → Under @ 94¢ — open
 - pre:crowd_3: Spread: Arsenal FC (-1.5) → Fulham FC @ 64¢ — open
 - pre:crowd_3: Spread: Manchester United FC (-1.5) → Sunderland AFC @ 60¢ — open
-- conviction: Spread: Manchester United FC (-1.5) → Sunderland AFC @ 60¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
