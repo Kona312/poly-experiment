@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 117 traders watched · updated Dec 30 04:48
+Started Dec 14, 2026 · day 17 of 30 · 117 traders watched · updated Dec 30 05:04
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 482 | 244 | 122-122 | 50% | 55¢ | $-204 | -0.4% |
 | whale_100k | 95 | 76 | 37-39 | 49% | 54¢ | $-279 | -3.0% |
-| conviction | 649 | 286 | 146-139 | 51% | 58¢ | $-1,011 | -1.6% |
+| conviction | 649 | 287 | 146-140 | 51% | 58¢ | $-1,111 | -1.8% |
 | follow:BreakTheBank | 70 | 32 | 21-11 | 66% | 49¢ | $+2,206 | +32.0% |
 | fade_money | 67 | 58 | 24-34 | 41% | 41¢ | $+267 | +4.0% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
 | unanimous_2 | 15-19 (+27%) | 98-109 (-3%) | 43-13 (-3%) | 5-0 (+6%) |
 | whale_100k | 3-7 (-12%) | 32-30 (-3%) | 9-2 (+3%) | — |
-| conviction | 14-23 (+6%) | 106-123 (-2%) | 58-17 (+0%) | 34-3 (-2%) |
+| conviction | 14-23 (+6%) | 106-124 (-3%) | 58-17 (+0%) | 34-3 (-2%) |
 | follow:BreakTheBank | 1-9 (-74%) | 20-8 (+56%) | 4-0 (+29%) | — |
 | fade_money | 8-17 (+15%) | 17-19 (-4%) | 1-0 (+32%) | — |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| HomeRunHazard | 674 | 104 | 57-46 | $+2,501 | +4.3% |
-| keeptheblueflag | 306 | 220 | 115-105 | $+2,455 | +8.2% |
+| HomeRunHazard | 674 | 108 | 59-48 | $+2,520 | +4.3% |
+| keeptheblueflag | 306 | 221 | 115-106 | $+2,355 | +7.8% |
 | BreakTheBank | 70 | 32 | 21-11 | $+2,206 | +32.0% |
 | Multicoloured-Serf | 261 | 111 | 60-49 | $+1,396 | +5.6% |
-| Flaznorp | 1713 | 789 | 428-359 | $+1,044 | +0.6% |
+| Flaznorp | 1715 | 790 | 429-359 | $+1,071 | +0.6% |
 | justwins | 29 | 26 | 17-9 | $+876 | +33.7% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -92,7 +92,7 @@ By price paid (game W-L, ROI)
 | ax2026 | 6 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | CUTJALENHURTS | 74 | 53 | 29-24 | $-283 | -4.0% |
-| nigiri99 | 828 | 328 | 185-143 | $-360 | -0.5% |
+| nigiri99 | 828 | 329 | 185-144 | $-383 | -0.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 58 | 28-30 | $-431 | -4.8% |
 | 0x492442EaB586F242B53bDa | 36 | 25 | 8-17 | $-780 | -22.3% |
 | chubbytoro | 49 | 35 | 16-19 | $-946 | -19.3% |
