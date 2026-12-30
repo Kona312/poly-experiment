@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 23:21
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 23:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
-| crowd_3 | 303 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
+| crowd_3 | 304 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 531 | 261 | 130-131 | 50% | 55¢ | $-162 | -0.3% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
-| conviction | 707 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
+| conviction | 708 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
 | follow:BreakTheBank | 77 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -120,6 +120,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Wizards vs. Raptors: O/U 219.5 → Over @ 48¢ [HomeRunHazard] — open
+- crowd_3: Spread: Miami (FL) (-1.5) → Miami (FL) @ 48¢ — open
 - conviction: Spread: Pistons (-11.5) → Pelicans @ 55¢ [0xf5592765133941c40C77e5] — open
 - crowd_3: Spread: Pistons (-11.5) → Pelicans @ 55¢ — open
 - conviction: Louisville Cardinals vs. Virginia Tech Hokies → Louisville Cardinals @ 52¢ [nigiri99] — open
@@ -143,7 +145,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Rockets (-5.5) → Rockets @ 45¢ — open
 - crowd_3: Spread: Rockets (-4.5) → Warriors @ 50¢ — open
 - conviction: Rockets vs. Warriors: O/U 220.5 → Over @ 48¢ [HomeRunHazard] — open
-- unanimous_2: Spread: Rockets (-9.5) → Rockets @ 36¢ — open
-- unanimous_2: Rockets vs. Warriors: O/U 222.5 → Over @ 42¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
