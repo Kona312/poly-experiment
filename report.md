@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 18:50
+Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 30 19:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,13 +32,13 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 68 | 58 | 32-26 | 55% | 59¢ | $-84 | -1.2% |
-| crowd_3 | 284 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
+| crowd_3 | 285 | 135 | 77-58 | 57% | 54¢ | $+4,068 | +15.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 516 | 252 | 126-126 | 50% | 55¢ | $+153 | +0.3% |
-| whale_100k | 97 | 77 | 38-39 | 49% | 55¢ | $-185 | -1.9% |
-| conviction | 679 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
-| follow:BreakTheBank | 72 | 33 | 21-12 | 64% | 49¢ | $+2,106 | +30.1% |
+| unanimous_2 | 517 | 252 | 126-126 | 50% | 55¢ | $+153 | +0.3% |
+| whale_100k | 98 | 77 | 38-39 | 49% | 54¢ | $-185 | -1.9% |
+| conviction | 684 | 292 | 150-141 | 52% | 58¢ | $-679 | -1.1% |
+| follow:BreakTheBank | 76 | 33 | 21-12 | 64% | 50¢ | $+2,106 | +30.1% |
 | fade_money | 68 | 58 | 24-34 | 41% | 41¢ | $+267 | +4.0% |
 
 By price paid (game W-L, ROI)
@@ -59,20 +59,20 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| keeptheblueflag | 324 | 224 | 117-107 | $+2,350 | +7.7% |
-| BreakTheBank | 72 | 33 | 21-12 | $+2,106 | +30.1% |
-| Multicoloured-Serf | 279 | 115 | 63-50 | $+1,802 | +6.9% |
-| mooseborzoi | 390 | 54 | 25-28 | $+1,799 | +5.4% |
-| HomeRunHazard | 751 | 128 | 68-59 | $+1,729 | +2.7% |
+| keeptheblueflag | 325 | 224 | 117-107 | $+2,350 | +7.7% |
+| BreakTheBank | 76 | 33 | 21-12 | $+2,106 | +30.1% |
+| Multicoloured-Serf | 280 | 115 | 63-50 | $+1,802 | +6.9% |
+| mooseborzoi | 391 | 54 | 25-28 | $+1,799 | +5.4% |
+| HomeRunHazard | 755 | 128 | 68-59 | $+1,729 | +2.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| cigarettes | 67 | 41 | 21-20 | $+576 | +9.1% |
+| cigarettes | 68 | 41 | 21-20 | $+576 | +9.1% |
 | hewhodoesit | 33 | 20 | 12-8 | $+436 | +13.2% |
 | Sassy-Bucket | 23 | 20 | 11-9 | $+426 | +19.4% |
-| Venusian | 76 | 32 | 17-15 | $+421 | +6.9% |
+| Venusian | 78 | 32 | 17-15 | $+421 | +6.9% |
 | sinasinner | 24 | 20 | 12-8 | $+370 | +16.1% |
-| Flaznorp | 1812 | 818 | 443-373 | $+359 | +0.2% |
+| Flaznorp | 1818 | 818 | 443-373 | $+359 | +0.2% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | surfandturf | 50 | 42 | 19-23 | $+205 | +4.1% |
 | 0xf5592765133941c40C77e5 | 21 | 9 | 6-3 | $+200 | +11.1% |
@@ -88,12 +88,12 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | juice-fruit | 12 | 11 | 6-5 | $-146 | -13.3% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| CUTJALENHURTS | 75 | 55 | 30-25 | $-208 | -2.8% |
+| CUTJALENHURTS | 77 | 55 | 30-25 | $-208 | -2.8% |
 | ax2026 | 9 | 6 | 2-4 | $-210 | -35.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | AnonymousUsername | 259 | 151 | 77-74 | $-291 | -1.2% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| nigiri99 | 868 | 337 | 189-148 | $-512 | -0.6% |
+| nigiri99 | 873 | 337 | 189-148 | $-512 | -0.6% |
 | 0x492442EaB586F242B53bDa | 36 | 26 | 9-17 | $-686 | -19.0% |
 | chubbytoro | 51 | 35 | 16-19 | $-946 | -19.3% |
 | 0x2c33 | 188 | 137 | 66-71 | $-1,464 | -7.9% |
@@ -119,6 +119,18 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Manchester United FC vs. Sunderland AFC end in a draw? → No @ 78¢ — open
+- conviction: Aston Villa FC vs. Liverpool FC: Both Teams to Score → Yes @ 70¢ [Flaznorp] — open
+- conviction: Will Dundee FC win on 2026-12-30? → No @ 96¢ [Flaznorp] — open
+- conviction: Spread: Utah (-3.5) → Miami (FL) @ 62¢ [CUTJALENHURTS] — open
+- conviction: Fulham FC vs. Arsenal FC: O/U 2.5 → Under @ 50¢ [Flaznorp] — open
+- conviction: Spread: Raptors (-7.5) → Raptors @ 54¢ [keeptheblueflag] — open
+- crowd_3: Will Nottingham Forest FC win on 2026-12-30? → No @ 76¢ — open
+- follow:BreakTheBank: Will Nottingham Forest FC win on 2026-12-30? → Yes @ 24¢ [BreakTheBank] — open
+- follow:BreakTheBank: Aston Villa FC vs. Liverpool FC: O/U 2.5 → Over @ 68¢ [BreakTheBank] — open
+- follow:BreakTheBank: Aston Villa FC vs. Liverpool FC: O/U 1.5 → Over @ 88¢ [BreakTheBank] — open
+- follow:BreakTheBank: Will Newcastle United FC win on 2026-12-30? → No @ 50¢ [BreakTheBank] — open
+- whale_100k: Aston Villa FC vs. Liverpool FC: O/U 3.5 → Over @ 46¢ [BreakTheBank] — open
 - unanimous_2: Will Nottingham Forest FC win on 2026-12-30? → No @ 76¢ — open
 - conviction: Will AFC Bournemouth win on 2026-12-30? → Yes @ 48¢ [Venusian] — open
 - unanimous_2: Will AFC Bournemouth win on 2026-12-30? → Yes @ 48¢ — open
@@ -132,17 +144,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Ravens vs. Bengals → Bengals @ 84¢ — open
 - unanimous_2: Will Fulham FC win on 2026-12-30? → Yes @ 14¢ — open
 - conviction: Crystal Palace FC vs. AFC Bournemouth: O/U 2.5 → Over @ 55¢ [Flaznorp] — open
-- conviction: Newcastle United FC vs. Nottingham Forest FC: O/U 3.5 → Over @ 32¢ [Flaznorp] — open
-- conviction: Spread: Arsenal FC (-2.5) → Fulham FC @ 82¢ [Flaznorp] — open
-- conviction: Spread: Celtics (-11.5) → Bulls @ 46¢ [mooseborzoi] — open
-- conviction: Seattle Kraken vs. Vancouver Canucks → Vancouver Canucks @ 50¢ [taylorsversion] — open
-- unanimous_2: Spread: Texas (-3.5) → Wake Forest @ 50¢ — open
-- conviction: Manchester United FC vs. Sunderland AFC: O/U 2.5 → Under @ 46¢ [Flaznorp] — open
-- conviction: Spread: Arsenal FC (-1.5) → Fulham FC @ 64¢ [Flaznorp] — open
-- crowd_3: Penn State vs. Kentucky: O/U 42.5 → Over @ 58¢ — open
-- follow:BreakTheBank: Will Manchester United FC win on 2026-12-30? → Yes @ 64¢ [BreakTheBank] — open
-- conviction: Will Manchester United FC win on 2026-12-30? → Yes @ 64¢ [BreakTheBank] — open
-- whale_100k: Will Manchester United FC win on 2026-12-30? → Yes @ 64¢ [BreakTheBank] — open
-- crowd_3: Will Manchester United FC win on 2026-12-30? → Yes @ 64¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
