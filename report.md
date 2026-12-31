@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 22:50
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 23:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 333 | 156 | 86-70 | 55% | 54¢ | $+3,406 | +10.6% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 567 | 283 | 142-141 | 50% | 55¢ | $+44 | +0.1% |
+| unanimous_2 | 568 | 283 | 142-141 | 50% | 55¢ | $+44 | +0.1% |
 | whale_100k | 105 | 86 | 46-40 | 53% | 54¢ | $+529 | +5.0% |
-| conviction | 768 | 325 | 171-153 | 53% | 58¢ | $-293 | -0.4% |
+| conviction | 768 | 326 | 171-154 | 53% | 58¢ | $-393 | -0.5% |
 | follow:BreakTheBank | 86 | 42 | 26-16 | 62% | 50¢ | $+2,249 | +26.8% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
 | unanimous_2 | 15-23 (+12%) | 114-126 (-1%) | 53-13 (+2%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 41-31 (+7%) | 10-2 (+4%) | — |
-| conviction | 17-25 (+15%) | 123-137 (-2%) | 67-17 (+3%) | 39-4 (-3%) |
+| conviction | 17-25 (+15%) | 123-138 (-2%) | 67-17 (+3%) | 39-4 (-3%) |
 | follow:BreakTheBank | 1-10 (-76%) | 25-12 (+47%) | 6-0 (+28%) | — |
 | fade_money | 9-18 (+19%) | 17-21 (-8%) | 1-0 (+32%) | — |
 
@@ -61,16 +61,16 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | mooseborzoi | 457 | 67 | 35-31 | $+3,354 | +8.1% |
 | keeptheblueflag | 351 | 249 | 131-118 | $+2,876 | +8.5% |
-| Flaznorp | 1961 | 904 | 497-405 | $+2,787 | +1.5% |
+| Flaznorp | 1962 | 904 | 497-405 | $+2,787 | +1.5% |
 | BreakTheBank | 86 | 42 | 26-16 | $+2,249 | +26.8% |
-| HomeRunHazard | 998 | 184 | 95-87 | $+1,460 | +1.7% |
+| HomeRunHazard | 1000 | 187 | 97-88 | $+1,741 | +2.0% |
 | justwins | 34 | 30 | 21-9 | $+1,389 | +44.8% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
-| taylorsversion | 12 | 6 | 5-1 | $+560 | +62.2% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 69 | 45 | 23-22 | $+508 | +7.6% |
+| taylorsversion | 12 | 7 | 5-2 | $+460 | +46.0% |
 | sinasinner | 25 | 21 | 13-8 | $+450 | +18.7% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
@@ -94,11 +94,11 @@ By price paid (game W-L, ROI)
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
+| CUTJALENHURTS | 90 | 63 | 34-29 | $-296 | -3.4% |
+| AnonymousUsername | 284 | 175 | 90-85 | $-344 | -1.3% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| CUTJALENHURTS | 90 | 63 | 34-29 | $-396 | -4.7% |
-| AnonymousUsername | 284 | 174 | 89-85 | $-497 | -1.8% |
-| chubbytoro | 67 | 41 | 19-22 | $-660 | -11.4% |
-| nigiri99 | 966 | 380 | 209-170 | $-1,327 | -1.4% |
+| chubbytoro | 67 | 42 | 19-23 | $-960 | -15.7% |
+| nigiri99 | 966 | 381 | 210-170 | $-1,233 | -1.3% |
 | 0x2c33 | 193 | 142 | 68-74 | $-1,501 | -7.9% |
 | robloxgamblemaster-2008- | 72 | 43 | 15-28 | $-2,086 | -29.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Lakers (-12.5) → Pelicans @ 58¢ — open
 - pre:crowd_3: Colorado Avalanche vs. Utah → Utah @ 44¢ — open
 - pre:crowd_3: Nets vs. Kings → Kings @ 34¢ — open
 - conviction: Ravens vs. Bengals → Bengals @ 84¢ [CUTJALENHURTS] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Knicks vs. Suns → Knicks @ 46¢ — open
 - unanimous_2: Spread: Knicks (-3.5) → Suns @ 61¢ — open
 - follow:BreakTheBank: USC vs. Ole Miss: O/U 69.5 → Under @ 46¢ [BreakTheBank] — open
-- conviction: USC vs. Ole Miss: O/U 69.5 → Over @ 54¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
