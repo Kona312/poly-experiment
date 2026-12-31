@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 23:37
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 23:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
-| crowd_3 | 334 | 156 | 86-70 | 55% | 54¢ | $+3,306 | +10.3% |
+| crowd_3 | 336 | 156 | 86-70 | 55% | 54¢ | $+3,306 | +10.3% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 568 | 283 | 142-141 | 50% | 55¢ | $+44 | +0.1% |
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 458 | 67 | 34-32 | $+3,154 | +7.6% |
-| keeptheblueflag | 351 | 252 | 133-119 | $+2,950 | +8.6% |
+| mooseborzoi | 460 | 67 | 34-32 | $+3,154 | +7.6% |
+| keeptheblueflag | 352 | 252 | 133-119 | $+2,950 | +8.6% |
 | Flaznorp | 1962 | 905 | 498-405 | $+2,900 | +1.5% |
 | BreakTheBank | 86 | 42 | 26-16 | $+2,249 | +26.8% |
-| HomeRunHazard | 1002 | 190 | 99-89 | $+1,915 | +2.2% |
+| HomeRunHazard | 1006 | 190 | 99-89 | $+1,915 | +2.2% |
 | justwins | 34 | 30 | 21-9 | $+1,389 | +44.8% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -72,7 +72,7 @@ By price paid (game W-L, ROI)
 | cigarettes | 69 | 45 | 23-22 | $+508 | +7.6% |
 | taylorsversion | 12 | 7 | 5-2 | $+460 | +46.0% |
 | sinasinner | 25 | 21 | 13-8 | $+450 | +18.7% |
-| Multicoloured-Serf | 322 | 133 | 70-61 | $+406 | +1.3% |
+| Multicoloured-Serf | 325 | 133 | 70-61 | $+406 | +1.3% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
@@ -91,14 +91,14 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 43 | 32 | 14-18 | $-126 | -2.9% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
-| hewhodoesit | 44 | 27 | 14-13 | $-222 | -5.2% |
+| hewhodoesit | 45 | 27 | 14-13 | $-222 | -5.2% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
-| CUTJALENHURTS | 90 | 63 | 34-29 | $-296 | -3.4% |
+| CUTJALENHURTS | 92 | 63 | 34-29 | $-296 | -3.4% |
 | AnonymousUsername | 284 | 175 | 90-85 | $-344 | -1.3% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | chubbytoro | 67 | 42 | 19-23 | $-960 | -15.7% |
-| nigiri99 | 969 | 382 | 211-170 | $-1,302 | -1.4% |
+| nigiri99 | 971 | 382 | 211-170 | $-1,302 | -1.4% |
 | 0x2c33 | 193 | 142 | 68-74 | $-1,501 | -7.9% |
 | robloxgamblemaster-2008- | 72 | 43 | 15-28 | $-2,086 | -29.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Spread: Knicks (-1.5) → Knicks @ 48¢ — open
+- crowd_3: Spread: Suns (-1.5) → Suns @ 48¢ — open
 - conviction: Heat vs. Thunder: O/U 225.5 → Under @ 48¢ [HomeRunHazard] — open
 - conviction: Heat vs. Thunder: O/U 226.5 → Under @ 50¢ [HomeRunHazard] — open
 - crowd_3: Knicks vs. Suns: O/U 212.5 → Over @ 50¢ — open
@@ -145,7 +147,5 @@ By price paid (game W-L, ROI)
 - pre:follow:BreakTheBank: USC vs. Ole Miss: O/U 71.5 → Under @ 52¢ [BreakTheBank] — open
 - unanimous_2: Spread: Bengals (-13.5) → Ravens @ 56¢ — open
 - conviction: Spread: Knicks (-2.5) → Suns @ 57¢ [HomeRunHazard] — open
-- conviction: Knicks vs. Suns → Knicks @ 46¢ [Multicoloured-Serf] — open
-- unanimous_2: Knicks vs. Suns → Knicks @ 46¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
