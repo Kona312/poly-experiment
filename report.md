@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 00:36
+Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 00:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 51 | 44 | 24-20 | 55% | 59¢ | $-216 | -4.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 241 | 113 | 65-48 | 58% | 54¢ | $+2,923 | +12.9% |
+| crowd_3 | 243 | 113 | 65-48 | 58% | 54¢ | $+2,923 | +12.9% |
 | money_and_crowd ⭐ | 23 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
 | whale_100k | 73 | 59 | 25-34 | 42% | 54¢ | $-999 | -13.7% |
 | follow:BreakTheBank ⭐ | 64 | 30 | 18-12 | 60% | 50¢ | $+1,411 | +22.8% |
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 306 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 532 | 263 | 130-133 | 49% | 55¢ | $-288 | -0.6% |
+| unanimous_2 | 533 | 263 | 130-133 | 49% | 55¢ | $-288 | -0.6% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
 | conviction | 715 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
 | follow:BreakTheBank | 79 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
@@ -96,10 +96,10 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 82 | 59 | 32-27 | $-264 | -3.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | 0x492442EaB586F242B53bDa | 38 | 28 | 11-17 | $-455 | -12.0% |
-| nigiri99 | 903 | 350 | 197-153 | $-502 | -0.6% |
+| nigiri99 | 904 | 350 | 197-153 | $-502 | -0.6% |
 | chubbytoro | 54 | 36 | 16-20 | $-966 | -18.9% |
 | 0x2c33 | 189 | 139 | 67-72 | $-1,347 | -7.2% |
-| robloxgamblemaster-2008- | 59 | 33 | 11-22 | $-1,495 | -26.2% |
+| robloxgamblemaster-2008- | 60 | 33 | 11-22 | $-1,495 | -26.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -121,6 +121,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Celtics vs. Bulls: O/U 230.5 → Over @ 42¢ — open
+- pre:crowd_3: Celtics vs. Bulls → Celtics @ 84¢ — open
+- pre:crowd_3: Spread: Celtics (-12.5) → Celtics @ 50¢ — open
 - pre:crowd_3: Miami (FL) vs. Utah → Miami (FL) @ 50¢ — open
 - pre:crowd_3: Spread: Raptors (-8.5) → Wizards @ 54¢ — open
 - conviction: Celtics vs. Bulls: O/U 226.5 → Under @ 48¢ [Multicoloured-Serf] — open
@@ -143,8 +146,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Bears (-5.5) → Lions @ 50¢ [HomeRunHazard] — open
 - conviction: Pelicans vs. Pistons: O/U 214.5 → Over @ 56¢ [HomeRunHazard] — open
 - pre:crowd_3: Spread: Pistons (-11.5) → Pelicans @ 55¢ — open
-- pre:crowd_3: Spread: Pistons (-9.5) → Pistons @ 52¢ — open
-- pre:crowd_3: Pelicans vs. Pistons: O/U 219.5 → Under @ 55¢ — open
-- pre:crowd_3: Spread: Pistons (-8.5) → Pistons @ 56¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
