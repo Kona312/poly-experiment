@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 22:06
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 22:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 567 | 279 | 139-140 | 50% | 55¢ | $-60 | -0.1% |
 | whale_100k | 105 | 84 | 44-40 | 52% | 54¢ | $+321 | +3.1% |
-| conviction | 767 | 321 | 168-152 | 52% | 58¢ | $-357 | -0.5% |
+| conviction | 768 | 321 | 168-152 | 52% | 58¢ | $-357 | -0.5% |
 | follow:BreakTheBank | 86 | 40 | 26-14 | 65% | 50¢ | $+2,549 | +31.5% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 455 | 63 | 32-30 | $+3,064 | +7.6% |
+| mooseborzoi | 456 | 63 | 32-30 | $+3,064 | +7.6% |
 | keeptheblueflag | 351 | 247 | 130-117 | $+2,889 | +8.6% |
-| Flaznorp | 1959 | 902 | 496-404 | $+2,879 | +1.5% |
+| Flaznorp | 1960 | 902 | 496-404 | $+2,879 | +1.5% |
 | BreakTheBank | 86 | 40 | 26-14 | $+2,549 | +31.5% |
 | justwins | 34 | 30 | 21-9 | $+1,389 | +44.8% |
-| HomeRunHazard | 995 | 179 | 93-84 | $+1,323 | +1.6% |
+| HomeRunHazard | 996 | 180 | 93-85 | $+1,217 | +1.5% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
@@ -95,8 +95,8 @@ By price paid (game W-L, ROI)
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | 0x492442EaB586F242B53bDa | 43 | 30 | 12-18 | $-449 | -11.2% |
-| nigiri99 | 964 | 375 | 209-165 | $-601 | -0.7% |
-| CUTJALENHURTS | 89 | 61 | 32-29 | $-604 | -7.3% |
+| CUTJALENHURTS | 90 | 61 | 32-29 | $-604 | -7.3% |
+| nigiri99 | 964 | 376 | 209-166 | $-701 | -0.8% |
 | AnonymousUsername | 284 | 172 | 87-85 | $-755 | -2.8% |
 | chubbytoro | 67 | 40 | 18-22 | $-762 | -13.4% |
 | 0x2c33 | 193 | 142 | 68-74 | $-1,501 | -7.9% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Ravens vs. Bengals → Bengals @ 84¢ [CUTJALENHURTS] — open
 - conviction: Spread: Calgary Flames (-1.5) → Winnipeg Jets @ 74¢ [HomeRunHazard] — open
 - crowd_3: Colorado Avalanche vs. Utah → Utah @ 44¢ — open
 - crowd_3: Nets vs. Kings → Kings @ 34¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: USC vs. Ole Miss: O/U 69.5 → Over @ 54¢ [HomeRunHazard] — open
 - follow:BreakTheBank: USC vs. Ole Miss: O/U 71.5 → Under @ 52¢ [BreakTheBank] — open
 - conviction: USC vs. Ole Miss: O/U 71.5 → Over @ 48¢ [HomeRunHazard] — open
-- unanimous_2: Spread: Cavaliers (-12.5) → Clippers @ 57¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
