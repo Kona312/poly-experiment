@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 04:08
+Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 04:24
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 310 | 145 | 82-63 | 57% | 54¢ | $+4,028 | +13.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 536 | 268 | 134-134 | 50% | 55¢ | $+232 | +0.5% |
+| unanimous_2 | 538 | 268 | 134-134 | 50% | 55¢ | $+232 | +0.5% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
 | conviction | 719 | 311 | 161-149 | 52% | 58¢ | $-881 | -1.3% |
 | follow:BreakTheBank | 80 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1866 | 868 | 474-392 | $+2,909 | +1.6% |
-| HomeRunHazard | 832 | 153 | 81-70 | $+2,387 | +3.3% |
+| Flaznorp | 1866 | 870 | 476-392 | $+3,046 | +1.7% |
+| keeptheblueflag | 335 | 241 | 125-116 | $+2,400 | +7.3% |
 | BreakTheBank | 80 | 37 | 24-13 | $+2,375 | +30.8% |
-| keeptheblueflag | 335 | 240 | 124-116 | $+2,317 | +7.1% |
-| mooseborzoi | 407 | 58 | 28-29 | $+1,921 | +5.3% |
+| HomeRunHazard | 833 | 158 | 83-73 | $+2,018 | +2.7% |
+| mooseborzoi | 410 | 58 | 28-29 | $+1,921 | +5.3% |
 | Multicoloured-Serf | 298 | 125 | 67-56 | $+1,461 | +5.2% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
@@ -76,10 +76,10 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | taylorsversion | 6 | 2 | 2-0 | $+251 | +62.7% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
-| nigiri99 | 913 | 362 | 205-156 | $+153 | +0.2% |
 | skk1ch | 18 | 16 | 9-7 | $+143 | +8.4% |
 | surfandturf | 52 | 43 | 19-24 | $+105 | +2.1% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
+| nigiri99 | 913 | 363 | 205-157 | $+53 | +0.1% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | 0xf5592765133941c40C77e5 | 27 | 13 | 8-5 | $+51 | +2.2% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -121,6 +121,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: UCLA (-8.5) → UCLA @ 54¢ — open
+- unanimous_2: Spread: UCLA (-9.5) → UCLA @ 52¢ — open
 - unanimous_2: Spread: Florida (-2.5) → Florida @ 50¢ — open
 - crowd_3: Spread: Florida (-2.5) → Florida @ 50¢ — open
 - conviction: Rockets vs. Warriors: O/U 224.5 → Over @ 46¢ [robloxgamblemaster-2008-] — open
@@ -144,7 +146,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Knicks vs. Jazz: O/U 227.5 → Under @ 57¢ — open
 - conviction: Spread: Rockets (-4.5) → Rockets @ 50¢ [CUTJALENHURTS] — open
 - unanimous_2: Celtics vs. Bulls: O/U 230.5 → Over @ 42¢ — lost (-100)
-- pre:crowd_3: Celtics vs. Bulls → Celtics @ 84¢ — won (+20)
-- pre:crowd_3: Spread: Celtics (-12.5) → Celtics @ 50¢ — won (+102)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
