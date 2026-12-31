@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 21:36
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 21:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 331 | 151 | 83-68 | 55% | 54¢ | $+3,237 | +10.3% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 566 | 277 | 138-139 | 50% | 55¢ | $+38 | +0.1% |
+| unanimous_2 | 566 | 278 | 138-140 | 50% | 55¢ | $-62 | -0.1% |
 | whale_100k | 105 | 84 | 44-40 | 52% | 54¢ | $+321 | +3.1% |
-| conviction | 765 | 319 | 166-152 | 52% | 58¢ | $-648 | -0.9% |
+| conviction | 766 | 319 | 166-152 | 52% | 58¢ | $-648 | -0.9% |
 | follow:BreakTheBank | 86 | 40 | 26-14 | 65% | 50¢ | $+2,549 | +31.5% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-10 (+78%) | 62-66 (+5%) | 31-6 (+8%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-23 (+12%) | 111-124 (-1%) | 52-13 (+1%) | 5-1 (-9%) |
+| unanimous_2 | 15-23 (+12%) | 111-125 (-1%) | 52-13 (+1%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 39-31 (+5%) | 10-2 (+4%) | — |
 | conviction | 16-25 (+10%) | 121-136 (-2%) | 65-17 (+3%) | 39-4 (-3%) |
 | follow:BreakTheBank | 1-10 (-76%) | 25-10 (+54%) | 6-0 (+28%) | — |
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 349 | 247 | 130-117 | $+2,889 | +8.6% |
 | Flaznorp | 1959 | 901 | 495-404 | $+2,865 | +1.5% |
 | BreakTheBank | 86 | 40 | 26-14 | $+2,549 | +31.5% |
-| HomeRunHazard | 993 | 175 | 92-81 | $+1,663 | +2.1% |
+| HomeRunHazard | 993 | 176 | 92-82 | $+1,563 | +1.9% |
 | justwins | 34 | 30 | 21-9 | $+1,389 | +44.8% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -97,8 +97,8 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 43 | 30 | 12-18 | $-449 | -11.2% |
 | AnonymousUsername | 283 | 170 | 86-84 | $-595 | -2.3% |
 | CUTJALENHURTS | 89 | 61 | 32-29 | $-604 | -7.3% |
-| nigiri99 | 962 | 374 | 208-165 | $-614 | -0.7% |
-| chubbytoro | 67 | 38 | 17-21 | $-953 | -17.6% |
+| nigiri99 | 963 | 374 | 208-165 | $-614 | -0.7% |
+| chubbytoro | 67 | 39 | 17-22 | $-1,053 | -19.1% |
 | 0x2c33 | 193 | 142 | 68-74 | $-1,501 | -7.9% |
 | robloxgamblemaster-2008- | 71 | 40 | 14-26 | $-1,910 | -28.5% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Notre Dame (-10.5) → Notre Dame @ 47¢ [HomeRunHazard] — open
 - unanimous_2: Nets vs. Kings: O/U 222.5 → Under @ 46¢ — open
 - conviction: Spread: West Florida Argonauts (-13.5) → Eastern Kentucky Colonels @ 90¢ [Flaznorp] — open
 - crowd_3: Spread: Notre Dame (-10.5) → Notre Dame @ 46¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Cavaliers (-11.5) → Clippers @ 55¢ — open
 - pre:crowd_3: Bucks vs. Hawks → Hawks @ 82¢ — open
 - conviction: Clippers vs. Cavaliers → Cavaliers @ 80¢ [HomeRunHazard] — open
-- pre:crowd_3: Clippers vs. Cavaliers → Clippers @ 20¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
