@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 118 traders watched · updated Dec 31 00:06
+Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 00:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,10 +10,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 51 | 44 | 24-20 | 55% | 59¢ | $-216 | -4.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 234 | 113 | 65-48 | 58% | 54¢ | $+2,923 | +12.9% |
+| crowd_3 | 241 | 113 | 65-48 | 58% | 54¢ | $+2,923 | +12.9% |
 | money_and_crowd ⭐ | 23 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
 | whale_100k | 73 | 59 | 25-34 | 42% | 54¢ | $-999 | -13.7% |
-| follow:BreakTheBank ⭐ | 62 | 30 | 18-12 | 60% | 50¢ | $+1,411 | +22.8% |
+| follow:BreakTheBank ⭐ | 64 | 30 | 18-12 | 60% | 50¢ | $+1,411 | +22.8% |
 
 By price paid (game W-L, ROI)
 
@@ -32,13 +32,13 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
-| crowd_3 | 305 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
+| crowd_3 | 306 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 531 | 263 | 130-133 | 49% | 55¢ | $-288 | -0.6% |
+| unanimous_2 | 532 | 263 | 130-133 | 49% | 55¢ | $-288 | -0.6% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
-| conviction | 713 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
-| follow:BreakTheBank | 77 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
+| conviction | 715 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
+| follow:BreakTheBank | 79 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
 By price paid (game W-L, ROI)
@@ -60,11 +60,11 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | Flaznorp | 1856 | 857 | 466-389 | $+2,419 | +1.3% |
-| BreakTheBank | 77 | 37 | 24-13 | $+2,375 | +30.8% |
+| BreakTheBank | 79 | 37 | 24-13 | $+2,375 | +30.8% |
 | keeptheblueflag | 335 | 233 | 121-112 | $+2,256 | +7.1% |
-| mooseborzoi | 403 | 54 | 25-28 | $+1,799 | +5.4% |
-| Multicoloured-Serf | 297 | 121 | 65-54 | $+1,660 | +6.2% |
-| HomeRunHazard | 807 | 137 | 71-64 | $+1,630 | +2.4% |
+| mooseborzoi | 404 | 54 | 25-28 | $+1,799 | +5.4% |
+| Multicoloured-Serf | 298 | 121 | 65-54 | $+1,660 | +6.2% |
+| HomeRunHazard | 809 | 137 | 71-64 | $+1,630 | +2.4% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -96,10 +96,10 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 82 | 59 | 32-27 | $-264 | -3.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | 0x492442EaB586F242B53bDa | 38 | 28 | 11-17 | $-455 | -12.0% |
-| nigiri99 | 901 | 350 | 197-153 | $-502 | -0.6% |
+| nigiri99 | 902 | 350 | 197-153 | $-502 | -0.6% |
 | chubbytoro | 54 | 36 | 16-20 | $-966 | -18.9% |
 | 0x2c33 | 189 | 139 | 67-72 | $-1,347 | -7.2% |
-| robloxgamblemaster-2008- | 58 | 33 | 11-22 | $-1,495 | -26.2% |
+| robloxgamblemaster-2008- | 59 | 33 | 11-22 | $-1,495 | -26.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -121,6 +121,21 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Miami (FL) vs. Utah → Miami (FL) @ 50¢ — open
+- pre:crowd_3: Spread: Raptors (-8.5) → Wizards @ 54¢ — open
+- conviction: Celtics vs. Bulls: O/U 226.5 → Under @ 48¢ [Multicoloured-Serf] — open
+- conviction: 76ers vs. Suns: O/U 221.5 → Over @ 50¢ [mooseborzoi] — open
+- pre:crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
+- unanimous_2: Spread: Rockets (-4.5) → Warriors @ 48¢ — open
+- pre:crowd_3: Miami (FL) vs. Utah: O/U 63.5 → Under @ 57¢ — open
+- pre:crowd_3: Spread: Raptors (-7.5) → Wizards @ 50¢ — open
+- pre:crowd_3: Spread: Miami (FL) (-1.5) → Miami (FL) @ 46¢ — open
+- pre:follow:BreakTheBank: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ [BreakTheBank] — open
+- pre:crowd_3: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ — open
+- follow:BreakTheBank: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ [BreakTheBank] — open
+- crowd_3: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ — open
+- pre:follow:BreakTheBank: Miami (FL) vs. Utah: O/U 59.5 → Under @ 46¢ [BreakTheBank] — open
+- follow:BreakTheBank: Miami (FL) vs. Utah: O/U 59.5 → Under @ 46¢ [BreakTheBank] — open
 - conviction: Wizards vs. Raptors: O/U 218.5 → Under @ 50¢ [HomeRunHazard] — open
 - crowd_3: Miami (FL) vs. Utah → Miami (FL) @ 50¢ — open
 - conviction: Miami (FL) vs. Utah: O/U 59.5 → Over @ 54¢ [HomeRunHazard] — open
@@ -131,20 +146,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Pistons (-9.5) → Pistons @ 52¢ — open
 - pre:crowd_3: Pelicans vs. Pistons: O/U 219.5 → Under @ 55¢ — open
 - pre:crowd_3: Spread: Pistons (-8.5) → Pistons @ 56¢ — open
-- pre:crowd_3: Pelicans vs. Pistons → Pistons @ 80¢ — open
-- pre:crowd_3: Spread: Pistons (-10.5) → Pistons @ 48¢ — open
-- conviction: Wizards vs. Raptors: O/U 219.5 → Over @ 48¢ [HomeRunHazard] — open
-- crowd_3: Spread: Miami (FL) (-1.5) → Miami (FL) @ 48¢ — open
-- conviction: Spread: Pistons (-11.5) → Pelicans @ 55¢ [0xf5592765133941c40C77e5] — open
-- crowd_3: Spread: Pistons (-11.5) → Pelicans @ 55¢ — open
-- conviction: Louisville Cardinals vs. Virginia Tech Hokies → Louisville Cardinals @ 52¢ [nigiri99] — open
-- unanimous_2: Spread: Utah (-1.5) → Utah @ 48¢ — open
-- unanimous_2: Wizards vs. Raptors: O/U 218.5 → Under @ 50¢ — open
-- crowd_3: Spread: Raptors (-8.5) → Wizards @ 54¢ — open
-- crowd_3: Spread: Pistons (-10.5) → Pistons @ 52¢ — open
-- crowd_3: Spread: Raptors (-7.5) → Wizards @ 48¢ — open
-- conviction: Knicks vs. Jazz → Knicks @ 66¢ [chubbytoro] — open
-- unanimous_2: Pelicans vs. Pistons: O/U 216.5 → Under @ 48¢ — open
-- conviction: Buffalo Sabres vs. Florida Panthers → Florida Panthers @ 64¢ [chubbytoro] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
