@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 01:06
+Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 01:21
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 533 | 263 | 130-133 | 49% | 55¢ | $-288 | -0.6% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
-| conviction | 715 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
+| conviction | 716 | 306 | 159-146 | 52% | 58¢ | $-748 | -1.1% |
 | follow:BreakTheBank | 79 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -59,17 +59,17 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1857 | 858 | 467-389 | $+2,469 | +1.4% |
+| Flaznorp | 1857 | 860 | 469-389 | $+2,533 | +1.4% |
 | BreakTheBank | 79 | 37 | 24-13 | $+2,375 | +30.8% |
-| keeptheblueflag | 335 | 233 | 121-112 | $+2,256 | +7.1% |
+| keeptheblueflag | 335 | 234 | 122-112 | $+2,343 | +7.4% |
 | mooseborzoi | 404 | 54 | 25-28 | $+1,799 | +5.4% |
 | Multicoloured-Serf | 298 | 121 | 65-54 | $+1,660 | +6.2% |
-| HomeRunHazard | 810 | 137 | 71-64 | $+1,630 | +2.4% |
+| HomeRunHazard | 810 | 139 | 72-65 | $+1,454 | +2.2% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 68 | 45 | 23-22 | $+508 | +7.6% |
-| hewhodoesit | 36 | 20 | 12-8 | $+436 | +13.2% |
+| hewhodoesit | 37 | 20 | 12-8 | $+436 | +13.2% |
 | sinasinner | 24 | 20 | 12-8 | $+370 | +16.1% |
 | S-Works | 4 | 4 | 3-1 | $+356 | +88.9% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
-| CUTJALENHURTS | 82 | 59 | 32-27 | $-264 | -3.4% |
+| CUTJALENHURTS | 83 | 59 | 32-27 | $-264 | -3.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | 0x492442EaB586F242B53bDa | 38 | 28 | 11-17 | $-455 | -12.0% |
 | nigiri99 | 904 | 351 | 198-153 | $-492 | -0.6% |
@@ -121,6 +121,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Rockets (-4.5) → Rockets @ 50¢ [CUTJALENHURTS] — open
 - unanimous_2: Celtics vs. Bulls: O/U 230.5 → Over @ 42¢ — open
 - pre:crowd_3: Celtics vs. Bulls → Celtics @ 84¢ — open
 - pre:crowd_3: Spread: Celtics (-12.5) → Celtics @ 50¢ — open
@@ -145,6 +146,5 @@ By price paid (game W-L, ROI)
 - conviction: Rockets vs. Warriors → Rockets @ 64¢ [Multicoloured-Serf] — open
 - conviction: Spread: Bears (-5.5) → Lions @ 50¢ [HomeRunHazard] — open
 - conviction: Pelicans vs. Pistons: O/U 214.5 → Over @ 56¢ [HomeRunHazard] — open
-- pre:crowd_3: Spread: Pistons (-11.5) → Pelicans @ 55¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
