@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 15:31
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 15:47
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 313 | 150 | 82-68 | 55% | 54¢ | $+3,206 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 548 | 275 | 137-138 | 50% | 55¢ | $+116 | +0.2% |
+| unanimous_2 | 548 | 276 | 137-139 | 50% | 55¢ | $+16 | +0.0% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
-| conviction | 729 | 317 | 164-152 | 52% | 58¢ | $-1,132 | -1.6% |
+| conviction | 730 | 317 | 164-152 | 52% | 58¢ | $-1,132 | -1.6% |
 | follow:BreakTheBank | 80 | 39 | 26-13 | 67% | 50¢ | $+2,649 | +33.1% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-10 (+78%) | 62-66 (+5%) | 30-6 (+7%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-23 (+12%) | 111-122 (-1%) | 51-13 (+1%) | 5-1 (-9%) |
+| unanimous_2 | 15-23 (+12%) | 111-123 (-1%) | 51-13 (+1%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 38-31 (+4%) | 10-2 (+4%) | — |
 | conviction | 15-25 (+6%) | 120-136 (-3%) | 65-17 (+3%) | 39-4 (-3%) |
 | follow:BreakTheBank | 1-10 (-76%) | 25-9 (+57%) | 6-0 (+28%) | — |
@@ -60,14 +60,14 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | keeptheblueflag | 339 | 246 | 130-116 | $+2,891 | +8.6% |
-| mooseborzoi | 428 | 62 | 31-30 | $+2,745 | +7.0% |
+| mooseborzoi | 430 | 62 | 31-30 | $+2,745 | +7.0% |
 | BreakTheBank | 80 | 39 | 26-13 | $+2,649 | +33.1% |
-| Flaznorp | 1921 | 889 | 486-401 | $+2,444 | +1.3% |
-| HomeRunHazard | 913 | 172 | 89-81 | $+1,376 | +1.7% |
+| Flaznorp | 1921 | 892 | 487-403 | $+2,322 | +1.2% |
+| HomeRunHazard | 914 | 172 | 89-81 | $+1,376 | +1.7% |
 | justwins | 32 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| Venusian | 91 | 49 | 30-19 | $+763 | +8.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
+| Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 68 | 45 | 23-22 | $+508 | +7.6% |
 | taylorsversion | 9 | 3 | 3-0 | $+451 | +75.1% |
@@ -97,7 +97,7 @@ By price paid (game W-L, ROI)
 | AnonymousUsername | 273 | 169 | 86-83 | $-489 | -1.9% |
 | 0x492442EaB586F242B53bDa | 39 | 29 | 11-18 | $-555 | -14.2% |
 | CUTJALENHURTS | 83 | 61 | 32-29 | $-604 | -7.3% |
-| nigiri99 | 913 | 371 | 207-163 | $-605 | -0.7% |
+| nigiri99 | 914 | 371 | 207-163 | $-605 | -0.7% |
 | chubbytoro | 58 | 38 | 17-21 | $-953 | -17.6% |
 | 0x2c33 | 191 | 142 | 68-74 | $-1,501 | -7.9% |
 | robloxgamblemaster-2008- | 66 | 39 | 13-26 | $-2,016 | -30.5% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Florida vs. Nebraska → Florida @ 54¢ [mooseborzoi] — open
 - conviction: Bucks vs. Hawks: O/U 229.5 → Over @ 48¢ [HomeRunHazard] — open
 - conviction: Bucks vs. Hawks: O/U 228.5 → Over @ 50¢ [HomeRunHazard] — open
 - unanimous_2: Spread: Spurs (-8.5) → Spurs @ 52¢ — open
@@ -137,7 +138,7 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Pacers (-3.5) → Magic @ 56¢ [mooseborzoi] — open
 - unanimous_2: Spurs vs. Hornets: O/U 207.5 → Under @ 50¢ — open
 - conviction: Spread: Nuggets (-4.5) → Timberwolves @ 58¢ [HomeRunHazard] — open
-- unanimous_2: Will Al Ettifaq Saudi Club win on 2026-12-31? → No @ 46¢ — open
+- unanimous_2: Will Al Ettifaq Saudi Club win on 2026-12-31? → No @ 46¢ — lost (-100)
 - unanimous_2: Montreal Canadiens vs. Tampa Bay Lightning → Tampa Bay Lightning @ 48¢ — open
 - unanimous_2: Nuggets vs. Timberwolves → Nuggets @ 55¢ — open
 - crowd_3: Bucks vs. Hawks → Hawks @ 80¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Spurs vs. Hornets: O/U 209.5 → Under @ 54¢ [mooseborzoi] — open
 - conviction: Lakers vs. Pelicans → Lakers @ 86¢ [HomeRunHazard] — open
 - unanimous_2: Spread: UCLA (-8.5) → UCLA @ 54¢ — open
-- unanimous_2: Spread: UCLA (-9.5) → UCLA @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
