@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 20:06
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 20:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 330 | 150 | 82-68 | 55% | 54¢ | $+3,206 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 564 | 276 | 137-139 | 50% | 55¢ | $+16 | +0.0% |
+| unanimous_2 | 565 | 276 | 137-139 | 50% | 55¢ | $+16 | +0.0% |
 | whale_100k | 105 | 83 | 43-40 | 52% | 54¢ | $+215 | +2.1% |
-| conviction | 761 | 318 | 165-152 | 52% | 58¢ | $-943 | -1.3% |
+| conviction | 762 | 318 | 165-152 | 52% | 58¢ | $-943 | -1.3% |
 | follow:BreakTheBank | 86 | 39 | 26-13 | 67% | 50¢ | $+2,649 | +33.1% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -60,10 +60,10 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | keeptheblueflag | 347 | 246 | 130-116 | $+2,891 | +8.6% |
-| Flaznorp | 1944 | 900 | 494-404 | $+2,802 | +1.5% |
+| Flaznorp | 1947 | 900 | 494-404 | $+2,802 | +1.5% |
 | mooseborzoi | 453 | 62 | 31-30 | $+2,745 | +7.0% |
 | BreakTheBank | 86 | 39 | 26-13 | $+2,649 | +33.1% |
-| HomeRunHazard | 975 | 172 | 89-81 | $+1,376 | +1.7% |
+| HomeRunHazard | 978 | 172 | 89-81 | $+1,376 | +1.7% |
 | justwins | 33 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -85,7 +85,7 @@ By price paid (game W-L, ROI)
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
-| ax2026 | 10 | 9 | 4-5 | $-88 | -9.7% |
+| ax2026 | 11 | 9 | 4-5 | $-88 | -9.7% |
 | bobobobooo | 2 | 1 | 0-1 | $-100 | -100.0% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
@@ -122,6 +122,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Bengals (-13.5) → Ravens @ 56¢ — open
+- conviction: Spread: Knicks (-2.5) → Suns @ 57¢ [HomeRunHazard] — open
 - conviction: Knicks vs. Suns → Knicks @ 46¢ [Multicoloured-Serf] — open
 - unanimous_2: Knicks vs. Suns → Knicks @ 46¢ — open
 - crowd_3: Knicks vs. Suns → Knicks @ 46¢ — open
@@ -145,7 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Magic vs. Pacers → Pacers @ 52¢ — open
 - follow:BreakTheBank: Magic vs. Pacers → Pacers @ 52¢ [BreakTheBank] — open
 - pre:whale_100k: Magic vs. Pacers → Magic @ 48¢ [0x492442EaB586F242B53bDa] — open
-- whale_100k: Magic vs. Pacers → Magic @ 48¢ [0x492442EaB586F242B53bDa] — open
-- pre:follow:BreakTheBank: Spread: Hawks (-11.5) → Bucks @ 50¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
