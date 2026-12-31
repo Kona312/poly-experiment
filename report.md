@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 09:39
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 09:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 311 | 150 | 82-68 | 55% | 54¢ | $+3,206 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 540 | 274 | 136-138 | 50% | 55¢ | $+56 | +0.1% |
+| unanimous_2 | 540 | 275 | 137-138 | 50% | 55¢ | $+116 | +0.2% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
 | conviction | 721 | 317 | 164-152 | 52% | 58¢ | $-1,132 | -1.6% |
 | follow:BreakTheBank | 80 | 39 | 26-13 | 67% | 50¢ | $+2,649 | +33.1% |
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-10 (+78%) | 62-66 (+5%) | 30-6 (+7%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-23 (+12%) | 110-122 (-1%) | 51-13 (+1%) | 5-1 (-9%) |
+| unanimous_2 | 15-23 (+12%) | 111-122 (-1%) | 51-13 (+1%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 38-31 (+4%) | 10-2 (+4%) | — |
 | conviction | 15-25 (+6%) | 120-136 (-3%) | 65-17 (+3%) | 39-4 (-3%) |
 | follow:BreakTheBank | 1-10 (-76%) | 25-9 (+57%) | 6-0 (+28%) | — |
@@ -59,8 +59,8 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1883 | 877 | 481-394 | $+2,900 | +1.6% |
-| keeptheblueflag | 335 | 245 | 129-116 | $+2,831 | +8.5% |
+| Flaznorp | 1886 | 877 | 481-394 | $+2,960 | +1.6% |
+| keeptheblueflag | 335 | 246 | 130-116 | $+2,891 | +8.6% |
 | mooseborzoi | 415 | 62 | 31-30 | $+2,745 | +7.0% |
 | BreakTheBank | 80 | 39 | 26-13 | $+2,649 | +33.1% |
 | HomeRunHazard | 863 | 172 | 89-81 | $+1,376 | +1.7% |
