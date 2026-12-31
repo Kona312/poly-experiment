@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 02:36
+Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 02:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 51 | 44 | 24-20 | 55% | 59¢ | $-216 | -4.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 247 | 114 | 65-49 | 57% | 54¢ | $+2,894 | +12.7% |
+| crowd_3 | 252 | 114 | 65-49 | 57% | 54¢ | $+2,894 | +12.7% |
 | money_and_crowd ⭐ | 23 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
 | whale_100k | 73 | 59 | 25-34 | 42% | 54¢ | $-999 | -13.7% |
 | follow:BreakTheBank ⭐ | 65 | 30 | 18-12 | 60% | 51¢ | $+1,411 | +22.8% |
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 309 | 142 | 81-61 | 57% | 54¢ | $+3,995 | +14.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 534 | 264 | 130-134 | 49% | 55¢ | $-421 | -0.8% |
+| unanimous_2 | 535 | 264 | 130-134 | 49% | 55¢ | $-421 | -0.8% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
-| conviction | 717 | 307 | 159-147 | 52% | 58¢ | $-879 | -1.3% |
+| conviction | 719 | 307 | 159-147 | 52% | 58¢ | $-879 | -1.3% |
 | follow:BreakTheBank | 80 | 37 | 24-13 | 65% | 50¢ | $+2,375 | +30.8% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1862 | 860 | 469-389 | $+2,533 | +1.4% |
+| Flaznorp | 1863 | 861 | 470-389 | $+2,674 | +1.5% |
 | BreakTheBank | 80 | 37 | 24-13 | $+2,375 | +30.8% |
 | keeptheblueflag | 335 | 234 | 122-112 | $+2,343 | +7.4% |
-| mooseborzoi | 405 | 55 | 26-28 | $+1,977 | +5.8% |
-| HomeRunHazard | 823 | 140 | 73-65 | $+1,769 | +2.6% |
+| mooseborzoi | 406 | 55 | 26-28 | $+1,977 | +5.8% |
+| HomeRunHazard | 824 | 140 | 73-65 | $+1,769 | +2.6% |
 | Multicoloured-Serf | 298 | 122 | 65-55 | $+1,490 | +5.5% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
@@ -71,7 +71,7 @@ By price paid (game W-L, ROI)
 | cigarettes | 68 | 45 | 23-22 | $+508 | +7.6% |
 | sinasinner | 24 | 21 | 13-8 | $+450 | +18.7% |
 | hewhodoesit | 37 | 20 | 12-8 | $+436 | +13.2% |
-| S-Works | 5 | 4 | 3-1 | $+356 | +88.9% |
+| S-Works | 6 | 4 | 3-1 | $+356 | +88.9% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | Venusian | 89 | 43 | 25-18 | $+282 | +3.6% |
 | 0xf5592765133941c40C77e5 | 27 | 12 | 8-4 | $+251 | +12.0% |
@@ -99,7 +99,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 39 | 28 | 11-17 | $-455 | -12.0% |
 | chubbytoro | 54 | 36 | 16-20 | $-966 | -18.9% |
 | 0x2c33 | 191 | 140 | 67-73 | $-1,447 | -7.7% |
-| robloxgamblemaster-2008- | 65 | 33 | 11-22 | $-1,495 | -26.2% |
+| robloxgamblemaster-2008- | 66 | 33 | 11-22 | $-1,495 | -26.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -121,6 +121,14 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Rockets vs. Warriors: O/U 224.5 → Over @ 46¢ [robloxgamblemaster-2008-] — open
+- unanimous_2: Spread: Rockets (-3.5) → Warriors @ 42¢ — open
+- pre:crowd_3: Rockets vs. Warriors: O/U 222.5 → Over @ 50¢ — open
+- conviction: Rockets vs. Warriors: O/U 222.5 → Over @ 50¢ [mooseborzoi] — open
+- pre:crowd_3: Spread: Rockets (-8.5) → Warriors @ 60¢ — open
+- pre:crowd_3: Rockets vs. Warriors → Rockets @ 66¢ — open
+- pre:crowd_3: Spread: Rockets (-4.5) → Warriors @ 48¢ — open
+- pre:crowd_3: Spread: Rockets (-7.5) → Warriors @ 57¢ — open
 - unanimous_2: Spurs vs. Hornets → Spurs @ 76¢ — open
 - pre:crowd_3: Seattle Kraken vs. Vancouver Canucks → Seattle Kraken @ 52¢ — open
 - crowd_3: Seattle Kraken vs. Vancouver Canucks → Seattle Kraken @ 52¢ — open
@@ -138,13 +146,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Celtics (-12.5) → Celtics @ 50¢ — open
 - pre:crowd_3: Miami (FL) vs. Utah → Miami (FL) @ 50¢ — open
 - pre:crowd_3: Spread: Raptors (-8.5) → Wizards @ 54¢ — open
-- conviction: Celtics vs. Bulls: O/U 226.5 → Under @ 48¢ [Multicoloured-Serf] — open
-- conviction: 76ers vs. Suns: O/U 221.5 → Over @ 50¢ [mooseborzoi] — open
-- pre:crowd_3: Wizards vs. Raptors → Raptors @ 72¢ — open
-- unanimous_2: Spread: Rockets (-4.5) → Warriors @ 48¢ — open
-- pre:crowd_3: Miami (FL) vs. Utah: O/U 63.5 → Under @ 57¢ — open
-- pre:crowd_3: Spread: Raptors (-7.5) → Wizards @ 50¢ — open
-- pre:crowd_3: Spread: Miami (FL) (-1.5) → Miami (FL) @ 46¢ — open
-- pre:follow:BreakTheBank: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
