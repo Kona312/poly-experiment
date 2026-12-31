@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 10:50
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 11:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | keeptheblueflag | 335 | 246 | 130-116 | $+2,891 | +8.6% |
-| Flaznorp | 1896 | 880 | 482-396 | $+2,801 | +1.5% |
+| Flaznorp | 1897 | 880 | 482-396 | $+2,801 | +1.5% |
 | mooseborzoi | 416 | 62 | 31-30 | $+2,745 | +7.0% |
 | BreakTheBank | 80 | 39 | 26-13 | $+2,649 | +33.1% |
 | HomeRunHazard | 865 | 172 | 89-81 | $+1,376 | +1.7% |
