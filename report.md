@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 06:28
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 06:44
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 310 | 150 | 82-68 | 55% | 54¢ | $+3,206 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 539 | 273 | 136-137 | 50% | 55¢ | $+156 | +0.3% |
+| unanimous_2 | 540 | 273 | 136-137 | 50% | 55¢ | $+156 | +0.3% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
 | conviction | 721 | 317 | 164-152 | 52% | 58¢ | $-1,132 | -1.6% |
 | follow:BreakTheBank | 80 | 39 | 26-13 | 67% | 50¢ | $+2,649 | +33.1% |
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 335 | 245 | 129-116 | $+2,831 | +8.5% |
 | mooseborzoi | 413 | 62 | 31-30 | $+2,745 | +7.0% |
 | BreakTheBank | 80 | 39 | 26-13 | $+2,649 | +33.1% |
-| HomeRunHazard | 852 | 171 | 89-80 | $+1,606 | +2.0% |
+| HomeRunHazard | 853 | 171 | 89-80 | $+1,606 | +2.0% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | Venusian | 89 | 49 | 30-19 | $+763 | +8.6% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Bucks vs. Hawks → Hawks @ 80¢ — open
 - unanimous_2: Lions vs. Bears → Bears @ 68¢ — open
 - conviction: Spurs vs. Hornets: O/U 209.5 → Under @ 54¢ [mooseborzoi] — open
 - conviction: Lakers vs. Pelicans → Lakers @ 86¢ [HomeRunHazard] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:follow:BreakTheBank: 76ers vs. Suns → Suns @ 60¢ [BreakTheBank] — won (+68)
 - follow:BreakTheBank: 76ers vs. Suns → Suns @ 60¢ [BreakTheBank] — won (+68)
 - pre:crowd_3: 76ers vs. Suns → 76ers @ 40¢ — lost (-100)
-- crowd_3: Knicks vs. Jazz → Jazz @ 32¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
