@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 08:06
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 08:07
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
-| crowd_3 | 310 | 150 | 82-68 | 55% | 54¢ | $+3,206 | +10.4% |
+| crowd_3 | 311 | 150 | 82-68 | 55% | 54¢ | $+3,206 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 540 | 274 | 136-138 | 50% | 55¢ | $+56 | +0.1% |
@@ -94,7 +94,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 267 | 169 | 86-83 | $-489 | -1.9% |
+| AnonymousUsername | 268 | 169 | 86-83 | $-489 | -1.9% |
 | 0x492442EaB586F242B53bDa | 39 | 29 | 11-18 | $-555 | -14.2% |
 | CUTJALENHURTS | 83 | 61 | 32-29 | $-604 | -7.3% |
 | nigiri99 | 913 | 371 | 207-163 | $-605 | -0.7% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Bucks vs. Hawks → Hawks @ 80¢ — open
 - unanimous_2: Bucks vs. Hawks → Hawks @ 80¢ — open
 - unanimous_2: Lions vs. Bears → Bears @ 68¢ — open
 - conviction: Spurs vs. Hornets: O/U 209.5 → Under @ 54¢ [mooseborzoi] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Suns (-4.5) → Suns @ 46¢ — won (+115)
 - pre:follow:BreakTheBank: 76ers vs. Suns → Suns @ 60¢ [BreakTheBank] — won (+68)
 - follow:BreakTheBank: 76ers vs. Suns → Suns @ 60¢ [BreakTheBank] — won (+68)
-- pre:crowd_3: 76ers vs. Suns → 76ers @ 40¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
