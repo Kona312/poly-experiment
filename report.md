@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 02:06
+Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 02:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 51 | 44 | 24-20 | 55% | 59¢ | $-216 | -4.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 246 | 113 | 65-48 | 58% | 54¢ | $+2,923 | +12.9% |
+| crowd_3 | 247 | 113 | 65-48 | 58% | 54¢ | $+2,923 | +12.9% |
 | money_and_crowd ⭐ | 23 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
 | whale_100k | 73 | 59 | 25-34 | 42% | 54¢ | $-999 | -13.7% |
 | follow:BreakTheBank ⭐ | 65 | 30 | 18-12 | 60% | 51¢ | $+1,411 | +22.8% |
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
-| crowd_3 | 308 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
+| crowd_3 | 309 | 141 | 81-60 | 57% | 54¢ | $+4,223 | +15.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 533 | 263 | 130-133 | 49% | 55¢ | $-288 | -0.6% |
@@ -64,7 +64,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 335 | 234 | 122-112 | $+2,343 | +7.4% |
 | mooseborzoi | 404 | 54 | 25-28 | $+1,799 | +5.4% |
 | Multicoloured-Serf | 298 | 121 | 65-54 | $+1,660 | +6.2% |
-| HomeRunHazard | 819 | 139 | 72-65 | $+1,454 | +2.2% |
+| HomeRunHazard | 821 | 139 | 72-65 | $+1,454 | +2.2% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -88,7 +88,7 @@ By price paid (game W-L, ROI)
 | ax2026 | 9 | 9 | 4-5 | $-88 | -9.7% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
-| AnonymousUsername | 265 | 164 | 85-79 | $-154 | -0.6% |
+| AnonymousUsername | 266 | 164 | 85-79 | $-154 | -0.6% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
@@ -96,10 +96,10 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 83 | 59 | 32-27 | $-264 | -3.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | 0x492442EaB586F242B53bDa | 39 | 28 | 11-17 | $-455 | -12.0% |
-| nigiri99 | 908 | 351 | 198-153 | $-492 | -0.6% |
+| nigiri99 | 909 | 351 | 198-153 | $-492 | -0.6% |
 | chubbytoro | 54 | 36 | 16-20 | $-966 | -18.9% |
 | 0x2c33 | 191 | 139 | 67-72 | $-1,347 | -7.2% |
-| robloxgamblemaster-2008- | 63 | 33 | 11-22 | $-1,495 | -26.2% |
+| robloxgamblemaster-2008- | 65 | 33 | 11-22 | $-1,495 | -26.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -121,6 +121,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Seattle Kraken vs. Vancouver Canucks → Seattle Kraken @ 52¢ — open
+- crowd_3: Seattle Kraken vs. Vancouver Canucks → Seattle Kraken @ 52¢ — open
 - pre:crowd_3: Knicks vs. Jazz: O/U 227.5 → Under @ 56¢ — open
 - conviction: Knicks vs. Jazz: O/U 227.5 → Over @ 44¢ [robloxgamblemaster-2008-] — open
 - pre:crowd_3: Spread: Suns (-4.5) → Suns @ 46¢ — open
@@ -144,7 +146,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Miami (FL) (-1.5) → Miami (FL) @ 46¢ — open
 - pre:follow:BreakTheBank: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ [BreakTheBank] — open
 - pre:crowd_3: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ — open
-- follow:BreakTheBank: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ [BreakTheBank] — open
-- crowd_3: Miami (FL) vs. Utah: O/U 61.5 → Under @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
