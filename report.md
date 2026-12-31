@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 00:20
+Started Dec 14, 2026 · day 17 of 30 · 119 traders watched · updated Dec 31 00:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1856 | 857 | 466-389 | $+2,419 | +1.3% |
+| Flaznorp | 1856 | 858 | 467-389 | $+2,469 | +1.4% |
 | BreakTheBank | 79 | 37 | 24-13 | $+2,375 | +30.8% |
 | keeptheblueflag | 335 | 233 | 121-112 | $+2,256 | +7.1% |
 | mooseborzoi | 404 | 54 | 25-28 | $+1,799 | +5.4% |
 | Multicoloured-Serf | 298 | 121 | 65-54 | $+1,660 | +6.2% |
-| HomeRunHazard | 809 | 137 | 71-64 | $+1,630 | +2.4% |
+| HomeRunHazard | 810 | 137 | 71-64 | $+1,630 | +2.4% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -77,7 +77,7 @@ By price paid (game W-L, ROI)
 | 0xf5592765133941c40C77e5 | 27 | 12 | 8-4 | $+251 | +12.0% |
 | taylorsversion | 6 | 1 | 1-0 | $+164 | +54.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
-| skk1ch | 17 | 16 | 9-7 | $+143 | +8.4% |
+| skk1ch | 18 | 16 | 9-7 | $+143 | +8.4% |
 | surfandturf | 52 | 43 | 19-24 | $+105 | +2.1% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
@@ -96,7 +96,7 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 82 | 59 | 32-27 | $-264 | -3.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | 0x492442EaB586F242B53bDa | 38 | 28 | 11-17 | $-455 | -12.0% |
-| nigiri99 | 902 | 350 | 197-153 | $-502 | -0.6% |
+| nigiri99 | 903 | 350 | 197-153 | $-502 | -0.6% |
 | chubbytoro | 54 | 36 | 16-20 | $-966 | -18.9% |
 | 0x2c33 | 189 | 139 | 67-72 | $-1,347 | -7.2% |
 | robloxgamblemaster-2008- | 59 | 33 | 11-22 | $-1,495 | -26.2% |
