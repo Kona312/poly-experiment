@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 14:35
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 14:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 311 | 150 | 82-68 | 55% | 54¢ | $+3,206 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 544 | 275 | 137-138 | 50% | 55¢ | $+116 | +0.2% |
+| unanimous_2 | 545 | 275 | 137-138 | 50% | 55¢ | $+116 | +0.2% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
 | conviction | 723 | 317 | 164-152 | 52% | 58¢ | $-1,132 | -1.6% |
 | follow:BreakTheBank | 80 | 39 | 26-13 | 67% | 50¢ | $+2,649 | +33.1% |
@@ -60,13 +60,13 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | keeptheblueflag | 339 | 246 | 130-116 | $+2,891 | +8.6% |
-| mooseborzoi | 419 | 62 | 31-30 | $+2,745 | +7.0% |
+| mooseborzoi | 421 | 62 | 31-30 | $+2,745 | +7.0% |
 | BreakTheBank | 80 | 39 | 26-13 | $+2,649 | +33.1% |
-| Flaznorp | 1911 | 888 | 485-401 | $+2,358 | +1.3% |
-| HomeRunHazard | 897 | 172 | 89-81 | $+1,376 | +1.7% |
-| justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
+| Flaznorp | 1915 | 888 | 485-401 | $+2,358 | +1.3% |
+| HomeRunHazard | 898 | 172 | 89-81 | $+1,376 | +1.7% |
+| justwins | 30 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| Venusian | 90 | 49 | 30-19 | $+763 | +8.6% |
+| Venusian | 91 | 49 | 30-19 | $+763 | +8.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 68 | 45 | 23-22 | $+508 | +7.6% |
@@ -94,7 +94,7 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 272 | 169 | 86-83 | $-489 | -1.9% |
+| AnonymousUsername | 273 | 169 | 86-83 | $-489 | -1.9% |
 | 0x492442EaB586F242B53bDa | 39 | 29 | 11-18 | $-555 | -14.2% |
 | CUTJALENHURTS | 83 | 61 | 32-29 | $-604 | -7.3% |
 | nigiri99 | 913 | 371 | 207-163 | $-605 | -0.7% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Baylor vs. Missouri: O/U 41.5 → Over @ 57¢ — open
 - conviction: Spread: Pacers (-3.5) → Magic @ 56¢ [mooseborzoi] — open
 - unanimous_2: Spurs vs. Hornets: O/U 207.5 → Under @ 50¢ — open
 - conviction: Spread: Nuggets (-4.5) → Timberwolves @ 58¢ [HomeRunHazard] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Rockets (-4.5) → Warriors @ 48¢ — won (+111)
 - pre:crowd_3: Spread: Rockets (-7.5) → Warriors @ 57¢ — won (+74)
 - unanimous_2: Spurs vs. Hornets → Spurs @ 76¢ — open
-- pre:crowd_3: Seattle Kraken vs. Vancouver Canucks → Seattle Kraken @ 52¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
