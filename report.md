@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 05:57
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 06:13
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -63,7 +63,7 @@ By price paid (game W-L, ROI)
 | keeptheblueflag | 335 | 244 | 128-116 | $+2,660 | +8.0% |
 | BreakTheBank | 80 | 38 | 25-13 | $+2,443 | +31.3% |
 | mooseborzoi | 412 | 61 | 30-30 | $+2,207 | +5.7% |
-| HomeRunHazard | 851 | 168 | 88-78 | $+1,606 | +2.1% |
+| HomeRunHazard | 852 | 170 | 88-80 | $+1,306 | +1.7% |
 | justwins | 29 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | Venusian | 89 | 49 | 30-19 | $+763 | +8.6% |
@@ -83,7 +83,6 @@ By price paid (game W-L, ROI)
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
-| nigiri99 | 913 | 370 | 208-161 | $+36 | +0.0% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | ax2026 | 9 | 9 | 4-5 | $-88 | -9.7% |
@@ -94,13 +93,14 @@ By price paid (game W-L, ROI)
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
+| nigiri99 | 913 | 370 | 207-162 | $-264 | -0.3% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
+| AnonymousUsername | 267 | 168 | 86-82 | $-389 | -1.5% |
 | CUTJALENHURTS | 83 | 60 | 32-28 | $-404 | -5.0% |
-| AnonymousUsername | 267 | 167 | 85-82 | $-454 | -1.8% |
 | 0x492442EaB586F242B53bDa | 39 | 29 | 11-18 | $-555 | -14.2% |
 | chubbytoro | 54 | 38 | 17-21 | $-953 | -17.6% |
 | 0x2c33 | 191 | 142 | 68-74 | $-1,501 | -7.9% |
-| robloxgamblemaster-2008- | 66 | 38 | 12-26 | $-2,084 | -32.1% |
+| robloxgamblemaster-2008- | 66 | 39 | 13-26 | $-2,016 | -30.5% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
