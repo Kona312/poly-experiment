@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 16:02
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Dec 31 16:18
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 313 | 150 | 82-68 | 55% | 54¢ | $+3,206 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 549 | 276 | 137-139 | 50% | 55¢ | $+16 | +0.0% |
+| unanimous_2 | 553 | 276 | 137-139 | 50% | 55¢ | $+16 | +0.0% |
 | whale_100k | 102 | 83 | 43-40 | 52% | 55¢ | $+215 | +2.1% |
-| conviction | 731 | 317 | 164-152 | 52% | 58¢ | $-1,132 | -1.6% |
+| conviction | 732 | 317 | 164-152 | 52% | 58¢ | $-1,132 | -1.6% |
 | follow:BreakTheBank | 80 | 39 | 26-13 | 67% | 50¢ | $+2,649 | +33.1% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -60,16 +60,16 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | keeptheblueflag | 340 | 246 | 130-116 | $+2,891 | +8.6% |
-| mooseborzoi | 430 | 62 | 31-30 | $+2,745 | +7.0% |
+| mooseborzoi | 431 | 62 | 31-30 | $+2,745 | +7.0% |
 | BreakTheBank | 80 | 39 | 26-13 | $+2,649 | +33.1% |
-| Flaznorp | 1923 | 893 | 488-403 | $+2,340 | +1.2% |
-| HomeRunHazard | 918 | 172 | 89-81 | $+1,376 | +1.7% |
+| Flaznorp | 1925 | 893 | 488-403 | $+2,340 | +1.2% |
+| HomeRunHazard | 923 | 172 | 89-81 | $+1,376 | +1.7% |
 | justwins | 32 | 29 | 20-9 | $+1,192 | +41.1% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
-| cigarettes | 68 | 45 | 23-22 | $+508 | +7.6% |
+| cigarettes | 69 | 45 | 23-22 | $+508 | +7.6% |
 | taylorsversion | 9 | 3 | 3-0 | $+451 | +75.1% |
 | sinasinner | 24 | 21 | 13-8 | $+450 | +18.7% |
 | hewhodoesit | 37 | 24 | 14-10 | $+378 | +10.2% |
@@ -97,7 +97,7 @@ By price paid (game W-L, ROI)
 | AnonymousUsername | 274 | 169 | 86-83 | $-489 | -1.9% |
 | 0x492442EaB586F242B53bDa | 39 | 29 | 11-18 | $-555 | -14.2% |
 | CUTJALENHURTS | 83 | 61 | 32-29 | $-604 | -7.3% |
-| nigiri99 | 922 | 371 | 207-163 | $-605 | -0.7% |
+| nigiri99 | 927 | 371 | 207-163 | $-605 | -0.7% |
 | chubbytoro | 58 | 38 | 17-21 | $-953 | -17.6% |
 | 0x2c33 | 191 | 142 | 68-74 | $-1,501 | -7.9% |
 | robloxgamblemaster-2008- | 66 | 39 | 13-26 | $-2,016 | -30.5% |
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Florida vs. Nebraska → Florida @ 54¢ — open
+- conviction: Spread: Florida (-3.5) → Florida @ 40¢ [HomeRunHazard] — open
+- unanimous_2: Spread: Missouri (-2.5) → Missouri @ 54¢ — open
+- unanimous_2: Spread: Missouri (-3.5) → Missouri @ 45¢ — open
+- unanimous_2: Spread: Bengals (-9.5) → Ravens @ 44¢ — open
 - conviction: Will Al Ittihad Saudi Club win on 2026-12-31? → No @ 34¢ [Flaznorp] — open
 - unanimous_2: Florida vs. Nebraska: O/U 47.5 → Over @ 52¢ — open
 - conviction: Florida vs. Nebraska → Florida @ 54¢ [mooseborzoi] — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Nuggets (-4.5) → Timberwolves @ 58¢ [HomeRunHazard] — open
 - unanimous_2: Will Al Ettifaq Saudi Club win on 2026-12-31? → No @ 46¢ — lost (-100)
 - unanimous_2: Montreal Canadiens vs. Tampa Bay Lightning → Tampa Bay Lightning @ 48¢ — open
-- unanimous_2: Nuggets vs. Timberwolves → Nuggets @ 55¢ — open
-- crowd_3: Bucks vs. Hawks → Hawks @ 80¢ — open
-- unanimous_2: Bucks vs. Hawks → Hawks @ 80¢ — open
-- unanimous_2: Lions vs. Bears → Bears @ 68¢ — open
-- conviction: Spurs vs. Hornets: O/U 209.5 → Under @ 54¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
