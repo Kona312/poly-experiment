@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 11:12
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 11:25
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
 | unanimous_2 | 578 | 292 | 149-143 | 51% | 55¢ | $+453 | +0.8% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
-| conviction | 782 | 342 | 181-160 | 53% | 58¢ | $+50 | +0.1% |
+| conviction | 783 | 342 | 181-160 | 53% | 58¢ | $+50 | +0.1% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
 | fade_money | 72 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 479 | 76 | 40-35 | $+3,165 | +6.9% |
-| Flaznorp | 2015 | 924 | 506-416 | $+3,012 | +1.6% |
+| Flaznorp | 2018 | 924 | 506-416 | $+3,012 | +1.6% |
 | keeptheblueflag | 360 | 264 | 139-125 | $+2,815 | +7.9% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Millwall FC vs. Wolverhampton Wanderers FC: O/U 2.5 → Over @ 50¢ [Flaznorp] — open
 - conviction: Spread: Middlesbrough FC (-1.5) → Middlesbrough FC @ 52¢ [keeptheblueflag] — open
 - unanimous_2: Giants vs. Cowboys → Cowboys @ 58¢ — open
 - unanimous_2: Will Al Fateh Saudi Club win on 2027-01-01? → No @ 68¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Knicks vs. Suns: O/U 214.5 → Over @ 50¢ [HomeRunHazard] — won (+98)
 - unanimous_2: Knicks vs. Suns: O/U 214.5 → Over @ 50¢ — won (+98)
 - crowd_3: Spread: Knicks (-3.5) → Suns @ 57¢ — won (+74)
-- conviction: Spread: Thunder (-1.5) → Thunder @ 54¢ [HomeRunHazard] — won (+87)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
