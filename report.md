@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 04:06
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 04:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
 | unanimous_2 | 573 | 289 | 146-143 | 51% | 55¢ | $+102 | +0.2% |
 | whale_100k | 109 | 88 | 46-42 | 52% | 54¢ | $+420 | +3.9% |
-| conviction | 778 | 338 | 179-158 | 53% | 57¢ | $-111 | -0.1% |
+| conviction | 779 | 338 | 179-158 | 53% | 58¢ | $-111 | -0.1% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
 | fade_money | 72 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
@@ -59,13 +59,13 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 474 | 73 | 38-34 | $+3,539 | +7.9% |
-| Flaznorp | 1978 | 914 | 502-410 | $+3,398 | +1.8% |
+| mooseborzoi | 475 | 73 | 38-34 | $+3,539 | +7.9% |
+| Flaznorp | 1979 | 914 | 502-410 | $+3,398 | +1.8% |
 | keeptheblueflag | 357 | 258 | 136-122 | $+2,866 | +8.2% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 34 | 31 | 21-10 | $+1,289 | +40.3% |
+| HomeRunHazard | 1032 | 217 | 112-102 | $+888 | +0.9% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 1032 | 216 | 111-102 | $+805 | +0.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 12 | 9 | 7-2 | $+700 | +58.3% |
 | Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
@@ -92,10 +92,10 @@ By price paid (game W-L, ROI)
 | hewhodoesit | 47 | 28 | 15-13 | $-220 | -4.9% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
-| CUTJALENHURTS | 92 | 65 | 35-30 | $-341 | -3.9% |
 | 0xf5592765133941c40C77e5 | 41 | 20 | 10-10 | $-361 | -9.5% |
 | AnonymousUsername | 289 | 182 | 94-88 | $-376 | -1.3% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
+| CUTJALENHURTS | 92 | 66 | 35-31 | $-422 | -4.7% |
 | 0x492442EaB586F242B53bDa | 49 | 34 | 14-20 | $-435 | -9.1% |
 | chubbytoro | 69 | 45 | 21-24 | $-634 | -9.8% |
 | 0x2c33 | 193 | 142 | 68-74 | $-1,501 | -7.9% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Mavericks vs. Rockets → Rockets @ 88¢ [mooseborzoi] — open
 - unanimous_2: Will Leeds United FC win on 2027-01-01? → No @ 46¢ — open
 - unanimous_2: Celtics vs. Jazz → Jazz @ 26¢ — open
 - pre:crowd_3: Spread: Knicks (-3.5) → Suns @ 57¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Thunder (-2.5) → Thunder @ 50¢ — won (+102)
 - pre:crowd_3: Winnipeg Jets vs. Calgary Flames → Calgary Flames @ 42¢ — won (+135)
 - conviction: Winnipeg Jets vs. Calgary Flames → Calgary Flames @ 42¢ [Multicoloured-Serf] — won (+135)
-- crowd_3: Winnipeg Jets vs. Calgary Flames → Calgary Flames @ 42¢ — won (+135)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
