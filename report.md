@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 15:22
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 15:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 351 | 167 | 90-77 | 54% | 53¢ | $+3,102 | +9.0% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 582 | 294 | 150-144 | 51% | 55¢ | $+399 | +0.7% |
+| unanimous_2 | 584 | 294 | 150-144 | 51% | 55¢ | $+399 | +0.7% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
-| conviction | 789 | 343 | 181-161 | 53% | 58¢ | $-50 | -0.1% |
+| conviction | 790 | 343 | 181-161 | 53% | 58¢ | $-50 | -0.1% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
 | fade_money | 72 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 486 | 76 | 40-35 | $+3,165 | +6.9% |
+| mooseborzoi | 487 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 367 | 265 | 140-125 | $+2,909 | +8.1% |
-| Flaznorp | 2064 | 933 | 511-420 | $+2,611 | +1.3% |
+| Flaznorp | 2066 | 936 | 514-420 | $+2,863 | +1.5% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 35 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1062 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1065 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | Venusian | 98 | 52 | 32-20 | $+739 | +8.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | juice-fruit | 13 | 12 | 6-6 | $-246 | -20.5% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 299 | 185 | 96-89 | $-391 | -1.4% |
+| AnonymousUsername | 300 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 47 | 30 | 15-15 | $-420 | -8.9% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spurs vs. Wizards: O/U 218.5 → Under @ 53¢ — open
+- unanimous_2: Spurs vs. Wizards: O/U 215.5 → Over @ 54¢ — open
+- conviction: Will SS Lazio win on 2027-01-02? → No @ 52¢ [Flaznorp] — open
 - crowd_3: Celtics vs. Jazz → Jazz @ 22¢ — open
 - conviction: Giants vs. Cowboys → Cowboys @ 58¢ [HomeRunHazard] — open
 - conviction: AS Roma vs. Frosinone Calcio: AS Roma O/U 5.5 → Under @ 94¢ [Flaznorp] — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Iowa vs. Notre Dame: O/U 43.5 → Under @ 48¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Memphis (-9.5) → Memphis @ 57¢ — open
 - conviction: BYU vs. Georgia → Georgia @ 88¢ [mooseborzoi] — open
-- unanimous_2: Spurs vs. Wizards → Spurs @ 86¢ — open
-- unanimous_2: Iowa vs. Notre Dame: O/U 43.5 → Over @ 53¢ — open
-- conviction: Mavericks vs. Rockets → Rockets @ 88¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
