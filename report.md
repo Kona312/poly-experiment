@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 15:06
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 15:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 72 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
-| crowd_3 | 350 | 167 | 90-77 | 54% | 54¢ | $+3,102 | +9.0% |
+| crowd_3 | 351 | 167 | 90-77 | 54% | 53¢ | $+3,102 | +9.0% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 582 | 293 | 149-144 | 51% | 55¢ | $+353 | +0.6% |
+| unanimous_2 | 582 | 294 | 150-144 | 51% | 55¢ | $+399 | +0.7% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
 | conviction | 789 | 343 | 181-161 | 53% | 58¢ | $-50 | -0.1% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-12 (+64%) | 68-74 (+4%) | 34-6 (+9%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 9-12 (-21%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-23 (+12%) | 121-129 (-0%) | 54-13 (+2%) | 5-1 (-9%) |
+| unanimous_2 | 15-23 (+12%) | 122-129 (-0%) | 54-13 (+2%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 41-34 (+4%) | 10-2 (+4%) | — |
 | conviction | 17-25 (+15%) | 132-144 (-1%) | 71-18 (+3%) | 40-4 (-3%) |
 | follow:BreakTheBank | 1-10 (-76%) | 26-12 (+49%) | 6-0 (+28%) | — |
@@ -61,14 +61,14 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | mooseborzoi | 486 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 367 | 265 | 140-125 | $+2,909 | +8.1% |
-| Flaznorp | 2064 | 931 | 510-419 | $+2,647 | +1.4% |
+| Flaznorp | 2064 | 933 | 511-420 | $+2,611 | +1.3% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 35 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1061 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1062 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
+| Venusian | 98 | 52 | 32-20 | $+739 | +8.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 16 | 9 | 7-2 | $+700 | +58.3% |
-| Venusian | 98 | 51 | 31-20 | $+693 | +7.6% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | sinasinner | 25 | 21 | 13-8 | $+450 | +18.7% |
@@ -82,7 +82,7 @@ By price paid (game W-L, ROI)
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
-| Multicoloured-Serf | 337 | 141 | 74-65 | $-9 | -0.0% |
+| Multicoloured-Serf | 339 | 141 | 74-65 | $-9 | -0.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | bobobobooo | 3 | 3 | 1-2 | $-65 | -21.6% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | juice-fruit | 13 | 12 | 6-6 | $-246 | -20.5% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 298 | 185 | 96-89 | $-391 | -1.4% |
+| AnonymousUsername | 299 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 47 | 30 | 15-15 | $-420 | -8.9% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Celtics vs. Jazz → Jazz @ 22¢ — open
 - conviction: Giants vs. Cowboys → Cowboys @ 58¢ [HomeRunHazard] — open
 - conviction: AS Roma vs. Frosinone Calcio: AS Roma O/U 5.5 → Under @ 94¢ [Flaznorp] — open
 - conviction: Spurs vs. Wizards → Spurs @ 84¢ [Multicoloured-Serf] — open
@@ -139,13 +140,12 @@ By price paid (game W-L, ROI)
 - conviction: Millwall FC vs. Wolverhampton Wanderers FC: O/U 2.5 → Over @ 50¢ [Flaznorp] — lost (-100)
 - conviction: Spread: Middlesbrough FC (-1.5) → Middlesbrough FC @ 52¢ [keeptheblueflag] — open
 - unanimous_2: Giants vs. Cowboys → Cowboys @ 58¢ — open
-- unanimous_2: Will Al Fateh Saudi Club win on 2027-01-01? → No @ 68¢ — open
+- unanimous_2: Will Al Fateh Saudi Club win on 2027-01-01? → No @ 68¢ — won (+46)
 - conviction: Iowa vs. Notre Dame: O/U 43.5 → Under @ 48¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Memphis (-9.5) → Memphis @ 57¢ — open
 - conviction: BYU vs. Georgia → Georgia @ 88¢ [mooseborzoi] — open
 - unanimous_2: Spurs vs. Wizards → Spurs @ 86¢ — open
 - unanimous_2: Iowa vs. Notre Dame: O/U 43.5 → Over @ 53¢ — open
 - conviction: Mavericks vs. Rockets → Rockets @ 88¢ [mooseborzoi] — open
-- unanimous_2: Will Leeds United FC win on 2027-01-01? → No @ 46¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
