@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 00:06
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 00:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 71 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
-| crowd_3 | 339 | 158 | 87-71 | 55% | 54¢ | $+3,387 | +10.4% |
+| crowd_3 | 342 | 158 | 87-71 | 55% | 54¢ | $+3,387 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 32 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 568 | 284 | 143-141 | 50% | 55¢ | $+121 | +0.2% |
+| unanimous_2 | 569 | 284 | 143-141 | 50% | 55¢ | $+121 | +0.2% |
 | whale_100k | 105 | 86 | 46-40 | 53% | 54¢ | $+529 | +5.0% |
-| conviction | 772 | 329 | 174-154 | 53% | 58¢ | $-348 | -0.5% |
+| conviction | 773 | 329 | 174-154 | 53% | 58¢ | $-348 | -0.5% |
 | follow:BreakTheBank | 86 | 42 | 26-16 | 62% | 50¢ | $+2,249 | +26.8% |
 | fade_money | 71 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 470 | 68 | 34-33 | $+3,152 | +7.5% |
+| mooseborzoi | 471 | 68 | 34-33 | $+3,152 | +7.5% |
 | keeptheblueflag | 353 | 252 | 133-119 | $+2,950 | +8.6% |
 | Flaznorp | 1962 | 906 | 498-406 | $+2,800 | +1.5% |
 | BreakTheBank | 86 | 42 | 26-16 | $+2,249 | +26.8% |
@@ -69,7 +69,7 @@ By price paid (game W-L, ROI)
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
-| cigarettes | 69 | 45 | 23-22 | $+508 | +7.6% |
+| cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | taylorsversion | 12 | 7 | 5-2 | $+460 | +46.0% |
 | sinasinner | 25 | 21 | 13-8 | $+450 | +18.7% |
 | Multicoloured-Serf | 326 | 133 | 70-61 | $+406 | +1.3% |
@@ -95,11 +95,11 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 92 | 64 | 35-29 | $-241 | -2.8% |
 | 0xf5592765133941c40C77e5 | 41 | 19 | 10-9 | $-241 | -6.9% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
-| AnonymousUsername | 284 | 176 | 91-85 | $-260 | -1.0% |
+| AnonymousUsername | 285 | 176 | 91-85 | $-260 | -1.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | chubbytoro | 67 | 43 | 20-23 | $-877 | -14.1% |
 | 0x2c33 | 193 | 142 | 68-74 | $-1,501 | -7.9% |
-| nigiri99 | 972 | 383 | 211-171 | $-1,525 | -1.6% |
+| nigiri99 | 975 | 383 | 211-171 | $-1,525 | -1.6% |
 | robloxgamblemaster-2008- | 72 | 44 | 16-28 | $-1,979 | -27.9% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Lakers (-9.5) → Lakers @ 56¢ [mooseborzoi] — open
+- unanimous_2: Spread: Lakers (-9.5) → Lakers @ 56¢ — open
+- crowd_3: Spread: Lakers (-9.5) → Lakers @ 56¢ — open
+- crowd_3: Lakers vs. Pelicans: O/U 226.5 → Over @ 48¢ — open
+- crowd_3: Lakers vs. Pelicans → Lakers @ 84¢ — open
 - conviction: Heat vs. Thunder → Heat @ 44¢ [hewhodoesit] — open
 - crowd_3: Heat vs. Thunder → Heat @ 44¢ — open
 - crowd_3: Spread: Suns (-2.5) → Knicks @ 57¢ — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Charlotte 49ers vs. Florida Atlantic Owls → Charlotte 49ers @ 58¢ — open
 - conviction: Spread: Notre Dame (-10.5) → Notre Dame @ 47¢ [HomeRunHazard] — open
 - unanimous_2: Nets vs. Kings: O/U 222.5 → Under @ 46¢ — open
-- conviction: Spread: West Florida Argonauts (-13.5) → Eastern Kentucky Colonels @ 90¢ [Flaznorp] — open
-- crowd_3: Spread: Notre Dame (-10.5) → Notre Dame @ 46¢ — open
-- pre:crowd_3: Nuggets vs. Timberwolves → Nuggets @ 56¢ — won (+80)
-- conviction: Spread: Creighton Bluejays (-2.5) → Marquette Golden Eagles @ 54¢ [keeptheblueflag] — open
-- conviction: Heat vs. Thunder: O/U 224.5 → Under @ 46¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
