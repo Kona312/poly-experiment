@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 21:50
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 22:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 74 | 64 | 37-27 | 58% | 59¢ | $+266 | +3.6% |
-| crowd_3 | 372 | 169 | 90-79 | 53% | 54¢ | $+2,902 | +8.4% |
+| crowd_3 | 373 | 169 | 90-79 | 53% | 54¢ | $+2,902 | +8.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 606 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
+| unanimous_2 | 607 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
 | whale_100k | 112 | 90 | 47-43 | 52% | 55¢ | $+455 | +4.1% |
-| conviction | 819 | 345 | 183-161 | 53% | 58¢ | $+190 | +0.2% |
+| conviction | 821 | 345 | 183-161 | 53% | 58¢ | $+190 | +0.2% |
 | follow:BreakTheBank | 90 | 44 | 28-16 | 64% | 50¢ | $+2,593 | +29.8% |
 | fade_money | 74 | 64 | 25-39 | 39% | 41¢ | $-15 | -0.2% |
 
@@ -62,7 +62,7 @@ By price paid (game W-L, ROI)
 | mooseborzoi | 515 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 383 | 270 | 143-127 | $+2,917 | +8.0% |
 | BreakTheBank | 90 | 44 | 28-16 | $+2,593 | +29.8% |
-| Flaznorp | 2118 | 972 | 532-438 | $+2,421 | +1.2% |
+| Flaznorp | 2120 | 972 | 532-438 | $+2,523 | +1.2% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
 | HomeRunHazard | 1107 | 225 | 115-107 | $+1,036 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
@@ -91,15 +91,15 @@ By price paid (game W-L, ROI)
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | AnonymousUsername | 312 | 186 | 97-89 | $-256 | -0.9% |
-| 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
+| 0xf5592765133941c40C77e5 | 42 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 93 | 59 | 29-30 | $-383 | -4.2% |
 | CUTJALENHURTS | 95 | 67 | 36-31 | $-402 | -4.4% |
-| hewhodoesit | 53 | 30 | 15-15 | $-420 | -8.9% |
+| hewhodoesit | 54 | 30 | 15-15 | $-420 | -8.9% |
 | Multicoloured-Serf | 353 | 146 | 74-70 | $-509 | -1.5% |
-| 0x492442EaB586F242B53bDa | 50 | 35 | 14-21 | $-535 | -10.9% |
+| 0x492442EaB586F242B53bDa | 51 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 76 | 47 | 22-25 | $-646 | -9.4% |
-| nigiri99 | 1030 | 403 | 218-184 | $-1,620 | -1.6% |
 | 0x2c33 | 199 | 144 | 68-76 | $-1,680 | -8.7% |
+| nigiri99 | 1033 | 403 | 218-184 | $-1,720 | -1.7% |
 | robloxgamblemaster-2008- | 79 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Colts vs. Browns → Browns @ 72¢ [AnonymousUsername] — open
+- conviction: Spread: Raptors (-9.5) → Raptors @ 50¢ [HomeRunHazard] — open
+- crowd_3: Spread: Raptors (-9.5) → Raptors @ 50¢ — open
+- unanimous_2: Celtics vs. Jazz: O/U 223.5 → Under @ 50¢ — open
 - conviction: Spurs vs. Wizards: O/U 218.5 → Under @ 55¢ [HomeRunHazard] — open
 - pre:crowd_3: Spurs vs. Wizards: O/U 217.5 → Under @ 52¢ — open
 - conviction: Spurs vs. Wizards: O/U 217.5 → Under @ 52¢ [HomeRunHazard] — open
@@ -143,9 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: 1H Spread: Georgia (-9.5) → Georgia @ 57¢ — open
 - unanimous_2: Clippers vs. Raptors: O/U 217.5 → Under @ 50¢ — open
 - conviction: New Jersey Devils vs. Anaheim Ducks → New Jersey Devils @ 56¢ [Multicoloured-Serf] — open
-- crowd_3: New Jersey Devils vs. Anaheim Ducks → New Jersey Devils @ 56¢ — open
-- unanimous_2: Texas vs. Wake Forest → Wake Forest @ 38¢ — open
-- pre:crowd_3: Spread: Boston Bruins (-1.5) → Chicago Blackhawks @ 68¢ — open
-- pre:whale_100k: Boston Bruins vs. Chicago Blackhawks → Boston Bruins @ 52¢ [bobobobooo] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
