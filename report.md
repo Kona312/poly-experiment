@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 18:08
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 18:24
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,10 +32,10 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 73 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
-| crowd_3 | 358 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
+| crowd_3 | 359 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 592 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
+| unanimous_2 | 593 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
 | whale_100k | 110 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
 | conviction | 803 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
 | follow:BreakTheBank | 88 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 501 | 76 | 40-35 | $+3,165 | +6.9% |
+| mooseborzoi | 504 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 376 | 269 | 143-126 | $+3,017 | +8.3% |
 | BreakTheBank | 88 | 43 | 27-16 | $+2,458 | +28.6% |
-| Flaznorp | 2085 | 966 | 529-435 | $+2,414 | +1.2% |
+| Flaznorp | 2085 | 967 | 530-435 | $+2,443 | +1.2% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1080 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1087 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | Venusian | 100 | 56 | 35-21 | $+726 | +7.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -92,10 +92,10 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 93 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 305 | 185 | 96-89 | $-391 | -1.4% |
+| AnonymousUsername | 307 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 49 | 30 | 15-15 | $-420 | -8.9% |
-| Multicoloured-Serf | 343 | 146 | 74-70 | $-509 | -1.5% |
+| Multicoloured-Serf | 346 | 146 | 74-70 | $-509 | -1.5% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 74 | 47 | 22-25 | $-646 | -9.4% |
 | nigiri99 | 1002 | 402 | 218-183 | $-1,520 | -1.5% |
@@ -122,6 +122,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Texas (-2.5) → Texas @ 55¢ — open
+- crowd_3: Mavericks vs. Rockets → Rockets @ 84¢ — open
 - fade_money: Leeds United FC vs. Everton FC: O/U 2.5 → Under @ 57¢ — open
 - money_100k: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ — open
 - crowd_3: Lions vs. Bears → Bears @ 68¢ — open
@@ -145,7 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Spurs (-12.5) → Wizards @ 55¢ [keeptheblueflag] — open
 - conviction: Mavericks vs. Rockets: O/U 219.5 → Over @ 50¢ [justwins] — open
 - pre:crowd_3: Spread: Notre Dame (-10.5) → Notre Dame @ 52¢ — open
-- pre:crowd_3: Spread: Notre Dame (-9.5) → Iowa @ 44¢ — open
-- pre:crowd_3: Iowa vs. Notre Dame → Notre Dame @ 78¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
