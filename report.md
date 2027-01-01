@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 12:21
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 12:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -60,11 +60,11 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 479 | 76 | 40-35 | $+3,165 | +6.9% |
-| Flaznorp | 2033 | 924 | 506-416 | $+3,012 | +1.6% |
 | keeptheblueflag | 361 | 264 | 139-125 | $+2,815 | +7.9% |
+| Flaznorp | 2038 | 925 | 506-417 | $+2,812 | +1.4% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1038 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1042 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 14 | 9 | 7-2 | $+700 | +58.3% |
@@ -75,7 +75,7 @@ By price paid (game W-L, ROI)
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
-| ax2026 | 11 | 11 | 6-5 | $+87 | +8.0% |
+| ax2026 | 12 | 11 | 6-5 | $+87 | +8.0% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 293 | 185 | 96-89 | $-391 | -1.4% |
+| AnonymousUsername | 294 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 47 | 30 | 15-15 | $-420 | -8.9% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
