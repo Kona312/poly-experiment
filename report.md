@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 14:06
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 14:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -60,11 +60,11 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 483 | 76 | 40-35 | $+3,165 | +6.9% |
-| Flaznorp | 2048 | 928 | 509-417 | $+2,927 | +1.5% |
+| Flaznorp | 2051 | 928 | 509-417 | $+2,927 | +1.5% |
 | keeptheblueflag | 363 | 264 | 139-125 | $+2,815 | +7.9% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
-| justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1051 | 224 | 114-107 | $+959 | +1.0% |
+| justwins | 35 | 33 | 22-11 | $+1,291 | +38.0% |
+| HomeRunHazard | 1052 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 14 | 9 | 7-2 | $+700 | +58.3% |
@@ -82,7 +82,7 @@ By price paid (game W-L, ROI)
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
-| Multicoloured-Serf | 333 | 141 | 74-65 | $-9 | -0.0% |
+| Multicoloured-Serf | 334 | 141 | 74-65 | $-9 | -0.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | bobobobooo | 3 | 3 | 1-2 | $-65 | -21.6% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
@@ -90,7 +90,7 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
+| juice-fruit | 13 | 12 | 6-6 | $-246 | -20.5% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | AnonymousUsername | 297 | 185 | 96-89 | $-391 | -1.4% |
@@ -99,7 +99,7 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 71 | 47 | 22-25 | $-646 | -9.4% |
 | nigiri99 | 983 | 401 | 217-183 | $-1,591 | -1.6% |
-| 0x2c33 | 193 | 143 | 68-75 | $-1,601 | -8.4% |
+| 0x2c33 | 195 | 143 | 68-75 | $-1,601 | -8.4% |
 | robloxgamblemaster-2008- | 72 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
