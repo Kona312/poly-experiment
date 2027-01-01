@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 02:06
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 02:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 33 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
 | unanimous_2 | 571 | 286 | 145-141 | 51% | 55¢ | $+313 | +0.6% |
 | whale_100k | 109 | 86 | 46-40 | 53% | 54¢ | $+529 | +5.0% |
-| conviction | 778 | 331 | 176-154 | 53% | 57¢ | $-33 | -0.0% |
+| conviction | 778 | 332 | 176-155 | 53% | 57¢ | $-133 | -0.2% |
 | follow:BreakTheBank | 86 | 42 | 26-16 | 62% | 50¢ | $+2,249 | +26.8% |
 | fade_money | 72 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
 | unanimous_2 | 15-23 (+12%) | 117-126 (-1%) | 53-13 (+2%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 41-31 (+7%) | 10-2 (+4%) | — |
-| conviction | 17-25 (+15%) | 127-138 (-2%) | 68-17 (+3%) | 39-4 (-3%) |
+| conviction | 17-25 (+15%) | 127-139 (-2%) | 68-17 (+3%) | 39-4 (-3%) |
 | follow:BreakTheBank | 1-10 (-76%) | 25-12 (+47%) | 6-0 (+28%) | — |
 | fade_money | 9-18 (+19%) | 17-21 (-8%) | 1-0 (+32%) | — |
 
@@ -61,10 +61,10 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | mooseborzoi | 474 | 70 | 36-33 | $+3,474 | +8.1% |
 | Flaznorp | 1967 | 908 | 500-406 | $+3,015 | +1.6% |
-| keeptheblueflag | 356 | 254 | 134-120 | $+2,857 | +8.3% |
+| keeptheblueflag | 356 | 255 | 134-121 | $+2,757 | +8.0% |
 | BreakTheBank | 86 | 42 | 26-16 | $+2,249 | +26.8% |
 | justwins | 34 | 30 | 21-9 | $+1,389 | +44.8% |
-| HomeRunHazard | 1021 | 203 | 103-97 | $+1,042 | +1.1% |
+| HomeRunHazard | 1021 | 205 | 105-97 | $+1,336 | +1.5% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
