@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 23:06
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 23:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 374 | 173 | 93-80 | 54% | 54¢ | $+3,016 | +8.6% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 608 | 300 | 153-147 | 51% | 55¢ | $+184 | +0.3% |
+| unanimous_2 | 609 | 300 | 153-147 | 51% | 55¢ | $+184 | +0.3% |
 | whale_100k | 112 | 92 | 48-44 | 52% | 55¢ | $+381 | +3.4% |
-| conviction | 823 | 350 | 187-162 | 54% | 58¢ | $+669 | +0.9% |
+| conviction | 825 | 350 | 187-162 | 54% | 58¢ | $+669 | +0.9% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -59,13 +59,13 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 518 | 77 | 40-36 | $+3,065 | +6.6% |
+| mooseborzoi | 521 | 77 | 40-36 | $+3,065 | +6.6% |
 | keeptheblueflag | 384 | 272 | 144-128 | $+2,845 | +7.8% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
-| Flaznorp | 2125 | 974 | 532-440 | $+2,286 | +1.1% |
+| Flaznorp | 2126 | 974 | 532-440 | $+2,286 | +1.1% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1110 | 229 | 116-110 | $+992 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
+| HomeRunHazard | 1110 | 230 | 116-111 | $+784 | +0.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 17 | 10 | 7-3 | $+650 | +46.4% |
 | Venusian | 103 | 59 | 37-22 | $+635 | +6.4% |
@@ -81,7 +81,7 @@ By price paid (game W-L, ROI)
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
-| ax2026 | 13 | 12 | 6-6 | $-13 | -1.0% |
+| ax2026 | 14 | 12 | 6-6 | $-13 | -1.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 14 | 14 | 8-6 | $-91 | -6.5% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
@@ -95,10 +95,10 @@ By price paid (game W-L, ROI)
 | Multicoloured-Serf | 354 | 147 | 75-70 | $-407 | -1.2% |
 | hewhodoesit | 56 | 30 | 15-15 | $-420 | -8.9% |
 | 0x492442EaB586F242B53bDa | 51 | 36 | 15-21 | $-425 | -8.5% |
-| CUTJALENHURTS | 95 | 69 | 37-32 | $-477 | -5.1% |
+| CUTJALENHURTS | 96 | 69 | 37-32 | $-477 | -5.1% |
 | AnonymousUsername | 312 | 189 | 97-92 | $-492 | -1.7% |
 | chubbytoro | 76 | 49 | 23-26 | $-721 | -10.0% |
-| nigiri99 | 1035 | 406 | 221-184 | $-1,460 | -1.5% |
+| nigiri99 | 1036 | 408 | 222-185 | $-1,518 | -1.5% |
 | 0x2c33 | 200 | 146 | 69-77 | $-1,669 | -8.6% |
 | robloxgamblemaster-2008- | 79 | 47 | 18-29 | $-1,912 | -25.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: North Dakota State (-9.5) → Ohio @ 48¢ [mooseborzoi] — open
+- unanimous_2: Spread: North Dakota State (-9.5) → Ohio @ 48¢ — open
+- conviction: Kel'el Ware: 3-Pointers Made O/U 2.5 → No @ 82¢ [CUTJALENHURTS] — open
 - conviction: Clippers vs. Raptors: O/U 217.5 → Under @ 48¢ [HomeRunHazard] — open
 - crowd_3: Clippers vs. Raptors → Raptors @ 78¢ — open
 - unanimous_2: Spread: Memphis (-10.5) → Memphis @ 52¢ — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: BYU vs. Georgia → BYU @ 10¢ — open
 - pre:crowd_3: New Jersey Devils vs. Anaheim Ducks → New Jersey Devils @ 56¢ — open
 - pre:crowd_3: Spread: Georgia (-17.5) → Georgia @ 54¢ — open
-- unanimous_2: New Jersey Devils vs. Anaheim Ducks: O/U 6.5 → Under @ 46¢ — open
-- crowd_3: BYU vs. Georgia → BYU @ 10¢ — open
-- unanimous_2: Will Olympique de Marseille win on 2027-01-02? → No @ 60¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
