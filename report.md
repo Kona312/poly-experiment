@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 13:43
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 13:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 346 | 167 | 90-77 | 54% | 54¢ | $+3,102 | +9.0% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 581 | 292 | 149-143 | 51% | 55¢ | $+453 | +0.8% |
+| unanimous_2 | 582 | 292 | 149-143 | 51% | 55¢ | $+453 | +0.8% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
 | conviction | 783 | 342 | 181-160 | 53% | 58¢ | $+50 | +0.1% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 483 | 76 | 40-35 | $+3,165 | +6.9% |
-| Flaznorp | 2042 | 926 | 507-417 | $+2,844 | +1.5% |
+| Flaznorp | 2044 | 926 | 507-417 | $+2,844 | +1.5% |
 | keeptheblueflag | 362 | 264 | 139-125 | $+2,815 | +7.9% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
@@ -68,7 +68,7 @@ By price paid (game W-L, ROI)
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 14 | 9 | 7-2 | $+700 | +58.3% |
-| Venusian | 96 | 51 | 31-20 | $+693 | +7.6% |
+| Venusian | 97 | 51 | 31-20 | $+693 | +7.6% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | sinasinner | 25 | 21 | 13-8 | $+450 | +18.7% |
@@ -82,7 +82,7 @@ By price paid (game W-L, ROI)
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
-| Multicoloured-Serf | 332 | 141 | 74-65 | $-9 | -0.0% |
+| Multicoloured-Serf | 333 | 141 | 74-65 | $-9 | -0.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | bobobobooo | 3 | 3 | 1-2 | $-65 | -21.6% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
@@ -93,7 +93,7 @@ By price paid (game W-L, ROI)
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 296 | 185 | 96-89 | $-391 | -1.4% |
+| AnonymousUsername | 297 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 47 | 30 | 15-15 | $-420 | -8.9% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Stoke City FC win on 2027-01-01? → No @ 74¢ — open
 - unanimous_2: Spread: Notre Dame (-9.5) → Iowa @ 46¢ — open
 - unanimous_2: Will Manchester United FC win on 2027-01-02? → No @ 76¢ — open
 - unanimous_2: Millwall FC vs. Wolverhampton Wanderers FC: O/U 2.5 → Over @ 52¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Knicks vs. Suns → Knicks @ 52¢ — lost (-100)
 - pre:crowd_3: Knicks vs. Suns: O/U 212.5 → Over @ 56¢ — won (+77)
 - pre:crowd_3: Spread: Suns (-1.5) → Knicks @ 55¢ — lost (-100)
-- unanimous_2: Mavericks vs. Rockets → Rockets @ 88¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
