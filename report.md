@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 17:53
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 18:08
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -31,7 +31,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 72 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
+| money_100k | 73 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
 | crowd_3 | 358 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
@@ -39,7 +39,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | whale_100k | 110 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
 | conviction | 803 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
 | follow:BreakTheBank | 88 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
-| fade_money | 72 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
+| fade_money | 73 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
 By price paid (game W-L, ROI)
 
@@ -62,9 +62,9 @@ By price paid (game W-L, ROI)
 | mooseborzoi | 501 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 376 | 269 | 143-126 | $+3,017 | +8.3% |
 | BreakTheBank | 88 | 43 | 27-16 | $+2,458 | +28.6% |
-| Flaznorp | 2083 | 966 | 529-435 | $+2,414 | +1.2% |
+| Flaznorp | 2085 | 966 | 529-435 | $+2,414 | +1.2% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1077 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1080 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | Venusian | 100 | 56 | 35-21 | $+726 | +7.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -122,6 +122,8 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- fade_money: Leeds United FC vs. Everton FC: O/U 2.5 → Under @ 57¢ — open
+- money_100k: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ — open
 - crowd_3: Lions vs. Bears → Bears @ 68¢ — open
 - conviction: Eagles vs. 49ers → 49ers @ 92¢ [AnonymousUsername] — open
 - conviction: Exact Score: Leeds United FC 0 - 2 Everton FC? → No @ 97¢ [Flaznorp] — open
@@ -145,7 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Notre Dame (-10.5) → Notre Dame @ 52¢ — open
 - pre:crowd_3: Spread: Notre Dame (-9.5) → Iowa @ 44¢ — open
 - pre:crowd_3: Iowa vs. Notre Dame → Notre Dame @ 78¢ — open
-- conviction: Iowa vs. Notre Dame: O/U 45.5 → Over @ 48¢ [HomeRunHazard] — open
-- conviction: Will Everton FC win on 2027-01-01? → No @ 80¢ [AnonymousUsername] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
