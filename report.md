@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 07:50
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 08:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
 | unanimous_2 | 578 | 291 | 148-143 | 51% | 55¢ | $+391 | +0.7% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
-| conviction | 781 | 341 | 181-159 | 53% | 58¢ | $+150 | +0.2% |
+| conviction | 782 | 341 | 181-159 | 53% | 58¢ | $+150 | +0.2% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
 | fade_money | 72 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
@@ -59,9 +59,9 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1995 | 917 | 503-412 | $+3,350 | +1.7% |
+| Flaznorp | 1995 | 918 | 503-413 | $+3,250 | +1.7% |
 | mooseborzoi | 478 | 75 | 39-35 | $+3,019 | +6.6% |
-| keeptheblueflag | 359 | 263 | 138-125 | $+2,751 | +7.7% |
+| keeptheblueflag | 360 | 263 | 138-125 | $+2,751 | +7.7% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
 | HomeRunHazard | 1037 | 223 | 114-106 | $+1,284 | +1.3% |
@@ -82,7 +82,7 @@ By price paid (game W-L, ROI)
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
-| Multicoloured-Serf | 330 | 140 | 73-65 | $-24 | -0.1% |
+| Multicoloured-Serf | 331 | 140 | 73-65 | $-24 | -0.1% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | bobobobooo | 3 | 3 | 1-2 | $-65 | -21.6% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Middlesbrough FC (-1.5) → Middlesbrough FC @ 52¢ [keeptheblueflag] — open
 - unanimous_2: Giants vs. Cowboys → Cowboys @ 58¢ — open
 - unanimous_2: Will Al Fateh Saudi Club win on 2027-01-01? → No @ 68¢ — open
 - conviction: Iowa vs. Notre Dame: O/U 43.5 → Under @ 48¢ [keeptheblueflag] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Knicks vs. Suns: O/U 214.5 → Over @ 50¢ — won (+98)
 - crowd_3: Spread: Knicks (-3.5) → Suns @ 57¢ — won (+74)
 - conviction: Spread: Thunder (-1.5) → Thunder @ 54¢ [HomeRunHazard] — won (+87)
-- pre:crowd_3: Spread: Lakers (-9.5) → Lakers @ 58¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
