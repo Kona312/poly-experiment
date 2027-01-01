@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 18:50
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 19:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 74 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
-| crowd_3 | 360 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
+| crowd_3 | 361 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 594 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
+| unanimous_2 | 597 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
 | whale_100k | 111 | 89 | 46-43 | 52% | 55¢ | $+320 | +2.9% |
-| conviction | 807 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
+| conviction | 808 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
 | follow:BreakTheBank | 90 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
 | fade_money | 74 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
@@ -59,16 +59,16 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 504 | 76 | 40-35 | $+3,165 | +6.9% |
+| mooseborzoi | 505 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 376 | 269 | 143-126 | $+3,017 | +8.3% |
 | BreakTheBank | 90 | 43 | 27-16 | $+2,458 | +28.6% |
-| Flaznorp | 2090 | 967 | 530-435 | $+2,443 | +1.2% |
+| Flaznorp | 2091 | 969 | 530-437 | $+2,339 | +1.2% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1091 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1093 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| Venusian | 100 | 56 | 35-21 | $+726 | +7.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 16 | 9 | 7-2 | $+700 | +58.3% |
+| Venusian | 101 | 57 | 35-22 | $+626 | +6.5% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | sinasinner | 25 | 21 | 13-8 | $+450 | +18.7% |
@@ -95,12 +95,12 @@ By price paid (game W-L, ROI)
 | AnonymousUsername | 308 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 93 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 49 | 30 | 15-15 | $-420 | -8.9% |
-| Multicoloured-Serf | 347 | 146 | 74-70 | $-509 | -1.5% |
+| Multicoloured-Serf | 348 | 146 | 74-70 | $-509 | -1.5% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 74 | 47 | 22-25 | $-646 | -9.4% |
-| nigiri99 | 1005 | 402 | 218-183 | $-1,520 | -1.5% |
+| nigiri99 | 1008 | 402 | 218-183 | $-1,520 | -1.5% |
 | 0x2c33 | 196 | 144 | 68-76 | $-1,680 | -8.7% |
-| robloxgamblemaster-2008- | 73 | 45 | 17-28 | $-1,927 | -26.8% |
+| robloxgamblemaster-2008- | 74 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Celtics (-8.5) → Celtics @ 52¢ — open
+- conviction: BYU vs. Georgia: O/U 49.5 → Over @ 48¢ [HomeRunHazard] — open
+- unanimous_2: Texas vs. Wake Forest: O/U 43.5 → Over @ 67¢ — open
+- unanimous_2: Spread: Georgia (-17.5) → Georgia @ 50¢ — open
+- crowd_3: Spread: Georgia (-17.5) → Georgia @ 50¢ — open
 - conviction: Texas vs. Wake Forest: O/U 45.5 → Over @ 54¢ [mooseborzoi] — open
 - follow:BreakTheBank: Will Leeds United FC win on 2027-01-01? → No @ 48¢ [BreakTheBank] — open
 - conviction: Will Leeds United FC win on 2027-01-01? → Yes @ 52¢ [Flaznorp] — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Eagles vs. 49ers → 49ers @ 92¢ [AnonymousUsername] — open
 - conviction: Exact Score: Leeds United FC 0 - 2 Everton FC? → No @ 97¢ [Flaznorp] — open
 - unanimous_2: Exact Score: Leeds United FC 0 - 2 Everton FC? → No @ 97¢ — open
-- conviction: Magic vs. Pistons → Pistons @ 72¢ [hewhodoesit] — open
-- crowd_3: Magic vs. Pistons → Pistons @ 72¢ — open
-- crowd_3: Florida Panthers vs. Nashville Predators → Florida Panthers @ 57¢ — open
-- conviction: Spread: Georgia (-17.5) → Georgia @ 50¢ [keeptheblueflag] — open
-- crowd_3: Leeds United FC vs. Everton FC: O/U 2.5 → Under @ 57¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
