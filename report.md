@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 07:36
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 07:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 346 | 166 | 90-76 | 54% | 54¢ | $+3,202 | +9.3% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 576 | 290 | 147-143 | 51% | 55¢ | $+164 | +0.3% |
+| unanimous_2 | 578 | 291 | 148-143 | 51% | 55¢ | $+391 | +0.7% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
-| conviction | 780 | 340 | 180-159 | 53% | 58¢ | $+101 | +0.1% |
+| conviction | 781 | 341 | 181-159 | 53% | 58¢ | $+150 | +0.2% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
 | fade_money | 72 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
@@ -49,9 +49,9 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-12 (+64%) | 68-73 (+5%) | 34-6 (+9%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 9-12 (-21%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-23 (+12%) | 119-128 (-1%) | 53-13 (+2%) | 5-1 (-9%) |
+| unanimous_2 | 15-23 (+12%) | 120-128 (-0%) | 54-13 (+2%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 41-34 (+4%) | 10-2 (+4%) | — |
-| conviction | 17-25 (+15%) | 131-142 (-1%) | 70-18 (+3%) | 40-4 (-3%) |
+| conviction | 17-25 (+15%) | 132-142 (-1%) | 71-18 (+3%) | 40-4 (-3%) |
 | follow:BreakTheBank | 1-10 (-76%) | 26-12 (+49%) | 6-0 (+28%) | — |
 | fade_money | 9-18 (+19%) | 17-22 (-10%) | 1-0 (+32%) | — |
 
@@ -59,28 +59,28 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1990 | 917 | 503-412 | $+3,350 | +1.7% |
-| mooseborzoi | 478 | 74 | 38-35 | $+2,992 | +6.5% |
-| keeptheblueflag | 359 | 262 | 138-124 | $+2,851 | +8.1% |
+| Flaznorp | 1995 | 917 | 503-412 | $+3,350 | +1.7% |
+| mooseborzoi | 478 | 75 | 39-35 | $+3,019 | +6.6% |
+| keeptheblueflag | 359 | 263 | 138-125 | $+2,751 | +7.7% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
-| HomeRunHazard | 1036 | 223 | 114-106 | $+1,292 | +1.3% |
-| justwins | 34 | 32 | 21-11 | $+1,189 | +36.0% |
+| justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
+| HomeRunHazard | 1037 | 223 | 114-106 | $+1,284 | +1.3% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 12 | 9 | 7-2 | $+700 | +58.3% |
-| Venusian | 92 | 50 | 30-20 | $+663 | +7.4% |
+| Venusian | 93 | 50 | 30-20 | $+663 | +7.4% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | sinasinner | 25 | 21 | 13-8 | $+450 | +18.7% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
+| ax2026 | 11 | 11 | 6-5 | $+87 | +8.0% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
-| ax2026 | 11 | 10 | 5-5 | $+10 | +1.0% |
 | surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
 | Multicoloured-Serf | 330 | 140 | 73-65 | $-24 | -0.1% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
@@ -92,14 +92,14 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
-| hewhodoesit | 47 | 29 | 15-14 | $-320 | -7.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| CUTJALENHURTS | 92 | 66 | 35-31 | $-422 | -4.7% |
-| AnonymousUsername | 290 | 183 | 94-89 | $-476 | -1.7% |
+| CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
+| hewhodoesit | 47 | 30 | 15-15 | $-420 | -8.9% |
+| AnonymousUsername | 291 | 184 | 95-89 | $-457 | -1.6% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 69 | 47 | 22-25 | $-646 | -9.4% |
 | 0x2c33 | 193 | 143 | 68-75 | $-1,601 | -8.4% |
-| nigiri99 | 983 | 398 | 216-181 | $-1,740 | -1.8% |
+| nigiri99 | 983 | 399 | 216-182 | $-1,752 | -1.8% |
 | robloxgamblemaster-2008- | 72 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Giants vs. Cowboys → Cowboys @ 58¢ — open
+- unanimous_2: Will Al Fateh Saudi Club win on 2027-01-01? → No @ 68¢ — open
+- conviction: Iowa vs. Notre Dame: O/U 43.5 → Under @ 48¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Memphis (-9.5) → Memphis @ 57¢ — open
 - conviction: BYU vs. Georgia → Georgia @ 88¢ [mooseborzoi] — open
 - unanimous_2: Spurs vs. Wizards → Spurs @ 86¢ — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spread: Knicks (-3.5) → Suns @ 57¢ — won (+74)
 - conviction: Spread: Thunder (-1.5) → Thunder @ 54¢ [HomeRunHazard] — won (+87)
 - pre:crowd_3: Spread: Lakers (-9.5) → Lakers @ 58¢ — lost (-100)
-- pre:whale_100k: Spread: Thunder (-2.5) → Heat @ 50¢ [0x492442EaB586F242B53bDa] — lost (-100)
-- whale_100k: Spread: Thunder (-2.5) → Heat @ 50¢ [0x492442EaB586F242B53bDa] — lost (-100)
-- pre:crowd_3: Spread: Thunder (-2.5) → Thunder @ 50¢ — won (+102)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
