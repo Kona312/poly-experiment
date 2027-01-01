@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 18:40
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 18:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 73 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
-| crowd_3 | 359 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
+| money_100k | 74 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
+| crowd_3 | 360 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
-| money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
+| money_and_crowd | 34 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
 | unanimous_2 | 594 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
-| whale_100k | 110 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
-| conviction | 804 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
-| follow:BreakTheBank | 88 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
-| fade_money | 73 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
+| whale_100k | 111 | 89 | 46-43 | 52% | 55¢ | $+320 | +2.9% |
+| conviction | 807 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
+| follow:BreakTheBank | 90 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
+| fade_money | 74 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
 By price paid (game W-L, ROI)
 
@@ -61,10 +61,10 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | mooseborzoi | 504 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 376 | 269 | 143-126 | $+3,017 | +8.3% |
-| BreakTheBank | 88 | 43 | 27-16 | $+2,458 | +28.6% |
-| Flaznorp | 2086 | 967 | 530-435 | $+2,443 | +1.2% |
+| BreakTheBank | 90 | 43 | 27-16 | $+2,458 | +28.6% |
+| Flaznorp | 2090 | 967 | 530-435 | $+2,443 | +1.2% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1089 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1091 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | Venusian | 100 | 56 | 35-21 | $+726 | +7.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -93,12 +93,12 @@ By price paid (game W-L, ROI)
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 93 | 59 | 29-30 | $-383 | -4.2% |
 | AnonymousUsername | 308 | 185 | 96-89 | $-391 | -1.4% |
-| CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
+| CUTJALENHURTS | 93 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 49 | 30 | 15-15 | $-420 | -8.9% |
-| Multicoloured-Serf | 346 | 146 | 74-70 | $-509 | -1.5% |
+| Multicoloured-Serf | 347 | 146 | 74-70 | $-509 | -1.5% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 74 | 47 | 22-25 | $-646 | -9.4% |
-| nigiri99 | 1002 | 402 | 218-183 | $-1,520 | -1.5% |
+| nigiri99 | 1005 | 402 | 218-183 | $-1,520 | -1.5% |
 | 0x2c33 | 196 | 144 | 68-76 | $-1,680 | -8.7% |
 | robloxgamblemaster-2008- | 73 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,16 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Texas vs. Wake Forest: O/U 45.5 → Over @ 54¢ [mooseborzoi] — open
+- follow:BreakTheBank: Will Leeds United FC win on 2027-01-01? → No @ 48¢ [BreakTheBank] — open
+- conviction: Will Leeds United FC win on 2027-01-01? → Yes @ 52¢ [Flaznorp] — open
+- fade_money: Will Everton FC win on 2027-01-01? → Yes @ 20¢ — open
+- whale_100k: Will Everton FC win on 2027-01-01? → No @ 80¢ [Flaznorp] — open
+- money_and_crowd: Will Everton FC win on 2027-01-01? → No @ 80¢ — open
+- crowd_3: Will Everton FC win on 2027-01-01? → No @ 80¢ — open
+- money_100k: Will Everton FC win on 2027-01-01? → No @ 80¢ — open
+- follow:BreakTheBank: Will Everton FC win on 2027-01-01? → Yes @ 20¢ [BreakTheBank] — open
+- conviction: Spread: Leeds United FC (-1.5) → Leeds United FC @ 26¢ [Flaznorp] — open
 - unanimous_2: Spread: Pistons (-6.5) → Pistons @ 50¢ — open
 - conviction: Magic vs. Pistons: O/U 213.5 → Under @ 54¢ [HomeRunHazard] — open
 - unanimous_2: Spread: Texas (-2.5) → Texas @ 55¢ — open
@@ -137,15 +147,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Florida Panthers vs. Nashville Predators → Florida Panthers @ 57¢ — open
 - conviction: Spread: Georgia (-17.5) → Georgia @ 50¢ [keeptheblueflag] — open
 - crowd_3: Leeds United FC vs. Everton FC: O/U 2.5 → Under @ 57¢ — open
-- follow:BreakTheBank: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ [BreakTheBank] — open
-- conviction: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ [BreakTheBank] — open
-- whale_100k: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ [BreakTheBank] — open
-- conviction: Philadelphia Flyers vs. San Jose Sharks → San Jose Sharks @ 52¢ [chubbytoro] — open
-- conviction: Spread: Texas (-3.5) → Texas @ 48¢ [Multicoloured-Serf] — open
-- conviction: Texas vs. Wake Forest → Wake Forest @ 38¢ [keeptheblueflag] — open
-- follow:BreakTheBank: Spread: Leeds United FC (-1.5) → Everton FC @ 74¢ [BreakTheBank] — open
-- unanimous_2: Spread: Leeds United FC (-1.5) → Everton FC @ 74¢ — open
-- unanimous_2: Texas vs. Wake Forest: O/U 45.5 → Under @ 52¢ — open
-- conviction: Spread: Spurs (-12.5) → Wizards @ 55¢ [keeptheblueflag] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
