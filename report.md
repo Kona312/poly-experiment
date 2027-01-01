@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 15:37
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 15:53
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 351 | 167 | 90-77 | 54% | 53¢ | $+3,102 | +9.0% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 584 | 294 | 150-144 | 51% | 55¢ | $+399 | +0.7% |
+| unanimous_2 | 585 | 294 | 150-144 | 51% | 55¢ | $+399 | +0.7% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
 | conviction | 790 | 343 | 181-161 | 53% | 58¢ | $-50 | -0.1% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 487 | 76 | 40-35 | $+3,165 | +6.9% |
-| keeptheblueflag | 367 | 265 | 140-125 | $+2,909 | +8.1% |
-| Flaznorp | 2066 | 936 | 514-420 | $+2,863 | +1.5% |
+| mooseborzoi | 489 | 76 | 40-35 | $+3,165 | +6.9% |
+| keeptheblueflag | 368 | 265 | 140-125 | $+2,909 | +8.1% |
+| Flaznorp | 2068 | 937 | 513-422 | $+2,663 | +1.4% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 35 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1065 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1066 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | Venusian | 98 | 52 | 32-20 | $+739 | +8.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -97,9 +97,9 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 47 | 30 | 15-15 | $-420 | -8.9% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
-| chubbytoro | 71 | 47 | 22-25 | $-646 | -9.4% |
+| chubbytoro | 73 | 47 | 22-25 | $-646 | -9.4% |
 | nigiri99 | 983 | 401 | 217-183 | $-1,591 | -1.6% |
-| 0x2c33 | 195 | 143 | 68-75 | $-1,601 | -8.4% |
+| 0x2c33 | 196 | 143 | 68-75 | $-1,601 | -8.4% |
 | robloxgamblemaster-2008- | 72 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Raptors (-9.5) → Raptors @ 52¢ — open
 - unanimous_2: Spurs vs. Wizards: O/U 218.5 → Under @ 53¢ — open
 - unanimous_2: Spurs vs. Wizards: O/U 215.5 → Over @ 54¢ — open
 - conviction: Will SS Lazio win on 2027-01-02? → No @ 52¢ [Flaznorp] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Will Al Fateh Saudi Club win on 2027-01-01? → No @ 68¢ — won (+46)
 - conviction: Iowa vs. Notre Dame: O/U 43.5 → Under @ 48¢ [keeptheblueflag] — open
 - unanimous_2: Spread: Memphis (-9.5) → Memphis @ 57¢ — open
-- conviction: BYU vs. Georgia → Georgia @ 88¢ [mooseborzoi] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
