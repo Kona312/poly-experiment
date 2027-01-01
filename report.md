@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 11:56
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 12:12
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -60,11 +60,11 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 479 | 76 | 40-35 | $+3,165 | +6.9% |
-| Flaznorp | 2026 | 924 | 506-416 | $+3,012 | +1.6% |
-| keeptheblueflag | 360 | 264 | 139-125 | $+2,815 | +7.9% |
+| Flaznorp | 2030 | 924 | 506-416 | $+3,012 | +1.6% |
+| keeptheblueflag | 361 | 264 | 139-125 | $+2,815 | +7.9% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1037 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1038 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 14 | 9 | 7-2 | $+700 | +58.3% |
