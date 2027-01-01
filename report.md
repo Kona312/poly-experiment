@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 16:36
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 16:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 52 | 45 | 25-20 | 56% | 59¢ | $-132 | -2.5% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 283 | 137 | 78-59 | 57% | 54¢ | $+2,804 | +9.9% |
+| crowd_3 | 286 | 137 | 78-59 | 57% | 54¢ | $+2,804 | +9.9% |
 | money_and_crowd ⭐ | 24 | 22 | 9-13 | 41% | 58¢ | $-570 | -23.8% |
 | whale_100k | 80 | 65 | 28-37 | 43% | 54¢ | $-901 | -11.3% |
 | follow:BreakTheBank ⭐ | 71 | 36 | 21-15 | 58% | 50¢ | $+1,494 | +21.0% |
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 495 | 76 | 40-35 | $+3,165 | +6.9% |
-| keeptheblueflag | 370 | 265 | 140-125 | $+2,909 | +8.1% |
-| Flaznorp | 2071 | 942 | 516-424 | $+2,490 | +1.3% |
+| mooseborzoi | 497 | 76 | 40-35 | $+3,165 | +6.9% |
+| keeptheblueflag | 371 | 265 | 140-125 | $+2,909 | +8.1% |
+| Flaznorp | 2073 | 942 | 517-423 | $+2,855 | +1.4% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 36 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1070 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1071 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | Venusian | 99 | 53 | 33-20 | $+741 | +8.0% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -93,12 +93,12 @@ By price paid (game W-L, ROI)
 | juice-fruit | 13 | 12 | 6-6 | $-246 | -20.5% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 93 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 301 | 185 | 96-89 | $-391 | -1.4% |
+| AnonymousUsername | 302 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 47 | 30 | 15-15 | $-420 | -8.9% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 73 | 47 | 22-25 | $-646 | -9.4% |
-| nigiri99 | 991 | 401 | 217-183 | $-1,591 | -1.6% |
+| nigiri99 | 993 | 401 | 217-183 | $-1,591 | -1.6% |
 | 0x2c33 | 196 | 143 | 68-75 | $-1,601 | -8.4% |
 | robloxgamblemaster-2008- | 72 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Spread: Notre Dame (-10.5) → Notre Dame @ 52¢ — open
+- pre:crowd_3: Spread: Notre Dame (-9.5) → Iowa @ 44¢ — open
+- pre:crowd_3: Iowa vs. Notre Dame → Notre Dame @ 78¢ — open
 - conviction: Iowa vs. Notre Dame: O/U 45.5 → Over @ 48¢ [HomeRunHazard] — open
 - conviction: Will Everton FC win on 2027-01-01? → No @ 80¢ [AnonymousUsername] — open
 - unanimous_2: 76ers vs. Bucks → 76ers @ 86¢ — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Notre Dame (-8.5) → Iowa @ 46¢ [HomeRunHazard] — open
 - crowd_3: Spread: Rockets (-14.5) → Mavericks @ 54¢ — open
 - conviction: Spread: Rockets (-14.5) → Rockets @ 46¢ [HomeRunHazard] — open
-- conviction: Spread: Notre Dame (-9.5) → Iowa @ 46¢ [keeptheblueflag] — open
-- crowd_3: Spread: Notre Dame (-9.5) → Iowa @ 46¢ — open
-- crowd_3: Will Norwich City FC win on 2027-01-01? → No @ 40¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
