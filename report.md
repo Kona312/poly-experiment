@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 12:56
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 13:12
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 480 | 76 | 40-35 | $+3,165 | +6.9% |
+| mooseborzoi | 481 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 362 | 264 | 139-125 | $+2,815 | +7.9% |
 | Flaznorp | 2040 | 925 | 506-417 | $+2,812 | +1.4% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1043 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1046 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 14 | 9 | 7-2 | $+700 | +58.3% |
@@ -93,11 +93,11 @@ By price paid (game W-L, ROI)
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
-| AnonymousUsername | 295 | 185 | 96-89 | $-391 | -1.4% |
+| AnonymousUsername | 296 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 92 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 47 | 30 | 15-15 | $-420 | -8.9% |
 | 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
-| chubbytoro | 69 | 47 | 22-25 | $-646 | -9.4% |
+| chubbytoro | 71 | 47 | 22-25 | $-646 | -9.4% |
 | nigiri99 | 983 | 401 | 217-183 | $-1,591 | -1.6% |
 | 0x2c33 | 193 | 143 | 68-75 | $-1,601 | -8.4% |
 | robloxgamblemaster-2008- | 72 | 45 | 17-28 | $-1,927 | -26.8% |
