@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 08:20
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 08:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 346 | 166 | 90-76 | 54% | 54¢ | $+3,202 | +9.3% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 578 | 291 | 148-143 | 51% | 55¢ | $+391 | +0.7% |
+| unanimous_2 | 578 | 292 | 149-143 | 51% | 55¢ | $+466 | +0.8% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
 | conviction | 782 | 341 | 181-159 | 53% | 58¢ | $+150 | +0.2% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
@@ -49,7 +49,7 @@ By price paid (game W-L, ROI)
 | crowd_3 | 12-12 (+64%) | 68-73 (+5%) | 34-6 (+9%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 9-12 (-21%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-23 (+12%) | 120-128 (-0%) | 54-13 (+2%) | 5-1 (-9%) |
+| unanimous_2 | 15-23 (+12%) | 121-128 (-0%) | 54-13 (+2%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 41-34 (+4%) | 10-2 (+4%) | — |
 | conviction | 17-25 (+15%) | 132-142 (-1%) | 71-18 (+3%) | 40-4 (-3%) |
 | follow:BreakTheBank | 1-10 (-76%) | 26-12 (+49%) | 6-0 (+28%) | — |
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1996 | 918 | 503-413 | $+3,250 | +1.7% |
-| mooseborzoi | 478 | 75 | 39-35 | $+3,019 | +6.6% |
+| Flaznorp | 1997 | 918 | 503-413 | $+3,250 | +1.7% |
+| mooseborzoi | 478 | 76 | 40-35 | $+3,094 | +6.7% |
 | keeptheblueflag | 360 | 263 | 138-125 | $+2,751 | +7.7% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
+| HomeRunHazard | 1037 | 224 | 115-106 | $+1,359 | +1.4% |
 | justwins | 34 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1037 | 223 | 114-106 | $+1,284 | +1.3% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 12 | 9 | 7-2 | $+700 | +58.3% |
