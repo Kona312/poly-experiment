@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 19:22
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 19:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 74 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
-| crowd_3 | 366 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
+| crowd_3 | 367 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 597 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
-| whale_100k | 111 | 89 | 46-43 | 52% | 55¢ | $+320 | +2.9% |
-| conviction | 812 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
+| unanimous_2 | 598 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
+| whale_100k | 112 | 89 | 46-43 | 52% | 55¢ | $+320 | +2.9% |
+| conviction | 814 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
 | follow:BreakTheBank | 90 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
 | fade_money | 74 | 63 | 25-38 | 40% | 41¢ | $+85 | +1.2% |
 
@@ -61,10 +61,10 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | mooseborzoi | 506 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 378 | 269 | 143-126 | $+3,017 | +8.3% |
-| Flaznorp | 2101 | 969 | 530-437 | $+2,657 | +1.3% |
+| Flaznorp | 2105 | 969 | 530-437 | $+2,657 | +1.3% |
 | BreakTheBank | 90 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1094 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1096 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 17 | 9 | 7-2 | $+700 | +58.3% |
@@ -83,11 +83,11 @@ By price paid (game W-L, ROI)
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
-| bobobobooo | 3 | 3 | 1-2 | $-65 | -21.6% |
+| bobobobooo | 4 | 3 | 1-2 | $-65 | -21.6% |
 | 0xE16D3F2A5807999b358aFf | 1 | 1 | 0-1 | $-100 | -100.0% |
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
-| juice-fruit | 13 | 13 | 7-6 | $-178 | -13.7% |
+| juice-fruit | 14 | 13 | 7-6 | $-178 | -13.7% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xf5592765133941c40C77e5 | 41 | 21 | 11-10 | $-261 | -6.4% |
@@ -96,10 +96,10 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 93 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 50 | 30 | 15-15 | $-420 | -8.9% |
 | Multicoloured-Serf | 350 | 146 | 74-70 | $-509 | -1.5% |
-| 0x492442EaB586F242B53bDa | 49 | 35 | 14-21 | $-535 | -10.9% |
+| 0x492442EaB586F242B53bDa | 50 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 74 | 47 | 22-25 | $-646 | -9.4% |
-| nigiri99 | 1013 | 402 | 218-183 | $-1,520 | -1.5% |
-| 0x2c33 | 196 | 144 | 68-76 | $-1,680 | -8.7% |
+| nigiri99 | 1017 | 402 | 218-183 | $-1,520 | -1.5% |
+| 0x2c33 | 197 | 144 | 68-76 | $-1,680 | -8.7% |
 | robloxgamblemaster-2008- | 74 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Chicago Blackhawks (-1.5) → Boston Bruins @ 74¢ [HomeRunHazard] — open
+- conviction: Leeds United FC vs. Everton FC: O/U 0.5 → Over @ 90¢ [Flaznorp] — open
+- unanimous_2: Spread: Boston Bruins (-1.5) → Chicago Blackhawks @ 68¢ — open
+- crowd_3: Spread: Boston Bruins (-1.5) → Chicago Blackhawks @ 68¢ — open
+- whale_100k: Boston Bruins vs. Chicago Blackhawks → Boston Bruins @ 52¢ [bobobobooo] — open
 - conviction: 76ers vs. Bucks → 76ers @ 84¢ [HomeRunHazard] — open
 - crowd_3: 76ers vs. Bucks → 76ers @ 84¢ — open
 - conviction: Boston Bruins vs. Chicago Blackhawks → Chicago Blackhawks @ 46¢ [chubbytoro] — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - fade_money: Will Everton FC win on 2027-01-01? → Yes @ 20¢ — open
 - whale_100k: Will Everton FC win on 2027-01-01? → No @ 80¢ [Flaznorp] — open
 - money_and_crowd: Will Everton FC win on 2027-01-01? → No @ 80¢ — open
-- crowd_3: Will Everton FC win on 2027-01-01? → No @ 80¢ — open
-- money_100k: Will Everton FC win on 2027-01-01? → No @ 80¢ — open
-- follow:BreakTheBank: Will Everton FC win on 2027-01-01? → Yes @ 20¢ [BreakTheBank] — open
-- conviction: Spread: Leeds United FC (-1.5) → Leeds United FC @ 26¢ [Flaznorp] — open
-- unanimous_2: Spread: Pistons (-6.5) → Pistons @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
