@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 119 traders watched · updated Jan 01 06:11
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 06:27
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 346 | 166 | 90-76 | 54% | 54¢ | $+3,202 | +9.3% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 575 | 290 | 147-143 | 51% | 55¢ | $+164 | +0.3% |
+| unanimous_2 | 576 | 290 | 147-143 | 51% | 55¢ | $+164 | +0.3% |
 | whale_100k | 109 | 89 | 46-43 | 52% | 54¢ | $+320 | +2.9% |
 | conviction | 780 | 340 | 180-159 | 53% | 58¢ | $+101 | +0.1% |
 | follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1985 | 916 | 503-411 | $+3,450 | +1.8% |
-| mooseborzoi | 477 | 74 | 38-35 | $+2,992 | +6.5% |
+| Flaznorp | 1986 | 916 | 503-411 | $+3,450 | +1.8% |
+| mooseborzoi | 478 | 74 | 38-35 | $+2,992 | +6.5% |
 | keeptheblueflag | 358 | 262 | 138-124 | $+2,851 | +8.1% |
 | BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
-| HomeRunHazard | 1033 | 223 | 114-106 | $+1,292 | +1.3% |
+| HomeRunHazard | 1034 | 223 | 114-106 | $+1,292 | +1.3% |
 | justwins | 34 | 32 | 21-11 | $+1,189 | +36.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Memphis (-9.5) → Memphis @ 57¢ — open
 - conviction: BYU vs. Georgia → Georgia @ 88¢ [mooseborzoi] — open
 - unanimous_2: Spurs vs. Wizards → Spurs @ 86¢ — open
 - unanimous_2: Iowa vs. Notre Dame: O/U 43.5 → Over @ 53¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:whale_100k: Spread: Thunder (-2.5) → Heat @ 50¢ [0x492442EaB586F242B53bDa] — lost (-100)
 - whale_100k: Spread: Thunder (-2.5) → Heat @ 50¢ [0x492442EaB586F242B53bDa] — lost (-100)
 - pre:crowd_3: Spread: Thunder (-2.5) → Thunder @ 50¢ — won (+102)
-- conviction: Spread: Thunder (-2.5) → Thunder @ 50¢ [hewhodoesit] — won (+102)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
