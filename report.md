@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 20:37
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 20:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 54 | 45 | 25-20 | 56% | 59¢ | $-132 | -2.5% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 289 | 137 | 78-59 | 57% | 54¢ | $+2,804 | +9.9% |
+| crowd_3 | 293 | 137 | 78-59 | 57% | 54¢ | $+2,804 | +9.9% |
 | money_and_crowd ⭐ | 25 | 22 | 9-13 | 41% | 59¢ | $-570 | -23.8% |
 | whale_100k | 83 | 65 | 28-37 | 43% | 54¢ | $-901 | -11.3% |
 | follow:BreakTheBank ⭐ | 75 | 36 | 21-15 | 58% | 50¢ | $+1,494 | +21.0% |
@@ -59,19 +59,19 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 508 | 76 | 40-35 | $+3,165 | +6.9% |
-| keeptheblueflag | 380 | 269 | 143-126 | $+3,017 | +8.3% |
-| Flaznorp | 2109 | 972 | 533-437 | $+2,918 | +1.4% |
+| mooseborzoi | 512 | 76 | 40-35 | $+3,165 | +6.9% |
+| keeptheblueflag | 381 | 269 | 143-126 | $+3,017 | +8.3% |
+| Flaznorp | 2109 | 972 | 532-438 | $+2,718 | +1.3% |
 | BreakTheBank | 90 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1099 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1101 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 17 | 9 | 7-2 | $+700 | +58.3% |
 | Venusian | 101 | 57 | 35-22 | $+626 | +6.5% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
-| sinasinner | 25 | 21 | 13-8 | $+450 | +18.7% |
+| sinasinner | 26 | 21 | 13-8 | $+450 | +18.7% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
@@ -98,7 +98,7 @@ By price paid (game W-L, ROI)
 | Multicoloured-Serf | 352 | 146 | 74-70 | $-509 | -1.5% |
 | 0x492442EaB586F242B53bDa | 50 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 74 | 47 | 22-25 | $-646 | -9.4% |
-| nigiri99 | 1024 | 402 | 218-183 | $-1,520 | -1.5% |
+| nigiri99 | 1026 | 402 | 218-183 | $-1,520 | -1.5% |
 | 0x2c33 | 198 | 144 | 68-76 | $-1,680 | -8.7% |
 | robloxgamblemaster-2008- | 76 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,10 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Philadelphia Flyers vs. San Jose Sharks → Philadelphia Flyers @ 48¢ — open
+- pre:crowd_3: BYU vs. Georgia → BYU @ 10¢ — open
+- pre:crowd_3: New Jersey Devils vs. Anaheim Ducks → New Jersey Devils @ 56¢ — open
+- pre:crowd_3: Spread: Georgia (-17.5) → Georgia @ 54¢ — open
 - unanimous_2: New Jersey Devils vs. Anaheim Ducks: O/U 6.5 → Under @ 46¢ — open
 - crowd_3: BYU vs. Georgia → BYU @ 10¢ — open
 - unanimous_2: Will Olympique de Marseille win on 2027-01-02? → No @ 60¢ — open
@@ -143,9 +147,5 @@ By price paid (game W-L, ROI)
 - pre:follow:BreakTheBank: Spread: Leeds United FC (-1.5) → Everton FC @ 74¢ [BreakTheBank] — open
 - pre:crowd_3: Leeds United FC vs. Everton FC: O/U 2.5 → Under @ 58¢ — open
 - pre:follow:BreakTheBank: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ [BreakTheBank] — open
-- pre:whale_100k: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ [BreakTheBank] — open
-- pre:money_100k: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ — open
-- conviction: Spread: Chicago Blackhawks (-1.5) → Boston Bruins @ 74¢ [HomeRunHazard] — open
-- conviction: Leeds United FC vs. Everton FC: O/U 0.5 → Over @ 90¢ [Flaznorp] — won (+10)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
