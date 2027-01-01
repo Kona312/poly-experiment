@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 02:38
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 02:54
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,10 +10,10 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 52 | 44 | 24-20 | 55% | 59¢ | $-216 | -4.2% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 283 | 131 | 75-56 | 57% | 54¢ | $+3,193 | +11.9% |
+| crowd_3 | 283 | 132 | 76-56 | 58% | 54¢ | $+3,233 | +12.0% |
 | money_and_crowd ⭐ | 24 | 21 | 8-13 | 38% | 58¢ | $-654 | -28.4% |
 | whale_100k | 80 | 62 | 28-34 | 45% | 54¢ | $-684 | -9.0% |
-| follow:BreakTheBank ⭐ | 71 | 35 | 20-15 | 57% | 50¢ | $+1,285 | +18.6% |
+| follow:BreakTheBank ⭐ | 71 | 36 | 21-15 | 58% | 50¢ | $+1,494 | +21.0% |
 
 By price paid (game W-L, ROI)
 
@@ -21,10 +21,10 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|
 | money_100k | 1-1 (+30%) | 16-19 (-7%) | 8-2 (+1%) | — |
 | money_250k ⭐ | — | 5-5 (-1%) | 3-0 (+32%) | — |
-| crowd_3 | 11-11 (+61%) | 55-59 (+6%) | 25-2 (+18%) | 0-1 (-100%) |
+| crowd_3 | 11-11 (+61%) | 55-59 (+6%) | 26-2 (+19%) | 0-1 (-100%) |
 | money_and_crowd ⭐ | 1-1 (+30%) | 5-12 (-36%) | 2-1 (-20%) | — |
 | whale_100k | 2-6 (-28%) | 25-28 (-8%) | 6-1 (+7%) | — |
-| follow:BreakTheBank ⭐ | 1-7 (-69%) | 19-12 (+34%) | 5-0 (+30%) | — |
+| follow:BreakTheBank ⭐ | 1-7 (-69%) | 20-12 (+36%) | 5-0 (+30%) | — |
 
 ## Background: first-signal versions — bet recorded the first time the rule was met (can be hours early)
 Bigger sample (since Dec 14); use only as a rough cross-check.
@@ -32,13 +32,13 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 72 | 62 | 35-27 | 56% | 59¢ | $+40 | +0.6% |
-| crowd_3 | 346 | 160 | 88-72 | 55% | 54¢ | $+3,412 | +10.4% |
+| crowd_3 | 346 | 161 | 89-72 | 55% | 54¢ | $+3,458 | +10.5% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 572 | 286 | 145-141 | 51% | 55¢ | $+313 | +0.6% |
+| unanimous_2 | 573 | 287 | 146-141 | 51% | 55¢ | $+431 | +0.8% |
 | whale_100k | 109 | 86 | 46-40 | 53% | 54¢ | $+529 | +5.0% |
-| conviction | 778 | 334 | 178-155 | 53% | 57¢ | $-3 | -0.0% |
-| follow:BreakTheBank | 86 | 42 | 26-16 | 62% | 50¢ | $+2,249 | +26.8% |
+| conviction | 778 | 335 | 178-156 | 53% | 57¢ | $-161 | -0.2% |
+| follow:BreakTheBank | 86 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
 | fade_money | 72 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
 By price paid (game W-L, ROI)
@@ -46,26 +46,26 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 2-3 (+7%) | 23-23 (-0%) | 13-3 (+2%) | — |
-| crowd_3 | 12-12 (+64%) | 66-69 (+6%) | 33-6 (+9%) | 0-1 (-100%) |
+| crowd_3 | 12-12 (+64%) | 67-69 (+6%) | 33-6 (+9%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 8-12 (-26%) | 7-2 (-4%) | — |
-| unanimous_2 | 15-23 (+12%) | 117-126 (-1%) | 53-13 (+2%) | 5-1 (-9%) |
+| unanimous_2 | 15-23 (+12%) | 118-126 (-0%) | 53-13 (+2%) | 5-1 (-9%) |
 | whale_100k | 3-7 (-12%) | 41-31 (+7%) | 10-2 (+4%) | — |
-| conviction | 17-25 (+15%) | 128-139 (-1%) | 68-17 (+3%) | 40-4 (-3%) |
-| follow:BreakTheBank | 1-10 (-76%) | 25-12 (+47%) | 6-0 (+28%) | — |
+| conviction | 17-25 (+15%) | 128-140 (-2%) | 69-17 (+4%) | 40-4 (-3%) |
+| follow:BreakTheBank | 1-10 (-76%) | 26-12 (+49%) | 6-0 (+28%) | — |
 | fade_money | 9-18 (+19%) | 17-21 (-8%) | 1-0 (+32%) | — |
 
 ## Per trader (background: copying each watched trader's pre-game bets, first-signal timing)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 1969 | 909 | 501-406 | $+3,647 | +1.9% |
-| mooseborzoi | 474 | 70 | 36-33 | $+3,474 | +8.1% |
-| keeptheblueflag | 356 | 255 | 134-121 | $+2,757 | +8.0% |
-| BreakTheBank | 86 | 42 | 26-16 | $+2,249 | +26.8% |
+| mooseborzoi | 474 | 71 | 37-33 | $+3,724 | +8.6% |
+| Flaznorp | 1969 | 910 | 501-407 | $+3,547 | +1.9% |
+| keeptheblueflag | 356 | 256 | 135-121 | $+2,803 | +8.1% |
+| BreakTheBank | 86 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 34 | 31 | 21-10 | $+1,289 | +40.3% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 1022 | 207 | 105-99 | $+761 | +0.8% |
+| HomeRunHazard | 1024 | 208 | 106-99 | $+790 | +0.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
 | taylorsversion | 12 | 8 | 6-2 | $+575 | +52.3% |
@@ -90,15 +90,15 @@ By price paid (game W-L, ROI)
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | bobobobooo | 3 | 2 | 0-2 | $-200 | -100.0% |
-| AnonymousUsername | 287 | 179 | 93-86 | $-212 | -0.8% |
 | hewhodoesit | 47 | 27 | 14-13 | $-222 | -5.2% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | CUTJALENHURTS | 92 | 64 | 35-29 | $-241 | -2.8% |
 | 0xf5592765133941c40C77e5 | 41 | 19 | 10-9 | $-241 | -6.9% |
 | juice-fruit | 12 | 12 | 6-6 | $-246 | -20.5% |
+| AnonymousUsername | 288 | 180 | 93-87 | $-312 | -1.1% |
 | 0xBc43c8bfBC4d77c2FC9011 | 91 | 59 | 29-30 | $-383 | -4.2% |
 | chubbytoro | 69 | 44 | 20-24 | $-977 | -15.5% |
-| nigiri99 | 979 | 390 | 213-176 | $-1,406 | -1.5% |
+| nigiri99 | 979 | 392 | 214-177 | $-1,451 | -1.5% |
 | 0x2c33 | 193 | 142 | 68-74 | $-1,501 | -7.9% |
 | robloxgamblemaster-2008- | 72 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will Leeds United FC win on 2027-01-01? → No @ 46¢ — open
 - unanimous_2: Celtics vs. Jazz → Jazz @ 26¢ — open
 - pre:crowd_3: Spread: Knicks (-3.5) → Suns @ 57¢ — open
 - pre:crowd_3: Spread: Suns (-2.5) → Knicks @ 57¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Winnipeg Jets vs. Calgary Flames → Calgary Flames @ 42¢ — open
 - conviction: Winnipeg Jets vs. Calgary Flames → Calgary Flames @ 42¢ [Multicoloured-Serf] — open
 - crowd_3: Winnipeg Jets vs. Calgary Flames → Calgary Flames @ 42¢ — open
-- pre:whale_100k: Winnipeg Jets vs. Calgary Flames → Winnipeg Jets @ 57¢ [0x492442EaB586F242B53bDa] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
