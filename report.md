@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 20:50
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 21:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,7 +32,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 74 | 63 | 36-27 | 57% | 59¢ | $+131 | +1.8% |
-| crowd_3 | 370 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
+| crowd_3 | 371 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
 | unanimous_2 | 604 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 512 | 76 | 40-35 | $+3,165 | +6.9% |
+| mooseborzoi | 513 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 381 | 269 | 143-126 | $+3,017 | +8.3% |
-| Flaznorp | 2109 | 972 | 532-438 | $+2,718 | +1.3% |
+| Flaznorp | 2110 | 972 | 532-438 | $+2,718 | +1.3% |
 | BreakTheBank | 90 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1101 | 224 | 114-107 | $+959 | +1.0% |
+| HomeRunHazard | 1103 | 224 | 114-107 | $+959 | +1.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | taylorsversion | 17 | 9 | 7-2 | $+700 | +58.3% |
@@ -95,10 +95,10 @@ By price paid (game W-L, ROI)
 | AnonymousUsername | 311 | 185 | 96-89 | $-391 | -1.4% |
 | CUTJALENHURTS | 93 | 67 | 36-31 | $-402 | -4.4% |
 | hewhodoesit | 50 | 30 | 15-15 | $-420 | -8.9% |
-| Multicoloured-Serf | 352 | 146 | 74-70 | $-509 | -1.5% |
+| Multicoloured-Serf | 353 | 146 | 74-70 | $-509 | -1.5% |
 | 0x492442EaB586F242B53bDa | 50 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 74 | 47 | 22-25 | $-646 | -9.4% |
-| nigiri99 | 1026 | 402 | 218-183 | $-1,520 | -1.5% |
+| nigiri99 | 1027 | 402 | 218-183 | $-1,520 | -1.5% |
 | 0x2c33 | 198 | 144 | 68-76 | $-1,680 | -8.7% |
 | robloxgamblemaster-2008- | 76 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- crowd_3: Mavericks vs. Rockets: O/U 219.5 → Under @ 50¢ — open
 - pre:crowd_3: Philadelphia Flyers vs. San Jose Sharks → Philadelphia Flyers @ 48¢ — open
 - pre:crowd_3: BYU vs. Georgia → BYU @ 10¢ — open
 - pre:crowd_3: New Jersey Devils vs. Anaheim Ducks → New Jersey Devils @ 56¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:follow:BreakTheBank: Will Everton FC win on 2027-01-01? → Yes @ 20¢ [BreakTheBank] — open
 - pre:follow:BreakTheBank: Spread: Leeds United FC (-1.5) → Everton FC @ 74¢ [BreakTheBank] — open
 - pre:crowd_3: Leeds United FC vs. Everton FC: O/U 2.5 → Under @ 58¢ — open
-- pre:follow:BreakTheBank: Leeds United FC vs. Everton FC: O/U 2.5 → Over @ 42¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
