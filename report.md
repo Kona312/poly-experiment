@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 19:50
+Started Dec 14, 2026 · day 19 of 30 · 120 traders watched · updated Jan 01 20:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 368 | 168 | 90-78 | 54% | 54¢ | $+3,002 | +8.7% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 31 | 16-15 | 52% | 62¢ | $-516 | -15.6% |
-| unanimous_2 | 598 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
+| unanimous_2 | 599 | 295 | 151-144 | 51% | 55¢ | $+435 | +0.8% |
 | whale_100k | 112 | 89 | 46-43 | 52% | 55¢ | $+320 | +2.9% |
 | conviction | 814 | 344 | 182-161 | 53% | 58¢ | $+45 | +0.1% |
 | follow:BreakTheBank | 90 | 43 | 27-16 | 63% | 50¢ | $+2,458 | +28.6% |
@@ -61,7 +61,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | mooseborzoi | 506 | 76 | 40-35 | $+3,165 | +6.9% |
 | keeptheblueflag | 378 | 269 | 143-126 | $+3,017 | +8.3% |
-| Flaznorp | 2105 | 969 | 530-437 | $+2,657 | +1.3% |
+| Flaznorp | 2107 | 971 | 532-437 | $+2,908 | +1.4% |
 | BreakTheBank | 90 | 43 | 27-16 | $+2,458 | +28.6% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
 | HomeRunHazard | 1097 | 224 | 114-107 | $+959 | +1.0% |
@@ -98,8 +98,8 @@ By price paid (game W-L, ROI)
 | Multicoloured-Serf | 351 | 146 | 74-70 | $-509 | -1.5% |
 | 0x492442EaB586F242B53bDa | 50 | 35 | 14-21 | $-535 | -10.9% |
 | chubbytoro | 74 | 47 | 22-25 | $-646 | -9.4% |
-| nigiri99 | 1018 | 402 | 218-183 | $-1,520 | -1.5% |
-| 0x2c33 | 197 | 144 | 68-76 | $-1,680 | -8.7% |
+| nigiri99 | 1020 | 402 | 218-183 | $-1,520 | -1.5% |
+| 0x2c33 | 198 | 144 | 68-76 | $-1,680 | -8.7% |
 | robloxgamblemaster-2008- | 74 | 45 | 17-28 | $-1,927 | -26.8% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Texas vs. Wake Forest → Wake Forest @ 38¢ — open
 - pre:crowd_3: Spread: Boston Bruins (-1.5) → Chicago Blackhawks @ 68¢ — open
 - pre:whale_100k: Boston Bruins vs. Chicago Blackhawks → Boston Bruins @ 52¢ [bobobobooo] — open
 - crowd_3: Spread: 76ers (-12.5) → 76ers @ 48¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Boston Bruins vs. Chicago Blackhawks → Chicago Blackhawks @ 46¢ [chubbytoro] — open
 - crowd_3: Boston Bruins vs. Chicago Blackhawks → Chicago Blackhawks @ 46¢ — open
 - conviction: Celtics vs. Jazz → Celtics @ 72¢ [Multicoloured-Serf] — open
-- crowd_3: Philadelphia Flyers vs. San Jose Sharks → Philadelphia Flyers @ 48¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
