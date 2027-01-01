@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 01:20
+Started Dec 14, 2026 · day 18 of 30 · 119 traders watched · updated Jan 01 01:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 346 | 158 | 87-71 | 55% | 54¢ | $+3,387 | +10.4% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 33 | 30 | 15-15 | 50% | 62¢ | $-599 | -18.7% |
-| unanimous_2 | 569 | 285 | 144-141 | 51% | 55¢ | $+302 | +0.6% |
+| unanimous_2 | 571 | 285 | 144-141 | 51% | 55¢ | $+302 | +0.6% |
 | whale_100k | 108 | 86 | 46-40 | 53% | 54¢ | $+529 | +5.0% |
-| conviction | 777 | 330 | 175-154 | 53% | 58¢ | $-241 | -0.3% |
+| conviction | 778 | 330 | 175-154 | 53% | 57¢ | $-241 | -0.3% |
 | follow:BreakTheBank | 86 | 42 | 26-16 | 62% | 50¢ | $+2,249 | +26.8% |
 | fade_money | 72 | 62 | 25-37 | 40% | 41¢ | $+185 | +2.6% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 473 | 69 | 35-33 | $+3,269 | +7.7% |
+| mooseborzoi | 474 | 69 | 35-33 | $+3,269 | +7.7% |
 | Flaznorp | 1964 | 908 | 500-406 | $+3,015 | +1.6% |
 | keeptheblueflag | 356 | 254 | 134-120 | $+2,857 | +8.3% |
 | BreakTheBank | 86 | 42 | 26-16 | $+2,249 | +26.8% |
-| HomeRunHazard | 1015 | 198 | 101-94 | $+1,413 | +1.6% |
 | justwins | 34 | 30 | 21-9 | $+1,389 | +44.8% |
+| HomeRunHazard | 1021 | 199 | 101-95 | $+1,224 | +1.4% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 91 | 50 | 30-20 | $+663 | +7.4% |
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Mavericks vs. Rockets → Rockets @ 88¢ — open
+- conviction: Knicks vs. Suns: O/U 214.5 → Over @ 50¢ [HomeRunHazard] — open
+- unanimous_2: Knicks vs. Suns: O/U 214.5 → Over @ 50¢ — open
 - crowd_3: Spread: Knicks (-3.5) → Suns @ 57¢ — open
 - conviction: Spread: Thunder (-1.5) → Thunder @ 54¢ [HomeRunHazard] — open
 - pre:crowd_3: Spread: Lakers (-9.5) → Lakers @ 58¢ — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Heat vs. Thunder: O/U 226.5 → Under @ 55¢ — open
 - pre:money_100k: Heat vs. Thunder: O/U 226.5 → Under @ 55¢ — open
 - money_and_crowd: Heat vs. Thunder: O/U 226.5 → Under @ 55¢ — open
-- fade_money: Heat vs. Thunder: O/U 226.5 → Over @ 48¢ — open
-- whale_100k: Heat vs. Thunder: O/U 226.5 → Under @ 52¢ [0x492442EaB586F242B53bDa] — open
-- money_100k: Heat vs. Thunder: O/U 226.5 → Under @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
