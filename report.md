@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 18:36
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 18:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 76 | 66 | 39-27 | 59% | 59¢ | $+296 | +3.9% |
-| crowd_3 | 400 | 185 | 100-85 | 54% | 54¢ | $+2,891 | +7.7% |
+| crowd_3 | 401 | 185 | 100-85 | 54% | 54¢ | $+2,891 | +7.7% |
 | money_250k | 18 | 18 | 12-6 | 67% | 63¢ | $+209 | +11.6% |
 | money_and_crowd | 35 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 667 | 325 | 164-161 | 50% | 56¢ | $-626 | -1.0% |
+| unanimous_2 | 669 | 325 | 164-161 | 50% | 56¢ | $-626 | -1.0% |
 | whale_100k | 117 | 95 | 50-45 | 53% | 55¢ | $+399 | +3.5% |
-| conviction | 899 | 374 | 200-173 | 54% | 57¢ | $+798 | +0.9% |
+| conviction | 901 | 374 | 200-173 | 54% | 57¢ | $+798 | +0.9% |
 | follow:BreakTheBank | 93 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
 | fade_money | 76 | 66 | 25-41 | 38% | 41¢ | $-215 | -2.9% |
 
@@ -59,21 +59,21 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 569 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2384 | 1052 | 583-467 | $+2,544 | +1.1% |
+| mooseborzoi | 570 | 84 | 44-39 | $+2,780 | +5.4% |
+| Flaznorp | 2386 | 1052 | 583-467 | $+2,544 | +1.1% |
 | BreakTheBank | 93 | 46 | 29-17 | $+2,297 | +25.2% |
-| keeptheblueflag | 425 | 291 | 149-142 | $+1,884 | +4.7% |
+| keeptheblueflag | 426 | 291 | 149-142 | $+1,884 | +4.7% |
 | justwins | 39 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 31 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 52 | 26 | 13-13 | $+745 | +14.3% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Venusian | 122 | 70 | 45-25 | $+700 | +6.2% |
+| Venusian | 123 | 70 | 45-25 | $+700 | +6.2% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | ax2026 | 25 | 21 | 13-8 | $+383 | +18.2% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 19 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1323 | 244 | 122-119 | $+297 | +0.3% |
+| HomeRunHazard | 1327 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -96,9 +96,9 @@ By price paid (game W-L, ROI)
 | hewhodoesit | 59 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
 | chubbytoro | 82 | 51 | 24-27 | $-795 | -10.5% |
-| AnonymousUsername | 343 | 204 | 102-102 | $-879 | -2.8% |
+| AnonymousUsername | 344 | 204 | 102-102 | $-879 | -2.8% |
 | robloxgamblemaster-2008- | 86 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1133 | 431 | 234-196 | $-1,068 | -1.0% |
+| nigiri99 | 1137 | 431 | 234-196 | $-1,068 | -1.0% |
 | Multicoloured-Serf | 380 | 161 | 80-79 | $-1,292 | -3.6% |
 | 0x2c33 | 206 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will AC Milan win on 2027-01-02? → No @ 50¢ [Venusian] — open
+- unanimous_2: Will AC Milan win on 2027-01-02? → No @ 50¢ — open
+- unanimous_2: Lakers vs. Bulls → Lakers @ 74¢ — open
+- conviction: Chiefs vs. Chargers: O/U 44.5 → Under @ 52¢ [nigiri99] — open
+- crowd_3: AS Monaco FC vs. OGC Nice: O/U 2.5 → Under @ 44¢ — open
 - conviction: Southern Indiana Screaming Eagles vs. Southeast Missouri State Redhawks: O/U 146.5 → Over @ 48¢ [HomeRunHazard] — open
 - conviction: Eagles vs. 49ers: O/U 38.5 → Over @ 47¢ [HomeRunHazard] — open
 - unanimous_2: UC Santa Barbara Gauchos vs. UC Riverside Highlanders → UC Santa Barbara Gauchos @ 78¢ — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Commanders vs. Jaguars → Commanders @ 28¢ — open
 - conviction: Cavaliers vs. Hornets: O/U 215.5 → Over @ 52¢ [HomeRunHazard] — open
 - crowd_3: Timberwolves vs. Pacers → Pacers @ 42¢ — open
-- conviction: Edmonton Oilers vs. Detroit Red Wings → Detroit Red Wings @ 46¢ [taylorsversion] — open
-- conviction: Commanders vs. Jaguars → Commanders @ 26¢ [nigiri99] — open
-- crowd_3: Spread: LSU (-6.5) → Iowa State @ 56¢ — open
-- pre:crowd_3: Cavaliers vs. Hornets: O/U 217.5 → Under @ 52¢ — open
-- pre:crowd_3: Cavaliers vs. Hornets: O/U 216.5 → Under @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
