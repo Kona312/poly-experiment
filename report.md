@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 16:50
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 17:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -31,15 +31,15 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 75 | 66 | 39-27 | 59% | 59¢ | $+296 | +3.9% |
-| crowd_3 | 388 | 183 | 99-84 | 54% | 54¢ | $+2,986 | +8.0% |
+| money_100k | 76 | 66 | 39-27 | 59% | 59¢ | $+296 | +3.9% |
+| crowd_3 | 389 | 183 | 99-84 | 54% | 54¢ | $+2,986 | +8.0% |
 | money_250k | 18 | 18 | 12-6 | 67% | 63¢ | $+209 | +11.6% |
-| money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 660 | 314 | 156-158 | 50% | 55¢ | $-583 | -1.0% |
-| whale_100k | 115 | 94 | 50-44 | 53% | 55¢ | $+499 | +4.4% |
-| conviction | 881 | 367 | 195-171 | 53% | 58¢ | $+493 | +0.6% |
+| money_and_crowd | 35 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
+| unanimous_2 | 661 | 314 | 156-158 | 50% | 55¢ | $-583 | -1.0% |
+| whale_100k | 116 | 94 | 50-44 | 53% | 55¢ | $+499 | +4.4% |
+| conviction | 883 | 367 | 195-171 | 53% | 58¢ | $+493 | +0.6% |
 | follow:BreakTheBank | 92 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
-| fade_money | 75 | 66 | 25-41 | 38% | 41¢ | $-215 | -2.9% |
+| fade_money | 76 | 66 | 25-41 | 38% | 41¢ | $-215 | -2.9% |
 
 By price paid (game W-L, ROI)
 
@@ -59,21 +59,21 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 567 | 84 | 44-39 | $+2,780 | +5.4% |
+| mooseborzoi | 568 | 84 | 44-39 | $+2,780 | +5.4% |
 | BreakTheBank | 92 | 46 | 29-17 | $+2,297 | +25.2% |
 | keeptheblueflag | 414 | 284 | 146-138 | $+1,937 | +5.0% |
-| Flaznorp | 2350 | 1022 | 561-459 | $+1,703 | +0.8% |
+| Flaznorp | 2356 | 1022 | 561-459 | $+1,703 | +0.8% |
 | justwins | 38 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 27 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 52 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Venusian | 118 | 64 | 40-24 | $+657 | +6.3% |
+| Venusian | 119 | 64 | 40-24 | $+657 | +6.3% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | ax2026 | 25 | 17 | 11-6 | $+424 | +24.9% |
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
-| skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1265 | 244 | 122-119 | $+297 | +0.3% |
+| skk1ch | 19 | 17 | 10-7 | $+317 | +17.6% |
+| HomeRunHazard | 1275 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -96,11 +96,11 @@ By price paid (game W-L, ROI)
 | hewhodoesit | 58 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
 | chubbytoro | 80 | 51 | 24-27 | $-795 | -10.5% |
-| Multicoloured-Serf | 371 | 156 | 79-75 | $-890 | -2.5% |
+| Multicoloured-Serf | 372 | 156 | 79-75 | $-890 | -2.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1110 | 425 | 232-192 | $-1,004 | -1.0% |
-| AnonymousUsername | 339 | 197 | 98-99 | $-1,120 | -3.7% |
-| 0x2c33 | 204 | 151 | 72-79 | $-1,446 | -7.2% |
+| nigiri99 | 1111 | 425 | 232-192 | $-1,004 | -1.0% |
+| AnonymousUsername | 341 | 197 | 98-99 | $-1,120 | -3.7% |
+| 0x2c33 | 206 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -122,6 +122,14 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will RCD Espanyol de Barcelona win on 2027-01-02? → No @ 94¢ — open
+- conviction: Will Aston Villa FC win on 2027-01-02? → No @ 68¢ [Flaznorp] — open
+- fade_money: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Over @ 40¢ — open
+- conviction: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Under @ 60¢ [0x2c33] — open
+- money_and_crowd: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Under @ 60¢ — open
+- crowd_3: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Under @ 60¢ — open
+- money_100k: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Under @ 60¢ — open
+- whale_100k: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Over @ 40¢ [skk1ch] — open
 - unanimous_2: Nets vs. Warriors: O/U 226.5 → Over @ 54¢ — open
 - conviction: Kentucky Wildcats vs. Oklahoma Sooners: O/U 147.5 → Under @ 52¢ [HomeRunHazard] — open
 - conviction: Chicago Blackhawks vs. Dallas Stars → Chicago Blackhawks @ 30¢ [taylorsversion] — open
@@ -139,13 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Ottawa Senators vs. Washington Capitals → Washington Capitals @ 56¢ [Multicoloured-Serf] — open
 - crowd_3: Ottawa Senators vs. Washington Capitals → Washington Capitals @ 56¢ — open
 - unanimous_2: Oklahoma vs. Wisconsin: O/U 37.5 → Under @ 46¢ — open
-- unanimous_2: Spread: Kansas Jayhawks (-8.5) → West Virginia Mountaineers @ 50¢ — open
-- crowd_3: Oklahoma vs. Wisconsin: O/U 37.5 → Under @ 48¢ — open
-- conviction: Spread: Wisconsin (-4.5) → Oklahoma @ 58¢ [HomeRunHazard] — open
-- crowd_3: Oklahoma vs. Wisconsin → Wisconsin @ 57¢ — open
-- conviction: Iowa State vs. LSU → LSU @ 72¢ [nigiri99] — open
-- conviction: Cavaliers vs. Hornets: O/U 214.5 → Under @ 44¢ [HomeRunHazard] — open
-- conviction: Cavaliers vs. Hornets: O/U 216.5 → Under @ 48¢ [HomeRunHazard] — open
-- unanimous_2: Bakersfield Roadrunners vs. Sacramento State Hornets → Bakersfield Roadrunners @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
