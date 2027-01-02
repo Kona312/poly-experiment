@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 13:20
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 13:36
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 380 | 182 | 98-84 | 54% | 54¢ | $+2,955 | +7.9% |
 | money_250k | 18 | 18 | 12-6 | 67% | 63¢ | $+209 | +11.6% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 636 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
+| unanimous_2 | 639 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
 | whale_100k | 114 | 94 | 50-44 | 53% | 55¢ | $+499 | +4.4% |
 | conviction | 859 | 363 | 192-170 | 53% | 58¢ | $+369 | +0.4% |
 | follow:BreakTheBank | 91 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
@@ -61,10 +61,10 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|---|
 | mooseborzoi | 552 | 84 | 44-39 | $+2,780 | +5.4% |
 | BreakTheBank | 91 | 46 | 29-17 | $+2,297 | +25.2% |
-| Flaznorp | 2282 | 994 | 544-448 | $+2,248 | +1.1% |
-| keeptheblueflag | 395 | 281 | 145-136 | $+2,057 | +5.4% |
+| Flaznorp | 2291 | 994 | 544-448 | $+2,248 | +1.1% |
+| keeptheblueflag | 396 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
-| taylorsversion | 18 | 13 | 10-3 | $+912 | +53.6% |
+| taylorsversion | 23 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 113 | 60 | 37-23 | $+535 | +5.3% |
@@ -72,7 +72,7 @@ By price paid (game W-L, ROI)
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1171 | 244 | 122-119 | $+297 | +0.3% |
+| HomeRunHazard | 1176 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -95,9 +95,9 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 95 | 60 | 30-30 | $-257 | -2.8% |
 | hewhodoesit | 58 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
-| AnonymousUsername | 327 | 193 | 98-95 | $-682 | -2.3% |
+| AnonymousUsername | 329 | 193 | 98-95 | $-682 | -2.3% |
 | Multicoloured-Serf | 364 | 155 | 79-74 | $-790 | -2.2% |
-| chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
+| chubbytoro | 78 | 51 | 24-27 | $-795 | -10.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
 | nigiri99 | 1080 | 423 | 231-191 | $-1,070 | -1.0% |
 | 0x2c33 | 203 | 151 | 72-79 | $-1,446 | -7.2% |
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will ACF Fiorentina win on 2027-01-02? → No @ 74¢ — open
+- unanimous_2: Nashville Predators vs. Carolina Hurricanes → Carolina Hurricanes @ 78¢ — open
+- unanimous_2: Northern Arizona Lumberjacks vs. Idaho State Bengals → Northern Arizona Lumberjacks @ 56¢ — open
 - conviction: Spread: Timberwolves (-2.5) → Pacers @ 48¢ [mooseborzoi] — open
 - unanimous_2: Lakers vs. Bulls: O/U 233.5 → Over @ 46¢ — open
 - unanimous_2: Will Ipswich Town FC win on 2027-01-02? → No @ 96¢ — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Heat vs. Pelicans → Heat @ 70¢ — open
 - follow:BreakTheBank: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ [BreakTheBank] — won (+4)
 - fade_money: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Under @ 3¢ — lost (-100)
-- conviction: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ [BreakTheBank] — won (+4)
-- whale_100k: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ [BreakTheBank] — won (+4)
-- money_100k: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ — won (+4)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
