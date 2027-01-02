@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 19:50
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 20:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 78 | 67 | 40-27 | 60% | 60¢ | $+361 | +4.7% |
-| crowd_3 | 408 | 187 | 102-85 | 55% | 54¢ | $+3,084 | +8.1% |
+| crowd_3 | 410 | 187 | 102-85 | 55% | 54¢ | $+3,084 | +8.1% |
 | money_250k | 19 | 18 | 12-6 | 67% | 65¢ | $+209 | +11.6% |
 | money_and_crowd | 36 | 33 | 18-15 | 55% | 63¢ | $-425 | -12.1% |
-| unanimous_2 | 680 | 328 | 165-163 | 50% | 56¢ | $-604 | -1.0% |
+| unanimous_2 | 681 | 328 | 165-163 | 50% | 56¢ | $-604 | -1.0% |
 | whale_100k | 119 | 96 | 50-46 | 52% | 55¢ | $+299 | +2.6% |
-| conviction | 910 | 377 | 202-174 | 54% | 58¢ | $+862 | +1.0% |
+| conviction | 912 | 377 | 202-174 | 54% | 58¢ | $+862 | +1.0% |
 | follow:BreakTheBank | 95 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
 | fade_money | 78 | 67 | 25-42 | 37% | 40¢ | $-315 | -4.1% |
 
@@ -59,11 +59,11 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 571 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2413 | 1061 | 590-469 | $+2,674 | +1.2% |
+| mooseborzoi | 572 | 84 | 44-39 | $+2,780 | +5.4% |
+| Flaznorp | 2414 | 1063 | 591-470 | $+2,689 | +1.2% |
 | BreakTheBank | 95 | 46 | 29-17 | $+2,297 | +25.2% |
-| keeptheblueflag | 430 | 292 | 149-143 | $+1,784 | +4.5% |
-| justwins | 40 | 35 | 22-13 | $+1,185 | +32.0% |
+| keeptheblueflag | 431 | 292 | 149-143 | $+1,784 | +4.5% |
+| justwins | 41 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 33 | 13 | 10-3 | $+912 | +53.6% |
 | Venusian | 129 | 73 | 48-25 | $+886 | +7.6% |
 | VirIntrepidus | 52 | 26 | 13-13 | $+745 | +14.3% |
@@ -93,14 +93,14 @@ By price paid (game W-L, ROI)
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xf5592765133941c40C77e5 | 51 | 24 | 13-11 | $-246 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 101 | 61 | 30-31 | $-357 | -3.8% |
-| hewhodoesit | 59 | 36 | 17-19 | $-364 | -6.3% |
+| hewhodoesit | 60 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 53 | 38 | 16-22 | $-419 | -8.0% |
-| AnonymousUsername | 345 | 207 | 105-102 | $-687 | -2.1% |
+| AnonymousUsername | 346 | 207 | 105-102 | $-687 | -2.1% |
 | robloxgamblemaster-2008- | 86 | 51 | 22-29 | $-929 | -11.2% |
 | chubbytoro | 83 | 52 | 24-28 | $-995 | -12.8% |
-| Multicoloured-Serf | 388 | 163 | 81-80 | $-1,229 | -3.4% |
+| Multicoloured-Serf | 389 | 163 | 81-80 | $-1,229 | -3.4% |
 | 0x2c33 | 209 | 153 | 73-80 | $-1,328 | -6.5% |
-| nigiri99 | 1151 | 433 | 234-198 | $-1,352 | -1.3% |
+| nigiri99 | 1154 | 433 | 234-198 | $-1,352 | -1.3% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Timberwolves vs. Pacers: O/U 226.5 → Over @ 48¢ — open
+- crowd_3: Chiefs vs. Chargers → Chargers @ 22¢ — open
+- conviction: Spread: Texas (-1.5) → Texas @ 58¢ [keeptheblueflag] — open
+- conviction: Spread: Jaguars (-6.5) → Jaguars @ 50¢ [Multicoloured-Serf] — open
+- crowd_3: Spread: Jaguars (-6.5) → Jaguars @ 50¢ — open
 - unanimous_2: SMU Mustangs vs. Virginia Cavaliers: O/U 148.5 → Under @ 57¢ — open
 - unanimous_2: Kentucky Wildcats vs. Oklahoma Sooners: O/U 147.5 → Under @ 52¢ — open
 - conviction: Will AD Alcorcon win on 2027-01-02? → Yes @ 40¢ [0xBc43c8bfBC4d77c2FC9011] — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - money_100k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
 - conviction: Spread: Chiefs (-7.5) → Chargers @ 52¢ [nigiri99] — open
 - pre:crowd_3: FC Lorient vs. AJ Auxerre: O/U 2.5 → Over @ 54¢ — open
-- pre:crowd_3: Spread: FC Barcelona (-2.5) → RCD Espanyol de Barcelona @ 56¢ — open
-- crowd_3: Spread: FC Barcelona (-2.5) → RCD Espanyol de Barcelona @ 56¢ — open
-- pre:crowd_3: AS Monaco FC vs. OGC Nice: O/U 2.5 → Under @ 46¢ — open
-- unanimous_2: Spread: Timberwolves (-2.5) → Pacers @ 46¢ — open
-- crowd_3: Spread: Timberwolves (-2.5) → Pacers @ 46¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
