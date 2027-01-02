@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 10:37
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 10:53
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 378 | 182 | 98-84 | 54% | 54¢ | $+2,955 | +7.9% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 625 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
+| unanimous_2 | 626 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
 | whale_100k | 113 | 93 | 49-44 | 53% | 54¢ | $+496 | +4.4% |
-| conviction | 848 | 361 | 190-170 | 53% | 58¢ | $+199 | +0.2% |
+| conviction | 850 | 361 | 190-170 | 53% | 58¢ | $+199 | +0.2% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 545 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2228 | 990 | 543-445 | $+2,608 | +1.2% |
+| Flaznorp | 2233 | 990 | 543-445 | $+2,593 | +1.2% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
 | keeptheblueflag | 390 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
@@ -72,7 +72,7 @@ By price paid (game W-L, ROI)
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1160 | 244 | 122-119 | $+297 | +0.3% |
+| HomeRunHazard | 1161 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -80,7 +80,7 @@ By price paid (game W-L, ROI)
 | ndb1 | 1 | 1 | 1-0 | $+53 | +52.7% |
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
-| ax2026 | 20 | 13 | 7-6 | $+36 | +2.7% |
+| ax2026 | 21 | 13 | 7-6 | $+36 | +2.7% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 14 | 14 | 8-6 | $-91 | -6.5% |
@@ -99,7 +99,7 @@ By price paid (game W-L, ROI)
 | Multicoloured-Serf | 361 | 155 | 79-74 | $-790 | -2.2% |
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1072 | 421 | 230-190 | $-974 | -0.9% |
+| nigiri99 | 1073 | 421 | 230-190 | $-974 | -0.9% |
 | 0x2c33 | 203 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Toulouse FC vs. Angers SCO: O/U 2.5 → Over @ 60¢ [ax2026] — open
+- conviction: Sunderland AFC vs. Hull City AFC: O/U 2.5 → Under @ 64¢ [Flaznorp] — open
+- unanimous_2: Sunderland AFC vs. Hull City AFC: O/U 2.5 → Under @ 64¢ — open
 - conviction: Brighton & Hove Albion FC vs. Manchester United FC: O/U 6.5 → Under @ 95¢ [Flaznorp] — open
 - conviction: Brighton & Hove Albion FC vs. Manchester United FC: O/U 3.5 → Under @ 57¢ [Flaznorp] — open
 - conviction: AS Monaco FC vs. OGC Nice: O/U 2.5 → Under @ 46¢ [keeptheblueflag] — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Cavaliers vs. Hornets → Cavaliers @ 57¢ — open
 - conviction: Oklahoma vs. Wisconsin: O/U 37.5 → Under @ 46¢ [CUTJALENHURTS] — open
 - conviction: Lakers vs. Bulls → Lakers @ 72¢ [mooseborzoi] — open
-- conviction: Spread: Rams (-3.5) → Buccaneers @ 50¢ [HomeRunHazard] — open
-- unanimous_2: Kings vs. Suns → Suns @ 84¢ — open
-- conviction: Will Wellington Phoenix FC win on 2027-01-01? → Yes @ 54¢ [Flaznorp] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
