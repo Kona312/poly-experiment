@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 14:06
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 14:22
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 75 | 66 | 39-27 | 59% | 59¢ | $+296 | +3.9% |
-| crowd_3 | 380 | 182 | 98-84 | 54% | 54¢ | $+2,955 | +7.9% |
+| crowd_3 | 381 | 182 | 98-84 | 54% | 54¢ | $+2,955 | +7.9% |
 | money_250k | 18 | 18 | 12-6 | 67% | 63¢ | $+209 | +11.6% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 643 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
+| unanimous_2 | 648 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
 | whale_100k | 114 | 94 | 50-44 | 53% | 55¢ | $+499 | +4.4% |
-| conviction | 863 | 363 | 191-171 | 53% | 58¢ | $+269 | +0.3% |
+| conviction | 864 | 363 | 191-171 | 53% | 58¢ | $+269 | +0.3% |
 | follow:BreakTheBank | 92 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
 | fade_money | 75 | 66 | 25-41 | 38% | 41¢ | $-215 | -2.9% |
 
@@ -59,20 +59,20 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 553 | 84 | 44-39 | $+2,780 | +5.4% |
+| mooseborzoi | 557 | 84 | 44-39 | $+2,780 | +5.4% |
 | BreakTheBank | 92 | 46 | 29-17 | $+2,297 | +25.2% |
-| keeptheblueflag | 401 | 281 | 145-136 | $+2,057 | +5.4% |
-| Flaznorp | 2309 | 997 | 546-449 | $+2,017 | +1.0% |
+| Flaznorp | 2315 | 997 | 546-449 | $+2,072 | +1.0% |
+| keeptheblueflag | 402 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 24 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Venusian | 115 | 60 | 37-23 | $+535 | +5.3% |
+| Venusian | 117 | 60 | 37-23 | $+535 | +5.3% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1191 | 244 | 122-119 | $+297 | +0.3% |
+| HomeRunHazard | 1195 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -96,10 +96,10 @@ By price paid (game W-L, ROI)
 | hewhodoesit | 58 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
 | AnonymousUsername | 330 | 194 | 98-96 | $-782 | -2.7% |
-| Multicoloured-Serf | 364 | 155 | 79-74 | $-790 | -2.2% |
-| chubbytoro | 78 | 51 | 24-27 | $-795 | -10.5% |
+| Multicoloured-Serf | 365 | 155 | 79-74 | $-790 | -2.2% |
+| chubbytoro | 79 | 51 | 24-27 | $-795 | -10.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1084 | 423 | 231-191 | $-935 | -0.9% |
+| nigiri99 | 1089 | 423 | 231-191 | $-935 | -0.9% |
 | 0x2c33 | 203 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,13 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Iowa State vs. LSU: O/U 52.5 → Over @ 55¢ — open
+- conviction: Boston Bruins vs. Columbus Blue Jackets → Columbus Blue Jackets @ 57¢ [chubbytoro] — open
+- unanimous_2: Seahawks vs. Panthers → Seahawks @ 66¢ — open
+- unanimous_2: Gillingham FC vs. Exeter City FC: O/U 4.5 → Under @ 90¢ — open
+- crowd_3: Will Ipswich Town FC win on 2027-01-02? → No @ 95¢ — open
+- unanimous_2: Will Arsenal FC vs. Ipswich Town FC end in a draw? → No @ 88¢ — open
+- unanimous_2: Heat vs. Pelicans: O/U 231.5 → Under @ 50¢ — open
 - unanimous_2: Timberwolves vs. Pacers → Pacers @ 42¢ — open
 - conviction: Will Arsenal FC vs. Ipswich Town FC end in a draw? → No @ 88¢ [AnonymousUsername] — open
 - unanimous_2: Al Qadisiyah Saudi Club vs. Al Khaleej Saudi Club: O/U 0.5 → Over @ 96¢ — open
@@ -140,12 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Nuggets (-5.5) → Knicks @ 55¢ — open
 - conviction: Nottingham Forest FC vs. Fulham FC: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — open
 - conviction: Arsenal FC vs. Ipswich Town FC: O/U 2.5 → Under @ 36¢ [Flaznorp] — open
-- unanimous_2: AFC Bournemouth vs. Aston Villa FC: O/U 2.5 → Under @ 42¢ — open
-- unanimous_2: Will UD Almería win on 2027-01-02? → No @ 66¢ — open
-- unanimous_2: Iowa State vs. LSU → LSU @ 70¢ — open
-- pre:crowd_3: Will Manchester United FC win on 2027-01-02? → No @ 78¢ — open
-- pre:follow:BreakTheBank: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ [BreakTheBank] — won (+4)
-- pre:whale_100k: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ [BreakTheBank] — won (+4)
-- pre:money_250k: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ — won (+4)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
