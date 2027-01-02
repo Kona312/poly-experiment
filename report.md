@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 01:52
+Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 02:08
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 74 | 65 | 38-27 | 58% | 59¢ | $+292 | +3.9% |
-| crowd_3 | 377 | 176 | 94-82 | 53% | 54¢ | $+2,960 | +8.3% |
+| crowd_3 | 378 | 176 | 94-82 | 53% | 54¢ | $+2,960 | +8.3% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
 | unanimous_2 | 613 | 303 | 154-149 | 51% | 55¢ | $+95 | +0.2% |
 | whale_100k | 112 | 92 | 48-44 | 52% | 55¢ | $+381 | +3.4% |
-| conviction | 830 | 353 | 186-166 | 53% | 58¢ | $+237 | +0.3% |
+| conviction | 832 | 353 | 186-166 | 53% | 58¢ | $+237 | +0.3% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -59,14 +59,14 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 2138 | 977 | 535-440 | $+2,599 | +1.3% |
+| Flaznorp | 2141 | 977 | 535-440 | $+2,599 | +1.3% |
 | mooseborzoi | 531 | 78 | 40-37 | $+2,403 | +5.0% |
 | keeptheblueflag | 386 | 275 | 143-132 | $+2,347 | +6.3% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1122 | 236 | 120-113 | $+1,014 | +1.0% |
-| taylorsversion | 17 | 12 | 9-3 | $+863 | +54.0% |
+| taylorsversion | 17 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
+| HomeRunHazard | 1126 | 238 | 120-115 | $+816 | +0.8% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 104 | 59 | 37-22 | $+635 | +6.4% |
 | S-Works | 6 | 6 | 5-1 | $+516 | +86.0% |
@@ -94,13 +94,13 @@ By price paid (game W-L, ROI)
 | 0xf5592765133941c40C77e5 | 46 | 21 | 11-10 | $-261 | -6.4% |
 | CUTJALENHURTS | 96 | 70 | 38-32 | $-362 | -3.8% |
 | 0x492442EaB586F242B53bDa | 51 | 36 | 15-21 | $-425 | -8.5% |
-| Multicoloured-Serf | 356 | 150 | 77-71 | $-476 | -1.4% |
-| AnonymousUsername | 313 | 191 | 98-93 | $-482 | -1.7% |
+| Multicoloured-Serf | 357 | 150 | 77-71 | $-476 | -1.4% |
+| AnonymousUsername | 313 | 192 | 98-94 | $-582 | -2.0% |
 | hewhodoesit | 58 | 31 | 15-16 | $-620 | -12.7% |
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
-| nigiri99 | 1041 | 412 | 225-186 | $-1,238 | -1.2% |
+| nigiri99 | 1042 | 413 | 226-186 | $-1,062 | -1.1% |
 | robloxgamblemaster-2008- | 79 | 50 | 21-29 | $-1,339 | -16.9% |
-| 0x2c33 | 201 | 147 | 70-77 | $-1,654 | -8.4% |
+| 0x2c33 | 202 | 147 | 70-77 | $-1,654 | -8.4% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Celtics vs. Jazz: O/U 221.5 → Over @ 56¢ [HomeRunHazard] — open
+- crowd_3: Celtics vs. Jazz: O/U 223.5 → Over @ 52¢ — open
+- conviction: Spread: Celtics (-9.5) → Celtics @ 46¢ [HomeRunHazard] — open
 - crowd_3: Will AFC Bournemouth win on 2027-01-02? → No @ 56¢ — open
 - conviction: Will Manchester United FC win on 2027-01-02? → No @ 76¢ [Flaznorp] — open
 - conviction: Spread: Coventry City FC (-1.5) → Liverpool FC @ 98¢ [Flaznorp] — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: 76ers (-11.5) → Bucks @ 50¢ — open
 - crowd_3: Spread: Celtics (-9.5) → Jazz @ 55¢ — open
 - conviction: Spread: North Dakota State (-9.5) → Ohio @ 48¢ [mooseborzoi] — open
-- unanimous_2: Spread: North Dakota State (-9.5) → Ohio @ 48¢ — open
-- conviction: Kel'el Ware: 3-Pointers Made O/U 2.5 → No @ 82¢ [CUTJALENHURTS] — open
-- conviction: Clippers vs. Raptors: O/U 217.5 → Under @ 48¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
