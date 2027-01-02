@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 00:11
+Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 00:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 54 | 47 | 27-20 | 57% | 59¢ | $+33 | +0.6% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 295 | 143 | 82-61 | 57% | 54¢ | $+2,807 | +9.6% |
+| crowd_3 | 298 | 143 | 82-61 | 57% | 54¢ | $+2,807 | +9.6% |
 | money_and_crowd ⭐ | 25 | 23 | 10-13 | 43% | 59¢ | $-546 | -21.8% |
 | whale_100k | 83 | 68 | 30-38 | 44% | 54¢ | $-836 | -10.1% |
 | follow:BreakTheBank ⭐ | 75 | 38 | 22-16 | 58% | 50¢ | $+1,335 | +17.8% |
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 375 | 175 | 94-81 | 54% | 54¢ | $+3,041 | +8.5% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 611 | 302 | 154-148 | 51% | 55¢ | $+293 | +0.5% |
+| unanimous_2 | 612 | 302 | 154-148 | 51% | 55¢ | $+293 | +0.5% |
 | whale_100k | 112 | 92 | 48-44 | 52% | 55¢ | $+381 | +3.4% |
-| conviction | 825 | 352 | 186-165 | 53% | 58¢ | $+388 | +0.5% |
+| conviction | 826 | 352 | 186-165 | 53% | 58¢ | $+388 | +0.5% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 527 | 77 | 40-36 | $+3,103 | +6.5% |
+| mooseborzoi | 530 | 77 | 40-36 | $+3,103 | +6.5% |
 | keeptheblueflag | 385 | 274 | 143-131 | $+2,547 | +6.9% |
 | Flaznorp | 2130 | 975 | 533-440 | $+2,312 | +1.1% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
@@ -80,7 +80,7 @@ By price paid (game W-L, ROI)
 | fantasy7788 | 10 | 10 | 5-5 | $+48 | +4.8% |
 | R2D2RS | 3 | 3 | 2-1 | $+45 | +15.2% |
 | Po1yamory | 9 | 2 | 1-1 | $+33 | +3.7% |
-| surfandturf | 52 | 44 | 19-25 | $+5 | +0.1% |
+| surfandturf | 53 | 44 | 19-25 | $+5 | +0.1% |
 | ax2026 | 14 | 12 | 6-6 | $-13 | -1.0% |
 | xtxpleasecallme | 11 | 5 | 2-2 | $-27 | -2.4% |
 | juice-fruit | 14 | 14 | 8-6 | $-91 | -6.5% |
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Spread: Rockets (-13.5) → Rockets @ 50¢ — open
+- conviction: Clippers vs. Raptors: O/U 218.5 → Over @ 52¢ [mooseborzoi] — open
+- pre:crowd_3: Clippers vs. Raptors → Raptors @ 76¢ — open
+- pre:crowd_3: Magic vs. Pistons → Pistons @ 70¢ — open
+- pre:crowd_3: Spread: Raptors (-9.5) → Raptors @ 48¢ — open
 - unanimous_2: Will AFC Bournemouth win on 2027-01-02? → No @ 56¢ — open
 - unanimous_2: Spread: 76ers (-11.5) → Bucks @ 50¢ — open
 - crowd_3: Spread: Celtics (-9.5) → Jazz @ 55¢ — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Spurs vs. Wizards: O/U 217.5 → Under @ 52¢ — open
 - pre:crowd_3: Spurs vs. Wizards → Spurs @ 84¢ — open
 - unanimous_2: Spread: Spurs (-13.5) → Wizards @ 55¢ — open
-- conviction: Spurs vs. Wizards: O/U 216.5 → Over @ 50¢ [HomeRunHazard] — open
-- conviction: Alexandre Sarr: 3-Pointers Made O/U 2.5 → No @ 78¢ [CUTJALENHURTS] — open
-- unanimous_2: Spread: Spurs (-15.5) → Wizards @ 62¢ — open
-- crowd_3: Mavericks vs. Rockets: O/U 219.5 → Under @ 50¢ — open
-- pre:crowd_3: Philadelphia Flyers vs. San Jose Sharks → Philadelphia Flyers @ 48¢ — won (+111)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
