@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 04:38
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 04:54
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 378 | 181 | 98-83 | 54% | 54¢ | $+3,041 | +8.2% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 616 | 308 | 155-153 | 50% | 55¢ | $-280 | -0.5% |
+| unanimous_2 | 617 | 308 | 155-153 | 50% | 55¢ | $-280 | -0.5% |
 | whale_100k | 113 | 92 | 48-44 | 52% | 54¢ | $+381 | +3.4% |
 | conviction | 839 | 358 | 188-169 | 53% | 58¢ | $-279 | -0.3% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
@@ -59,7 +59,7 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 538 | 83 | 43-39 | $+2,676 | +5.2% |
+| mooseborzoi | 539 | 83 | 43-39 | $+2,676 | +5.2% |
 | Flaznorp | 2161 | 982 | 538-442 | $+2,599 | +1.3% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
 | keeptheblueflag | 386 | 280 | 145-135 | $+2,257 | +5.9% |
@@ -68,7 +68,7 @@ By price paid (game W-L, ROI)
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | HomeRunHazard | 1141 | 243 | 122-118 | $+703 | +0.6% |
-| Venusian | 105 | 59 | 37-22 | $+635 | +6.4% |
+| Venusian | 106 | 59 | 37-22 | $+635 | +6.4% |
 | S-Works | 7 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Will FC Barcelona win on 2027-01-02? → No @ 16¢ — open
 - conviction: Spread: AS Roma (-1.5) → AS Roma @ 50¢ [ax2026] — open
 - unanimous_2: Cavaliers vs. Hornets → Cavaliers @ 57¢ — open
 - conviction: Oklahoma vs. Wisconsin: O/U 37.5 → Under @ 46¢ [CUTJALENHURTS] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Will Manchester United FC win on 2027-01-02? → No @ 76¢ [Flaznorp] — open
 - conviction: Spread: Coventry City FC (-1.5) → Liverpool FC @ 98¢ [Flaznorp] — open
 - unanimous_2: Spread: Coventry City FC (-1.5) → Liverpool FC @ 98¢ — open
-- pre:crowd_3: Mavericks vs. Rockets: O/U 219.5 → Under @ 50¢ — won (+102)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
