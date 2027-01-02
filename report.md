@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 00:50
+Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 01:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
 | unanimous_2 | 612 | 303 | 154-149 | 51% | 55¢ | $+95 | +0.2% |
 | whale_100k | 112 | 92 | 48-44 | 52% | 55¢ | $+381 | +3.4% |
-| conviction | 827 | 353 | 186-166 | 53% | 58¢ | $+237 | +0.3% |
+| conviction | 828 | 353 | 186-166 | 53% | 58¢ | $+237 | +0.3% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 2131 | 976 | 534-440 | $+2,594 | +1.3% |
+| Flaznorp | 2132 | 977 | 535-440 | $+2,599 | +1.3% |
 | mooseborzoi | 531 | 78 | 40-37 | $+2,403 | +5.0% |
-| keeptheblueflag | 385 | 275 | 143-132 | $+2,347 | +6.3% |
+| keeptheblueflag | 386 | 275 | 143-132 | $+2,347 | +6.3% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1119 | 235 | 119-113 | $+1,006 | +1.0% |
+| HomeRunHazard | 1120 | 236 | 120-113 | $+1,014 | +1.0% |
 | taylorsversion | 17 | 12 | 9-3 | $+863 | +54.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Mavericks vs. Rockets: O/U 220.5 → Over @ 48¢ [HomeRunHazard] — open
 - pre:crowd_3: 76ers vs. Bucks → 76ers @ 82¢ — open
 - pre:crowd_3: Spread: 76ers (-11.5) → 76ers @ 50¢ — open
 - pre:crowd_3: Spread: Texas (-3.5) → Texas @ 48¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Spread: Raptors (-9.5) → Raptors @ 50¢ [HomeRunHazard] — open
 - crowd_3: Spread: Raptors (-9.5) → Raptors @ 50¢ — open
 - unanimous_2: Celtics vs. Jazz: O/U 223.5 → Under @ 50¢ — open
-- conviction: Spurs vs. Wizards: O/U 218.5 → Under @ 55¢ [HomeRunHazard] — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
