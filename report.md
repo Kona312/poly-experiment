@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 19:35
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 19:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -8,22 +8,22 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 57 | 48 | 28-20 | 58% | 60¢ | $+37 | +0.7% |
-| money_250k ⭐ | 14 | 14 | 9-5 | 64% | 63¢ | $+89 | +6.3% |
-| crowd_3 | 321 | 153 | 89-64 | 58% | 54¢ | $+2,881 | +9.3% |
-| money_and_crowd ⭐ | 26 | 23 | 10-13 | 43% | 59¢ | $-546 | -21.8% |
-| whale_100k | 88 | 71 | 32-39 | 45% | 54¢ | $-817 | -9.5% |
+| money_100k | 58 | 49 | 29-20 | 59% | 60¢ | $+102 | +1.8% |
+| money_250k ⭐ | 15 | 14 | 9-5 | 64% | 65¢ | $+89 | +6.3% |
+| crowd_3 | 326 | 155 | 91-64 | 59% | 54¢ | $+2,997 | +9.6% |
+| money_and_crowd ⭐ | 27 | 24 | 11-13 | 46% | 60¢ | $-481 | -18.5% |
+| whale_100k | 89 | 72 | 32-40 | 44% | 55¢ | $-917 | -10.5% |
 | follow:BreakTheBank ⭐ | 78 | 39 | 23-16 | 59% | 50¢ | $+1,339 | +17.6% |
 
 By price paid (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
-| money_100k | 1-1 (+30%) | 18-19 (-1%) | 9-2 (+3%) | 1-0 (+4%) |
+| money_100k | 1-1 (+30%) | 19-19 (+0%) | 9-2 (+3%) | 1-0 (+4%) |
 | money_250k ⭐ | — | 5-5 (-1%) | 3-0 (+32%) | 1-0 (+4%) |
-| crowd_3 | 11-12 (+54%) | 62-69 (+4%) | 34-3 (+18%) | 1-1 (-47%) |
-| money_and_crowd ⭐ | 1-1 (+30%) | 6-12 (-30%) | 3-1 (-9%) | — |
-| whale_100k | 2-6 (-28%) | 27-33 (-10%) | 7-1 (+10%) | 1-0 (+4%) |
+| crowd_3 | 11-12 (+54%) | 64-69 (+5%) | 34-3 (+18%) | 1-1 (-47%) |
+| money_and_crowd ⭐ | 1-1 (+30%) | 7-12 (-25%) | 3-1 (-9%) | — |
+| whale_100k | 2-7 (-36%) | 27-33 (-10%) | 7-1 (+10%) | 1-0 (+4%) |
 | follow:BreakTheBank ⭐ | 1-8 (-72%) | 21-13 (+36%) | 5-1 (+9%) | 1-0 (+4%) |
 
 ## Background: first-signal versions — bet recorded the first time the rule was met (can be hours early)
@@ -31,50 +31,50 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
-| money_100k | 77 | 66 | 39-27 | 59% | 59¢ | $+296 | +3.9% |
-| crowd_3 | 406 | 185 | 100-85 | 54% | 54¢ | $+2,891 | +7.7% |
-| money_250k | 18 | 18 | 12-6 | 67% | 63¢ | $+209 | +11.6% |
-| money_and_crowd | 35 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 677 | 326 | 164-162 | 50% | 56¢ | $-726 | -1.2% |
-| whale_100k | 118 | 95 | 50-45 | 53% | 55¢ | $+399 | +3.5% |
-| conviction | 906 | 375 | 200-174 | 53% | 58¢ | $+604 | +0.7% |
+| money_100k | 78 | 67 | 40-27 | 60% | 60¢ | $+361 | +4.7% |
+| crowd_3 | 408 | 187 | 102-85 | 55% | 54¢ | $+3,084 | +8.1% |
+| money_250k | 19 | 18 | 12-6 | 67% | 65¢ | $+209 | +11.6% |
+| money_and_crowd | 36 | 33 | 18-15 | 55% | 63¢ | $-425 | -12.1% |
+| unanimous_2 | 680 | 328 | 165-163 | 50% | 56¢ | $-604 | -1.0% |
+| whale_100k | 119 | 96 | 50-46 | 52% | 55¢ | $+299 | +2.6% |
+| conviction | 910 | 377 | 202-174 | 54% | 58¢ | $+862 | +1.0% |
 | follow:BreakTheBank | 95 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
-| fade_money | 77 | 66 | 25-41 | 38% | 41¢ | $-215 | -2.9% |
+| fade_money | 78 | 67 | 25-42 | 37% | 40¢ | $-315 | -4.1% |
 
 By price paid (game W-L, ROI)
 
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
-| money_100k | 2-3 (+7%) | 25-23 (+4%) | 14-3 (+3%) | 1-0 (+4%) |
-| crowd_3 | 12-16 (+41%) | 75-79 (+4%) | 41-7 (+9%) | 1-1 (-48%) |
+| money_100k | 2-3 (+7%) | 26-23 (+5%) | 14-3 (+3%) | 1-0 (+4%) |
+| crowd_3 | 12-16 (+41%) | 77-79 (+5%) | 41-7 (+9%) | 1-1 (-48%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | 1-0 (+4%) |
-| money_and_crowd | 1-2 (-13%) | 9-12 (-21%) | 8-2 (-1%) | — |
-| unanimous_2 | 15-25 (+4%) | 130-144 (-2%) | 61-17 (-1%) | 10-1 (-3%) |
-| whale_100k | 3-7 (-12%) | 43-36 (+5%) | 11-2 (+5%) | 1-0 (+4%) |
-| conviction | 21-26 (+28%) | 142-158 (-2%) | 82-19 (+5%) | 48-4 (-2%) |
+| money_and_crowd | 1-2 (-13%) | 10-12 (-17%) | 8-2 (-1%) | — |
+| unanimous_2 | 15-25 (+4%) | 132-144 (-1%) | 61-18 (-2%) | 10-1 (-3%) |
+| whale_100k | 3-8 (-20%) | 43-36 (+5%) | 11-2 (+5%) | 1-0 (+4%) |
+| conviction | 21-26 (+28%) | 144-158 (-1%) | 82-19 (+5%) | 48-4 (-2%) |
 | follow:BreakTheBank | 1-11 (-77%) | 27-13 (+48%) | 6-1 (+10%) | 1-0 (+4%) |
-| fade_money | 9-20 (+10%) | 17-23 (-12%) | 1-0 (+32%) | — |
+| fade_money | 9-21 (+7%) | 17-23 (-12%) | 1-0 (+32%) | — |
 
 ## Per trader (background: copying each watched trader's pre-game bets, first-signal timing)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 571 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2402 | 1056 | 585-469 | $+2,420 | +1.1% |
+| Flaznorp | 2413 | 1061 | 590-469 | $+2,674 | +1.2% |
 | BreakTheBank | 95 | 46 | 29-17 | $+2,297 | +25.2% |
 | keeptheblueflag | 430 | 292 | 149-143 | $+1,784 | +4.5% |
 | justwins | 40 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 33 | 13 | 10-3 | $+912 | +53.6% |
+| Venusian | 129 | 73 | 48-25 | $+886 | +7.6% |
 | VirIntrepidus | 52 | 26 | 13-13 | $+745 | +14.3% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Venusian | 129 | 70 | 45-25 | $+700 | +6.2% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
+| HomeRunHazard | 1332 | 245 | 123-119 | $+378 | +0.3% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
-| skk1ch | 19 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1332 | 244 | 122-119 | $+297 | +0.3% |
 | ax2026 | 26 | 22 | 13-9 | $+283 | +12.9% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
+| skk1ch | 19 | 18 | 10-8 | $+217 | +11.4% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
 | cosmicxbt | 1 | 1 | 1-0 | $+65 | +65.3% |
@@ -87,20 +87,20 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | bobobobooo | 5 | 4 | 1-3 | $-165 | -41.2% |
-| juice-fruit | 15 | 15 | 8-7 | $-191 | -12.7% |
+| CUTJALENHURTS | 102 | 73 | 41-32 | $-187 | -1.9% |
+| juice-fruit | 16 | 15 | 8-7 | $-191 | -12.7% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| CUTJALENHURTS | 102 | 72 | 40-32 | $-238 | -2.5% |
 | 0xf5592765133941c40C77e5 | 51 | 24 | 13-11 | $-246 | -5.4% |
-| 0xBc43c8bfBC4d77c2FC9011 | 100 | 61 | 30-31 | $-357 | -3.8% |
+| 0xBc43c8bfBC4d77c2FC9011 | 101 | 61 | 30-31 | $-357 | -3.8% |
 | hewhodoesit | 59 | 36 | 17-19 | $-364 | -6.3% |
-| 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
-| chubbytoro | 83 | 51 | 24-27 | $-795 | -10.5% |
-| AnonymousUsername | 345 | 204 | 102-102 | $-879 | -2.8% |
+| 0x492442EaB586F242B53bDa | 53 | 38 | 16-22 | $-419 | -8.0% |
+| AnonymousUsername | 345 | 207 | 105-102 | $-687 | -2.1% |
 | robloxgamblemaster-2008- | 86 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1149 | 432 | 234-197 | $-1,152 | -1.1% |
-| 0x2c33 | 207 | 152 | 73-79 | $-1,293 | -6.4% |
-| Multicoloured-Serf | 386 | 162 | 80-80 | $-1,294 | -3.6% |
+| chubbytoro | 83 | 52 | 24-28 | $-995 | -12.8% |
+| Multicoloured-Serf | 388 | 163 | 81-80 | $-1,229 | -3.4% |
+| 0x2c33 | 209 | 153 | 73-80 | $-1,328 | -6.5% |
+| nigiri99 | 1151 | 433 | 234-198 | $-1,352 | -1.3% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -122,30 +122,30 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: SMU Mustangs vs. Virginia Cavaliers: O/U 148.5 → Under @ 57¢ — open
+- unanimous_2: Kentucky Wildcats vs. Oklahoma Sooners: O/U 147.5 → Under @ 52¢ — open
+- conviction: Will AD Alcorcon win on 2027-01-02? → Yes @ 40¢ [0xBc43c8bfBC4d77c2FC9011] — open
+- unanimous_2: Toulouse FC vs. Angers SCO: O/U 3.5 → Under @ 64¢ — open
+- pre:crowd_3: Will RCD Espanyol de Barcelona win on 2027-01-02? → No @ 94¢ — open
+- conviction: Exact Score: RCD Espanyol de Barcelona 1 - 0 FC Barcelona? → No @ 99¢ [Flaznorp] — open
+- conviction: Timberwolves vs. Pacers → Pacers @ 38¢ [Multicoloured-Serf] — open
+- pre:whale_100k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ [juice-fruit] — open
+- pre:money_and_crowd: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
+- pre:crowd_3: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
+- pre:money_250k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
+- pre:money_100k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
+- fade_money: Will FC Barcelona win on 2027-01-02? → No @ 16¢ — open
+- whale_100k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ [juice-fruit] — open
+- money_and_crowd: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
+- crowd_3: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
+- money_250k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
+- money_100k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
+- conviction: Spread: Chiefs (-7.5) → Chargers @ 52¢ [nigiri99] — open
+- pre:crowd_3: FC Lorient vs. AJ Auxerre: O/U 2.5 → Over @ 54¢ — open
+- pre:crowd_3: Spread: FC Barcelona (-2.5) → RCD Espanyol de Barcelona @ 56¢ — open
+- crowd_3: Spread: FC Barcelona (-2.5) → RCD Espanyol de Barcelona @ 56¢ — open
+- pre:crowd_3: AS Monaco FC vs. OGC Nice: O/U 2.5 → Under @ 46¢ — open
 - unanimous_2: Spread: Timberwolves (-2.5) → Pacers @ 46¢ — open
 - crowd_3: Spread: Timberwolves (-2.5) → Pacers @ 46¢ — open
-- conviction: Exact Score: RCD Espanyol de Barcelona 0 - 0 FC Barcelona? → No @ 99¢ [Flaznorp] — open
-- unanimous_2: Spread: FC Barcelona (-1.5) → FC Barcelona @ 64¢ — open
-- pre:follow:BreakTheBank: Will AC Monza win on 2027-01-02? → Yes @ 24¢ [BreakTheBank] — open
-- follow:BreakTheBank: Will AC Monza win on 2027-01-02? → Yes @ 24¢ [BreakTheBank] — open
-- pre:follow:BreakTheBank: Will AC Milan win on 2027-01-02? → No @ 52¢ [BreakTheBank] — open
-- pre:whale_100k: Will AC Milan win on 2027-01-02? → No @ 52¢ [BreakTheBank] — open
-- pre:money_100k: Will AC Milan win on 2027-01-02? → No @ 52¢ — open
-- follow:BreakTheBank: Will AC Milan win on 2027-01-02? → No @ 52¢ [BreakTheBank] — open
-- fade_money: Will AC Milan win on 2027-01-02? → Yes @ 48¢ — open
-- whale_100k: Will AC Milan win on 2027-01-02? → No @ 52¢ [BreakTheBank] — open
-- money_100k: Will AC Milan win on 2027-01-02? → No @ 52¢ — open
-- pre:crowd_3: Will AC Milan win on 2027-01-02? → Yes @ 48¢ — open
-- crowd_3: Will AC Milan win on 2027-01-02? → Yes @ 48¢ — open
-- unanimous_2: Will AS Monaco FC win on 2027-01-02? → No @ 54¢ — open
-- crowd_3: Will RCD Espanyol de Barcelona win on 2027-01-02? → No @ 94¢ — open
-- crowd_3: FC Lorient vs. AJ Auxerre: O/U 2.5 → Over @ 50¢ — open
-- unanimous_2: RCD Espanyol de Barcelona vs. FC Barcelona: O/U 4.5 → Under @ 62¢ — open
-- unanimous_2: FC Lorient vs. AJ Auxerre: O/U 2.5 → Over @ 48¢ — open
-- conviction: Cameron Johnson: 3-Pointers Made O/U 3.5 → No @ 80¢ [CUTJALENHURTS] — open
-- unanimous_2: Spread: Lakers (-7.5) → Lakers @ 52¢ — open
-- unanimous_2: Spread: Thunder (-11.5) → Thunder @ 50¢ — open
-- crowd_3: Spread: Thunder (-11.5) → Thunder @ 50¢ — open
-- conviction: AC Monza vs. AC Milan: O/U 2.5 → Over @ 48¢ [Flaznorp] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
