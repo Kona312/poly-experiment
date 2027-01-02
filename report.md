@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 08:02
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 08:18
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 378 | 182 | 98-84 | 54% | 54¢ | $+2,955 | +7.9% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 624 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
+| unanimous_2 | 625 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
 | whale_100k | 113 | 93 | 49-44 | 53% | 54¢ | $+496 | +4.4% |
-| conviction | 843 | 360 | 189-170 | 53% | 58¢ | $+192 | +0.2% |
+| conviction | 845 | 360 | 189-170 | 53% | 58¢ | $+192 | +0.2% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -60,14 +60,14 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 543 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2196 | 986 | 540-444 | $+2,553 | +1.2% |
+| Flaznorp | 2198 | 986 | 540-444 | $+2,553 | +1.2% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
-| keeptheblueflag | 388 | 281 | 145-136 | $+2,057 | +5.4% |
+| keeptheblueflag | 389 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 17 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Venusian | 108 | 59 | 37-22 | $+635 | +6.4% |
+| Venusian | 109 | 59 | 37-22 | $+635 | +6.4% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Will Sydney FC win on 2027-01-02? → No @ 38¢ [Flaznorp] — open
+- conviction: Arsenal FC vs. Ipswich Town FC: O/U 3.5 → Over @ 40¢ [Flaznorp] — open
+- unanimous_2: Spread: Arsenal FC (-2.5) → Ipswich Town FC @ 60¢ — open
 - unanimous_2: Will Brighton & Hove Albion FC vs. Manchester United FC end in a draw? → No @ 78¢ — open
 - unanimous_2: Will Brighton & Hove Albion FC win on 2027-01-02? → No @ 46¢ — open
 - conviction: Sydney FC vs. Brisbane Roar FC: O/U 0.5 → Over @ 94¢ [Flaznorp] — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Will Wellington Phoenix FC win on 2027-01-01? → Yes @ 54¢ — lost (-100)
 - pre:whale_100k: Celtics vs. Jazz: O/U 226.5 → Over @ 46¢ [robloxgamblemaster-2008-] — won (+115)
 - conviction: Celtics vs. Jazz: O/U 226.5 → Over @ 46¢ [robloxgamblemaster-2008-] — won (+115)
-- whale_100k: Celtics vs. Jazz: O/U 226.5 → Over @ 46¢ [robloxgamblemaster-2008-] — won (+115)
-- pre:crowd_3: Celtics vs. Jazz: O/U 223.5 → Over @ 52¢ — won (+90)
-- pre:crowd_3: Celtics vs. Jazz → Celtics @ 76¢ — won (+31)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
