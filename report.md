@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 15:36
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 15:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -59,10 +59,10 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 559 | 84 | 44-39 | $+2,780 | +5.4% |
+| mooseborzoi | 560 | 84 | 44-39 | $+2,780 | +5.4% |
 | BreakTheBank | 92 | 46 | 29-17 | $+2,297 | +25.2% |
-| Flaznorp | 2339 | 1009 | 554-453 | $+2,098 | +1.0% |
-| keeptheblueflag | 406 | 283 | 146-137 | $+2,037 | +5.3% |
+| keeptheblueflag | 407 | 283 | 146-137 | $+2,037 | +5.3% |
+| Flaznorp | 2342 | 1013 | 555-456 | $+1,851 | +0.9% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 26 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 52 | 25 | 13-12 | $+845 | +16.6% |
@@ -70,10 +70,10 @@ By price paid (game W-L, ROI)
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
+| ax2026 | 25 | 16 | 10-6 | $+344 | +21.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1221 | 244 | 122-119 | $+297 | +0.3% |
-| ax2026 | 25 | 15 | 9-6 | $+257 | +17.1% |
+| HomeRunHazard | 1225 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -98,7 +98,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 79 | 51 | 24-27 | $-795 | -10.5% |
 | Multicoloured-Serf | 368 | 156 | 79-75 | $-890 | -2.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1100 | 425 | 232-192 | $-1,004 | -1.0% |
+| nigiri99 | 1101 | 425 | 232-192 | $-1,004 | -1.0% |
 | AnonymousUsername | 337 | 196 | 98-98 | $-1,020 | -3.4% |
 | 0x2c33 | 203 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
