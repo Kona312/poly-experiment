@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 17:36
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 17:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 56 | 48 | 28-20 | 58% | 60¢ | $+37 | +0.7% |
 | money_250k ⭐ | 14 | 14 | 9-5 | 64% | 63¢ | $+89 | +6.3% |
-| crowd_3 | 316 | 153 | 89-64 | 58% | 54¢ | $+2,881 | +9.3% |
+| crowd_3 | 320 | 153 | 89-64 | 58% | 54¢ | $+2,881 | +9.3% |
 | money_and_crowd ⭐ | 26 | 23 | 10-13 | 43% | 59¢ | $-546 | -21.8% |
 | whale_100k | 87 | 71 | 32-39 | 45% | 54¢ | $-817 | -9.5% |
 | follow:BreakTheBank ⭐ | 76 | 39 | 23-16 | 59% | 51¢ | $+1,339 | +17.6% |
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 76 | 66 | 39-27 | 59% | 59¢ | $+296 | +3.9% |
-| crowd_3 | 394 | 185 | 100-85 | 54% | 54¢ | $+2,891 | +7.7% |
+| crowd_3 | 396 | 185 | 100-85 | 54% | 54¢ | $+2,891 | +7.7% |
 | money_250k | 18 | 18 | 12-6 | 67% | 63¢ | $+209 | +11.6% |
 | money_and_crowd | 35 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
 | unanimous_2 | 664 | 324 | 163-161 | 50% | 56¢ | $-691 | -1.1% |
 | whale_100k | 116 | 95 | 50-45 | 53% | 55¢ | $+399 | +3.5% |
-| conviction | 887 | 374 | 200-173 | 54% | 58¢ | $+798 | +0.9% |
+| conviction | 890 | 374 | 200-173 | 54% | 58¢ | $+798 | +0.9% |
 | follow:BreakTheBank | 92 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
 | fade_money | 76 | 66 | 25-41 | 38% | 41¢ | $-215 | -2.9% |
 
@@ -60,9 +60,9 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 569 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2366 | 1047 | 578-467 | $+2,307 | +1.0% |
+| Flaznorp | 2373 | 1050 | 581-467 | $+2,328 | +1.0% |
 | BreakTheBank | 92 | 46 | 29-17 | $+2,297 | +25.2% |
-| keeptheblueflag | 418 | 291 | 149-142 | $+1,884 | +4.7% |
+| keeptheblueflag | 420 | 291 | 149-142 | $+1,884 | +4.7% |
 | justwins | 38 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 30 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 52 | 26 | 13-13 | $+745 | +14.3% |
@@ -73,7 +73,7 @@ By price paid (game W-L, ROI)
 | ax2026 | 25 | 21 | 13-8 | $+383 | +18.2% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 19 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1294 | 244 | 122-119 | $+297 | +0.3% |
+| HomeRunHazard | 1299 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -90,16 +90,16 @@ By price paid (game W-L, ROI)
 | juice-fruit | 15 | 15 | 8-7 | $-191 | -12.7% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| CUTJALENHURTS | 99 | 72 | 40-32 | $-238 | -2.5% |
+| CUTJALENHURTS | 100 | 72 | 40-32 | $-238 | -2.5% |
 | 0xf5592765133941c40C77e5 | 48 | 24 | 13-11 | $-246 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 98 | 61 | 30-31 | $-357 | -3.8% |
 | hewhodoesit | 58 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
-| chubbytoro | 81 | 51 | 24-27 | $-795 | -10.5% |
-| robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1122 | 430 | 234-195 | $-968 | -0.9% |
+| chubbytoro | 82 | 51 | 24-27 | $-795 | -10.5% |
+| robloxgamblemaster-2008- | 86 | 51 | 22-29 | $-929 | -11.2% |
+| nigiri99 | 1124 | 430 | 234-195 | $-968 | -0.9% |
 | AnonymousUsername | 342 | 203 | 101-102 | $-980 | -3.1% |
-| Multicoloured-Serf | 374 | 159 | 80-77 | $-1,092 | -3.0% |
+| Multicoloured-Serf | 376 | 160 | 80-78 | $-1,192 | -3.3% |
 | 0x2c33 | 206 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,15 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Cavaliers vs. Hornets: O/U 215.5 → Over @ 52¢ [HomeRunHazard] — open
+- crowd_3: Timberwolves vs. Pacers → Pacers @ 42¢ — open
+- conviction: Edmonton Oilers vs. Detroit Red Wings → Detroit Red Wings @ 46¢ [taylorsversion] — open
+- conviction: Commanders vs. Jaguars → Commanders @ 26¢ [nigiri99] — open
+- crowd_3: Spread: LSU (-6.5) → Iowa State @ 56¢ — open
+- pre:crowd_3: Cavaliers vs. Hornets: O/U 217.5 → Under @ 52¢ — open
+- pre:crowd_3: Cavaliers vs. Hornets: O/U 216.5 → Under @ 50¢ — open
+- pre:crowd_3: Spread: Cavaliers (-1.5) → Hornets @ 50¢ — open
+- pre:crowd_3: Montreal Canadiens vs. Florida Panthers → Montreal Canadiens @ 40¢ — open
 - unanimous_2: Lakers vs. Bulls: O/U 231.5 → Under @ 52¢ — open
 - crowd_3: Spread: Nuggets (-5.5) → Knicks @ 57¢ — open
 - crowd_3: USL Dunkerque vs. US Boulogne Côte d'Opale: O/U 2.5 → Under @ 52¢ — open
@@ -138,14 +147,5 @@ By price paid (game W-L, ROI)
 - crowd_3: Cavaliers vs. Hornets → Cavaliers @ 52¢ — open
 - conviction: Spread: George Mason Patriots (-5.5) → George Mason Patriots @ 52¢ [keeptheblueflag] — open
 - conviction: Spread: Cavaliers (-1.5) → Hornets @ 50¢ [keeptheblueflag] — open
-- crowd_3: Spread: Cavaliers (-1.5) → Hornets @ 50¢ — open
-- unanimous_2: Will RCD Espanyol de Barcelona win on 2027-01-02? → No @ 94¢ — open
-- conviction: Will Aston Villa FC win on 2027-01-02? → No @ 68¢ [Flaznorp] — open
-- fade_money: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Over @ 40¢ — open
-- conviction: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Under @ 60¢ [0x2c33] — open
-- money_and_crowd: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Under @ 60¢ — open
-- crowd_3: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Under @ 60¢ — open
-- money_100k: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Under @ 60¢ — open
-- whale_100k: AFC Bournemouth vs. Aston Villa FC: O/U 3.5 → Over @ 40¢ [skk1ch] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
