@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 14:45
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 14:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,9 +10,9 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 55 | 48 | 28-20 | 58% | 60¢ | $+37 | +0.7% |
 | money_250k ⭐ | 14 | 14 | 9-5 | 64% | 63¢ | $+89 | +6.3% |
-| crowd_3 | 310 | 151 | 88-63 | 58% | 54¢ | $+2,976 | +9.6% |
+| crowd_3 | 312 | 151 | 88-63 | 58% | 54¢ | $+2,976 | +9.6% |
 | money_and_crowd ⭐ | 25 | 23 | 10-13 | 43% | 59¢ | $-546 | -21.8% |
-| whale_100k | 85 | 70 | 32-38 | 46% | 55¢ | $-717 | -8.4% |
+| whale_100k | 86 | 70 | 32-38 | 46% | 55¢ | $-717 | -8.4% |
 | follow:BreakTheBank ⭐ | 76 | 39 | 23-16 | 59% | 51¢ | $+1,339 | +17.6% |
 
 By price paid (game W-L, ROI)
@@ -60,19 +60,19 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 557 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2329 | 1000 | 549-449 | $+2,331 | +1.1% |
+| Flaznorp | 2334 | 1000 | 549-449 | $+2,331 | +1.1% |
 | BreakTheBank | 92 | 46 | 29-17 | $+2,297 | +25.2% |
-| keeptheblueflag | 403 | 281 | 145-136 | $+2,057 | +5.4% |
+| keeptheblueflag | 404 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 25 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 52 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Venusian | 117 | 61 | 38-23 | $+568 | +5.6% |
+| Venusian | 118 | 61 | 38-23 | $+568 | +5.6% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1198 | 244 | 122-119 | $+297 | +0.3% |
+| HomeRunHazard | 1202 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | ax2026 | 25 | 14 | 8-6 | $+116 | +8.3% |
@@ -97,8 +97,8 @@ By price paid (game W-L, ROI)
 | 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
 | Multicoloured-Serf | 367 | 155 | 79-74 | $-790 | -2.2% |
 | chubbytoro | 79 | 51 | 24-27 | $-795 | -10.5% |
-| nigiri99 | 1091 | 424 | 232-191 | $-904 | -0.9% |
-| AnonymousUsername | 333 | 195 | 98-97 | $-920 | -3.1% |
+| nigiri99 | 1093 | 424 | 232-191 | $-904 | -0.9% |
+| AnonymousUsername | 335 | 195 | 98-97 | $-920 | -3.1% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
 | 0x2c33 | 203 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- pre:crowd_3: Will Ipswich Town FC win on 2027-01-02? → No @ 95¢ — open
+- pre:whale_100k: Will Brentford FC win on 2027-01-02? → Yes @ 64¢ [juice-fruit] — open
+- pre:crowd_3: Arsenal FC vs. Ipswich Town FC: O/U 3.5 → Over @ 40¢ — open
 - conviction: New Jersey Devils vs. Los Angeles Kings → Los Angeles Kings @ 50¢ [taylorsversion] — open
 - conviction: Will Red Star FC win on 2027-01-02? → No @ 64¢ [Multicoloured-Serf] — open
 - conviction: Will Fulham FC win on 2027-01-02? → No @ 78¢ [AnonymousUsername] — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Timberwolves vs. Pacers → Pacers @ 42¢ — open
 - conviction: Will Arsenal FC vs. Ipswich Town FC end in a draw? → No @ 88¢ [AnonymousUsername] — open
 - unanimous_2: Al Qadisiyah Saudi Club vs. Al Khaleej Saudi Club: O/U 0.5 → Over @ 96¢ — open
-- unanimous_2: Spread: Heart of Midlothian FC (-1.5) → Heart of Midlothian FC @ 48¢ — open
-- conviction: Liverpool FC vs. Coventry City FC: O/U 3.5 → Over @ 55¢ [nigiri99] — open
-- follow:BreakTheBank: Spread: Jaguars (-6.5) → Commanders @ 50¢ [BreakTheBank] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
