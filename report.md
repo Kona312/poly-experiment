@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 03:38
+Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 03:50
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 54 | 47 | 27-20 | 57% | 59¢ | $+33 | +0.6% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 309 | 147 | 84-63 | 57% | 54¢ | $+2,705 | +9.1% |
+| crowd_3 | 309 | 148 | 85-63 | 57% | 54¢ | $+2,828 | +9.4% |
 | money_and_crowd ⭐ | 25 | 23 | 10-13 | 43% | 59¢ | $-546 | -21.8% |
 | whale_100k | 84 | 68 | 30-38 | 44% | 54¢ | $-836 | -10.1% |
 | follow:BreakTheBank ⭐ | 75 | 38 | 22-16 | 58% | 50¢ | $+1,335 | +17.8% |
@@ -21,7 +21,7 @@ By price paid (game W-L, ROI)
 |---|---|---|---|---|
 | money_100k | 1-1 (+30%) | 18-19 (-1%) | 9-2 (+3%) | — |
 | money_250k ⭐ | — | 5-5 (-1%) | 3-0 (+32%) | — |
-| crowd_3 | 11-12 (+54%) | 60-67 (+3%) | 31-2 (+20%) | 0-1 (-100%) |
+| crowd_3 | 11-12 (+54%) | 61-67 (+4%) | 32-2 (+21%) | 0-1 (-100%) |
 | money_and_crowd ⭐ | 1-1 (+30%) | 6-12 (-30%) | 3-1 (-9%) | — |
 | whale_100k | 2-6 (-28%) | 26-32 (-10%) | 7-1 (+10%) | — |
 | follow:BreakTheBank ⭐ | 1-8 (-72%) | 21-13 (+36%) | 5-1 (+9%) | — |
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 74 | 65 | 38-27 | 58% | 59¢ | $+292 | +3.9% |
-| crowd_3 | 378 | 179 | 96-83 | 54% | 54¢ | $+2,931 | +8.1% |
+| crowd_3 | 378 | 180 | 97-83 | 54% | 54¢ | $+2,952 | +8.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 615 | 306 | 155-151 | 51% | 55¢ | $+3 | +0.0% |
+| unanimous_2 | 615 | 307 | 155-152 | 50% | 55¢ | $-80 | -0.1% |
 | whale_100k | 113 | 92 | 48-44 | 52% | 54¢ | $+381 | +3.4% |
-| conviction | 837 | 356 | 188-167 | 53% | 58¢ | $+178 | +0.2% |
+| conviction | 838 | 357 | 188-168 | 53% | 58¢ | $+121 | +0.1% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -46,12 +46,12 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 2-3 (+7%) | 25-23 (+4%) | 14-3 (+3%) | — |
-| crowd_3 | 12-14 (+52%) | 72-79 (+4%) | 39-6 (+11%) | 0-1 (-100%) |
+| crowd_3 | 12-14 (+52%) | 73-79 (+4%) | 40-6 (+11%) | 0-1 (-100%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | — |
 | money_and_crowd | 1-2 (-13%) | 9-12 (-21%) | 8-2 (-1%) | — |
-| unanimous_2 | 15-23 (+12%) | 124-136 (-1%) | 57-14 (+2%) | 6-1 (-7%) |
+| unanimous_2 | 15-23 (+12%) | 124-137 (-1%) | 58-14 (+2%) | 6-1 (-7%) |
 | whale_100k | 3-7 (-12%) | 42-35 (+5%) | 11-2 (+5%) | — |
-| conviction | 18-25 (+21%) | 137-151 (-2%) | 77-18 (+5%) | 42-4 (-3%) |
+| conviction | 18-25 (+21%) | 137-152 (-2%) | 78-18 (+5%) | 42-4 (-3%) |
 | follow:BreakTheBank | 1-11 (-77%) | 27-13 (+48%) | 6-1 (+10%) | — |
 | fade_money | 9-19 (+14%) | 17-23 (-12%) | 1-0 (+32%) | — |
 
@@ -59,16 +59,16 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 2155 | 980 | 538-440 | $+2,962 | +1.4% |
-| mooseborzoi | 536 | 81 | 43-37 | $+2,754 | +5.5% |
+| mooseborzoi | 536 | 82 | 43-38 | $+2,700 | +5.3% |
+| Flaznorp | 2157 | 981 | 538-441 | $+2,697 | +1.3% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
-| keeptheblueflag | 386 | 278 | 144-134 | $+2,268 | +6.0% |
+| keeptheblueflag | 386 | 279 | 145-134 | $+2,270 | +6.0% |
 | justwins | 37 | 34 | 22-12 | $+1,191 | +34.0% |
 | taylorsversion | 17 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
+| HomeRunHazard | 1139 | 242 | 122-117 | $+793 | +0.7% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 104 | 59 | 37-22 | $+635 | +6.4% |
-| HomeRunHazard | 1135 | 241 | 121-117 | $+568 | +0.5% |
 | S-Works | 7 | 6 | 5-1 | $+516 | +86.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
@@ -92,14 +92,14 @@ By price paid (game W-L, ROI)
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
 | 0xBc43c8bfBC4d77c2FC9011 | 94 | 60 | 30-30 | $-257 | -2.8% |
-| CUTJALENHURTS | 96 | 70 | 38-32 | $-362 | -3.8% |
+| CUTJALENHURTS | 98 | 71 | 39-32 | $-340 | -3.5% |
 | 0x492442EaB586F242B53bDa | 52 | 37 | 15-22 | $-525 | -10.3% |
 | AnonymousUsername | 313 | 193 | 98-95 | $-682 | -2.3% |
-| hewhodoesit | 58 | 33 | 16-17 | $-690 | -13.0% |
+| hewhodoesit | 58 | 34 | 16-18 | $-790 | -14.6% |
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
-| Multicoloured-Serf | 358 | 153 | 78-73 | $-836 | -2.4% |
-| nigiri99 | 1046 | 416 | 228-187 | $-1,288 | -1.3% |
+| Multicoloured-Serf | 358 | 154 | 78-74 | $-916 | -2.6% |
 | robloxgamblemaster-2008- | 83 | 50 | 21-29 | $-1,339 | -16.9% |
+| nigiri99 | 1047 | 417 | 228-188 | $-1,384 | -1.4% |
 | 0x2c33 | 203 | 150 | 71-79 | $-1,656 | -8.3% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Oklahoma vs. Wisconsin: O/U 37.5 → Under @ 46¢ [CUTJALENHURTS] — open
 - conviction: Lakers vs. Bulls → Lakers @ 72¢ [mooseborzoi] — open
 - conviction: Spread: Rams (-3.5) → Buccaneers @ 50¢ [HomeRunHazard] — open
 - unanimous_2: Kings vs. Suns → Suns @ 84¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Mavericks vs. Rockets: O/U 219.5 → Under @ 50¢ — open
 - pre:crowd_3: Mavericks vs. Rockets → Rockets @ 86¢ — open
 - pre:crowd_3: Spread: Rockets (-14.5) → Mavericks @ 52¢ — open
-- conviction: Mavericks vs. Rockets: O/U 220.5 → Over @ 48¢ [HomeRunHazard] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
