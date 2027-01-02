@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 05:42
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 05:55
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 378 | 182 | 98-84 | 54% | 54¢ | $+2,955 | +7.9% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 619 | 309 | 155-154 | 50% | 55¢ | $-386 | -0.6% |
+| unanimous_2 | 620 | 309 | 155-154 | 50% | 55¢ | $-386 | -0.6% |
 | whale_100k | 113 | 93 | 49-44 | 53% | 54¢ | $+496 | +4.4% |
 | conviction | 840 | 359 | 189-169 | 53% | 58¢ | $+292 | +0.4% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
@@ -60,9 +60,9 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 542 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2168 | 984 | 539-443 | $+2,461 | +1.2% |
+| Flaznorp | 2172 | 984 | 539-443 | $+2,461 | +1.2% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
-| keeptheblueflag | 386 | 281 | 145-136 | $+2,057 | +5.4% |
+| keeptheblueflag | 387 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 17 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
@@ -95,7 +95,7 @@ By price paid (game W-L, ROI)
 | CUTJALENHURTS | 98 | 71 | 39-32 | $-340 | -3.5% |
 | hewhodoesit | 58 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
-| AnonymousUsername | 316 | 193 | 98-95 | $-682 | -2.3% |
+| AnonymousUsername | 317 | 193 | 98-95 | $-682 | -2.3% |
 | Multicoloured-Serf | 359 | 155 | 79-74 | $-790 | -2.2% |
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
 | nigiri99 | 1058 | 420 | 230-189 | $-874 | -0.9% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: AS Monaco FC vs. OGC Nice: O/U 2.5 → Under @ 46¢ — open
 - unanimous_2: Memphis vs. Louisiana Tech → Memphis @ 82¢ — open
 - conviction: Spread: Manchester United FC (-1.5) → Brighton & Hove Albion FC @ 90¢ [Flaznorp] — open
 - unanimous_2: Toronto Maple Leafs vs. San Jose Sharks → Toronto Maple Leafs @ 57¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Celtics vs. Jazz: O/U 221.5 → Over @ 56¢ [HomeRunHazard] — won (+77)
 - crowd_3: Celtics vs. Jazz: O/U 223.5 → Over @ 52¢ — won (+94)
 - conviction: Spread: Celtics (-9.5) → Celtics @ 46¢ [HomeRunHazard] — won (+115)
-- crowd_3: Will AFC Bournemouth win on 2027-01-02? → No @ 56¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
