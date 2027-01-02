@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 16:36
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 16:37
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
 | unanimous_2 | 659 | 314 | 156-158 | 50% | 55¢ | $-583 | -1.0% |
 | whale_100k | 115 | 94 | 50-44 | 53% | 55¢ | $+499 | +4.4% |
-| conviction | 878 | 367 | 195-171 | 53% | 58¢ | $+493 | +0.6% |
+| conviction | 879 | 367 | 195-171 | 53% | 58¢ | $+493 | +0.6% |
 | follow:BreakTheBank | 92 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
 | fade_money | 75 | 66 | 25-41 | 38% | 41¢ | $-215 | -2.9% |
 
@@ -98,7 +98,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 80 | 51 | 24-27 | $-795 | -10.5% |
 | Multicoloured-Serf | 370 | 156 | 79-75 | $-890 | -2.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1107 | 425 | 232-192 | $-1,004 | -1.0% |
+| nigiri99 | 1108 | 425 | 232-192 | $-1,004 | -1.0% |
 | AnonymousUsername | 339 | 197 | 98-99 | $-1,120 | -3.7% |
 | 0x2c33 | 204 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: FC Barcelona (-1.5) → FC Barcelona @ 62¢ [nigiri99] — open
 - unanimous_2: Spread: Cavaliers (-2.5) → Hornets @ 52¢ — open
 - conviction: AS Roma vs. Frosinone Calcio: O/U 4.5 → Over @ 40¢ [Flaznorp] — open
 - unanimous_2: AS Roma vs. Frosinone Calcio: O/U 4.5 → Over @ 40¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: New Jersey Devils vs. Los Angeles Kings → Los Angeles Kings @ 50¢ [taylorsversion] — open
 - conviction: Will Red Star FC win on 2027-01-02? → No @ 64¢ [Multicoloured-Serf] — open
 - conviction: Will Fulham FC win on 2027-01-02? → No @ 78¢ [AnonymousUsername] — open
-- unanimous_2: Spread: Arsenal FC (-1.5) → Ipswich Town FC @ 40¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
