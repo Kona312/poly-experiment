@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 01:06
+Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 01:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -10,7 +10,7 @@ Scored **per game**: all of a strategy's bets on one game (winner, spreads, tota
 |---|---|---|---|---|---|---|---|
 | money_100k | 54 | 47 | 27-20 | 57% | 59¢ | $+33 | +0.6% |
 | money_250k ⭐ | 13 | 13 | 8-5 | 62% | 61¢ | $+85 | +6.6% |
-| crowd_3 | 301 | 144 | 82-62 | 57% | 54¢ | $+2,726 | +9.3% |
+| crowd_3 | 304 | 144 | 82-62 | 57% | 54¢ | $+2,726 | +9.3% |
 | money_and_crowd ⭐ | 25 | 23 | 10-13 | 43% | 59¢ | $-546 | -21.8% |
 | whale_100k | 83 | 68 | 30-38 | 44% | 54¢ | $-836 | -10.1% |
 | follow:BreakTheBank ⭐ | 75 | 38 | 22-16 | 58% | 50¢ | $+1,335 | +17.8% |
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 376 | 176 | 94-82 | 53% | 54¢ | $+2,960 | +8.3% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 612 | 303 | 154-149 | 51% | 55¢ | $+95 | +0.2% |
+| unanimous_2 | 613 | 303 | 154-149 | 51% | 55¢ | $+95 | +0.2% |
 | whale_100k | 112 | 92 | 48-44 | 52% | 55¢ | $+381 | +3.4% |
-| conviction | 828 | 353 | 186-166 | 53% | 58¢ | $+237 | +0.3% |
+| conviction | 829 | 353 | 186-166 | 53% | 58¢ | $+237 | +0.3% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| Flaznorp | 2132 | 977 | 535-440 | $+2,599 | +1.3% |
+| Flaznorp | 2134 | 977 | 535-440 | $+2,599 | +1.3% |
 | mooseborzoi | 531 | 78 | 40-37 | $+2,403 | +5.0% |
 | keeptheblueflag | 386 | 275 | 143-132 | $+2,347 | +6.3% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
 | justwins | 37 | 33 | 22-11 | $+1,291 | +38.0% |
-| HomeRunHazard | 1120 | 236 | 120-113 | $+1,014 | +1.0% |
+| HomeRunHazard | 1122 | 236 | 120-113 | $+1,014 | +1.0% |
 | taylorsversion | 17 | 12 | 9-3 | $+863 | +54.0% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -98,7 +98,7 @@ By price paid (game W-L, ROI)
 | AnonymousUsername | 313 | 191 | 98-93 | $-482 | -1.7% |
 | hewhodoesit | 58 | 31 | 15-16 | $-620 | -12.7% |
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
-| nigiri99 | 1038 | 412 | 225-186 | $-1,238 | -1.2% |
+| nigiri99 | 1039 | 412 | 225-186 | $-1,238 | -1.2% |
 | robloxgamblemaster-2008- | 79 | 50 | 21-29 | $-1,339 | -16.9% |
 | 0x2c33 | 201 | 147 | 70-77 | $-1,654 | -8.4% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Coventry City FC (-1.5) → Liverpool FC @ 98¢ [Flaznorp] — open
+- unanimous_2: Spread: Coventry City FC (-1.5) → Liverpool FC @ 98¢ — open
+- pre:crowd_3: Mavericks vs. Rockets: O/U 219.5 → Under @ 50¢ — open
+- pre:crowd_3: Mavericks vs. Rockets → Rockets @ 86¢ — open
+- pre:crowd_3: Spread: Rockets (-14.5) → Mavericks @ 52¢ — open
 - conviction: Mavericks vs. Rockets: O/U 220.5 → Over @ 48¢ [HomeRunHazard] — open
 - pre:crowd_3: 76ers vs. Bucks → 76ers @ 82¢ — open
 - pre:crowd_3: Spread: 76ers (-11.5) → 76ers @ 50¢ — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Clippers vs. Raptors: O/U 217.5 → Under @ 48¢ [HomeRunHazard] — open
 - crowd_3: Clippers vs. Raptors → Raptors @ 78¢ — open
 - unanimous_2: Spread: Memphis (-10.5) → Memphis @ 52¢ — open
-- conviction: Magic vs. Pistons: O/U 211.5 → Over @ 52¢ [0xf5592765133941c40C77e5] — open
-- conviction: Colts vs. Browns → Browns @ 72¢ [AnonymousUsername] — open
-- conviction: Spread: Raptors (-9.5) → Raptors @ 50¢ [HomeRunHazard] — open
-- crowd_3: Spread: Raptors (-9.5) → Raptors @ 50¢ — open
-- unanimous_2: Celtics vs. Jazz: O/U 223.5 → Under @ 50¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
