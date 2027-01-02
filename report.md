@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 20:20
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 20:35
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -32,12 +32,12 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | Strategy | Bets | Games settled | Game W-L | Game win % | Avg price | Profit | ROI |
 |---|---|---|---|---|---|---|---|
 | money_100k | 78 | 67 | 40-27 | 60% | 60¢ | $+361 | +4.7% |
-| crowd_3 | 410 | 187 | 102-85 | 55% | 54¢ | $+3,084 | +8.1% |
+| crowd_3 | 410 | 188 | 103-85 | 55% | 54¢ | $+3,178 | +8.3% |
 | money_250k | 19 | 18 | 12-6 | 67% | 65¢ | $+209 | +11.6% |
 | money_and_crowd | 36 | 33 | 18-15 | 55% | 63¢ | $-425 | -12.1% |
-| unanimous_2 | 682 | 328 | 165-163 | 50% | 56¢ | $-604 | -1.0% |
+| unanimous_2 | 682 | 329 | 166-163 | 50% | 56¢ | $-445 | -0.7% |
 | whale_100k | 119 | 96 | 50-46 | 52% | 55¢ | $+299 | +2.6% |
-| conviction | 914 | 377 | 202-174 | 54% | 58¢ | $+862 | +1.0% |
+| conviction | 919 | 378 | 203-174 | 54% | 58¢ | $+917 | +1.1% |
 | follow:BreakTheBank | 95 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
 | fade_money | 78 | 67 | 25-42 | 37% | 40¢ | $-315 | -4.1% |
 
@@ -46,12 +46,12 @@ By price paid (game W-L, ROI)
 | Strategy | <40¢ | 40–70¢ | 70–90¢ | 90¢+ |
 |---|---|---|---|---|
 | money_100k | 2-3 (+7%) | 26-23 (+5%) | 14-3 (+3%) | 1-0 (+4%) |
-| crowd_3 | 12-16 (+41%) | 77-79 (+5%) | 41-7 (+9%) | 1-1 (-48%) |
+| crowd_3 | 12-16 (+41%) | 78-79 (+5%) | 41-7 (+9%) | 1-1 (-48%) |
 | money_250k | — | 7-5 (+15%) | 4-1 (+5%) | 1-0 (+4%) |
 | money_and_crowd | 1-2 (-13%) | 10-12 (-17%) | 8-2 (-1%) | — |
-| unanimous_2 | 15-25 (+4%) | 132-144 (-1%) | 61-18 (-2%) | 10-1 (-3%) |
+| unanimous_2 | 16-25 (+8%) | 132-144 (-1%) | 61-18 (-2%) | 10-1 (-3%) |
 | whale_100k | 3-8 (-20%) | 43-36 (+5%) | 11-2 (+5%) | 1-0 (+4%) |
-| conviction | 21-26 (+28%) | 144-158 (-1%) | 82-19 (+5%) | 48-4 (-2%) |
+| conviction | 21-26 (+28%) | 145-158 (-1%) | 82-19 (+5%) | 48-4 (-2%) |
 | follow:BreakTheBank | 1-11 (-77%) | 27-13 (+48%) | 6-1 (+10%) | 1-0 (+4%) |
 | fade_money | 9-21 (+7%) | 17-23 (-12%) | 1-0 (+32%) | — |
 
@@ -60,12 +60,12 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 572 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2418 | 1063 | 591-470 | $+2,689 | +1.2% |
+| Flaznorp | 2418 | 1074 | 597-475 | $+2,452 | +1.1% |
 | BreakTheBank | 95 | 46 | 29-17 | $+2,297 | +25.2% |
-| keeptheblueflag | 431 | 292 | 149-143 | $+1,784 | +4.5% |
-| justwins | 41 | 35 | 22-13 | $+1,185 | +32.0% |
-| taylorsversion | 34 | 13 | 10-3 | $+912 | +53.6% |
-| Venusian | 129 | 73 | 48-25 | $+886 | +7.6% |
+| keeptheblueflag | 431 | 293 | 149-144 | $+1,684 | +4.2% |
+| justwins | 42 | 35 | 22-13 | $+1,185 | +32.0% |
+| Venusian | 129 | 76 | 50-26 | $+1,040 | +8.7% |
+| taylorsversion | 35 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 52 | 26 | 13-13 | $+745 | +14.3% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
@@ -87,20 +87,20 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | bobobobooo | 5 | 4 | 1-3 | $-165 | -41.2% |
-| CUTJALENHURTS | 103 | 73 | 41-32 | $-187 | -1.9% |
+| CUTJALENHURTS | 105 | 73 | 41-32 | $-187 | -1.9% |
 | juice-fruit | 16 | 15 | 8-7 | $-191 | -12.7% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
-| 0xf5592765133941c40C77e5 | 51 | 24 | 13-11 | $-246 | -5.4% |
+| 0xf5592765133941c40C77e5 | 52 | 24 | 13-11 | $-246 | -5.4% |
 | 0xBc43c8bfBC4d77c2FC9011 | 101 | 61 | 30-31 | $-357 | -3.8% |
 | hewhodoesit | 60 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 53 | 38 | 16-22 | $-419 | -8.0% |
-| AnonymousUsername | 347 | 207 | 105-102 | $-687 | -2.1% |
+| AnonymousUsername | 348 | 207 | 105-102 | $-687 | -2.1% |
 | robloxgamblemaster-2008- | 86 | 51 | 22-29 | $-929 | -11.2% |
 | chubbytoro | 84 | 52 | 24-28 | $-995 | -12.8% |
-| Multicoloured-Serf | 389 | 163 | 81-80 | $-1,229 | -3.4% |
+| Multicoloured-Serf | 394 | 164 | 82-80 | $-1,178 | -3.2% |
+| nigiri99 | 1158 | 434 | 235-198 | $-1,258 | -1.2% |
 | 0x2c33 | 209 | 153 | 73-80 | $-1,328 | -6.5% |
-| nigiri99 | 1155 | 433 | 234-198 | $-1,352 | -1.3% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Timberwolves vs. Pacers: O/U 226.5 → Over @ 48¢ [justwins] — open
+- conviction: Spread: Nuggets (-2.5) → Nuggets @ 50¢ [CUTJALENHURTS] — open
+- conviction: Christian Braun: 3-Pointers Made O/U 1.5 → No @ 58¢ [CUTJALENHURTS] — open
+- conviction: Colorado Avalanche vs. Vegas Golden Knights → Vegas Golden Knights @ 46¢ [taylorsversion] — open
+- conviction: Memphis vs. Louisiana Tech → Memphis @ 86¢ [nigiri99] — open
 - conviction: Spread: Carolina Hurricanes (-1.5) → Carolina Hurricanes @ 56¢ [CUTJALENHURTS] — open
 - unanimous_2: Spread: Carolina Hurricanes (-1.5) → Carolina Hurricanes @ 56¢ — open
 - conviction: UC Santa Barbara Gauchos vs. UC Riverside Highlanders → UC Santa Barbara Gauchos @ 78¢ [nigiri99] — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
 - pre:money_250k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
 - pre:money_100k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
-- fade_money: Will FC Barcelona win on 2027-01-02? → No @ 16¢ — open
-- whale_100k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ [juice-fruit] — open
-- money_and_crowd: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
-- crowd_3: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
-- money_250k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
