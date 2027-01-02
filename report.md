@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 07:14
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 07:30
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 378 | 182 | 98-84 | 54% | 54¢ | $+2,955 | +7.9% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 621 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
+| unanimous_2 | 622 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
 | whale_100k | 113 | 93 | 49-44 | 53% | 54¢ | $+496 | +4.4% |
 | conviction | 842 | 360 | 189-170 | 53% | 58¢ | $+192 | +0.2% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
@@ -60,19 +60,19 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 542 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2186 | 986 | 540-444 | $+2,553 | +1.2% |
+| Flaznorp | 2190 | 986 | 540-444 | $+2,553 | +1.2% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
-| keeptheblueflag | 387 | 281 | 145-136 | $+2,057 | +5.4% |
+| keeptheblueflag | 388 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
 | taylorsversion | 17 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
-| Venusian | 106 | 59 | 37-22 | $+635 | +6.4% |
+| Venusian | 107 | 59 | 37-22 | $+635 | +6.4% |
 | cigarettes | 69 | 46 | 24-22 | $+513 | +7.5% |
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1151 | 244 | 122-119 | $+297 | +0.3% |
+| HomeRunHazard | 1153 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -99,7 +99,7 @@ By price paid (game W-L, ROI)
 | Multicoloured-Serf | 359 | 155 | 79-74 | $-790 | -2.2% |
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1066 | 421 | 230-190 | $-974 | -0.9% |
+| nigiri99 | 1067 | 421 | 230-190 | $-974 | -0.9% |
 | 0x2c33 | 203 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Dubai United FC vs. Al Ain FC: O/U 3.5 → Over @ 42¢ — open
 - conviction: Will FC Barcelona win on 2027-01-02? → No @ 18¢ [Venusian] — open
 - unanimous_2: Spread: Chiefs (-5.5) → Chargers @ 40¢ — open
 - conviction: Spread: Oklahoma (-1.5) → Oklahoma @ 48¢ [mooseborzoi] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - pre:crowd_3: Spread: Celtics (-9.5) → Celtics @ 48¢ — won (+106)
 - pre:crowd_3: Celtics vs. Jazz: O/U 225.5 → Under @ 52¢ — lost (-100)
 - conviction: Celtics vs. Jazz: O/U 225.5 → Over @ 48¢ [robloxgamblemaster-2008-] — won (+106)
-- pre:crowd_3: Spread: Celtics (-8.5) → Jazz @ 48¢ — lost (-100)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
