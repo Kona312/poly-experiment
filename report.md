@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 20:06
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 20:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 410 | 187 | 102-85 | 55% | 54¢ | $+3,084 | +8.1% |
 | money_250k | 19 | 18 | 12-6 | 67% | 65¢ | $+209 | +11.6% |
 | money_and_crowd | 36 | 33 | 18-15 | 55% | 63¢ | $-425 | -12.1% |
-| unanimous_2 | 681 | 328 | 165-163 | 50% | 56¢ | $-604 | -1.0% |
+| unanimous_2 | 682 | 328 | 165-163 | 50% | 56¢ | $-604 | -1.0% |
 | whale_100k | 119 | 96 | 50-46 | 52% | 55¢ | $+299 | +2.6% |
-| conviction | 912 | 377 | 202-174 | 54% | 58¢ | $+862 | +1.0% |
+| conviction | 914 | 377 | 202-174 | 54% | 58¢ | $+862 | +1.0% |
 | follow:BreakTheBank | 95 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
 | fade_money | 78 | 67 | 25-42 | 37% | 40¢ | $-315 | -4.1% |
 
@@ -60,11 +60,11 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 572 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2414 | 1063 | 591-470 | $+2,689 | +1.2% |
+| Flaznorp | 2418 | 1063 | 591-470 | $+2,689 | +1.2% |
 | BreakTheBank | 95 | 46 | 29-17 | $+2,297 | +25.2% |
 | keeptheblueflag | 431 | 292 | 149-143 | $+1,784 | +4.5% |
 | justwins | 41 | 35 | 22-13 | $+1,185 | +32.0% |
-| taylorsversion | 33 | 13 | 10-3 | $+912 | +53.6% |
+| taylorsversion | 34 | 13 | 10-3 | $+912 | +53.6% |
 | Venusian | 129 | 73 | 48-25 | $+886 | +7.6% |
 | VirIntrepidus | 52 | 26 | 13-13 | $+745 | +14.3% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
@@ -87,7 +87,7 @@ By price paid (game W-L, ROI)
 | 0xb14d2301f9efb07805f82c | 14 | 3 | 2-1 | $-114 | -8.1% |
 | pleaseletmealone | 3 | 3 | 1-2 | $-162 | -54.0% |
 | bobobobooo | 5 | 4 | 1-3 | $-165 | -41.2% |
-| CUTJALENHURTS | 102 | 73 | 41-32 | $-187 | -1.9% |
+| CUTJALENHURTS | 103 | 73 | 41-32 | $-187 | -1.9% |
 | juice-fruit | 16 | 15 | 8-7 | $-191 | -12.7% |
 | plonker2026 | 2 | 2 | 0-2 | $-200 | -100.0% |
 | Mentallyillgambld | 7 | 4 | 1-3 | $-224 | -32.0% |
@@ -95,12 +95,12 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 101 | 61 | 30-31 | $-357 | -3.8% |
 | hewhodoesit | 60 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 53 | 38 | 16-22 | $-419 | -8.0% |
-| AnonymousUsername | 346 | 207 | 105-102 | $-687 | -2.1% |
+| AnonymousUsername | 347 | 207 | 105-102 | $-687 | -2.1% |
 | robloxgamblemaster-2008- | 86 | 51 | 22-29 | $-929 | -11.2% |
-| chubbytoro | 83 | 52 | 24-28 | $-995 | -12.8% |
+| chubbytoro | 84 | 52 | 24-28 | $-995 | -12.8% |
 | Multicoloured-Serf | 389 | 163 | 81-80 | $-1,229 | -3.4% |
 | 0x2c33 | 209 | 153 | 73-80 | $-1,328 | -6.5% |
-| nigiri99 | 1154 | 433 | 234-198 | $-1,352 | -1.3% |
+| nigiri99 | 1155 | 433 | 234-198 | $-1,352 | -1.3% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
 **Strategies**
@@ -122,6 +122,9 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Carolina Hurricanes (-1.5) → Carolina Hurricanes @ 56¢ [CUTJALENHURTS] — open
+- unanimous_2: Spread: Carolina Hurricanes (-1.5) → Carolina Hurricanes @ 56¢ — open
+- conviction: UC Santa Barbara Gauchos vs. UC Riverside Highlanders → UC Santa Barbara Gauchos @ 78¢ [nigiri99] — open
 - unanimous_2: Timberwolves vs. Pacers: O/U 226.5 → Over @ 48¢ — open
 - crowd_3: Chiefs vs. Chargers → Chargers @ 22¢ — open
 - conviction: Spread: Texas (-1.5) → Texas @ 58¢ [keeptheblueflag] — open
@@ -144,8 +147,5 @@ By price paid (game W-L, ROI)
 - money_and_crowd: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
 - crowd_3: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
 - money_250k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
-- money_100k: Will FC Barcelona win on 2027-01-02? → Yes @ 84¢ — open
-- conviction: Spread: Chiefs (-7.5) → Chargers @ 52¢ [nigiri99] — open
-- pre:crowd_3: FC Lorient vs. AJ Auxerre: O/U 2.5 → Over @ 54¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
