@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 03:50
+Started Dec 14, 2026 · day 19 of 30 · 122 traders watched · updated Jan 02 04:06
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,7 +35,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 378 | 180 | 97-83 | 54% | 54¢ | $+2,952 | +8.1% |
 | money_250k | 17 | 17 | 11-6 | 65% | 62¢ | $+205 | +12.1% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 615 | 307 | 155-152 | 50% | 55¢ | $-80 | -0.1% |
+| unanimous_2 | 616 | 307 | 155-152 | 50% | 55¢ | $-80 | -0.1% |
 | whale_100k | 113 | 92 | 48-44 | 52% | 54¢ | $+381 | +3.4% |
 | conviction | 838 | 357 | 188-168 | 53% | 58¢ | $+121 | +0.1% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
@@ -59,14 +59,14 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 536 | 82 | 43-38 | $+2,700 | +5.3% |
+| mooseborzoi | 537 | 82 | 43-38 | $+2,700 | +5.3% |
 | Flaznorp | 2157 | 981 | 538-441 | $+2,697 | +1.3% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
 | keeptheblueflag | 386 | 279 | 145-134 | $+2,270 | +6.0% |
 | justwins | 37 | 34 | 22-12 | $+1,191 | +34.0% |
 | taylorsversion | 17 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
-| HomeRunHazard | 1139 | 242 | 122-117 | $+793 | +0.7% |
+| HomeRunHazard | 1140 | 242 | 122-117 | $+793 | +0.7% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 104 | 59 | 37-22 | $+635 | +6.4% |
 | S-Works | 7 | 6 | 5-1 | $+516 | +86.0% |
@@ -99,7 +99,7 @@ By price paid (game W-L, ROI)
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
 | Multicoloured-Serf | 358 | 154 | 78-74 | $-916 | -2.6% |
 | robloxgamblemaster-2008- | 83 | 50 | 21-29 | $-1,339 | -16.9% |
-| nigiri99 | 1047 | 417 | 228-188 | $-1,384 | -1.4% |
+| nigiri99 | 1048 | 417 | 228-188 | $-1,384 | -1.4% |
 | 0x2c33 | 203 | 150 | 71-79 | $-1,656 | -8.3% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- unanimous_2: Cavaliers vs. Hornets → Cavaliers @ 57¢ — open
 - conviction: Oklahoma vs. Wisconsin: O/U 37.5 → Under @ 46¢ [CUTJALENHURTS] — open
 - conviction: Lakers vs. Bulls → Lakers @ 72¢ [mooseborzoi] — open
 - conviction: Spread: Rams (-3.5) → Buccaneers @ 50¢ [HomeRunHazard] — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - unanimous_2: Spread: Coventry City FC (-1.5) → Liverpool FC @ 98¢ — open
 - pre:crowd_3: Mavericks vs. Rockets: O/U 219.5 → Under @ 50¢ — open
 - pre:crowd_3: Mavericks vs. Rockets → Rockets @ 86¢ — open
-- pre:crowd_3: Spread: Rockets (-14.5) → Mavericks @ 52¢ — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
