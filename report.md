@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 13:06
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 13:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -35,9 +35,9 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | crowd_3 | 380 | 182 | 98-84 | 54% | 54¢ | $+2,955 | +7.9% |
 | money_250k | 18 | 18 | 12-6 | 67% | 63¢ | $+209 | +11.6% |
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
-| unanimous_2 | 633 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
+| unanimous_2 | 636 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
 | whale_100k | 114 | 94 | 50-44 | 53% | 55¢ | $+499 | +4.4% |
-| conviction | 857 | 363 | 192-170 | 53% | 58¢ | $+369 | +0.4% |
+| conviction | 859 | 363 | 192-170 | 53% | 58¢ | $+369 | +0.4% |
 | follow:BreakTheBank | 91 | 46 | 29-17 | 63% | 50¢ | $+2,297 | +25.2% |
 | fade_money | 75 | 66 | 25-41 | 38% | 41¢ | $-215 | -2.9% |
 
@@ -59,12 +59,12 @@ By price paid (game W-L, ROI)
 
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
-| mooseborzoi | 549 | 84 | 44-39 | $+2,780 | +5.4% |
+| mooseborzoi | 552 | 84 | 44-39 | $+2,780 | +5.4% |
 | BreakTheBank | 91 | 46 | 29-17 | $+2,297 | +25.2% |
-| Flaznorp | 2271 | 994 | 544-448 | $+2,248 | +1.1% |
-| keeptheblueflag | 393 | 281 | 145-136 | $+2,057 | +5.4% |
+| Flaznorp | 2282 | 994 | 544-448 | $+2,248 | +1.1% |
+| keeptheblueflag | 395 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
-| taylorsversion | 17 | 13 | 10-3 | $+912 | +53.6% |
+| taylorsversion | 18 | 13 | 10-3 | $+912 | +53.6% |
 | VirIntrepidus | 51 | 25 | 13-12 | $+845 | +16.6% |
 | totoro3miyazaki | 16 | 12 | 9-3 | $+720 | +45.0% |
 | Venusian | 113 | 60 | 37-23 | $+535 | +5.3% |
@@ -72,7 +72,7 @@ By price paid (game W-L, ROI)
 | S-Works | 7 | 7 | 5-2 | $+416 | +59.5% |
 | Sassy-Bucket | 23 | 21 | 11-10 | $+326 | +14.2% |
 | skk1ch | 18 | 17 | 10-7 | $+317 | +17.6% |
-| HomeRunHazard | 1167 | 244 | 122-119 | $+297 | +0.3% |
+| HomeRunHazard | 1171 | 244 | 122-119 | $+297 | +0.3% |
 | sinasinner | 26 | 23 | 13-10 | $+250 | +9.6% |
 | CoffeeDespiser | 6 | 6 | 5-1 | $+155 | +25.9% |
 | surfandturf | 54 | 46 | 21-25 | $+78 | +1.4% |
@@ -95,11 +95,11 @@ By price paid (game W-L, ROI)
 | 0xBc43c8bfBC4d77c2FC9011 | 95 | 60 | 30-30 | $-257 | -2.8% |
 | hewhodoesit | 58 | 36 | 17-19 | $-364 | -6.3% |
 | 0x492442EaB586F242B53bDa | 52 | 38 | 16-22 | $-419 | -8.0% |
-| AnonymousUsername | 326 | 193 | 98-95 | $-682 | -2.3% |
-| Multicoloured-Serf | 363 | 155 | 79-74 | $-790 | -2.2% |
+| AnonymousUsername | 327 | 193 | 98-95 | $-682 | -2.3% |
+| Multicoloured-Serf | 364 | 155 | 79-74 | $-790 | -2.2% |
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1078 | 423 | 231-191 | $-1,070 | -1.0% |
+| nigiri99 | 1080 | 423 | 231-191 | $-1,070 | -1.0% |
 | 0x2c33 | 203 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -122,6 +122,11 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: Spread: Timberwolves (-2.5) → Pacers @ 48¢ [mooseborzoi] — open
+- unanimous_2: Lakers vs. Bulls: O/U 233.5 → Over @ 46¢ — open
+- unanimous_2: Will Ipswich Town FC win on 2027-01-02? → No @ 96¢ — open
+- unanimous_2: Spread: Nuggets (-5.5) → Knicks @ 55¢ — open
+- conviction: Nottingham Forest FC vs. Fulham FC: O/U 2.5 → Under @ 56¢ [keeptheblueflag] — open
 - conviction: Arsenal FC vs. Ipswich Town FC: O/U 2.5 → Under @ 36¢ [Flaznorp] — open
 - unanimous_2: AFC Bournemouth vs. Aston Villa FC: O/U 2.5 → Under @ 42¢ — open
 - unanimous_2: Will UD Almería win on 2027-01-02? → No @ 66¢ — open
@@ -142,10 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ [BreakTheBank] — won (+4)
 - whale_100k: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ [BreakTheBank] — won (+4)
 - money_100k: Brighton & Hove Albion FC vs. Manchester United FC: O/U 0.5 → Over @ 97¢ — won (+4)
-- unanimous_2: Arsenal FC vs. Ipswich Town FC: O/U 3.5 → Over @ 38¢ — open
-- crowd_3: Arsenal FC vs. Ipswich Town FC: O/U 3.5 → Over @ 38¢ — open
-- conviction: Will Brighton & Hove Albion FC win on 2027-01-02? → Yes @ 56¢ [ax2026] — open
-- unanimous_2: Will Pau FC win on 2027-01-02? → Yes @ 38¢ — open
-- conviction: ES Troyes AC vs. Stade Rennais FC 1901: O/U 2.5 → Over @ 64¢ [ax2026] — open
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
