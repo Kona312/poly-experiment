@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 11:09
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 11:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
 | unanimous_2 | 627 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
 | whale_100k | 113 | 93 | 49-44 | 53% | 54¢ | $+496 | +4.4% |
-| conviction | 852 | 361 | 190-170 | 53% | 58¢ | $+199 | +0.2% |
+| conviction | 852 | 362 | 191-170 | 53% | 58¢ | $+365 | +0.4% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -51,7 +51,7 @@ By price paid (game W-L, ROI)
 | money_and_crowd | 1-2 (-13%) | 9-12 (-21%) | 8-2 (-1%) | — |
 | unanimous_2 | 15-24 (+9%) | 124-140 (-2%) | 58-15 (+1%) | 6-1 (-7%) |
 | whale_100k | 3-7 (-12%) | 43-35 (+6%) | 11-2 (+5%) | — |
-| conviction | 18-25 (+21%) | 138-154 (-2%) | 79-19 (+4%) | 43-4 (-3%) |
+| conviction | 19-25 (+24%) | 138-154 (-2%) | 79-19 (+4%) | 43-4 (-3%) |
 | follow:BreakTheBank | 1-11 (-77%) | 27-13 (+48%) | 6-1 (+10%) | — |
 | fade_money | 9-19 (+14%) | 17-23 (-12%) | 1-0 (+32%) | — |
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 545 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2236 | 990 | 543-445 | $+2,593 | +1.2% |
+| Flaznorp | 2241 | 992 | 544-446 | $+2,639 | +1.3% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
 | keeptheblueflag | 390 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
@@ -99,7 +99,7 @@ By price paid (game W-L, ROI)
 | Multicoloured-Serf | 361 | 155 | 79-74 | $-790 | -2.2% |
 | chubbytoro | 76 | 51 | 24-27 | $-795 | -10.5% |
 | robloxgamblemaster-2008- | 83 | 51 | 22-29 | $-929 | -11.2% |
-| nigiri99 | 1074 | 421 | 230-190 | $-974 | -0.9% |
+| nigiri99 | 1074 | 422 | 230-191 | $-1,074 | -1.0% |
 | 0x2c33 | 203 | 151 | 72-79 | $-1,446 | -7.2% |
 | Robloxlegend2008 | 173 | 76 | 31-45 | $-3,327 | -19.2% |
 
@@ -131,7 +131,7 @@ By price paid (game W-L, ROI)
 - conviction: Brighton & Hove Albion FC vs. Manchester United FC: O/U 6.5 → Under @ 95¢ [Flaznorp] — open
 - conviction: Brighton & Hove Albion FC vs. Manchester United FC: O/U 3.5 → Under @ 57¢ [Flaznorp] — open
 - conviction: AS Monaco FC vs. OGC Nice: O/U 2.5 → Under @ 46¢ [keeptheblueflag] — open
-- conviction: Will Sydney FC win on 2027-01-02? → No @ 38¢ [Flaznorp] — open
+- conviction: Will Sydney FC win on 2027-01-02? → No @ 38¢ [Flaznorp] — won (+167)
 - conviction: Arsenal FC vs. Ipswich Town FC: O/U 3.5 → Over @ 40¢ [Flaznorp] — open
 - unanimous_2: Spread: Arsenal FC (-2.5) → Ipswich Town FC @ 60¢ — open
 - unanimous_2: Will Brighton & Hove Albion FC vs. Manchester United FC end in a draw? → No @ 78¢ — open
