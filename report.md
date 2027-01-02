@@ -1,5 +1,5 @@
 # Polymarket agreement experiment (paper money, $100 flat per bet)
-Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 08:18
+Started Dec 14, 2026 · day 20 of 30 · 122 traders watched · updated Jan 02 08:20
 
 Scored **per game**: all of a strategy's bets on one game (winner, spreads, totals) count as one result.
 
@@ -37,7 +37,7 @@ Bigger sample (since Dec 14); use only as a rough cross-check.
 | money_and_crowd | 34 | 32 | 17-15 | 53% | 62¢ | $-490 | -14.4% |
 | unanimous_2 | 625 | 310 | 155-155 | 50% | 55¢ | $-486 | -0.8% |
 | whale_100k | 113 | 93 | 49-44 | 53% | 54¢ | $+496 | +4.4% |
-| conviction | 845 | 360 | 189-170 | 53% | 58¢ | $+192 | +0.2% |
+| conviction | 846 | 360 | 189-170 | 53% | 58¢ | $+192 | +0.2% |
 | follow:BreakTheBank | 90 | 45 | 28-17 | 62% | 50¢ | $+2,293 | +25.5% |
 | fade_money | 74 | 65 | 25-40 | 38% | 41¢ | $-115 | -1.6% |
 
@@ -60,7 +60,7 @@ By price paid (game W-L, ROI)
 | Trader | Bets | Games settled | Game W-L | Profit | ROI |
 |---|---|---|---|---|---|
 | mooseborzoi | 543 | 84 | 44-39 | $+2,780 | +5.4% |
-| Flaznorp | 2198 | 986 | 540-444 | $+2,553 | +1.2% |
+| Flaznorp | 2201 | 986 | 540-444 | $+2,553 | +1.2% |
 | BreakTheBank | 90 | 45 | 28-17 | $+2,293 | +25.5% |
 | keeptheblueflag | 389 | 281 | 145-136 | $+2,057 | +5.4% |
 | justwins | 37 | 35 | 22-13 | $+1,185 | +32.0% |
@@ -122,6 +122,7 @@ By price paid (game W-L, ROI)
 
 **Most recent paper bets** (excluding per-trader copies)
 
+- conviction: AS Monaco FC vs. OGC Nice: O/U 2.5 → Under @ 46¢ [keeptheblueflag] — open
 - conviction: Will Sydney FC win on 2027-01-02? → No @ 38¢ [Flaznorp] — open
 - conviction: Arsenal FC vs. Ipswich Town FC: O/U 3.5 → Over @ 40¢ [Flaznorp] — open
 - unanimous_2: Spread: Arsenal FC (-2.5) → Ipswich Town FC @ 60¢ — open
@@ -146,6 +147,5 @@ By price paid (game W-L, ROI)
 - conviction: Will Wellington Phoenix FC win on 2027-01-01? → Yes @ 54¢ [Flaznorp] — lost (-100)
 - unanimous_2: Will Wellington Phoenix FC win on 2027-01-01? → Yes @ 54¢ — lost (-100)
 - pre:whale_100k: Celtics vs. Jazz: O/U 226.5 → Over @ 46¢ [robloxgamblemaster-2008-] — won (+115)
-- conviction: Celtics vs. Jazz: O/U 226.5 → Over @ 46¢ [robloxgamblemaster-2008-] — won (+115)
 
 _Paper trading only. Small samples are noisy; treat early results with caution._
